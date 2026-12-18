@@ -1,5 +1,7 @@
 # Nadir answer-expansion pilot
 
+> **Start here:** `HANDOVER.md` (state and next steps) and `product-decisions.md` (product decisions log, newest first). The 750-participant survey material below is optional future research, not a prerequisite (decision D5).
+
 A research pipeline that proposes new answers for three existing questions. It runs entirely inside `pilot/`; the game never loads anything from here. The game's source, UI, scoring, `data/`, build scripts and tests are untouched. The pilot only *reads* the bank and imports the matcher (`src/core/match.js`) to test proposals in memory.
 
 **Nothing is accepted automatically.** Discovery proposes; a person decides in the review sheets.

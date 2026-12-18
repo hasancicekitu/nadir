@@ -1,5 +1,7 @@
 # Hedef kitle kalibrasyon planı (araştırma aşaması)
 
+> **Ürün kararı (2026-12-18):** 750 katılımcılı profesyonel anket **isteğe bağlı, ileride yapılabilecek bir araştırma girişimidir.** Geliştirmenin ön koşulu değildir. Karar günlüğü: `pilot/product-decisions.md`.
+
 > **Güncelleme:** 1. aşamanın uygulama ayrıntıları için `pilot/out/field-survey-spec.md` geçerlidir. Alan blokları, alana özgü doğrulama, Yeşilçam ve Kurtuluş'un 1. aşamaya alınması ve uluslararası sporun 2. aşamaya bırakılması o belgede bu planın yerine geçer.
 
 Tarih: 2026-12-18. Durum: **1. aşama ilke olarak onaylandı.** Model uygulanmadı. Bu belgeyle birlikte üretim kodu, üretim verisi ve banka değişmedi; cevap eklenmedi ve çıkarılmadı.

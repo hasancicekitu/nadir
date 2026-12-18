@@ -1,5 +1,7 @@
 # Kalibrasyon paneli, 1. aşama: sahaya hazır anket spesifikasyonu
 
+> **Ürün kararı (2026-12-18):** 750 katılımcılı profesyonel anket **isteğe bağlı, ileride yapılabilecek bir araştırma girişimidir.** Geliştirmenin ön koşulu değildir. Karar günlüğü: `pilot/product-decisions.md`.
+
 Tarih: 2026-12-18. Durum: **sahaya hazır taslak; §12'deki insan kontrolleri yapılmadan sahaya çıkılmaz.** Anket yürütülmedi, panel firmalarıyla temas kurulmadı, para harcanmadı. Üretim kodu ve verisi değişmedi; bankaya aday eklenmedi.
 
 > **Not (ürün revizyonu):** Madde seti ve kategori karışımı `product-calibration-plan.md` ile yeniden ele alındı (239 → önerilen 181 ad, yeni yabancı ve internet/oyun blokları, 10 hatırlama sorusundan kişi başına 6, kısa ürün modülü). Bu belgedeki mekanik (dağıtım, uydurma adlar, kalite kontrol, panel, analiz) geçerliliğini korur.

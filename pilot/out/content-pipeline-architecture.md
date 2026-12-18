@@ -2,6 +2,8 @@
 
 Hazırlandı: 2026-12-18. **Yalnız öneri.**
 
+> **Ürün kararı (2026-12-18):** Sonraki geliştirme önceliği bu belgedeki yeniden kullanılabilir otomatik içerik hattıdır (Wikidata, Wikipedia ve alana uygun kaynaklar). Yabancı popüler kültür, spor, oyun, internet kültürü ve gündelik yaşam belirgin biçimde genişletilecek (hedef: turların %45’i yabancı). Karar günlüğü: `pilot/product-decisions.md`; devir notu: `pilot/HANDOVER.md`.
+
 - Üretim dosyalarına dokunulmadı; commit, push ya da merge yok.
 - Bu belge için iki salt okuma ölçüm yapıldı:
   - Bankadaki 3.653 cevabın Wikidata’da karşılığı var mı? 39 SPARQL isteği, önbellek `pilot/cache/`.

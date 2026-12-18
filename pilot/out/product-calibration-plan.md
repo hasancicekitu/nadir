@@ -1,6 +1,18 @@
 # Nadir — ürün odaklı kalibrasyon planı (revizyon 1)
 
-Durum: **taslak, onay bekliyor.** Bu belge `calibration-plan.md` ve `field-survey-spec.md` içindeki 1. aşama tasarımını Nadir’in bir **arkadaşlarla oynanan sosyal eğlence oyunu** olduğu kararına göre yeniden ele alır. Anketin mekaniği (önce serbest hatırlama, sonra tanıma; dengeli rastgele form ataması; uydurma ad kontrolleri; FA düzeltmesi; kalite eşikleri; panel kotaları ve ağırlıklandırma) olduğu gibi geçerlidir. Değişen kısımlar: madde seti, kategori karışımı, serbest hatırlama soruları ve kısa bir ürün modülü.
+Durum: **ilke olarak onaylandı (2026-12-18), aşağıdaki düzeltmelerle.**
+
+> **Onay düzeltmeleri (ürün kararları, ayrıntı `pilot/product-decisions.md`):**
+> 1. Başlangıç hedefi oyun turları üzerinden **%55 Türk / %45 yabancı** (önerilen %70/30’un yerine). İleride %50/50 denenebilir.
+> 2. Türk futbolu, müzik, Yeşilçam, Osmanlı tarihi, edebiyat ve diğer ayırt edici kültürel konular korunur; yabancı popüler kültür, spor, oyun, internet kültürü ve gündelik yaşam belirgin biçimde genişletilir.
+> 3. Mümkün olan her yerde aynı kategoriden art arda soru gelmez.
+> 4. Nadir’in birincil kimliği: arkadaşlarla oynanan, eğlenceli, sosyal, **Türkçe** bir nadirlik bilgi yarışması.
+> 5. 750 katılımcılı anket isteğe bağlı, ileride yapılabilecek bir araştırmadır; geliştirmenin ön koşulu değildir. Bu belgedeki anket bölümleri (§4–§7) o girişim için saklanır.
+> 6. Sonraki geliştirme önceliği: Wikidata, Wikipedia ve alana uygun kaynaklarla yeniden kullanılabilir otomatik içerik hattı.
+> 7. Nadirlik ilkeleri korunur: çapalı değerler, gençlerde tanınırlık, medya görünürlüğü, soruya özgü parametreler.
+>
+> `product-calibration-tables.md` ve `product-plan.mjs` hâlâ eski %30 hedefini gösterir; araç bilinçli olarak değiştirilmedi.
+ Bu belge `calibration-plan.md` ve `field-survey-spec.md` içindeki 1. aşama tasarımını Nadir’in bir **arkadaşlarla oynanan sosyal eğlence oyunu** olduğu kararına göre yeniden ele alır. Anketin mekaniği (önce serbest hatırlama, sonra tanıma; dengeli rastgele form ataması; uydurma ad kontrolleri; FA düzeltmesi; kalite eşikleri; panel kotaları ve ağırlıklandırma) olduğu gibi geçerlidir. Değişen kısımlar: madde seti, kategori karışımı, serbest hatırlama soruları ve kısa bir ürün modülü.
 
 Sayıların kaynağı: `node pilot/tools/product-plan.mjs` (çevrim dışı; bankayı ve `field-spec.json`’u okur). Ayrıntılı listeler `product-calibration-tables.md` dosyasında, makine okunur hali `product-calibration.json` dosyasındadır.
 
@@ -53,7 +65,9 @@ Bulgular:
 
 - Pay, **bankadaki soru sayısına değil, oyunda sunulan turlara** uygulanır. Banka büyüklüğü bir ihtiyaç göstergesidir; oyuncunun gördüğü karışımı belirleyen şey tur seçimidir.
   - Bu, coğrafya listelerini silmeden geri plana almayı mümkün kılar. Öneri: coğrafya ve doğa listeleri turların en çok ~%4’ünü oluştursun (Türk kültürü payının içinde).
-- **Türkiye / yabancı dengesi: turların ~%70’i Türk, ~%30’u yabancı ya da küresel içerik** [Ö]. %30, Türk kültürünü merkezde tutarken “yalnız Türkiye” hissini kırmaya yetecek bir başlangıç tahminidir **[V]**. Doğru oran oyun testiyle bulunur (§8.3).
+- **Türkiye / yabancı dengesi: turların %55’i Türk, %45’i yabancı ya da küresel içerik [K, 2026-12-18].** (İlk önerim %70/30’du.) İleride %50/50 denenebilir; doğru oran oyun testiyle doğrulanır (§8.3).
+  - Kaba hesap **[V]**: Türk kültürü (%12) ve tarih (%8) çoğunlukla Türk kalırsa, %45 hedefi için diğer kategorilerdeki (%80) turların ortalama ~%56’sının yabancı olması gerekir. Kategori payları bu karar ışığında yeniden ele alınacak; bugün değiştirilmedi.
+  - **Sıralama kuralı [K]:** mümkün olan her yerde aynı kategoriden art arda soru gelmez.
 - Tablodaki yüzdeler bir başlangıç noktasıdır. Gerekçeleri:
   - spor, müzik ve ekran en geniş ortak alanlardır ve en çok tartışma çıkaran alanlardır **[V]**;
   - internet ve oyun hedef kitlenin günlük maruziyetidir; bugün sıfırdan kurulması gerekir;
@@ -312,7 +326,7 @@ Yabancı bloklar için uydurma adlar yabancı ses yapısında olmalıdır, yoksa
 
 | # | Konu | Etiket |
 | --- | --- | --- |
-| 1 | Önerilen tur karışımı (§2.1) ve %70/30 Türk–yabancı başlangıcı | [Ö] |
+| 1 | Tur karışımı (§2.1); Türk–yabancı başlangıcı **%55/45** | [K] (onaylandı, %70/30 yerine) |
 | 2 | 1. ve 2. aşama kategori ayrımı (§3) | [Ö] |
 | 3 | 239 → 181 ad, aynı 5×2 dağıtım (§4) | [Ö] |
 | 4 | 10 hatırlama sorusu, kişi başına 6 (§4.4) | [Ö] |
@@ -324,6 +338,8 @@ Yabancı bloklar için uydurma adlar yabancı ses yapısında olmalıdır, yoksa
 | 10 | Tarih tartışmalı adayları kenarda; ulusal figürler kuralı askıda (§5) | [K] uygulaması |
 
 ## 12. Sonraki adımlar (onay sonrası, sırayla)
+
+> **Güncelleme (2026-12-18):** Aşağıdaki anket adımları beklemeye alındı; anket isteğe bağlıdır. Sonraki geliştirme önceliği içerik hattıdır (`content-pipeline-architecture.md`, `pilot/HANDOVER.md`).
 
 1. Bu planın onayı ya da düzeltmesi.
 2. Yeni havuzların çekilmesi ve elle incelenmesi (§10). `field-design.mjs` yeni bloklara genişletilir. `calibration-review.json` yabancı uydurma adlarla güncellenir.
