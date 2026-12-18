@@ -43,6 +43,7 @@ export function gaugePos(depthM, tiers = TIERS) {
 export function attemptMessage(res, question) {
   switch (res.kind) {
     case 'miss':
+    case 'known-elsewhere':
       return { text: question.setType === 'closed' ? 'Bu listede yok.' : 'Listemizde yok.', tone: 'bad' };
     case 'known-wrong':
       return { text: res.desc ? `${res.entity} — ${res.desc}. Bu sorunun cevabı değil.` : `${res.entity} bu sorunun cevabı değil.`, tone: 'bad' };

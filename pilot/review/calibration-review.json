@@ -1,0 +1,614 @@
+{
+  "note": "Kalibrasyon paneli (1. aşama) için elle inceleme kararları. Anahtar: Wikidata QID ya da \"text:<ad>\". Bu dosya bankayı değiştirmez; yalnız anket uyaranlarını seçer. Reddedilen adın yerine field-design.mjs aynı katmandan/kademeden yenisini çeker ve o ad da aynı kurallardan geçer.",
+  "reviewedAt": "2026-12-18",
+  "reject": {
+    "Q4153306": "Gökhan Keser: birincil tanınırlığı pop şarkıcılığı ve mankenlik; oyuncu bloğunda kategori karışır",
+    "Q4998239": "Burcu Esmersoy: birincil tanınırlığı sunuculuk ve mankenlik",
+    "Q95206": "Nazan Eckes: Almanya’da çalışan televizyon sunucusu; Türk dizi/film oyuncusu değil",
+    "Q232745": "Azra Akın: birincil tanınırlığı güzellik yarışması (Dünya Güzeli 2002) ve mankenlik; oyuncu bloğunda kategori karışır",
+    "Q51138872": "Nilüfer Yanya: Britanya’da çalışan müzisyen; Türkiye pop/rap çevresine ait değil",
+    "Q1406388": "Ferman Akgül: maNga’nın solisti, rock; blok pop ve rap ile sınırlı",
+    "Q89350358": "Helin Bölek: Grup Yorum üyesi, siyasi halk müziği; pop/rap değil ve siyasi bağlamı yanıtları etkileyebilir",
+    "Q4724709": "Mehmet Ali: iki kelimelik çok yaygın ad; Kavalalı Mehmed Ali Paşa ile karışır, adla tek başına belirsiz",
+    "Q97237646": "Emir Adil Bey: 14. yüzyıl Candaroğlu beyi; Osmanlı değil",
+    "Q7461777": "Şahin Kolonya: birincil kimliği Arnavut siyaseti; ayrıca adı bir kolonya markası gibi okunur",
+    "Q205545": "Eleftherios Venizelos: Yunanistan başbakanı; oyundaki ‘ünlü bir Osmanlı’ cevabı olarak kabul edilmez",
+    "Q278864": "Andranik Ozanyan: Ermeni milis komutanı ve siyasetçi; oyundaki ‘ünlü bir Osmanlı’ cevabı olarak kabul edilmez",
+    "Q5397960": "Esin Engin: birincil tanınırlığı besteci ve aranjör",
+    "Q1167073": "Dario Moreno: birincil tanınırlığı şarkıcılık; kariyeri büyük ölçüde Fransa’da",
+    "Q11089630": "Ayşe Nene: sahne adındaki ‘Nene’ adla tek başına belirsiz ve aynı ankette yer alan Nene Hatun ile karışabilir",
+    "Q8049717": "Yashaw Adem: görünen ad Türkçe yazım değil; Türkiye’de hangi adla bilindiği doğrulanamadı",
+    "Q111292388": "Tuba Geçkil: Wikidata’da açıklama ve meslek yok; internet kişiliği olduğu doğrulanamadı",
+    "Q70610911": "Melodi Kızılgün: ‘sahne sanatçısı’; internet kişiliği olduğu doğrulanamadı",
+    "Q116555640": "Cemal Can Canseven: model ve şarkıcı olarak kayıtlı; internet bloğuna uyduğu doğrulanamadı",
+    "Q6064644": "Gizem Güven: oyuncu olarak kayıtlı; internet bloğuna uyduğu doğrulanamadı",
+    "Q746959": "Süleyman Vokşi: birincil kimliği Arnavut ulusal hareketi (Prizren Birliği komutanı); Osmanlı sonrası bir devletin ulusal figürü kuralı",
+    "Q29035292": "Şehzade Murad: birçok şehzadenin ortak adı; adla tek başına belirsiz",
+    "Q2423343": "Hüda Şaravi: birincil kimliği Mısır ulusal ve kadın hareketi; Osmanlı sonrası bir devletin ulusal figürü kuralı",
+    "Q46932": "Avlonyalı İsmail Kemal Bey: Arnavutluk’un kurucusu; Osmanlı sonrası bir devletin ulusal figürü kuralı",
+    "Q5005284": "Bülent Oran: birincil tanınırlığı senaristlik",
+    "Q7449431": "Semiha Berksoy: birincil tanınırlığı opera sanatçılığı",
+    "Q2392015": "Rupen Sevag: Osmanlı sonrası bir devletin ulusal kimliğinin simgesi olarak tanınıyor (kurucu, ulusal hareket lideri ya da ulusal sanatçı); oyundaki ‘ünlü bir Osmanlı’ cevabının kapsamı dışında. Aynı kural Arnavut, Yunan, Arap ve Ermeni figürlere eşit uygulanır; Osmanlı devlet hizmetiyle tanınan gayrimüslim Osmanlılar (Musurus Paşa, Mavrokordato) tutulur",
+    "Q351670": "Gomidas Vartabed: Osmanlı sonrası bir devletin ulusal kimliğinin simgesi olarak tanınıyor (kurucu, ulusal hareket lideri ya da ulusal sanatçı); oyundaki ‘ünlü bir Osmanlı’ cevabının kapsamı dışında. Aynı kural Arnavut, Yunan, Arap ve Ermeni figürlere eşit uygulanır; Osmanlı devlet hizmetiyle tanınan gayrimüslim Osmanlılar (Musurus Paşa, Mavrokordato) tutulur",
+    "Q216980": "Konstantinos Kavafis: Osmanlı sonrası bir devletin ulusal kimliğinin simgesi olarak tanınıyor (kurucu, ulusal hareket lideri ya da ulusal sanatçı); oyundaki ‘ünlü bir Osmanlı’ cevabının kapsamı dışında. Aynı kural Arnavut, Yunan, Arap ve Ermeni figürlere eşit uygulanır; Osmanlı devlet hizmetiyle tanınan gayrimüslim Osmanlılar (Musurus Paşa, Mavrokordato) tutulur",
+    "Q318461": "Vasil Levski: Osmanlı sonrası bir devletin ulusal kimliğinin simgesi olarak tanınıyor; ‘ünlü bir Osmanlı’ cevabının kapsamı dışında (Arnavut, Yunan, Arap, Bulgar, Ermeni, İsrail, Sırp figürlere eşit uygulanan kural)",
+    "Q128906": "Hüseyin bin Ali: Osmanlı sonrası bir devletin ulusal kimliğinin simgesi olarak tanınıyor; ‘ünlü bir Osmanlı’ cevabının kapsamı dışında (Arnavut, Yunan, Arap, Bulgar, Ermeni, İsrail, Sırp figürlere eşit uygulanan kural)",
+    "Q347118": "Hristo Botev: Osmanlı sonrası bir devletin ulusal kimliğinin simgesi olarak tanınıyor; ‘ünlü bir Osmanlı’ cevabının kapsamı dışında (Arnavut, Yunan, Arap, Bulgar, Ermeni, İsrail, Sırp figürlere eşit uygulanan kural)",
+    "Q160614": "İskender Bey: Osmanlı sonrası bir devletin ulusal kimliğinin simgesi olarak tanınıyor; ‘ünlü bir Osmanlı’ cevabının kapsamı dışında (Arnavut, Yunan, Arap, Bulgar, Ermeni, İsrail, Sırp figürlere eşit uygulanan kural)",
+    "Q212486": "I. Faysal: Osmanlı sonrası bir devletin ulusal kimliğinin simgesi olarak tanınıyor; ‘ünlü bir Osmanlı’ cevabının kapsamı dışında (Arnavut, Yunan, Arap, Bulgar, Ermeni, İsrail, Sırp figürlere eşit uygulanan kural)",
+    "Q192780": "I. Abdullah: Osmanlı sonrası bir devletin ulusal kimliğinin simgesi olarak tanınıyor; ‘ünlü bir Osmanlı’ cevabının kapsamı dışında (Arnavut, Yunan, Arap, Bulgar, Ermeni, İsrail, Sırp figürlere eşit uygulanan kural)",
+    "Q202815": "Vuk Stefanović Karadžić: Osmanlı sonrası bir devletin ulusal kimliğinin simgesi olarak tanınıyor; ‘ünlü bir Osmanlı’ cevabının kapsamı dışında (Arnavut, Yunan, Arap, Bulgar, Ermeni, İsrail, Sırp figürlere eşit uygulanan kural)",
+    "Q181728": "Eliezer Ben-Yehuda: Osmanlı sonrası bir devletin ulusal kimliğinin simgesi olarak tanınıyor; ‘ünlü bir Osmanlı’ cevabının kapsamı dışında (Arnavut, Yunan, Arap, Bulgar, Ermeni, İsrail, Sırp figürlere eşit uygulanan kural)",
+    "Q311826": "Muhammed Abduh: Osmanlı sonrası bir devletin ulusal kimliğinin simgesi olarak tanınıyor; ‘ünlü bir Osmanlı’ cevabının kapsamı dışında (Arnavut, Yunan, Arap, Bulgar, Ermeni, İsrail, Sırp figürlere eşit uygulanan kural)",
+    "Q159378": "İsmail Paşa (Hidiv): Osmanlı sonrası bir devletin ulusal kimliğinin simgesi olarak tanınıyor; ‘ünlü bir Osmanlı’ cevabının kapsamı dışında (Arnavut, Yunan, Arap, Bulgar, Ermeni, İsrail, Sırp figürlere eşit uygulanan kural)",
+    "Q182781": "Kavalalı Mehmed Ali Paşa: Osmanlı sonrası bir devletin ulusal kimliğinin simgesi olarak tanınıyor; ‘ünlü bir Osmanlı’ cevabının kapsamı dışında (Arnavut, Yunan, Arap, Bulgar, Ermeni, İsrail, Sırp figürlere eşit uygulanan kural)",
+    "Q47737": "Halil Cibran: Osmanlı sonrası bir devletin ulusal kimliğinin simgesi olarak tanınıyor; ‘ünlü bir Osmanlı’ cevabının kapsamı dışında (Arnavut, Yunan, Arap, Bulgar, Ermeni, İsrail, Sırp figürlere eşit uygulanan kural)",
+    "Q30547": "Rahibe Teresa: Osmanlı topraklarında doğmuş olsa da Osmanlı hayatıyla tanınmıyor",
+    "Q244742": "Şeyh Şamil: Kafkas direnişinin lideri; Osmanlı değil",
+    "Q378902": "Yunus Emre: Osmanlı öncesi (13.–14. yüzyıl Anadolu)",
+    "Q151735": "Celâl Bayar: birincil kimliği Cumhuriyet dönemi cumhurbaşkanı; Kurtuluş Savaşı rolü ikincil"
+  },
+  "keep": {
+    "Q117210005": "Naz Göktan: dansçı ve manken kaydı da var, ama dizi oyunculuğuyla tanınıyor (Doğduğun Ev Kaderindir)",
+    "Q2157934": "Nur Fettahoğlu: spikerlik geçmişi var, bugün oyuncu olarak tanınıyor",
+    "Q19841238": "Özge Gürel: manken/şarkıcı kaydı var, dizi oyuncusu olarak tanınıyor",
+    "Q3396062": "Ceyda Düvenci: sunuculuk da yaptı, birincil olarak oyuncu",
+    "Q3624380": "Sinem Kobal: manken kaydı da var, dizi ve film oyuncusu olarak tanınıyor",
+    "Q1917355": "Mehmet Günsür: manken kaydı da var, oyuncu olarak tanınıyor",
+    "Q2654629": "Arif Erkin Güzelbeyoğlu: müzisyen kaydı da var, oyuncu olarak tanınıyor (Aile Arasında)"
+  },
+  "relabel": {
+    "Q712787": {
+      "label": "Naima",
+      "reason": "şapkalı yazım (Naîmâ) yerine yaygın Türkçe yazım"
+    },
+    "Q198770": {
+      "label": "Said Nursi",
+      "reason": "şapkalı yazım yerine yaygın Türkçe yazım"
+    },
+    "Q6424683": {
+      "label": "Koca Mehmed Nizamüddin Paşa",
+      "reason": "şapkalı yazım yerine yaygın Türkçe yazım"
+    },
+    "Q1059602": {
+      "label": "Kızılay Maden Suyu",
+      "reason": "‘Kızılay’ tek başına Kızılay derneğini çağrıştırır; ölçülmek istenen marka"
+    },
+    "Q2742017": {
+      "label": "Muhyi-i Gülşeni",
+      "reason": "şapkalı yazım yerine yaygın Türkçe yazım"
+    }
+  },
+  "flag": {
+    "text:File": "marka bloğunda gösterilecek; ‘file’ sözcüğüyle karışmaması için yalnız marka başlığı altında kullanılmalı",
+    "Q6096228": "Aynur Aydan: Wikidata ‘oyuncu’ diyor; şarkıcı olarak da biliniyor olabilir. Bir kişi birincil tanınırlığı kontrol edecek"
+  },
+  "keys": {
+    "Q2397796": {
+      "era": "2010 ve sonrası",
+      "note": "1995 doğumlu; millî takım kariyeri 2010 sonrası"
+    },
+    "Q53394040": {
+      "era": "2010 ve sonrası",
+      "note": "1999 doğumlu"
+    },
+    "Q26965570": {
+      "era": "2010 ve sonrası",
+      "note": "1998 doğumlu"
+    },
+    "Q858026": {
+      "work": "Ezel"
+    },
+    "Q1271784": {
+      "work": "Binbir Gece"
+    },
+    "Q464186": {
+      "work": "Keşanlı Ali Destanı"
+    },
+    "Q5600": {
+      "role": [
+        "Mimar, sanatçı, bilgin ya da yazar"
+      ]
+    },
+    "Q217915": {
+      "role": [
+        "Denizci",
+        "Mimar, sanatçı, bilgin ya da yazar"
+      ]
+    },
+    "Q200582": {
+      "role": [
+        "Denizci",
+        "Asker ya da komutan"
+      ]
+    },
+    "Q202308": {
+      "role": [
+        "Mimar, sanatçı, bilgin ya da yazar"
+      ]
+    },
+    "Q511943": {
+      "role": [
+        "Devlet adamı ya da paşa"
+      ]
+    },
+    "Q255809": {
+      "role": [
+        "Saray kadını"
+      ]
+    },
+    "Q390123": {
+      "role": [
+        "Mimar, sanatçı, bilgin ya da yazar"
+      ]
+    },
+    "Q298419": {
+      "role": [
+        "Devlet adamı ya da paşa"
+      ]
+    },
+    "Q334140": {
+      "role": [
+        "Devlet adamı ya da paşa",
+        "Asker ya da komutan"
+      ]
+    },
+    "Q2672296": {
+      "role": [
+        "Denizci",
+        "Mimar, sanatçı, bilgin ya da yazar"
+      ]
+    },
+    "Q367350": {
+      "role": [
+        "Denizci",
+        "Asker ya da komutan"
+      ]
+    },
+    "Q80764": {
+      "role": [
+        "Saray kadını"
+      ]
+    },
+    "Q621548": {
+      "role": [
+        "Saray kadını"
+      ]
+    },
+    "Q7809483": {
+      "role": [
+        "Asker ya da komutan",
+        "Devlet adamı ya da paşa"
+      ]
+    },
+    "Q1528120": {
+      "role": [
+        "Devlet adamı ya da paşa"
+      ]
+    },
+    "Q238091": {
+      "role": [
+        "Saray kadını"
+      ]
+    },
+    "Q5152": {
+      "role": [
+        "Asker ya da komutan",
+        "Devlet adamı ya da paşa"
+      ]
+    },
+    "Q183297": {
+      "role": [
+        "Asker ya da komutan",
+        "Devlet adamı ya da paşa"
+      ]
+    },
+    "Q269182": {
+      "role": [
+        "Asker ya da komutan",
+        "Devlet adamı ya da paşa"
+      ]
+    },
+    "Q328331": {
+      "role": [
+        "Asker ya da komutan"
+      ]
+    },
+    "Q2559066": {
+      "role": [
+        "Halk kahramanı (efe, milis, kadın kahraman)"
+      ]
+    },
+    "Q3701685": {
+      "role": [
+        "Halk kahramanı (efe, milis, kadın kahraman)"
+      ]
+    },
+    "Q272791": {
+      "role": [
+        "Halk kahramanı (efe, milis, kadın kahraman)",
+        "Asker ya da komutan"
+      ]
+    },
+    "Q6950580": {
+      "role": [
+        "Asker ya da komutan"
+      ]
+    },
+    "Q30611126": {
+      "role": [
+        "Halk kahramanı (efe, milis, kadın kahraman)"
+      ]
+    },
+    "Q6063919": {
+      "role": [
+        "Mimar, sanatçı, bilgin ya da yazar",
+        "Devlet adamı ya da paşa"
+      ]
+    },
+    "Q6092921": {
+      "role": [
+        "Devlet adamı ya da paşa"
+      ]
+    },
+    "Q712787": {
+      "role": [
+        "Mimar, sanatçı, bilgin ya da yazar"
+      ]
+    },
+    "Q2709447": {
+      "role": [
+        "Devlet adamı ya da paşa"
+      ]
+    },
+    "Q3567201": {
+      "role": [
+        "Devlet adamı ya da paşa"
+      ]
+    },
+    "Q6424683": {
+      "role": [
+        "Devlet adamı ya da paşa"
+      ]
+    },
+    "Q529665": {
+      "role": [
+        "Asker ya da komutan",
+        "Devlet adamı ya da paşa"
+      ]
+    },
+    "Q2376406": {
+      "role": [
+        "Devlet adamı ya da paşa"
+      ]
+    },
+    "Q297285": {
+      "role": [
+        "Devlet adamı ya da paşa",
+        "Asker ya da komutan"
+      ]
+    },
+    "Q198770": {
+      "role": [
+        "Mimar, sanatçı, bilgin ya da yazar"
+      ]
+    },
+    "Q8049670": {
+      "genre": [
+        "Pop"
+      ]
+    },
+    "Q4807376": {
+      "genre": [
+        "Pop"
+      ]
+    },
+    "Q4818147": {
+      "genre": [
+        "Pop"
+      ]
+    },
+    "Q233932": {
+      "genre": [
+        "Pop"
+      ]
+    },
+    "Q6943248": {
+      "genre": [
+        "Pop"
+      ]
+    },
+    "Q25480377": {
+      "genre": [
+        "Rap / hip hop"
+      ]
+    },
+    "Q56426093": {
+      "genre": [
+        "Rap / hip hop"
+      ]
+    },
+    "text:BİM": {
+      "category": "Market zinciri"
+    },
+    "text:Ülker": {
+      "category": [
+        "Bisküvi, çikolata, atıştırmalık"
+      ]
+    },
+    "text:Eti": {
+      "category": [
+        "Bisküvi, çikolata, atıştırmalık"
+      ]
+    },
+    "text:A101": {
+      "category": "Market zinciri"
+    },
+    "text:ŞOK": {
+      "category": "Market zinciri"
+    },
+    "text:Torku": {
+      "category": [
+        "Bisküvi, çikolata, atıştırmalık",
+        "Süt ve süt ürünleri"
+      ]
+    },
+    "text:Migros": {
+      "category": "Market zinciri"
+    },
+    "text:Pınar": {
+      "category": [
+        "Süt ve süt ürünleri",
+        "Yağ, et ve temel gıda"
+      ]
+    },
+    "text:Sütaş": {
+      "category": [
+        "Süt ve süt ürünleri"
+      ]
+    },
+    "text:Happy Center": {
+      "category": "Market zinciri"
+    },
+    "text:File": {
+      "category": "Market zinciri"
+    },
+    "text:Macrocenter": {
+      "category": "Market zinciri"
+    },
+    "text:Dimes": {
+      "category": [
+        "İçecek (meyve suyu, maden suyu)"
+      ]
+    },
+    "text:Komili": {
+      "category": [
+        "Yağ, et ve temel gıda"
+      ]
+    },
+    "text:Tansaş": {
+      "category": "Market zinciri"
+    },
+    "text:Kızılay": {
+      "category": [
+        "İçecek (meyve suyu, maden suyu)"
+      ]
+    },
+    "text:Makromarket": {
+      "category": "Market zinciri"
+    },
+    "text:Fiskobirlik": {
+      "category": [
+        "Bisküvi, çikolata, atıştırmalık",
+        "Yağ, et ve temel gıda"
+      ]
+    },
+    "text:Banvit": {
+      "category": [
+        "Yağ, et ve temel gıda"
+      ]
+    },
+    "text:Sek": {
+      "category": [
+        "Süt ve süt ürünleri"
+      ]
+    },
+    "Q4670093": {
+      "role": [
+        "Mimar, sanatçı, bilgin ya da yazar"
+      ]
+    },
+    "Q6809619": {
+      "role": [
+        "Devlet adamı ya da paşa"
+      ]
+    },
+    "Q2742017": {
+      "role": [
+        "Mimar, sanatçı, bilgin ya da yazar"
+      ]
+    },
+    "Q25477824": {
+      "role": [
+        "Saray kadını"
+      ]
+    },
+    "Q153899": {
+      "role": [
+        "Asker ya da komutan",
+        "Devlet adamı ya da paşa"
+      ]
+    },
+    "Q315888": {
+      "role": [
+        "Devlet adamı ya da paşa"
+      ]
+    },
+    "Q317011": {
+      "role": [
+        "Asker ya da komutan",
+        "Devlet adamı ya da paşa"
+      ]
+    },
+    "Q203768": {
+      "role": [
+        "Devlet adamı ya da paşa",
+        "Mimar, sanatçı, bilgin ya da yazar"
+      ]
+    },
+    "Q2425979": {
+      "role": [
+        "Saray kadını"
+      ]
+    },
+    "Q299215": {
+      "role": [
+        "Mimar, sanatçı, bilgin ya da yazar"
+      ]
+    }
+  },
+  "foilTitles": [
+    "Paşa",
+    "Çelebi",
+    "Reis",
+    "Efe",
+    "Ağa"
+  ],
+  "foils": {
+    "futbol-tr": [
+      {
+        "text": "Candemir Özkasap",
+        "note": "erkek adı; ilk öneri Türker Gülsoy gerçek bir futbolcu çıktı (Q141015754)"
+      },
+      {
+        "text": "Rasih Mesci",
+        "note": "erkek adı"
+      },
+      {
+        "text": "Köksal Berkman",
+        "note": "erkek adı"
+      },
+      {
+        "text": "Mümin Soyuer",
+        "note": "erkek adı"
+      },
+      {
+        "text": "Celil Açıksöz",
+        "note": "erkek adı"
+      }
+    ],
+    "sinema-guncel": [
+      {
+        "text": "Atakan Özyosun"
+      },
+      {
+        "text": "Cansın Avanoğlu"
+      },
+      {
+        "text": "Dağhan Kangı"
+      },
+      {
+        "text": "Nihan Töker"
+      },
+      {
+        "text": "Beril Göksever"
+      }
+    ],
+    "muzik": [
+      {
+        "text": "Jülide Kolivar"
+      },
+      {
+        "text": "Gökalp Lermi"
+      },
+      {
+        "text": "Ayşenur Geçit"
+      },
+      {
+        "text": "Kubilay Dindar"
+      },
+      {
+        "text": "Samira Norda"
+      }
+    ],
+    "tarih": [
+      {
+        "text": "Tacettin Paşa",
+        "note": "Osmanlı ad + unvan kalıbı"
+      },
+      {
+        "text": "Rebii Çelebi",
+        "note": "Osmanlı ad + unvan kalıbı"
+      },
+      {
+        "text": "Hüsamettin Reis",
+        "note": "denizci kalıbı"
+      },
+      {
+        "text": "Seyfullah Efe",
+        "note": "Kurtuluş Savaşı efe kalıbı"
+      },
+      {
+        "text": "Feyzi Ağa",
+        "note": "Osmanlı ad + unvan kalıbı"
+      }
+    ],
+    "yesilcam": [
+      {
+        "text": "Mürüvvet Sayıner"
+      },
+      {
+        "text": "Rüçhan Atav"
+      },
+      {
+        "text": "Belkıs Erakalın"
+      },
+      {
+        "text": "Vahit Çalışkur"
+      },
+      {
+        "text": "Nurhan Toyon"
+      }
+    ],
+    "internet": [
+      {
+        "text": "Barkın Özyurt"
+      },
+      {
+        "text": "Selen Bayoğlu"
+      },
+      {
+        "text": "Alihan Külegeç"
+      },
+      {
+        "text": "Ayşecan Öngel"
+      },
+      {
+        "text": "Olgun Taygur",
+        "note": "Şeyda Taygur önerisi Wikidata’da kayıtlı çıktı"
+      }
+    ],
+    "gundelik": [
+      {
+        "text": "Tazemar",
+        "note": "uydurma market adı"
+      },
+      {
+        "text": "Kervanlı",
+        "note": "uydurma gıda markası"
+      },
+      {
+        "text": "Ovalım",
+        "note": "uydurma süt markası"
+      },
+      {
+        "text": "Nefista",
+        "note": "uydurma bisküvi markası; Lezita bir kişi adı olarak kayıtlı"
+      },
+      {
+        "text": "Yöremar",
+        "note": "uydurma market adı; Bolkent bir soyadı olarak kayıtlı"
+      }
+    ]
+  }
+}

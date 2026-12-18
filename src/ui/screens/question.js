@@ -90,7 +90,7 @@ export function createQuestionScreen({ onSubmit, onQuit }) {
       if (res.kind === 'ignored') return;
       el.msg.textContent = m.text;
       el.msg.className = `msg ${m.tone}`;
-      if (res.kind === 'miss' || res.kind === 'known-wrong') {
+      if (res.kind === 'miss' || res.kind === 'known-wrong' || res.kind === 'known-elsewhere') {
         const s = document.createElement('span');
         s.textContent = el.input.value.trim();
         el.tries.appendChild(s);

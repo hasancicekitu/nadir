@@ -1,0 +1,197 @@
+diff --git a/data/questions/spor.json b/data/questions/spor.json
+index 9c0a58a..babdde8 100644
+--- a/data/questions/spor.json
++++ b/data/questions/spor.json
+@@ -369,12 +369,16 @@
+     },
+     {
+      "text": "Hakan Çalhanoğlu",
+-     "aliases": [],
++     "aliases": [
++      "Çalhanoğlu"
++     ],
+      "pop": 5.61
+     },
+     {
+      "text": "Rüştü Reçber",
+-     "aliases": [],
++     "aliases": [
++      "Rüştü"
++     ],
+      "pop": 4.34
+     },
+     {
+@@ -395,7 +399,8 @@
+     {
+      "text": "Lefter Küçükandonyadis",
+      "aliases": [
+-      "Lefter"
++      "Lefter",
++      "Küçükandonyadis"
+      ],
+      "pop": 2.21
+     },
+@@ -411,7 +416,9 @@
+     },
+     {
+      "text": "Alpay Özalan",
+-     "aliases": [],
++     "aliases": [
++      "Alpay"
++     ],
+      "pop": 1.58
+     },
+     {
+@@ -421,27 +428,37 @@
+     },
+     {
+      "text": "Tugay Kerimoğlu",
+-     "aliases": [],
++     "aliases": [
++      "Tugay"
++     ],
+      "pop": 1.33
+     },
+     {
+      "text": "Ümit Davala",
+-     "aliases": [],
++     "aliases": [
++      "Ümit Aydın Davala"
++     ],
+      "pop": 1.22
+     },
+     {
+      "text": "Hasan Şaş",
+-     "aliases": [],
++     "aliases": [
++      "Hasan Gökhan Şaş"
++     ],
+      "pop": 1.14
+     },
+     {
+      "text": "Sergen Yalçın",
+-     "aliases": [],
++     "aliases": [
++      "Sergen"
++     ],
+      "pop": 1.06
+     },
+     {
+      "text": "Tanju Çolak",
+-     "aliases": [],
++     "aliases": [
++      "Tanju"
++     ],
+      "pop": 0.99
+     },
+     {
+@@ -451,12 +468,16 @@
+     },
+     {
+      "text": "Oğuz Çetin",
+-     "aliases": [],
++     "aliases": [
++      "Ahmet Oğuz Çetin"
++     ],
+      "pop": 0.88
+     },
+     {
+      "text": "Feyyaz Uçar",
+-     "aliases": [],
++     "aliases": [
++      "Feyyaz"
++     ],
+      "pop": 0.83
+     },
+     {
+@@ -521,17 +542,23 @@
+     },
+     {
+      "text": "Merih Demiral",
+-     "aliases": [],
++     "aliases": [
++      "Merih"
++     ],
+      "pop": 0.47
+     },
+     {
+      "text": "Ferdi Kadıoğlu",
+-     "aliases": [],
++     "aliases": [
++      "Ferdi Erenay Kadıoğlu"
++     ],
+      "pop": 0.46
+     },
+     {
+      "text": "Kerem Aktürkoğlu",
+-     "aliases": [],
++     "aliases": [
++      "Muhammed Kerem Aktürkoğlu"
++     ],
+      "pop": 0.44
+     },
+     {
+@@ -606,7 +633,9 @@
+     },
+     {
+      "text": "Gökdeniz Karadeniz",
+-     "aliases": [],
++     "aliases": [
++      "Gökdeniz"
++     ],
+      "pop": 0.3
+     },
+     {
+@@ -631,7 +660,9 @@
+     },
+     {
+      "text": "Zeki Rıza Sporel",
+-     "aliases": [],
++     "aliases": [
++      "Mehmed Zeki Sporel"
++     ],
+      "pop": 0.27,
+      "note": "Milli takımın ilk golünü atan futbolcu (1923)."
+     }
+diff --git a/tests/bank.test.mjs b/tests/bank.test.mjs
+index 5f99a3b..85cb023 100644
+--- a/tests/bank.test.mjs
++++ b/tests/bank.test.mjs
+@@ -43,6 +43,15 @@ test('real-bank: sultans by ordinal, epithet and spelling', () => {
+   assert.notEqual(matched('tarih-padisah', 'VII. Mehmed'), 'VI. Mehmed');
+ });
+ 
++test('real bank: footballer full names, single names and surnames reach their answer', () => {
++  for (const [input, want] of [['Ümit Aydın Davala', 'Ümit Davala'], ['Mehmed Zeki Sporel', 'Zeki Rıza Sporel'], ['Küçükandonyadis', 'Lefter Küçükandonyadis'],
++    ['Rüştü', 'Rüştü Reçber'], ['rustu', 'Rüştü Reçber'], ['Sergen', 'Sergen Yalçın'], ['Çalhanoğlu', 'Hakan Çalhanoğlu'], ['Merih', 'Merih Demiral']]) {
++    assert.equal(matched('spor-futbolcu', input), want, input);
++  }
++  // Shared first names stay out: they would credit one player for many.
++  for (const s of ['Arda', 'Hakan', 'Emre', 'Metin']) assert.notEqual(m.check(Q('spor-futbolcu'), s).status, 'ok', s);
++});
++
+ test('real-bank false positives are rejected with an explanation', () => {
+   const kartepe = m.check(Q('ilce-istanbul'), 'Kartepe');
+   assert.equal(kartepe.status, 'known-wrong');
+diff --git a/tools/bank-src/09-spor.mjs b/tools/bank-src/09-spor.mjs
+index 2d7334b..8f6d27a 100644
+--- a/tools/bank-src/09-spor.mjs
++++ b/tools/bank-src/09-spor.mjs
+@@ -21,12 +21,12 @@ export default {
+     },
+     {
+       id: 'spor-futbolcu', prompt: 'Türk milli takımında oynamış bir futbolcu söyle.', setType: 'curated', pattern: 'footballer',
+-      answers: `Hakan Şükür =100; Arda Güler; Arda Turan; Hakan Çalhanoğlu; Rüştü Reçber; Kenan Yıldız; Emre Belözoğlu; Metin Oktay; Lefter Küçükandonyadis|Lefter;
+-        Tuncay Şanlı; Nihat Kahveci; Alpay Özalan; Bülent Korkmaz; Tugay Kerimoğlu; Ümit Davala; Hasan Şaş; Sergen Yalçın; Tanju Çolak;
+-        Rıdvan Dilmen; Oğuz Çetin; Feyyaz Uçar; Metin Tekin; Rıza Çalımbay; Fatih Terim; Can Bartu; Burak Yılmaz; Cenk Tosun; Volkan Demirel;
+-        Selçuk İnan; Hamit Altıntop; Halil Altıntop; Nuri Şahin; Gökhan Gönül; Merih Demiral; Ferdi Kadıoğlu; Kerem Aktürkoğlu; Barış Alper Yılmaz;
++      answers: `Hakan Şükür =100; Arda Güler; Arda Turan; Hakan Çalhanoğlu|Çalhanoğlu; Rüştü Reçber|Rüştü; Kenan Yıldız; Emre Belözoğlu; Metin Oktay; Lefter Küçükandonyadis|Lefter|Küçükandonyadis;
++        Tuncay Şanlı; Nihat Kahveci; Alpay Özalan|Alpay; Bülent Korkmaz; Tugay Kerimoğlu|Tugay; Ümit Davala|Ümit Aydın Davala; Hasan Şaş|Hasan Gökhan Şaş; Sergen Yalçın|Sergen; Tanju Çolak|Tanju;
++        Rıdvan Dilmen; Oğuz Çetin|Ahmet Oğuz Çetin; Feyyaz Uçar|Feyyaz; Metin Tekin; Rıza Çalımbay; Fatih Terim; Can Bartu; Burak Yılmaz; Cenk Tosun; Volkan Demirel;
++        Selçuk İnan; Hamit Altıntop; Halil Altıntop; Nuri Şahin; Gökhan Gönül; Merih Demiral|Merih; Ferdi Kadıoğlu|Ferdi Erenay Kadıoğlu; Kerem Aktürkoğlu|Muhammed Kerem Aktürkoğlu; Barış Alper Yılmaz;
+         Altay Bayındır; Uğurcan Çakır; Çağlar Söyüncü; Ozan Tufan; Yusuf Yazıcı; Oğuzhan Özyakup; Mehmet Topal; Semih Şentürk; Okan Buruk;
+-        Ergün Penbe; Ogün Temizkanoğlu; Turgay Şeren; Fatih Akyel; Gökdeniz Karadeniz; Mert Günok; Orkun Kökçü; Abdülkerim Bardakcı; Cemil Turan; Zeki Rıza Sporel`,
++        Ergün Penbe; Ogün Temizkanoğlu; Turgay Şeren; Fatih Akyel; Gökdeniz Karadeniz|Gökdeniz; Mert Günok; Orkun Kökçü; Abdülkerim Bardakcı; Cemil Turan; Zeki Rıza Sporel|Mehmed Zeki Sporel`,
+       notes: { 'Hakan Şükür': '2002 Dünya Kupası’nda Güney Kore’ye 11. saniyede attığı golle tarihe geçti.', 'Zeki Rıza Sporel': 'Milli takımın ilk golünü atan futbolcu (1923).' },
+     },
+     {

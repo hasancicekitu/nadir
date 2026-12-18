@@ -1,0 +1,139 @@
+{
+  "proposal": "spor-futbolcu: 16 güvenli yazım (önerilen veri güncellemesi)",
+  "status": "ÖNERİ — üretime uygulanmadı",
+  "question": "spor-futbolcu",
+  "sourceFile": "tools/bank-src/09-spor.mjs",
+  "builtFile": "data/questions/spor.json (tools/build-bank.mjs ile yeniden üretilir)",
+  "patch": "pilot/proposals/spor-futbolcu.safe-aliases.diff",
+  "scope": "Yalnızca yazım (alias) eklenir. Cevap eklenmez ya da silinmez; sıra ve pop değerleri değişmez.",
+  "aliases": [
+    {
+      "answer": "Ümit Davala",
+      "alias": "Ümit Aydın Davala",
+      "kind": "full name",
+      "source": "Wikidata alias",
+      "evidence": "Wikidata’daki Türkçe ad",
+      "ambiguity": "Yok: tam ad, tek kişi"
+    },
+    {
+      "answer": "Hasan Şaş",
+      "alias": "Hasan Gökhan Şaş",
+      "kind": "full name",
+      "source": "Wikidata alias",
+      "evidence": "Wikidata’daki Türkçe ad",
+      "ambiguity": "Yok"
+    },
+    {
+      "answer": "Oğuz Çetin",
+      "alias": "Ahmet Oğuz Çetin",
+      "kind": "full name",
+      "source": "Wikidata alias",
+      "evidence": "Wikidata’daki Türkçe ad",
+      "ambiguity": "Yok"
+    },
+    {
+      "answer": "Ferdi Kadıoğlu",
+      "alias": "Ferdi Erenay Kadıoğlu",
+      "kind": "full name",
+      "source": "Wikidata alias",
+      "evidence": "Wikidata’daki Türkçe ad",
+      "ambiguity": "Yok"
+    },
+    {
+      "answer": "Kerem Aktürkoğlu",
+      "alias": "Muhammed Kerem Aktürkoğlu",
+      "kind": "full name",
+      "source": "Wikidata alias",
+      "evidence": "Wikidata’daki Türkçe ad",
+      "ambiguity": "Yok"
+    },
+    {
+      "answer": "Zeki Rıza Sporel",
+      "alias": "Mehmed Zeki Sporel",
+      "kind": "full name",
+      "source": "Wikidata alias",
+      "evidence": "Wikidata’daki Türkçe ad",
+      "ambiguity": "Yok; eski yazım, az kullanılır"
+    },
+    {
+      "answer": "Lefter Küçükandonyadis",
+      "alias": "Küçükandonyadis",
+      "kind": "surname",
+      "source": "part of the answer",
+      "evidence": "Cevabın soyadı; bilinen milli oyuncular arasında tekil",
+      "ambiguity": "Yok; yazması zor"
+    },
+    {
+      "answer": "Rüştü Reçber",
+      "alias": "Rüştü",
+      "kind": "single name",
+      "source": "part of the answer",
+      "evidence": "Cevabın adı; bilinen 768 milli oyuncu arasında tekil",
+      "ambiguity": "Düşük: başka ünlü Rüştü yok gibi"
+    },
+    {
+      "answer": "Tugay Kerimoğlu",
+      "alias": "Tugay",
+      "kind": "single name",
+      "source": "part of the answer",
+      "evidence": "Cevabın adı; tekil",
+      "ambiguity": "Düşük"
+    },
+    {
+      "answer": "Alpay Özalan",
+      "alias": "Alpay",
+      "kind": "single name",
+      "source": "part of the answer",
+      "evidence": "Cevabın adı; tekil",
+      "ambiguity": "Düşük"
+    },
+    {
+      "answer": "Tanju Çolak",
+      "alias": "Tanju",
+      "kind": "single name",
+      "source": "part of the answer",
+      "evidence": "Cevabın adı; tekil",
+      "ambiguity": "Düşük"
+    },
+    {
+      "answer": "Feyyaz Uçar",
+      "alias": "Feyyaz",
+      "kind": "single name",
+      "source": "part of the answer",
+      "evidence": "Cevabın adı; tekil",
+      "ambiguity": "Düşük"
+    },
+    {
+      "answer": "Sergen Yalçın",
+      "alias": "Sergen",
+      "kind": "single name",
+      "source": "part of the answer",
+      "evidence": "Cevabın adı; tekil",
+      "ambiguity": "Düşük"
+    },
+    {
+      "answer": "Gökdeniz Karadeniz",
+      "alias": "Gökdeniz",
+      "kind": "single name",
+      "source": "part of the answer",
+      "evidence": "Cevabın adı; tekil",
+      "ambiguity": "Düşük"
+    },
+    {
+      "answer": "Merih Demiral",
+      "alias": "Merih",
+      "kind": "single name",
+      "source": "part of the answer",
+      "evidence": "Cevabın adı; tekil",
+      "ambiguity": "Düşük: yaygın bir ad değil"
+    },
+    {
+      "answer": "Hakan Çalhanoğlu",
+      "alias": "Çalhanoğlu",
+      "kind": "surname",
+      "source": "part of the answer",
+      "evidence": "Cevabın soyadı; tekil",
+      "ambiguity": "Düşük"
+    }
+  ]
+}

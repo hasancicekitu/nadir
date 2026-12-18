@@ -1,0 +1,94 @@
+TAP version 13
+# Subtest: prototype with every option off behaves exactly like production (whole bank sample)
+ok 1 - prototype with every option off behaves exactly like production (whole bank sample)
+  ---
+  duration_ms: 5641.186751
+  type: 'test'
+  ...
+# Subtest: word budget: per-word limits
+ok 2 - word budget: per-word limits
+  ---
+  duration_ms: 0.610194
+  type: 'test'
+  ...
+# Subtest: Metin Aktaş: production accepts it as Metin Oktay (documented bug)
+ok 3 - Metin Aktaş: production accepts it as Metin Oktay (documented bug)
+  ---
+  duration_ms: 3.085466
+  type: 'test'
+  ...
+# Subtest: Metin Aktaş: the word budget (A) rejects it; legitimate variants are still accepted
+ok 4 - Metin Aktaş: the word budget (A) rejects it; legitimate variants are still accepted
+  ---
+  duration_ms: 22.062991
+  type: 'test'
+  ...
+# Subtest: 16 national-team players: production says "not an answer to this question"
+ok 5 - 16 national-team players: production says "not an answer to this question"
+  ---
+  duration_ms: 0.279628
+  type: 'test'
+  ...
+# Subtest: 16 national-team players: B gives a neutral status that names the other question
+ok 6 - 16 national-team players: B gives a neutral status that names the other question
+  ---
+  duration_ms: 1.294812
+  type: 'test'
+  ...
+# Subtest: B keeps the definite message for gazetteer places and still blocks fuzzy matching
+ok 7 - B keeps the definite message for gazetteer places and still blocks fuzzy matching
+  ---
+  duration_ms: 0.233173
+  type: 'test'
+  ...
+# Subtest: adding one of them as an answer makes it accepted (exact match comes first)
+ok 8 - adding one of them as an answer makes it accepted (exact match comes first)
+  ---
+  duration_ms: 29.706608
+  type: 'test'
+  ...
+# Subtest: Mehmet Topuz: production returns "ambiguous" because of Mehmet Okur (another question)
+ok 9 - Mehmet Topuz: production returns "ambiguous" because of Mehmet Okur (another question)
+  ---
+  duration_ms: 2.261171
+  type: 'test'
+  ...
+# Subtest: Mehmet Topuz added: both names exact; C restores typo tolerance for both; a typo between them stays ambiguous
+ok 10 - Mehmet Topuz added: both names exact; C restores typo tolerance for both; a typo between them stays ambiguous
+  ---
+  duration_ms: 36.290314
+  type: 'test'
+  ...
+# Subtest: simulation: the other footballers — production 1 false accept, ABC none
+ok 11 - simulation: the other footballers — production 1 false accept, ABC none
+  ---
+  duration_ms: 96.061444
+  type: 'test'
+  ...
+# Subtest: simulation: typos of the 56 answers — ABC never picks a wrong answer and loses nothing production accepts
+ok 12 - simulation: typos of the 56 answers — ABC never picks a wrong answer and loses nothing production accepts
+  ---
+  duration_ms: 6481.642314
+  type: 'test'
+  ...
+# Subtest: safe aliases added together: each reaches its answer, no shared spelling, outsiders unchanged
+ok 13 - safe aliases added together: each reaches its answer, no shared spelling, outsiders unchanged
+  ---
+  duration_ms: 231.249474
+  type: 'test'
+  ...
+# Subtest: rejected single names really are shared with other internationals
+ok 14 - rejected single names really are shared with other internationals
+  ---
+  duration_ms: 125.115983
+  type: 'test'
+  ...
+1..14
+# tests 14
+# suites 0
+# pass 14
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 12818.940625

@@ -43,6 +43,15 @@ test('real-bank: sultans by ordinal, epithet and spelling', () => {
   assert.notEqual(matched('tarih-padisah', 'VII. Mehmed'), 'VI. Mehmed');
 });
 
+test('real bank: footballer full names, single names and surnames reach their answer', () => {
+  for (const [input, want] of [['Ümit Aydın Davala', 'Ümit Davala'], ['Mehmed Zeki Sporel', 'Zeki Rıza Sporel'], ['Küçükandonyadis', 'Lefter Küçükandonyadis'],
+    ['Rüştü', 'Rüştü Reçber'], ['rustu', 'Rüştü Reçber'], ['Sergen', 'Sergen Yalçın'], ['Çalhanoğlu', 'Hakan Çalhanoğlu'], ['Merih', 'Merih Demiral']]) {
+    assert.equal(matched('spor-futbolcu', input), want, input);
+  }
+  // Shared first names stay out: they would credit one player for many.
+  for (const s of ['Arda', 'Hakan', 'Emre', 'Metin']) assert.notEqual(m.check(Q('spor-futbolcu'), s).status, 'ok', s);
+});
+
 test('real-bank false positives are rejected with an explanation', () => {
   const kartepe = m.check(Q('ilce-istanbul'), 'Kartepe');
   assert.equal(kartepe.status, 'known-wrong');
@@ -56,4 +65,41 @@ test('real-bank false positives are rejected with an explanation', () => {
   assert.equal(m.check(Q('il-ege'), 'Burdur').status, 'known-wrong');
   // Typo of a district that belongs to another city must not fuzz into a local one.
   assert.notEqual(matched('ilce-istanbul', 'Kartepee'), 'Kartal');
+});
+
+test('real bank: a different footballer is not a typo of an answer (token guard)', () => {
+  assert.equal(matched('spor-futbolcu', 'Metin Aktaş'), 'miss');
+  assert.equal(matched('spor-futbolcu', 'Mehmet Topuz'), 'miss');
+  for (const [input, want] of [['Metin Oktai', 'Metin Oktay'], ['Metin Oktayy', 'Metin Oktay'], ['Ergün Pembe', 'Ergün Penbe'],
+    ['Cemil Turhan', 'Cemil Turan'], ['Emre Belezoğlu', 'Emre Belözoğlu'], ['Hakan Şükürr', 'Hakan Şükür'], ['Arda Gular', 'Arda Güler'],
+    ['Hakan Sukur', 'Hakan Şükür'], ['Rustu Recber', 'Rüştü Reçber']]) {
+    assert.equal(matched('spor-futbolcu', input), want, input);
+  }
+});
+
+test('real bank: national-team players who are answers elsewhere get the neutral status', () => {
+  const names = ['Coşkun Özarı', 'Ertuğrul Sağlam', 'Bülent Uygun', 'Ziya Doğan', 'Raşit Çetiner', 'Gündüz Kılıç', 'Ömer Erdoğan',
+    'Ünal Karaman', 'Mustafa Denizli', 'Tolunay Kafkas', 'İsmail Kartal', 'Tamer Tuna', 'Şenol Güneş', 'Aykut Kocaman',
+    'Hamza Hamzaoğlu', 'Gürsel Aksel'];
+  for (const n of names) assert.equal(m.check(Q('spor-futbolcu'), n).status, 'known-elsewhere', n);
+  assert.ok(m.check(Q('spor-futbolcu'), 'Şenol Güneş').questions.includes('spor-hoca'));
+  assert.ok(m.check(Q('spor-futbolcu'), 'Gürsel Aksel').questions.includes('spor-tesis'));
+});
+
+test('real bank: closed lists keep "not the answer" for answers of other questions', () => {
+  assert.equal(Q('il-herhangi').setType, 'closed');
+  assert.deepEqual(m.check(Q('il-herhangi'), 'Galatasaray'), { status: 'known-wrong', entity: 'Galatasaray', desc: null });
+  // Every closed question: no answer of any other question gets the neutral status.
+  const names = bank.questions.flatMap((q) => q.answers.map((a) => a.text));
+  for (const q of bank.questions.filter((x) => x.setType === 'closed')) {
+    for (let i = 0; i < names.length; i += 7) assert.notEqual(m.check(q, names[i]).status, 'known-elsewhere', `${q.id}: ${names[i]}`);
+  }
+});
+
+test('real bank: gazetteer places keep known-wrong with a description in any question', () => {
+  for (const [id, input] of [['spor-futbolcu', 'Ankara'], ['spor-futbolcu', 'Selçuk'], ['spor-futbolcu', 'Fatih'], ['il-ege', 'Antalya']]) {
+    const r = m.check(Q(id), input);
+    assert.equal(r.status, 'known-wrong', `${id}: ${input}`);
+    assert.ok(r.desc, `${id}: ${input}`);
+  }
 });

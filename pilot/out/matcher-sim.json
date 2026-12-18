@@ -1,0 +1,1988 @@
+{
+ "generatedAt": "2026-12-18T19:53:00.675Z",
+ "config": {
+  "minLength": 6,
+  "longLength": 10,
+  "gap": 2
+ },
+ "footballer": {
+  "P": {
+   "single": {
+    "total": 2015,
+    "correct": 1919,
+    "wrong": 0,
+    "ambiguous": 96,
+    "rejected": 0,
+    "wrongCases": [],
+    "lost": 96
+   },
+   "double": {
+    "total": 522,
+    "correct": 411,
+    "wrong": 0,
+    "ambiguous": 18,
+    "rejected": 93,
+    "wrongCases": [],
+    "lost": 111
+   },
+   "outsiders": {
+    "total": 740,
+    "accepted": [
+     {
+      "input": "Metin Aktaş",
+      "qid": "Q1323847",
+      "got": "Metin Oktay",
+      "via": "fuzzy"
+     }
+    ],
+    "knownWrong": 16,
+    "knownElsewhere": 0,
+    "ambiguous": [
+     {
+      "input": "Mehmet Topuz",
+      "qid": "Q951211"
+     }
+    ]
+   }
+  },
+  "A": {
+   "single": {
+    "total": 2015,
+    "correct": 1919,
+    "wrong": 0,
+    "ambiguous": 96,
+    "rejected": 0,
+    "wrongCases": [],
+    "lost": 96
+   },
+   "double": {
+    "total": 522,
+    "correct": 411,
+    "wrong": 0,
+    "ambiguous": 18,
+    "rejected": 93,
+    "wrongCases": [],
+    "lost": 111
+   },
+   "outsiders": {
+    "total": 740,
+    "accepted": [],
+    "knownWrong": 16,
+    "knownElsewhere": 0,
+    "ambiguous": []
+   }
+  },
+  "AB": {
+   "single": {
+    "total": 2015,
+    "correct": 1919,
+    "wrong": 0,
+    "ambiguous": 96,
+    "rejected": 0,
+    "wrongCases": [],
+    "lost": 96
+   },
+   "double": {
+    "total": 522,
+    "correct": 411,
+    "wrong": 0,
+    "ambiguous": 18,
+    "rejected": 93,
+    "wrongCases": [],
+    "lost": 111
+   },
+   "outsiders": {
+    "total": 740,
+    "accepted": [],
+    "knownWrong": 0,
+    "knownElsewhere": 16,
+    "ambiguous": []
+   }
+  },
+  "ABC": {
+   "single": {
+    "total": 2015,
+    "correct": 2003,
+    "wrong": 0,
+    "ambiguous": 12,
+    "rejected": 0,
+    "wrongCases": [],
+    "lost": 12
+   },
+   "double": {
+    "total": 522,
+    "correct": 411,
+    "wrong": 0,
+    "ambiguous": 18,
+    "rejected": 93,
+    "wrongCases": [],
+    "lost": 111
+   },
+   "outsiders": {
+    "total": 740,
+    "accepted": [],
+    "knownWrong": 0,
+    "knownElsewhere": 16,
+    "ambiguous": []
+   }
+  },
+  "ABD": {
+   "single": {
+    "total": 2015,
+    "correct": 1906,
+    "wrong": 0,
+    "ambiguous": 109,
+    "rejected": 0,
+    "wrongCases": [],
+    "lost": 109
+   },
+   "double": {
+    "total": 522,
+    "correct": 409,
+    "wrong": 0,
+    "ambiguous": 20,
+    "rejected": 93,
+    "wrongCases": [],
+    "lost": 113
+   },
+   "outsiders": {
+    "total": 740,
+    "accepted": [],
+    "knownWrong": 0,
+    "knownElsewhere": 740,
+    "ambiguous": []
+   }
+  }
+ },
+ "withSafeAliases": {
+  "P": {
+   "self": {
+    "total": 74,
+    "correct": 74,
+    "wrong": []
+   },
+   "single": {
+    "total": 2048,
+    "correct": 1886,
+    "wrong": 0,
+    "ambiguous": 162
+   },
+   "double": {
+    "total": 531,
+    "correct": 403,
+    "wrong": 0
+   },
+   "outsiders": {
+    "accepted": [
+     {
+      "input": "Metin Aktaş",
+      "qid": "Q1323847",
+      "got": "Metin Oktay",
+      "via": "fuzzy"
+     }
+    ],
+    "knownWrong": 16,
+    "knownElsewhere": 0
+   }
+  },
+  "ABC": {
+   "self": {
+    "total": 74,
+    "correct": 74,
+    "wrong": []
+   },
+   "single": {
+    "total": 2048,
+    "correct": 2033,
+    "wrong": 0,
+    "ambiguous": 15
+   },
+   "double": {
+    "total": 531,
+    "correct": 403,
+    "wrong": 0
+   },
+   "outsiders": {
+    "accepted": [],
+    "knownWrong": 0,
+    "knownElsewhere": 16
+   }
+  }
+ },
+ "bankWide": {
+  "inputs": 12371,
+  "P": 8331,
+  "A": 8351,
+  "ABC": 8690,
+  "wrongP": 0,
+  "wrongA": 0,
+  "wrongABC": 0,
+  "lostA": [],
+  "lostABC": [],
+  "questions": 111
+ },
+ "pools": {
+  "spor-futbolcu": {
+   "P": [
+    {
+     "input": "Metin Aktaş",
+     "qid": "Q1323847",
+     "got": "Metin Oktay",
+     "via": "fuzzy"
+    }
+   ],
+   "A": [],
+   "ABC": []
+  },
+  "yer-antik": {
+   "P": [
+    {
+     "input": "Patara",
+     "qid": "Q629897",
+     "got": "Patara",
+     "via": "exact"
+    },
+    {
+     "input": "Side",
+     "qid": "Q20995005",
+     "got": "Side",
+     "via": "exact"
+    },
+    {
+     "input": "Afrodisias",
+     "qid": "Q4779720",
+     "got": "Afrodisias",
+     "via": "exact"
+    },
+    {
+     "input": "Hieropolis",
+     "qid": "Q85766481",
+     "got": "Hierapolis",
+     "via": "fuzzy"
+    },
+    {
+     "input": "Aphrodisias",
+     "qid": "Q65051874",
+     "got": "Afrodisias",
+     "via": "exact"
+    },
+    {
+     "input": "Telmessos",
+     "qid": "Q1145385",
+     "got": "Termessos",
+     "via": "fuzzy"
+    },
+    {
+     "input": "Efes",
+     "qid": "Q64699469",
+     "got": "Efes",
+     "via": "exact"
+    },
+    {
+     "input": "Dara",
+     "qid": "Q49359702",
+     "got": "Dara",
+     "via": "exact"
+    },
+    {
+     "input": "Miletos",
+     "qid": "Q2470261",
+     "got": "Milet",
+     "via": "exact"
+    },
+    {
+     "input": "Troya",
+     "qid": "Q65059322",
+     "got": "Truva",
+     "via": "exact"
+    },
+    {
+     "input": "Truva",
+     "qid": "Q186587",
+     "got": "Truva",
+     "via": "exact"
+    }
+   ],
+   "A": [
+    {
+     "input": "Patara",
+     "qid": "Q629897",
+     "got": "Patara",
+     "via": "exact"
+    },
+    {
+     "input": "Side",
+     "qid": "Q20995005",
+     "got": "Side",
+     "via": "exact"
+    },
+    {
+     "input": "Afrodisias",
+     "qid": "Q4779720",
+     "got": "Afrodisias",
+     "via": "exact"
+    },
+    {
+     "input": "Hieropolis",
+     "qid": "Q85766481",
+     "got": "Hierapolis",
+     "via": "fuzzy"
+    },
+    {
+     "input": "Aphrodisias",
+     "qid": "Q65051874",
+     "got": "Afrodisias",
+     "via": "exact"
+    },
+    {
+     "input": "Telmessos",
+     "qid": "Q1145385",
+     "got": "Termessos",
+     "via": "fuzzy"
+    },
+    {
+     "input": "Efes",
+     "qid": "Q64699469",
+     "got": "Efes",
+     "via": "exact"
+    },
+    {
+     "input": "Dara",
+     "qid": "Q49359702",
+     "got": "Dara",
+     "via": "exact"
+    },
+    {
+     "input": "Miletos",
+     "qid": "Q2470261",
+     "got": "Milet",
+     "via": "exact"
+    },
+    {
+     "input": "Troya",
+     "qid": "Q65059322",
+     "got": "Truva",
+     "via": "exact"
+    },
+    {
+     "input": "Truva",
+     "qid": "Q186587",
+     "got": "Truva",
+     "via": "exact"
+    }
+   ],
+   "ABC": [
+    {
+     "input": "Patara",
+     "qid": "Q629897",
+     "got": "Patara",
+     "via": "exact"
+    },
+    {
+     "input": "Side",
+     "qid": "Q20995005",
+     "got": "Side",
+     "via": "exact"
+    },
+    {
+     "input": "Afrodisias",
+     "qid": "Q4779720",
+     "got": "Afrodisias",
+     "via": "exact"
+    },
+    {
+     "input": "Hieropolis",
+     "qid": "Q85766481",
+     "got": "Hierapolis",
+     "via": "fuzzy"
+    },
+    {
+     "input": "Aphrodisias",
+     "qid": "Q65051874",
+     "got": "Afrodisias",
+     "via": "exact"
+    },
+    {
+     "input": "Telmessos",
+     "qid": "Q1145385",
+     "got": "Termessos",
+     "via": "fuzzy"
+    },
+    {
+     "input": "Efes",
+     "qid": "Q64699469",
+     "got": "Efes",
+     "via": "exact"
+    },
+    {
+     "input": "Dara",
+     "qid": "Q49359702",
+     "got": "Dara",
+     "via": "exact"
+    },
+    {
+     "input": "Miletos",
+     "qid": "Q2470261",
+     "got": "Milet",
+     "via": "exact"
+    },
+    {
+     "input": "Troya",
+     "qid": "Q65059322",
+     "got": "Truva",
+     "via": "exact"
+    },
+    {
+     "input": "Truva",
+     "qid": "Q186587",
+     "got": "Truva",
+     "via": "exact"
+    }
+   ]
+  },
+  "tarih-osmanli-kisi": {
+   "P": [
+    {
+     "input": "Koca Mustafa Paşa",
+     "qid": "Q6424688",
+     "got": "Merzifonlu Kara Mustafa Paşa",
+     "via": "fuzzy"
+    },
+    {
+     "input": "Mihrimah Sultan",
+     "qid": "Q18634612",
+     "got": "Mihrimah Sultan",
+     "via": "exact"
+    },
+    {
+     "input": "Kara Mustafa Paşa",
+     "qid": "Q16203669",
+     "got": "Merzifonlu Kara Mustafa Paşa",
+     "via": "exact"
+    },
+    {
+     "input": "Hadım Süleyman Paşa",
+     "qid": "Q5637875",
+     "got": "Hadım Süleyman Paşa",
+     "via": "exact"
+    },
+    {
+     "input": "Mihrişah Sultan",
+     "qid": "Q2999351",
+     "got": "Mihrimah Sultan",
+     "via": "fuzzy"
+    },
+    {
+     "input": "Mihrişah Sultan",
+     "qid": "Q62571288",
+     "got": "Mihrimah Sultan",
+     "via": "fuzzy"
+    },
+    {
+     "input": "Mihrimah Sultan",
+     "qid": "Q109539876",
+     "got": "Mihrimah Sultan",
+     "via": "exact"
+    }
+   ],
+   "A": [
+    {
+     "input": "Mihrimah Sultan",
+     "qid": "Q18634612",
+     "got": "Mihrimah Sultan",
+     "via": "exact"
+    },
+    {
+     "input": "Kara Mustafa Paşa",
+     "qid": "Q16203669",
+     "got": "Merzifonlu Kara Mustafa Paşa",
+     "via": "exact"
+    },
+    {
+     "input": "Hadım Süleyman Paşa",
+     "qid": "Q5637875",
+     "got": "Hadım Süleyman Paşa",
+     "via": "exact"
+    },
+    {
+     "input": "Mihrişah Sultan",
+     "qid": "Q2999351",
+     "got": "Mihrimah Sultan",
+     "via": "fuzzy"
+    },
+    {
+     "input": "Mihrişah Sultan",
+     "qid": "Q62571288",
+     "got": "Mihrimah Sultan",
+     "via": "fuzzy"
+    },
+    {
+     "input": "Mihrimah Sultan",
+     "qid": "Q109539876",
+     "got": "Mihrimah Sultan",
+     "via": "exact"
+    }
+   ],
+   "ABC": [
+    {
+     "input": "Mihrimah Sultan",
+     "qid": "Q18634612",
+     "got": "Mihrimah Sultan",
+     "via": "exact"
+    },
+    {
+     "input": "Kara Mustafa Paşa",
+     "qid": "Q16203669",
+     "got": "Merzifonlu Kara Mustafa Paşa",
+     "via": "exact"
+    },
+    {
+     "input": "Hadım Süleyman Paşa",
+     "qid": "Q5637875",
+     "got": "Hadım Süleyman Paşa",
+     "via": "exact"
+    },
+    {
+     "input": "Mihrişah Sultan",
+     "qid": "Q2999351",
+     "got": "Mihrimah Sultan",
+     "via": "fuzzy"
+    },
+    {
+     "input": "Mihrişah Sultan",
+     "qid": "Q62571288",
+     "got": "Mihrimah Sultan",
+     "via": "fuzzy"
+    },
+    {
+     "input": "Mihrimah Sultan",
+     "qid": "Q109539876",
+     "got": "Mihrimah Sultan",
+     "via": "exact"
+    }
+   ]
+  }
+ },
+ "domainCost": {
+  "spor-futbolcu": {
+   "total": 2537,
+   "AB": 2330,
+   "ABD": 2315,
+   "lost": 15,
+   "blockedExtra": 0
+  },
+  "yer-antik": {
+   "total": 1014,
+   "AB": 667,
+   "ABD": 482,
+   "lost": 185,
+   "blockedExtra": 2
+  },
+  "tarih-osmanli-kisi": {
+   "total": 1964,
+   "AB": 1793,
+   "ABD": 1720,
+   "lost": 73,
+   "blockedExtra": 2
+  }
+ },
+ "messages": {
+  "otherAnswerInputs": 323002,
+  "gazetteerEntries": 543,
+  "gazetteerWithDesc": 543
+ },
+ "cases": [
+  {
+   "input": "Metin Aktaş",
+   "P (bugün)": {
+    "status": "ok",
+    "answerIndex": 7,
+    "via": "fuzzy",
+    "matched": "Metin Oktay"
+   },
+   "ABC (bugün)": {
+    "status": "miss"
+   },
+   "P + Topuz": {
+    "status": "ok",
+    "answerIndex": 7,
+    "via": "fuzzy",
+    "matched": "Metin Oktay"
+   },
+   "ABC + Topuz": {
+    "status": "miss"
+   }
+  },
+  {
+   "input": "Metin Oktai",
+   "P (bugün)": {
+    "status": "ok",
+    "answerIndex": 7,
+    "via": "fuzzy",
+    "matched": "Metin Oktay"
+   },
+   "ABC (bugün)": {
+    "status": "ok",
+    "answerIndex": 7,
+    "via": "fuzzy",
+    "matched": "Metin Oktay"
+   },
+   "P + Topuz": {
+    "status": "ok",
+    "answerIndex": 7,
+    "via": "fuzzy",
+    "matched": "Metin Oktay"
+   },
+   "ABC + Topuz": {
+    "status": "ok",
+    "answerIndex": 7,
+    "via": "fuzzy",
+    "matched": "Metin Oktay"
+   }
+  },
+  {
+   "input": "Metin Oktayy",
+   "P (bugün)": {
+    "status": "ok",
+    "answerIndex": 7,
+    "via": "fuzzy",
+    "matched": "Metin Oktay"
+   },
+   "ABC (bugün)": {
+    "status": "ok",
+    "answerIndex": 7,
+    "via": "fuzzy",
+    "matched": "Metin Oktay"
+   },
+   "P + Topuz": {
+    "status": "ok",
+    "answerIndex": 7,
+    "via": "fuzzy",
+    "matched": "Metin Oktay"
+   },
+   "ABC + Topuz": {
+    "status": "ok",
+    "answerIndex": 7,
+    "via": "fuzzy",
+    "matched": "Metin Oktay"
+   }
+  },
+  {
+   "input": "Metin Okty",
+   "P (bugün)": {
+    "status": "ok",
+    "answerIndex": 7,
+    "via": "fuzzy",
+    "matched": "Metin Oktay"
+   },
+   "ABC (bugün)": {
+    "status": "ok",
+    "answerIndex": 7,
+    "via": "fuzzy",
+    "matched": "Metin Oktay"
+   },
+   "P + Topuz": {
+    "status": "ok",
+    "answerIndex": 7,
+    "via": "fuzzy",
+    "matched": "Metin Oktay"
+   },
+   "ABC + Topuz": {
+    "status": "ok",
+    "answerIndex": 7,
+    "via": "fuzzy",
+    "matched": "Metin Oktay"
+   }
+  },
+  {
+   "input": "Mehmet Topuz",
+   "P (bugün)": {
+    "status": "ambiguous"
+   },
+   "ABC (bugün)": {
+    "status": "miss"
+   },
+   "P + Topuz": {
+    "status": "ok",
+    "answerIndex": 56,
+    "via": "exact",
+    "matched": "Mehmet Topuz"
+   },
+   "ABC + Topuz": {
+    "status": "ok",
+    "answerIndex": 56,
+    "via": "exact",
+    "matched": "Mehmet Topuz"
+   }
+  },
+  {
+   "input": "Mehmet Topal",
+   "P (bugün)": {
+    "status": "ok",
+    "answerIndex": 43,
+    "via": "exact",
+    "matched": "Mehmet Topal"
+   },
+   "ABC (bugün)": {
+    "status": "ok",
+    "answerIndex": 43,
+    "via": "exact",
+    "matched": "Mehmet Topal"
+   },
+   "P + Topuz": {
+    "status": "ok",
+    "answerIndex": 43,
+    "via": "exact",
+    "matched": "Mehmet Topal"
+   },
+   "ABC + Topuz": {
+    "status": "ok",
+    "answerIndex": 43,
+    "via": "exact",
+    "matched": "Mehmet Topal"
+   }
+  },
+  {
+   "input": "Mehmet Topaz",
+   "P (bugün)": {
+    "status": "ok",
+    "answerIndex": 43,
+    "via": "fuzzy",
+    "matched": "Mehmet Topal"
+   },
+   "ABC (bugün)": {
+    "status": "ok",
+    "answerIndex": 43,
+    "via": "fuzzy",
+    "matched": "Mehmet Topal"
+   },
+   "P + Topuz": {
+    "status": "ambiguous"
+   },
+   "ABC + Topuz": {
+    "status": "ambiguous",
+    "why": "runner-up"
+   }
+  },
+  {
+   "input": "Mehmet Topall",
+   "P (bugün)": {
+    "status": "ok",
+    "answerIndex": 43,
+    "via": "fuzzy",
+    "matched": "Mehmet Topal"
+   },
+   "ABC (bugün)": {
+    "status": "ok",
+    "answerIndex": 43,
+    "via": "fuzzy",
+    "matched": "Mehmet Topal"
+   },
+   "P + Topuz": {
+    "status": "ambiguous"
+   },
+   "ABC + Topuz": {
+    "status": "ok",
+    "answerIndex": 43,
+    "via": "fuzzy",
+    "matched": "Mehmet Topal"
+   }
+  },
+  {
+   "input": "Mehmet Topuzz",
+   "P (bugün)": {
+    "status": "miss"
+   },
+   "ABC (bugün)": {
+    "status": "miss"
+   },
+   "P + Topuz": {
+    "status": "ambiguous"
+   },
+   "ABC + Topuz": {
+    "status": "ok",
+    "answerIndex": 56,
+    "via": "fuzzy",
+    "matched": "Mehmet Topuz"
+   }
+  },
+  {
+   "input": "Mehmed Topal",
+   "P (bugün)": {
+    "status": "ok",
+    "answerIndex": 43,
+    "via": "fuzzy",
+    "matched": "Mehmet Topal"
+   },
+   "ABC (bugün)": {
+    "status": "ok",
+    "answerIndex": 43,
+    "via": "fuzzy",
+    "matched": "Mehmet Topal"
+   },
+   "P + Topuz": {
+    "status": "ambiguous"
+   },
+   "ABC + Topuz": {
+    "status": "ok",
+    "answerIndex": 43,
+    "via": "fuzzy",
+    "matched": "Mehmet Topal"
+   }
+  },
+  {
+   "input": "Mehmed Topuz",
+   "P (bugün)": {
+    "status": "miss"
+   },
+   "ABC (bugün)": {
+    "status": "miss"
+   },
+   "P + Topuz": {
+    "status": "ambiguous"
+   },
+   "ABC + Topuz": {
+    "status": "ok",
+    "answerIndex": 56,
+    "via": "fuzzy",
+    "matched": "Mehmet Topuz"
+   }
+  },
+  {
+   "input": "Şenol Güneş",
+   "P (bugün)": {
+    "status": "known-wrong",
+    "entity": "Şenol Güneş",
+    "desc": null
+   },
+   "ABC (bugün)": {
+    "status": "known-elsewhere",
+    "entity": "Şenol Güneş",
+    "questions": [
+     "spor-hoca"
+    ]
+   },
+   "P + Topuz": {
+    "status": "known-wrong",
+    "entity": "Şenol Güneş",
+    "desc": null
+   },
+   "ABC + Topuz": {
+    "status": "known-elsewhere",
+    "entity": "Şenol Güneş",
+    "questions": [
+     "spor-hoca"
+    ]
+   }
+  },
+  {
+   "input": "Aykut Kocaman",
+   "P (bugün)": {
+    "status": "known-wrong",
+    "entity": "Aykut Kocaman",
+    "desc": null
+   },
+   "ABC (bugün)": {
+    "status": "known-elsewhere",
+    "entity": "Aykut Kocaman",
+    "questions": [
+     "spor-hoca"
+    ]
+   },
+   "P + Topuz": {
+    "status": "known-wrong",
+    "entity": "Aykut Kocaman",
+    "desc": null
+   },
+   "ABC + Topuz": {
+    "status": "known-elsewhere",
+    "entity": "Aykut Kocaman",
+    "questions": [
+     "spor-hoca"
+    ]
+   }
+  },
+  {
+   "input": "Selçuk",
+   "P (bugün)": {
+    "status": "known-wrong",
+    "entity": "Selçuk",
+    "desc": "İzmir’in bir ilçesi"
+   },
+   "ABC (bugün)": {
+    "status": "known-wrong",
+    "entity": "Selçuk",
+    "desc": "İzmir’in bir ilçesi"
+   },
+   "P + Topuz": {
+    "status": "known-wrong",
+    "entity": "Selçuk",
+    "desc": "İzmir’in bir ilçesi"
+   },
+   "ABC + Topuz": {
+    "status": "known-wrong",
+    "entity": "Selçuk",
+    "desc": "İzmir’in bir ilçesi"
+   }
+  },
+  {
+   "input": "Ankara",
+   "P (bugün)": {
+    "status": "known-wrong",
+    "entity": "Ankara",
+    "desc": "Türkiye’nin bir ili"
+   },
+   "ABC (bugün)": {
+    "status": "known-wrong",
+    "entity": "Ankara",
+    "desc": "Türkiye’nin bir ili"
+   },
+   "P + Topuz": {
+    "status": "known-wrong",
+    "entity": "Ankara",
+    "desc": "Türkiye’nin bir ili"
+   },
+   "ABC + Topuz": {
+    "status": "known-wrong",
+    "entity": "Ankara",
+    "desc": "Türkiye’nin bir ili"
+   }
+  },
+  {
+   "input": "Hamit Altıntopp",
+   "P (bugün)": {
+    "status": "ambiguous"
+   },
+   "ABC (bugün)": {
+    "status": "ok",
+    "answerIndex": 29,
+    "via": "fuzzy",
+    "matched": "Hamit Altıntop"
+   },
+   "P + Topuz": {
+    "status": "ambiguous"
+   },
+   "ABC + Topuz": {
+    "status": "ok",
+    "answerIndex": 29,
+    "via": "fuzzy",
+    "matched": "Hamit Altıntop"
+   }
+  },
+  {
+   "input": "Halil Altintob",
+   "P (bugün)": {
+    "status": "ambiguous"
+   },
+   "ABC (bugün)": {
+    "status": "ok",
+    "answerIndex": 30,
+    "via": "fuzzy",
+    "matched": "Halil Altıntop"
+   },
+   "P + Topuz": {
+    "status": "ambiguous"
+   },
+   "ABC + Topuz": {
+    "status": "ok",
+    "answerIndex": 30,
+    "via": "fuzzy",
+    "matched": "Halil Altıntop"
+   }
+  },
+  {
+   "input": "Ergün Pembe",
+   "P (bugün)": {
+    "status": "ok",
+    "answerIndex": 46,
+    "via": "fuzzy",
+    "matched": "Ergün Penbe"
+   },
+   "ABC (bugün)": {
+    "status": "ok",
+    "answerIndex": 46,
+    "via": "fuzzy",
+    "matched": "Ergün Penbe"
+   },
+   "P + Topuz": {
+    "status": "ok",
+    "answerIndex": 46,
+    "via": "fuzzy",
+    "matched": "Ergün Penbe"
+   },
+   "ABC + Topuz": {
+    "status": "ok",
+    "answerIndex": 46,
+    "via": "fuzzy",
+    "matched": "Ergün Penbe"
+   }
+  },
+  {
+   "input": "Cemil Turhan",
+   "P (bugün)": {
+    "status": "ok",
+    "answerIndex": 54,
+    "via": "fuzzy",
+    "matched": "Cemil Turan"
+   },
+   "ABC (bugün)": {
+    "status": "ok",
+    "answerIndex": 54,
+    "via": "fuzzy",
+    "matched": "Cemil Turan"
+   },
+   "P + Topuz": {
+    "status": "ok",
+    "answerIndex": 54,
+    "via": "fuzzy",
+    "matched": "Cemil Turan"
+   },
+   "ABC + Topuz": {
+    "status": "ok",
+    "answerIndex": 54,
+    "via": "fuzzy",
+    "matched": "Cemil Turan"
+   }
+  },
+  {
+   "input": "Emre Belezoğlu",
+   "P (bugün)": {
+    "status": "ok",
+    "answerIndex": 6,
+    "via": "fuzzy",
+    "matched": "Emre Belözoğlu"
+   },
+   "ABC (bugün)": {
+    "status": "ok",
+    "answerIndex": 6,
+    "via": "fuzzy",
+    "matched": "Emre Belözoğlu"
+   },
+   "P + Topuz": {
+    "status": "ok",
+    "answerIndex": 6,
+    "via": "fuzzy",
+    "matched": "Emre Belözoğlu"
+   },
+   "ABC + Topuz": {
+    "status": "ok",
+    "answerIndex": 6,
+    "via": "fuzzy",
+    "matched": "Emre Belözoğlu"
+   }
+  }
+ ],
+ "anatomy": {
+  "input": "metinaktas",
+  "answer": "metinoktay",
+  "distance": 2,
+  "length": 10,
+  "maxDist": 2,
+  "surname": [
+   "aktas",
+   "oktay",
+   2
+  ],
+  "tokenPlausible": false
+ },
+ "topuzAnatomy": [
+  [
+   "Mehmet Topal",
+   2
+  ],
+  [
+   "Mehmet Okur",
+   3
+  ],
+  [
+   "Mehmet Öz",
+   3
+  ]
+ ],
+ "aliases": [
+  {
+   "answer": "Ümit Davala",
+   "alias": "Ümit Aydın Davala",
+   "group": "safe",
+   "kind": "full name",
+   "source": "Wikidata alias",
+   "sharers": [],
+   "today": {
+    "status": "miss"
+   },
+   "withP": {
+    "status": "ok",
+    "answerIndex": 14,
+    "via": "exact",
+    "matched": "Ümit Davala"
+   },
+   "knownAs": null
+  },
+  {
+   "answer": "Hasan Şaş",
+   "alias": "Hasan Gökhan Şaş",
+   "group": "safe",
+   "kind": "full name",
+   "source": "Wikidata alias",
+   "sharers": [],
+   "today": {
+    "status": "miss"
+   },
+   "withP": {
+    "status": "ok",
+    "answerIndex": 15,
+    "via": "exact",
+    "matched": "Hasan Şaş"
+   },
+   "knownAs": null
+  },
+  {
+   "answer": "Oğuz Çetin",
+   "alias": "Ahmet Oğuz Çetin",
+   "group": "safe",
+   "kind": "full name",
+   "source": "Wikidata alias",
+   "sharers": [],
+   "today": {
+    "status": "miss"
+   },
+   "withP": {
+    "status": "ok",
+    "answerIndex": 19,
+    "via": "exact",
+    "matched": "Oğuz Çetin"
+   },
+   "knownAs": null
+  },
+  {
+   "answer": "Ferdi Kadıoğlu",
+   "alias": "Ferdi Erenay Kadıoğlu",
+   "group": "safe",
+   "kind": "full name",
+   "source": "Wikidata alias",
+   "sharers": [],
+   "today": {
+    "status": "miss"
+   },
+   "withP": {
+    "status": "ok",
+    "answerIndex": 34,
+    "via": "exact",
+    "matched": "Ferdi Kadıoğlu"
+   },
+   "knownAs": null
+  },
+  {
+   "answer": "Kerem Aktürkoğlu",
+   "alias": "Muhammed Kerem Aktürkoğlu",
+   "group": "safe",
+   "kind": "full name",
+   "source": "Wikidata alias",
+   "sharers": [],
+   "today": {
+    "status": "miss"
+   },
+   "withP": {
+    "status": "ok",
+    "answerIndex": 35,
+    "via": "exact",
+    "matched": "Kerem Aktürkoğlu"
+   },
+   "knownAs": null
+  },
+  {
+   "answer": "Zeki Rıza Sporel",
+   "alias": "Mehmed Zeki Sporel",
+   "group": "safe",
+   "kind": "full name",
+   "source": "Wikidata alias",
+   "sharers": [],
+   "today": {
+    "status": "miss"
+   },
+   "withP": {
+    "status": "ok",
+    "answerIndex": 55,
+    "via": "exact",
+    "matched": "Zeki Rıza Sporel"
+   },
+   "knownAs": null
+  },
+  {
+   "answer": "Lefter Küçükandonyadis",
+   "alias": "Küçükandonyadis",
+   "group": "safe",
+   "kind": "surname",
+   "source": "part of the answer",
+   "sharers": [],
+   "today": {
+    "status": "miss"
+   },
+   "withP": {
+    "status": "ok",
+    "answerIndex": 8,
+    "via": "exact",
+    "matched": "Lefter Küçükandonyadis"
+   },
+   "knownAs": null
+  },
+  {
+   "answer": "Rüştü Reçber",
+   "alias": "Rüştü",
+   "group": "safe",
+   "kind": "single name",
+   "source": "part of the answer",
+   "sharers": [],
+   "today": {
+    "status": "miss"
+   },
+   "withP": {
+    "status": "ok",
+    "answerIndex": 4,
+    "via": "exact",
+    "matched": "Rüştü Reçber"
+   },
+   "knownAs": null
+  },
+  {
+   "answer": "Tugay Kerimoğlu",
+   "alias": "Tugay",
+   "group": "safe",
+   "kind": "single name",
+   "source": "part of the answer",
+   "sharers": [],
+   "today": {
+    "status": "miss"
+   },
+   "withP": {
+    "status": "ok",
+    "answerIndex": 13,
+    "via": "exact",
+    "matched": "Tugay Kerimoğlu"
+   },
+   "knownAs": null
+  },
+  {
+   "answer": "Alpay Özalan",
+   "alias": "Alpay",
+   "group": "safe",
+   "kind": "single name",
+   "source": "part of the answer",
+   "sharers": [],
+   "today": {
+    "status": "miss"
+   },
+   "withP": {
+    "status": "ok",
+    "answerIndex": 11,
+    "via": "exact",
+    "matched": "Alpay Özalan"
+   },
+   "knownAs": null
+  },
+  {
+   "answer": "Tanju Çolak",
+   "alias": "Tanju",
+   "group": "safe",
+   "kind": "single name",
+   "source": "part of the answer",
+   "sharers": [],
+   "today": {
+    "status": "miss"
+   },
+   "withP": {
+    "status": "ok",
+    "answerIndex": 17,
+    "via": "exact",
+    "matched": "Tanju Çolak"
+   },
+   "knownAs": null
+  },
+  {
+   "answer": "Feyyaz Uçar",
+   "alias": "Feyyaz",
+   "group": "safe",
+   "kind": "single name",
+   "source": "part of the answer",
+   "sharers": [],
+   "today": {
+    "status": "miss"
+   },
+   "withP": {
+    "status": "ok",
+    "answerIndex": 20,
+    "via": "exact",
+    "matched": "Feyyaz Uçar"
+   },
+   "knownAs": null
+  },
+  {
+   "answer": "Sergen Yalçın",
+   "alias": "Sergen",
+   "group": "safe",
+   "kind": "single name",
+   "source": "part of the answer",
+   "sharers": [],
+   "today": {
+    "status": "miss"
+   },
+   "withP": {
+    "status": "ok",
+    "answerIndex": 16,
+    "via": "exact",
+    "matched": "Sergen Yalçın"
+   },
+   "knownAs": null
+  },
+  {
+   "answer": "Gökdeniz Karadeniz",
+   "alias": "Gökdeniz",
+   "group": "safe",
+   "kind": "single name",
+   "source": "part of the answer",
+   "sharers": [],
+   "today": {
+    "status": "miss"
+   },
+   "withP": {
+    "status": "ok",
+    "answerIndex": 50,
+    "via": "exact",
+    "matched": "Gökdeniz Karadeniz"
+   },
+   "knownAs": null
+  },
+  {
+   "answer": "Merih Demiral",
+   "alias": "Merih",
+   "group": "safe",
+   "kind": "single name",
+   "source": "part of the answer",
+   "sharers": [],
+   "today": {
+    "status": "miss"
+   },
+   "withP": {
+    "status": "ok",
+    "answerIndex": 33,
+    "via": "exact",
+    "matched": "Merih Demiral"
+   },
+   "knownAs": null
+  },
+  {
+   "answer": "Hakan Çalhanoğlu",
+   "alias": "Çalhanoğlu",
+   "group": "safe",
+   "kind": "surname",
+   "source": "part of the answer",
+   "sharers": [],
+   "today": {
+    "status": "miss"
+   },
+   "withP": {
+    "status": "ok",
+    "answerIndex": 3,
+    "via": "exact",
+    "matched": "Hakan Çalhanoğlu"
+   },
+   "knownAs": null
+  },
+  {
+   "answer": "Zeki Rıza Sporel",
+   "alias": "Zeki Rıza",
+   "group": "verify",
+   "kind": "short form",
+   "source": "editor knowledge",
+   "sharers": [],
+   "today": {
+    "status": "miss"
+   },
+   "withP": {
+    "status": "ok",
+    "answerIndex": 55,
+    "via": "exact",
+    "matched": "Zeki Rıza Sporel"
+   },
+   "knownAs": null
+  },
+  {
+   "answer": "Can Bartu",
+   "alias": "Sinyor Bartu",
+   "group": "verify",
+   "kind": "nickname",
+   "source": "Wikidata alias",
+   "sharers": [],
+   "today": {
+    "status": "miss"
+   },
+   "withP": {
+    "status": "ok",
+    "answerIndex": 24,
+    "via": "exact",
+    "matched": "Can Bartu"
+   },
+   "knownAs": null
+  },
+  {
+   "answer": "Metin Oktay",
+   "alias": "Taçsız Kral",
+   "group": "verify",
+   "kind": "nickname",
+   "source": "editor knowledge",
+   "sharers": [],
+   "today": {
+    "status": "miss"
+   },
+   "withP": {
+    "status": "ok",
+    "answerIndex": 7,
+    "via": "exact",
+    "matched": "Metin Oktay"
+   },
+   "knownAs": null
+  },
+  {
+   "answer": "Lefter Küçükandonyadis",
+   "alias": "Ordinaryüs",
+   "group": "verify",
+   "kind": "nickname",
+   "source": "editor knowledge",
+   "sharers": [],
+   "today": {
+    "status": "miss"
+   },
+   "withP": {
+    "status": "ok",
+    "answerIndex": 8,
+    "via": "exact",
+    "matched": "Lefter Küçükandonyadis"
+   },
+   "knownAs": null
+  },
+  {
+   "answer": "Turgay Şeren",
+   "alias": "Berlin Panteri",
+   "group": "verify",
+   "kind": "nickname",
+   "source": "editor knowledge",
+   "sharers": [],
+   "today": {
+    "status": "miss"
+   },
+   "withP": {
+    "status": "ok",
+    "answerIndex": 48,
+    "via": "exact",
+    "matched": "Turgay Şeren"
+   },
+   "knownAs": null
+  },
+  {
+   "answer": "Hakan Şükür",
+   "alias": "Bursa Boğası",
+   "group": "verify",
+   "kind": "nickname",
+   "source": "editor knowledge",
+   "sharers": [],
+   "today": {
+    "status": "miss"
+   },
+   "withP": {
+    "status": "ok",
+    "answerIndex": 0,
+    "via": "exact",
+    "matched": "Hakan Şükür"
+   },
+   "knownAs": null
+  },
+  {
+   "answer": "Metin Tekin",
+   "alias": "Sarı Fırtına",
+   "group": "verify",
+   "kind": "nickname",
+   "source": "Wikidata alias",
+   "sharers": [],
+   "today": {
+    "status": "miss"
+   },
+   "withP": {
+    "status": "ok",
+    "answerIndex": 21,
+    "via": "exact",
+    "matched": "Metin Tekin"
+   },
+   "knownAs": null
+  },
+  {
+   "answer": "Fatih Terim",
+   "alias": "İmparator",
+   "group": "verify",
+   "kind": "nickname",
+   "source": "Wikidata alias",
+   "sharers": [],
+   "today": {
+    "status": "miss"
+   },
+   "withP": {
+    "status": "ok",
+    "answerIndex": 23,
+    "via": "exact",
+    "matched": "Fatih Terim"
+   },
+   "knownAs": null
+  },
+  {
+   "answer": "Oğuzhan Özyakup",
+   "alias": "Ozzy",
+   "group": "verify",
+   "kind": "nickname",
+   "source": "Wikidata alias",
+   "sharers": [],
+   "today": {
+    "status": "miss"
+   },
+   "withP": {
+    "status": "ok",
+    "answerIndex": 42,
+    "via": "exact",
+    "matched": "Oğuzhan Özyakup"
+   },
+   "knownAs": null
+  },
+  {
+   "answer": "Rıdvan Dilmen",
+   "alias": "Şeytan",
+   "group": "verify",
+   "kind": "nickname",
+   "source": "Wikidata alias",
+   "sharers": [],
+   "today": {
+    "status": "miss"
+   },
+   "withP": {
+    "status": "ok",
+    "answerIndex": 18,
+    "via": "exact",
+    "matched": "Rıdvan Dilmen"
+   },
+   "knownAs": null
+  },
+  {
+   "answer": "Hakan Şükür",
+   "alias": "Kral",
+   "group": "reject",
+   "kind": "nickname",
+   "source": "editor knowledge",
+   "sharers": [],
+   "today": {
+    "status": "miss"
+   },
+   "withP": {
+    "status": "ok",
+    "answerIndex": 0,
+    "via": "exact",
+    "matched": "Hakan Şükür"
+   },
+   "knownAs": null
+  },
+  {
+   "answer": "Fatih Terim",
+   "alias": "Samantha",
+   "group": "reject",
+   "kind": "nickname",
+   "source": "Wikidata alias",
+   "sharers": [],
+   "today": {
+    "status": "miss"
+   },
+   "withP": {
+    "status": "ok",
+    "answerIndex": 23,
+    "via": "exact",
+    "matched": "Fatih Terim"
+   },
+   "knownAs": null
+  },
+  {
+   "answer": "Arda Turan",
+   "alias": "Arda",
+   "group": "reject",
+   "kind": "single name",
+   "source": "part of the answer",
+   "sharers": [
+    "Arda Güler"
+   ],
+   "today": {
+    "status": "miss"
+   },
+   "withP": {
+    "status": "ok",
+    "answerIndex": 2,
+    "via": "exact",
+    "matched": "Arda Turan"
+   },
+   "knownAs": null
+  },
+  {
+   "answer": "Hakan Şükür",
+   "alias": "Hakan",
+   "group": "reject",
+   "kind": "single name",
+   "source": "part of the answer",
+   "sharers": [
+    "Hakan Tecimer",
+    "Hakan Arıkan",
+    "Hakan Bayraktar",
+    "Hakan Ünsal",
+    "Hakan Çalhanoğlu",
+    "Hakan Balta",
+    "Hakan Kutucuoğlu",
+    "Mert Hakan Yandaş"
+   ],
+   "today": {
+    "status": "miss"
+   },
+   "withP": {
+    "status": "ok",
+    "answerIndex": 0,
+    "via": "exact",
+    "matched": "Hakan Şükür"
+   },
+   "knownAs": null
+  },
+  {
+   "answer": "Metin Oktay",
+   "alias": "Metin",
+   "group": "reject",
+   "kind": "single name",
+   "source": "part of the answer",
+   "sharers": [
+    "Metin Aktaş",
+    "Metin Yıldız",
+    "Tümer Metin",
+    "Metin Kurt",
+    "Metin Tekin"
+   ],
+   "today": {
+    "status": "miss"
+   },
+   "withP": {
+    "status": "ok",
+    "answerIndex": 7,
+    "via": "exact",
+    "matched": "Metin Oktay"
+   },
+   "knownAs": null
+  },
+  {
+   "answer": "Hamit Altıntop",
+   "alias": "Altıntop",
+   "group": "reject",
+   "kind": "surname",
+   "source": "part of the answer",
+   "sharers": [
+    "Halil Altıntop"
+   ],
+   "today": {
+    "status": "miss"
+   },
+   "withP": {
+    "status": "ok",
+    "answerIndex": 29,
+    "via": "exact",
+    "matched": "Hamit Altıntop"
+   },
+   "knownAs": null
+  },
+  {
+   "answer": "Emre Belözoğlu",
+   "alias": "Emre",
+   "group": "reject",
+   "kind": "single name",
+   "source": "part of the answer",
+   "sharers": [
+    "Emre Aşık",
+    "Emre Toraman",
+    "Emre Çolak",
+    "Emre Güngör",
+    "Emre Taşdemir",
+    "Emre Mor",
+    "Emre Akbaba",
+    "Emre Kılınç"
+   ],
+   "today": {
+    "status": "miss"
+   },
+   "withP": {
+    "status": "ok",
+    "answerIndex": 6,
+    "via": "exact",
+    "matched": "Emre Belözoğlu"
+   },
+   "knownAs": null
+  },
+  {
+   "answer": "Volkan Demirel",
+   "alias": "Volkan",
+   "group": "reject",
+   "kind": "single name",
+   "source": "part of the answer",
+   "sharers": [
+    "Volkan Babacan",
+    "Volkan Yaman",
+    "Volkan Ünlü",
+    "Volkan Şen",
+    "Volkan Kilimci",
+    "Volkan Arslan",
+    "Volkan Yayın"
+   ],
+   "today": {
+    "status": "miss"
+   },
+   "withP": {
+    "status": "ok",
+    "answerIndex": 27,
+    "via": "exact",
+    "matched": "Volkan Demirel"
+   },
+   "knownAs": null
+  },
+  {
+   "answer": "Volkan Demirel",
+   "alias": "Demirel",
+   "group": "reject",
+   "kind": "surname",
+   "source": "part of the answer",
+   "sharers": [],
+   "today": {
+    "status": "miss"
+   },
+   "withP": {
+    "status": "ok",
+    "answerIndex": 27,
+    "via": "exact",
+    "matched": "Volkan Demirel"
+   },
+   "knownAs": null
+  },
+  {
+   "answer": "Nihat Kahveci",
+   "alias": "Nihat",
+   "group": "reject",
+   "kind": "single name",
+   "source": "part of the answer",
+   "sharers": [
+    "Nihat Bekdik",
+    "Nihat Akbay",
+    "Nihat Yayöz"
+   ],
+   "today": {
+    "status": "miss"
+   },
+   "withP": {
+    "status": "ok",
+    "answerIndex": 10,
+    "via": "exact",
+    "matched": "Nihat Kahveci"
+   },
+   "knownAs": null
+  },
+  {
+   "answer": "Tuncay Şanlı",
+   "alias": "Tuncay",
+   "group": "reject",
+   "kind": "single name",
+   "source": "part of the answer",
+   "sharers": [
+    "Fevzi Tuncay",
+    "Tuncay Soyak",
+    "Tuncay Temeller",
+    "Tuncay Mesçi",
+    "Tuncay Becedek"
+   ],
+   "today": {
+    "status": "miss"
+   },
+   "withP": {
+    "status": "ok",
+    "answerIndex": 9,
+    "via": "exact",
+    "matched": "Tuncay Şanlı"
+   },
+   "knownAs": null
+  },
+  {
+   "answer": "Bülent Korkmaz",
+   "alias": "Bülent",
+   "group": "reject",
+   "kind": "single name",
+   "source": "part of the answer",
+   "sharers": [
+    "Bülent Uygun",
+    "Bülent Eken",
+    "Bülent Esel",
+    "Bülent Bölükbaşı",
+    "Bülent Ünder",
+    "Bülent Gürbüz",
+    "Bülent Varol",
+    "Bülent Baturman"
+   ],
+   "today": {
+    "status": "miss"
+   },
+   "withP": {
+    "status": "ok",
+    "answerIndex": 12,
+    "via": "exact",
+    "matched": "Bülent Korkmaz"
+   },
+   "knownAs": null
+  },
+  {
+   "answer": "Kenan Yıldız",
+   "alias": "Kenan",
+   "group": "reject",
+   "kind": "single name",
+   "source": "part of the answer",
+   "sharers": [
+    "Kenan Yelek",
+    "Kenan Karaman"
+   ],
+   "today": {
+    "status": "miss"
+   },
+   "withP": {
+    "status": "ok",
+    "answerIndex": 5,
+    "via": "exact",
+    "matched": "Kenan Yıldız"
+   },
+   "knownAs": null
+  },
+  {
+   "answer": "Fatih Terim",
+   "alias": "Terim",
+   "group": "reject",
+   "kind": "surname",
+   "source": "part of the answer",
+   "sharers": [],
+   "today": {
+    "status": "miss"
+   },
+   "withP": {
+    "status": "ok",
+    "answerIndex": 23,
+    "via": "exact",
+    "matched": "Fatih Terim"
+   },
+   "knownAs": null
+  },
+  {
+   "answer": "Selçuk İnan",
+   "alias": "Selçuk",
+   "group": "reject",
+   "kind": "single name",
+   "source": "part of the answer",
+   "sharers": [
+    "Selçuk Yula",
+    "Selçuk Şahin"
+   ],
+   "today": {
+    "status": "known-wrong",
+    "entity": "Selçuk",
+    "desc": "İzmir’in bir ilçesi"
+   },
+   "withP": {
+    "status": "ok",
+    "answerIndex": 28,
+    "via": "exact",
+    "matched": "Selçuk İnan"
+   },
+   "knownAs": "Selçuk — İzmir’in bir ilçesi"
+  },
+  {
+   "answer": "Burak Yılmaz",
+   "alias": "Burak",
+   "group": "reject",
+   "kind": "single name",
+   "source": "part of the answer",
+   "sharers": [],
+   "today": {
+    "status": "miss"
+   },
+   "withP": {
+    "status": "ok",
+    "answerIndex": 25,
+    "via": "exact",
+    "matched": "Burak Yılmaz"
+   },
+   "knownAs": null
+  }
+ ],
+ "testRun": {
+  "file": "pilot/out/matcher-tests.tap",
+  "when": "2026-12-18T19:52:47.176Z",
+  "pass": 14,
+  "fail": 0,
+  "tests": [
+   {
+    "ok": true,
+    "name": "prototype with every option off behaves exactly like production (whole bank sample)"
+   },
+   {
+    "ok": true,
+    "name": "word budget: per-word limits"
+   },
+   {
+    "ok": true,
+    "name": "Metin Aktaş: production accepts it as Metin Oktay (documented bug)"
+   },
+   {
+    "ok": true,
+    "name": "Metin Aktaş: the word budget (A) rejects it; legitimate variants are still accepted"
+   },
+   {
+    "ok": true,
+    "name": "16 national-team players: production says \"not an answer to this question\""
+   },
+   {
+    "ok": true,
+    "name": "16 national-team players: B gives a neutral status that names the other question"
+   },
+   {
+    "ok": true,
+    "name": "B keeps the definite message for gazetteer places and still blocks fuzzy matching"
+   },
+   {
+    "ok": true,
+    "name": "adding one of them as an answer makes it accepted (exact match comes first)"
+   },
+   {
+    "ok": true,
+    "name": "Mehmet Topuz: production returns \"ambiguous\" because of Mehmet Okur (another question)"
+   },
+   {
+    "ok": true,
+    "name": "Mehmet Topuz added: both names exact; C restores typo tolerance for both; a typo between them stays ambiguous"
+   },
+   {
+    "ok": true,
+    "name": "simulation: the other footballers — production 1 false accept, ABC none"
+   },
+   {
+    "ok": true,
+    "name": "simulation: typos of the 56 answers — ABC never picks a wrong answer and loses nothing production accepts"
+   },
+   {
+    "ok": true,
+    "name": "safe aliases added together: each reaches its answer, no shared spelling, outsiders unchanged"
+   },
+   {
+    "ok": true,
+    "name": "rejected single names really are shared with other internationals"
+   }
+  ]
+ },
+ "seconds": 78.691
+}

@@ -21,12 +21,12 @@ export default {
     },
     {
       id: 'spor-futbolcu', prompt: 'Türk milli takımında oynamış bir futbolcu söyle.', setType: 'curated', pattern: 'footballer',
-      answers: `Hakan Şükür =100; Arda Güler; Arda Turan; Hakan Çalhanoğlu; Rüştü Reçber; Kenan Yıldız; Emre Belözoğlu; Metin Oktay; Lefter Küçükandonyadis|Lefter;
-        Tuncay Şanlı; Nihat Kahveci; Alpay Özalan; Bülent Korkmaz; Tugay Kerimoğlu; Ümit Davala; Hasan Şaş; Sergen Yalçın; Tanju Çolak;
-        Rıdvan Dilmen; Oğuz Çetin; Feyyaz Uçar; Metin Tekin; Rıza Çalımbay; Fatih Terim; Can Bartu; Burak Yılmaz; Cenk Tosun; Volkan Demirel;
-        Selçuk İnan; Hamit Altıntop; Halil Altıntop; Nuri Şahin; Gökhan Gönül; Merih Demiral; Ferdi Kadıoğlu; Kerem Aktürkoğlu; Barış Alper Yılmaz;
+      answers: `Hakan Şükür =100; Arda Güler; Arda Turan; Hakan Çalhanoğlu|Çalhanoğlu; Rüştü Reçber|Rüştü; Kenan Yıldız; Emre Belözoğlu; Metin Oktay; Lefter Küçükandonyadis|Lefter|Küçükandonyadis;
+        Tuncay Şanlı; Nihat Kahveci; Alpay Özalan|Alpay; Bülent Korkmaz; Tugay Kerimoğlu|Tugay; Ümit Davala|Ümit Aydın Davala; Hasan Şaş|Hasan Gökhan Şaş; Sergen Yalçın|Sergen; Tanju Çolak|Tanju;
+        Rıdvan Dilmen; Oğuz Çetin|Ahmet Oğuz Çetin; Feyyaz Uçar|Feyyaz; Metin Tekin; Rıza Çalımbay; Fatih Terim; Can Bartu; Burak Yılmaz; Cenk Tosun; Volkan Demirel;
+        Selçuk İnan; Hamit Altıntop; Halil Altıntop; Nuri Şahin; Gökhan Gönül; Merih Demiral|Merih; Ferdi Kadıoğlu|Ferdi Erenay Kadıoğlu; Kerem Aktürkoğlu|Muhammed Kerem Aktürkoğlu; Barış Alper Yılmaz;
         Altay Bayındır; Uğurcan Çakır; Çağlar Söyüncü; Ozan Tufan; Yusuf Yazıcı; Oğuzhan Özyakup; Mehmet Topal; Semih Şentürk; Okan Buruk;
-        Ergün Penbe; Ogün Temizkanoğlu; Turgay Şeren; Fatih Akyel; Gökdeniz Karadeniz; Mert Günok; Orkun Kökçü; Abdülkerim Bardakcı; Cemil Turan; Zeki Rıza Sporel`,
+        Ergün Penbe; Ogün Temizkanoğlu; Turgay Şeren; Fatih Akyel; Gökdeniz Karadeniz|Gökdeniz; Mert Günok; Orkun Kökçü; Abdülkerim Bardakcı; Cemil Turan; Zeki Rıza Sporel|Mehmed Zeki Sporel`,
       notes: { 'Hakan Şükür': '2002 Dünya Kupası’nda Güney Kore’ye 11. saniyede attığı golle tarihe geçti.', 'Zeki Rıza Sporel': 'Milli takımın ilk golünü atan futbolcu (1923).' },
     },
     {

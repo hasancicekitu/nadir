@@ -1,6 +1,10 @@
 // Answer validation. Strict first, fuzzy last and only when it is unambiguous.
 //
-// Order: ignored → exact → folded (ASCII-insensitive) → known-wrong guard → fuzzy → miss.
+// Order: ignored → exact → folded (ASCII-insensitive) → hints → known guard → fuzzy → miss.
+// Known guard: a place from the gazetteer is rejected with its description (known-wrong).
+// An answer of another question is rejected as known-wrong in a closed list (the list is
+// complete, so it really is not an answer) and neutrally as known-elsewhere in an open,
+// curated list, where it may be a valid answer the list does not have yet.
 // A false accept is far worse than a false reject: a rejected typo costs the player
 // a second try, an accepted wrong answer corrupts the score.
 
@@ -70,6 +74,23 @@ function ordinalize(n) {
   return t.join(' ');
 }
 
+/** Edits a single word may absorb in a fuzzy match: short words none, long words two. */
+export function wordBudget(len) {
+  return len <= 3 ? 0 : len <= 7 ? 1 : 2;
+}
+
+/**
+ * Is `input` a plausible misspelling of `target` word by word? Both are folded, spaced
+ * strings. Same word count: every word within its own budget ("Metin Aktaş" is not a
+ * typo of "Metin Oktay": both edits fall on one five-letter word). Different word
+ * count (a split or merged word): the space-free strings may differ by at most 1.
+ */
+export function tokenPlausible(input, target) {
+  const a = input.split(' '), b = target.split(' ');
+  if (a.length !== b.length) return editDistance(compact(input), compact(target), 1) <= 1;
+  return b.every((w, i) => editDistance(a[i], w, wordBudget(w.length)) <= wordBudget(w.length));
+}
+
 /**
  * Every normalised form of a text under a question's rules:
  *  - `suffixes`: generic trailing words that may be omitted ("gölü", "ili")
@@ -100,17 +121,20 @@ function formsOf(text, q) {
 export function createMatcher({ questions, gazetteer = [], config = CONFIG } = {}) {
   const fz = config.fuzzy;
 
-  // Every known entity in the world of the game, keyed by folded form.
+  // Every known entity in the world of the game, keyed by folded form. The first source
+  // wins, so a place that is both in the gazetteer and an answer keeps its description.
   const known = new Map();
-  const addKnown = (text, info) => {
+  const addKnown = (text, info, source, questionId) => {
     const k = keysOf(text).folded;
-    if (k && !known.has(k)) known.set(k, { text: info.text, desc: info.desc || null });
+    if (!k) return;
+    if (!known.has(k)) known.set(k, { text: info.text, desc: info.desc || null, source, questions: [] });
+    if (questionId && !known.get(k).questions.includes(questionId)) known.get(k).questions.push(questionId);
   };
   for (const g of gazetteer) {
-    for (const t of [g.text, ...(g.aliases || [])]) addKnown(t, g);
+    for (const t of [g.text, ...(g.aliases || [])]) addKnown(t, g, 'gazetteer');
   }
   for (const q of questions) {
-    for (const a of q.answers) addKnown(a.text, { text: a.text });
+    for (const a of q.answers) addKnown(a.text, { text: a.text }, 'answer', q.id);
   }
   const knownList = [...known.entries()].map(([key, info]) => ({ key, ...info }));
 
@@ -120,14 +144,14 @@ export function createMatcher({ questions, gazetteer = [], config = CONFIG } = {
     if (idx) return idx;
     const exact = new Map();
     const folded = new Map();
-    const fuzzyKeys = []; // { key, answer }
+    const fuzzyKeys = []; // { key, spaced, answer }
     q.answers.forEach((a, i) => {
       for (const spelling of [a.text, ...(a.aliases || [])]) {
         for (const f of formsOf(spelling, q)) {
           const ex = compact(f), fo = compact(fold(f));
           if (!exact.has(ex)) exact.set(ex, i);
           if (!folded.has(fo)) folded.set(fo, i);
-          fuzzyKeys.push({ key: fo, answer: i });
+          fuzzyKeys.push({ key: fo, spaced: fold(f), answer: i });
         }
       }
     });
@@ -152,7 +176,8 @@ export function createMatcher({ questions, gazetteer = [], config = CONFIG } = {
   /**
    * Check one input against one question.
    * @returns {{status:'ignored'} | {status:'ok', answerIndex:number, via:'exact'|'folded'|'fuzzy', matched:string}
-   *   | {status:'known-wrong', entity:string, desc:string|null} | {status:'hint', hint:string}
+   *   | {status:'known-wrong', entity:string, desc:string|null}
+   *   | {status:'known-elsewhere', entity:string, questions:string[]} | {status:'hint', hint:string}
  *   | {status:'ambiguous'} | {status:'miss'}}
    */
   function check(q, input) {
@@ -171,6 +196,7 @@ export function createMatcher({ questions, gazetteer = [], config = CONFIG } = {
     }
 
     const key = compact(fold(variants[0]));
+    const spaced = fold(variants[0]);
 
     for (const v of variants) {
       const h = idx.hints.get(compact(fold(v)));
@@ -180,7 +206,11 @@ export function createMatcher({ questions, gazetteer = [], config = CONFIG } = {
     // A real, different thing: never fuzzy-match it into something it is not.
     for (const v of variants) {
       const k = known.get(compact(fold(v)));
-      if (k) return { status: 'known-wrong', entity: k.text, desc: k.desc };
+      if (!k) continue;
+      if (k.source !== 'gazetteer' && q.setType !== 'closed') {
+        return { status: 'known-elsewhere', entity: k.text, questions: k.questions.slice() };
+      }
+      return { status: 'known-wrong', entity: k.text, desc: k.desc };
     }
 
     if (key.length < fz.minLength) return { status: 'miss' };
@@ -189,9 +219,12 @@ export function createMatcher({ questions, gazetteer = [], config = CONFIG } = {
 
     // Best distance per answer of this question.
     const perAnswer = new Map();
-    for (const { key: k, answer } of idx.fuzzyKeys) {
+    for (const { key: k, spaced: sp, answer } of idx.fuzzyKeys) {
       const d = editDistance(key, k, cap);
-      if (d <= cap && (!perAnswer.has(answer) || d < perAnswer.get(answer))) perAnswer.set(answer, d);
+      if (d > cap) continue;
+      // Within the overall budget but implausible word by word: a different name, not a typo.
+      if (d <= maxDist && !tokenPlausible(spaced, sp)) continue;
+      if (!perAnswer.has(answer) || d < perAnswer.get(answer)) perAnswer.set(answer, d);
     }
     const ranked = [...perAnswer.entries()].sort((a, b) => a[1] - b[1]);
     if (!ranked.length || ranked[0][1] > maxDist) return { status: 'miss' };

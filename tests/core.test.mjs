@@ -6,6 +6,7 @@ import { createGame } from '../src/core/engine.js';
 import { createMatcher } from '../src/core/match.js';
 import { mulberry32 } from '../src/core/rng.js';
 import { EstimateProvider, PlayerStatsProvider } from '../src/data/popularity.js';
+import { createEventLog } from '../src/data/eventLog.js';
 import { TIERS, CONFIG } from '../src/config.js';
 
 test('tier boundaries', () => {
@@ -199,4 +200,23 @@ test('player stats provider only claims "players" with enough samples', () => {
   assert.equal(p.get(q, 1).pct, 12);
   const p2 = new PlayerStatsProvider({ stats: new Map([[q.id, { total: 1000, counts: new Map([['Orta', 30]]) }]]) });
   assert.deepEqual(p2.get(q, 1), { pct: 3, source: 'players', sampleSize: 1000 });
+});
+
+test('engine: an answer of another question is a neutral, counted, logged attempt', () => {
+  const ans = (text) => ({ text, aliases: [], pop: 10 });
+  const q = { id: 'kq', category: 'k', prompt: 'k', setType: 'curated', answers: [ans('Hakan Şükür'), ans('Metin Oktay')] };
+  const other = { id: 'kh', category: 'k', prompt: 'h', setType: 'curated', answers: [ans('Şenol Güneş')] };
+  const matcher = createMatcher({ questions: [q, other] });
+  const deck = { length: 1, next: (() => { let done = false; return () => (done ? null : ((done = true), q)); })() };
+  const log = createEventLog();
+  const g = createGame({ mode: 'classic', deck, matcher, provider: new EstimateProvider(), seed: 1, log });
+  g.start(0);
+  const r = g.submit('Şenol Güneş', 100);
+  assert.equal(r.kind, 'known-elsewhere');
+  assert.equal(r.entity, 'Şenol Güneş');
+  assert.equal(g.submit('senol gunes', 200).kind, 'repeat');
+  assert.equal(g.state.current.attempts.length, 1);
+  assert.equal(log.all()[0].status, 'known-elsewhere');
+  // It may be a missing answer of a curated list, so it is offered as one.
+  assert.deepEqual(log.misses().map((e) => e.input), ['Şenol Güneş']);
 });

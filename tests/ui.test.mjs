@@ -95,6 +95,11 @@ test('attempt messages', () => {
   assert.equal(attemptMessage({ kind: 'miss' }, curated).text, 'Listemizde yok.');
   assert.equal(attemptMessage({ kind: 'known-wrong', entity: 'Kartepe', desc: 'Kocaeli’nin ilçesi' }, closed).text,
     'Kartepe — Kocaeli’nin ilçesi. Bu sorunun cevabı değil.');
+  // An answer of another question in an open list: the same neutral words as a miss, no entity.
+  assert.deepEqual(attemptMessage({ kind: 'known-elsewhere', entity: 'Şenol Güneş', questions: ['spor-hoca'] }, curated),
+    { text: 'Listemizde yok.', tone: 'bad' });
+  // Closed lists still get known-wrong from the matcher; its wording is unchanged.
+  assert.equal(attemptMessage({ kind: 'known-wrong', entity: 'Galatasaray', desc: null }, closed).text, 'Galatasaray bu sorunun cevabı değil.');
   assert.equal(attemptMessage({ kind: 'hint', hint: 'Numarasını da yaz.' }, closed).tone, 'hint');
   assert.equal(attemptMessage({ kind: 'repeat' }, closed).text, 'Bunu zaten denedin.');
   assert.equal(attemptMessage({ kind: 'ignored' }, closed).text, '');

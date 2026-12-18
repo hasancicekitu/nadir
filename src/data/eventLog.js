@@ -13,7 +13,8 @@ export function createEventLog({ sink = null } = {}) {
       return e;
     },
     all: () => events.slice(),
-    /** Inputs the bank did not know: candidates for "report a missing answer". */
-    misses: () => events.filter((e) => e.type === 'attempt' && e.status === 'miss'),
+    /** Inputs the bank did not know: candidates for "report a missing answer". A name that is
+     *  an answer elsewhere (known-elsewhere) may still be missing from a curated list. */
+    misses: () => events.filter((e) => e.type === 'attempt' && (e.status === 'miss' || e.status === 'known-elsewhere')),
   };
 }

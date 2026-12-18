@@ -1,0 +1,2858 @@
+{
+ "generatedAt": "2026-12-18T22:50:37.381Z",
+ "bank": {
+  "questions": 111,
+  "composition": {
+   "spor": {
+    "questions": 10,
+    "answers": 328,
+    "geo": 0,
+    "closed": 0
+   },
+   "muzik": {
+    "questions": 11,
+    "answers": 395,
+    "geo": 0,
+    "closed": 0
+   },
+   "ekran": {
+    "questions": 7,
+    "answers": 295,
+    "geo": 0,
+    "closed": 0
+   },
+   "internet": {
+    "questions": 0,
+    "answers": 0,
+    "geo": 0,
+    "closed": 0
+   },
+   "marka": {
+    "questions": 7,
+    "answers": 280,
+    "geo": 0,
+    "closed": 0
+   },
+   "yemek": {
+    "questions": 16,
+    "answers": 511,
+    "geo": 0,
+    "closed": 0
+   },
+   "kultur": {
+    "questions": 49,
+    "answers": 1515,
+    "geo": 33,
+    "closed": 0
+   },
+   "tarih": {
+    "questions": 11,
+    "answers": 329,
+    "geo": 0,
+    "closed": 0
+   },
+   "diger": {
+    "questions": 0,
+    "answers": 0,
+    "geo": 0,
+    "closed": 0
+   }
+  },
+  "internationalQuestions": []
+ },
+ "target": {
+  "spor": 16,
+  "muzik": 15,
+  "ekran": 15,
+  "internet": 14,
+  "marka": 10,
+  "yemek": 10,
+  "kultur": 12,
+  "tarih": 8
+ },
+ "intlTarget": 30,
+ "disposition": [
+  {
+   "id": "FUT-E01",
+   "domain": "futbol-tr",
+   "kind": "existing",
+   "text": "Hakan Şükür",
+   "tier": "Yüzey",
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "FUT-E02",
+   "domain": "futbol-tr",
+   "kind": "existing",
+   "text": "Arda Güler",
+   "tier": "Resif",
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "FUT-E03",
+   "domain": "futbol-tr",
+   "kind": "existing",
+   "text": "Hakan Çalhanoğlu",
+   "tier": "Alacakaranlık",
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "FUT-E04",
+   "domain": "futbol-tr",
+   "kind": "existing",
+   "text": "Arda Turan",
+   "tier": "Alacakaranlık",
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "FUT-E05",
+   "domain": "futbol-tr",
+   "kind": "existing",
+   "text": "Metin Oktay",
+   "tier": "Gece Yarısı",
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "FUT-E06",
+   "domain": "futbol-tr",
+   "kind": "existing",
+   "text": "Emre Belözoğlu",
+   "tier": "Gece Yarısı",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "FUT-E07",
+   "domain": "futbol-tr",
+   "kind": "existing",
+   "text": "Rüştü Reçber",
+   "tier": "Gece Yarısı",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "FUT-E08",
+   "domain": "futbol-tr",
+   "kind": "existing",
+   "text": "Kenan Yıldız",
+   "tier": "Gece Yarısı",
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "FUT-E09",
+   "domain": "futbol-tr",
+   "kind": "existing",
+   "text": "Burak Yılmaz",
+   "tier": "Abis",
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "FUT-E10",
+   "domain": "futbol-tr",
+   "kind": "existing",
+   "text": "Bülent Korkmaz",
+   "tier": "Abis",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "FUT-E11",
+   "domain": "futbol-tr",
+   "kind": "existing",
+   "text": "Tanju Çolak",
+   "tier": "Abis",
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "FUT-E12",
+   "domain": "futbol-tr",
+   "kind": "existing",
+   "text": "Alpay Özalan",
+   "tier": "Abis",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "FUT-E13",
+   "domain": "futbol-tr",
+   "kind": "existing",
+   "text": "Ferdi Kadıoğlu",
+   "tier": "Hadal",
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "FUT-E14",
+   "domain": "futbol-tr",
+   "kind": "existing",
+   "text": "Turgay Şeren",
+   "tier": "Hadal",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "FUT-E15",
+   "domain": "futbol-tr",
+   "kind": "existing",
+   "text": "Okan Buruk",
+   "tier": "Hadal",
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "FUT-E16",
+   "domain": "futbol-tr",
+   "kind": "existing",
+   "text": "Mert Günok",
+   "tier": "Hadal",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "FUT-C01",
+   "domain": "futbol-tr",
+   "kind": "candidate",
+   "text": "Yaşar Mumcuoğlu",
+   "tier": null,
+   "stratum": "düşük",
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "FUT-C02",
+   "domain": "futbol-tr",
+   "kind": "candidate",
+   "text": "Seracettin Kırklar",
+   "tier": null,
+   "stratum": "düşük",
+   "status": "azalt",
+   "why": "aday sayısı katman başına 1–2’ye indi; bütçe yeni eğlence bloklarına aktarıldı"
+  },
+  {
+   "id": "FUT-C03",
+   "domain": "futbol-tr",
+   "kind": "candidate",
+   "text": "Altay Yavuzaslan",
+   "tier": null,
+   "stratum": "düşük",
+   "status": "azalt",
+   "why": "aday sayısı katman başına 1–2’ye indi; bütçe yeni eğlence bloklarına aktarıldı"
+  },
+  {
+   "id": "FUT-C04",
+   "domain": "futbol-tr",
+   "kind": "candidate",
+   "text": "Muhammed Altıntaş",
+   "tier": null,
+   "stratum": "düşük",
+   "status": "azalt",
+   "why": "aday sayısı katman başına 1–2’ye indi; bütçe yeni eğlence bloklarına aktarıldı"
+  },
+  {
+   "id": "FUT-C05",
+   "domain": "futbol-tr",
+   "kind": "candidate",
+   "text": "Nedim Kaleci",
+   "tier": null,
+   "stratum": "orta",
+   "status": "azalt",
+   "why": "aday sayısı katman başına 1–2’ye indi; bütçe yeni eğlence bloklarına aktarıldı"
+  },
+  {
+   "id": "FUT-C06",
+   "domain": "futbol-tr",
+   "kind": "candidate",
+   "text": "Şenol Birol",
+   "tier": null,
+   "stratum": "orta",
+   "status": "azalt",
+   "why": "aday sayısı katman başına 1–2’ye indi; bütçe yeni eğlence bloklarına aktarıldı"
+  },
+  {
+   "id": "FUT-C07",
+   "domain": "futbol-tr",
+   "kind": "candidate",
+   "text": "Metin Kurt",
+   "tier": null,
+   "stratum": "orta",
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "FUT-C08",
+   "domain": "futbol-tr",
+   "kind": "candidate",
+   "text": "Turgut Doğan Şahin",
+   "tier": null,
+   "stratum": "orta",
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "FUT-C09",
+   "domain": "futbol-tr",
+   "kind": "candidate",
+   "text": "Akgün Kaçmaz",
+   "tier": null,
+   "stratum": "yüksek",
+   "status": "azalt",
+   "why": "aday sayısı katman başına 1–2’ye indi; bütçe yeni eğlence bloklarına aktarıldı"
+  },
+  {
+   "id": "FUT-C10",
+   "domain": "futbol-tr",
+   "kind": "candidate",
+   "text": "Servet Çetin",
+   "tier": null,
+   "stratum": "yüksek",
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "FUT-C11",
+   "domain": "futbol-tr",
+   "kind": "candidate",
+   "text": "Taylan Antalyalı",
+   "tier": null,
+   "stratum": "yüksek",
+   "status": "azalt",
+   "why": "aday sayısı katman başına 1–2’ye indi; bütçe yeni eğlence bloklarına aktarıldı"
+  },
+  {
+   "id": "FUT-C12",
+   "domain": "futbol-tr",
+   "kind": "candidate",
+   "text": "Sabri Sarıoğlu",
+   "tier": null,
+   "stratum": "yüksek",
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "FUT-C13",
+   "domain": "futbol-tr",
+   "kind": "candidate",
+   "text": "Mert Müldür",
+   "tier": null,
+   "stratum": "zirve",
+   "status": "azalt",
+   "why": "aday sayısı katman başına 1–2’ye indi; bütçe yeni eğlence bloklarına aktarıldı"
+  },
+  {
+   "id": "FUT-C14",
+   "domain": "futbol-tr",
+   "kind": "candidate",
+   "text": "Ozan Kabak",
+   "tier": null,
+   "stratum": "zirve",
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "FUT-C15",
+   "domain": "futbol-tr",
+   "kind": "candidate",
+   "text": "Salih Özcan",
+   "tier": null,
+   "stratum": "zirve",
+   "status": "azalt",
+   "why": "aday sayısı katman başına 1–2’ye indi; bütçe yeni eğlence bloklarına aktarıldı"
+  },
+  {
+   "id": "FUT-C16",
+   "domain": "futbol-tr",
+   "kind": "candidate",
+   "text": "İlhan Mansız",
+   "tier": null,
+   "stratum": "zirve",
+   "status": "azalt",
+   "why": "aday sayısı katman başına 1–2’ye indi; bütçe yeni eğlence bloklarına aktarıldı"
+  },
+  {
+   "id": "FUT-F01",
+   "domain": "futbol-tr",
+   "kind": "foil",
+   "text": "Candemir Özkasap",
+   "tier": null,
+   "stratum": null,
+   "status": "azalt",
+   "why": "blok küçüldü; blokta daha az uydurma ad yeterli"
+  },
+  {
+   "id": "FUT-F02",
+   "domain": "futbol-tr",
+   "kind": "foil",
+   "text": "Rasih Mesci",
+   "tier": null,
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "FUT-F03",
+   "domain": "futbol-tr",
+   "kind": "foil",
+   "text": "Köksal Berkman",
+   "tier": null,
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "FUT-F04",
+   "domain": "futbol-tr",
+   "kind": "foil",
+   "text": "Mümin Soyuer",
+   "tier": null,
+   "stratum": null,
+   "status": "azalt",
+   "why": "blok küçüldü; blokta daha az uydurma ad yeterli"
+  },
+  {
+   "id": "FUT-F05",
+   "domain": "futbol-tr",
+   "kind": "foil",
+   "text": "Celil Açıksöz",
+   "tier": null,
+   "stratum": null,
+   "status": "azalt",
+   "why": "blok küçüldü; blokta daha az uydurma ad yeterli"
+  },
+  {
+   "id": "SIN-E01",
+   "domain": "sinema-guncel",
+   "kind": "existing",
+   "text": "Kıvanç Tatlıtuğ",
+   "tier": "Yüzey",
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "SIN-E02",
+   "domain": "sinema-guncel",
+   "kind": "existing",
+   "text": "Beren Saat",
+   "tier": "Resif",
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "SIN-E03",
+   "domain": "sinema-guncel",
+   "kind": "existing",
+   "text": "Kenan İmirzalıoğlu",
+   "tier": "Alacakaranlık",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "SIN-E04",
+   "domain": "sinema-guncel",
+   "kind": "existing",
+   "text": "Haluk Bilginer",
+   "tier": "Alacakaranlık",
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "SIN-E05",
+   "domain": "sinema-guncel",
+   "kind": "existing",
+   "text": "Tuba Büyüküstün",
+   "tier": "Gece Yarısı",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "SIN-E06",
+   "domain": "sinema-guncel",
+   "kind": "existing",
+   "text": "Çağatay Ulusoy",
+   "tier": "Gece Yarısı",
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "SIN-E07",
+   "domain": "sinema-guncel",
+   "kind": "existing",
+   "text": "Engin Altan Düzyatan",
+   "tier": "Gece Yarısı",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "SIN-E08",
+   "domain": "sinema-guncel",
+   "kind": "existing",
+   "text": "Halit Ergenç",
+   "tier": "Gece Yarısı",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "SIN-E09",
+   "domain": "sinema-guncel",
+   "kind": "existing",
+   "text": "Engin Akyürek",
+   "tier": "Abis",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "SIN-E10",
+   "domain": "sinema-guncel",
+   "kind": "existing",
+   "text": "Fahriye Evcen",
+   "tier": "Abis",
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "SIN-E11",
+   "domain": "sinema-guncel",
+   "kind": "existing",
+   "text": "Özge Özpirinçci",
+   "tier": "Abis",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "SIN-E12",
+   "domain": "sinema-guncel",
+   "kind": "existing",
+   "text": "Nejat İşler",
+   "tier": "Abis",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "SIN-E13",
+   "domain": "sinema-guncel",
+   "kind": "existing",
+   "text": "Bergüzar Korel",
+   "tier": "Hadal",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "SIN-E14",
+   "domain": "sinema-guncel",
+   "kind": "existing",
+   "text": "Cansu Dere",
+   "tier": "Hadal",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "SIN-E15",
+   "domain": "sinema-guncel",
+   "kind": "existing",
+   "text": "Fatih Artman",
+   "tier": "Hadal",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "SIN-E16",
+   "domain": "sinema-guncel",
+   "kind": "existing",
+   "text": "Barış Arduç",
+   "tier": "Hadal",
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "SIN-C01",
+   "domain": "sinema-guncel",
+   "kind": "candidate",
+   "text": "Isabella Damla Güvenilir",
+   "tier": null,
+   "stratum": "düşük",
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "SIN-C02",
+   "domain": "sinema-guncel",
+   "kind": "candidate",
+   "text": "Onur Buldu",
+   "tier": null,
+   "stratum": "düşük",
+   "status": "azalt",
+   "why": "aday sayısı katman başına 1–2’ye indi; bütçe yeni eğlence bloklarına aktarıldı"
+  },
+  {
+   "id": "SIN-C03",
+   "domain": "sinema-guncel",
+   "kind": "candidate",
+   "text": "Gözde Kaya",
+   "tier": null,
+   "stratum": "düşük",
+   "status": "azalt",
+   "why": "aday sayısı katman başına 1–2’ye indi; bütçe yeni eğlence bloklarına aktarıldı"
+  },
+  {
+   "id": "SIN-C04",
+   "domain": "sinema-guncel",
+   "kind": "candidate",
+   "text": "Emin Günenç",
+   "tier": null,
+   "stratum": "düşük",
+   "status": "azalt",
+   "why": "aday sayısı katman başına 1–2’ye indi; bütçe yeni eğlence bloklarına aktarıldı"
+  },
+  {
+   "id": "SIN-C05",
+   "domain": "sinema-guncel",
+   "kind": "candidate",
+   "text": "Serra Arıtürk",
+   "tier": null,
+   "stratum": "orta",
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "SIN-C06",
+   "domain": "sinema-guncel",
+   "kind": "candidate",
+   "text": "Emre Kıvılcım",
+   "tier": null,
+   "stratum": "orta",
+   "status": "azalt",
+   "why": "aday sayısı katman başına 1–2’ye indi; bütçe yeni eğlence bloklarına aktarıldı"
+  },
+  {
+   "id": "SIN-C07",
+   "domain": "sinema-guncel",
+   "kind": "candidate",
+   "text": "Naz Göktan",
+   "tier": null,
+   "stratum": "orta",
+   "status": "azalt",
+   "why": "aday sayısı katman başına 1–2’ye indi; bütçe yeni eğlence bloklarına aktarıldı"
+  },
+  {
+   "id": "SIN-C08",
+   "domain": "sinema-guncel",
+   "kind": "candidate",
+   "text": "Buse Arslan",
+   "tier": null,
+   "stratum": "orta",
+   "status": "azalt",
+   "why": "aday sayısı katman başına 1–2’ye indi; bütçe yeni eğlence bloklarına aktarıldı"
+  },
+  {
+   "id": "SIN-C09",
+   "domain": "sinema-guncel",
+   "kind": "candidate",
+   "text": "Furkan Andıç",
+   "tier": null,
+   "stratum": "yüksek",
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "SIN-C10",
+   "domain": "sinema-guncel",
+   "kind": "candidate",
+   "text": "Ceyda Düvenci",
+   "tier": null,
+   "stratum": "yüksek",
+   "status": "azalt",
+   "why": "aday sayısı katman başına 1–2’ye indi; bütçe yeni eğlence bloklarına aktarıldı"
+  },
+  {
+   "id": "SIN-C11",
+   "domain": "sinema-guncel",
+   "kind": "candidate",
+   "text": "Özgür Özata",
+   "tier": null,
+   "stratum": "yüksek",
+   "status": "azalt",
+   "why": "aday sayısı katman başına 1–2’ye indi; bütçe yeni eğlence bloklarına aktarıldı"
+  },
+  {
+   "id": "SIN-C12",
+   "domain": "sinema-guncel",
+   "kind": "candidate",
+   "text": "Sinem Kobal",
+   "tier": null,
+   "stratum": "yüksek",
+   "status": "azalt",
+   "why": "aday sayısı katman başına 1–2’ye indi; bütçe yeni eğlence bloklarına aktarıldı"
+  },
+  {
+   "id": "SIN-C13",
+   "domain": "sinema-guncel",
+   "kind": "candidate",
+   "text": "Nur Fettahoğlu",
+   "tier": null,
+   "stratum": "zirve",
+   "status": "azalt",
+   "why": "aday sayısı katman başına 1–2’ye indi; bütçe yeni eğlence bloklarına aktarıldı"
+  },
+  {
+   "id": "SIN-C14",
+   "domain": "sinema-guncel",
+   "kind": "candidate",
+   "text": "Deniz Çakır",
+   "tier": null,
+   "stratum": "zirve",
+   "status": "azalt",
+   "why": "aday sayısı katman başına 1–2’ye indi; bütçe yeni eğlence bloklarına aktarıldı"
+  },
+  {
+   "id": "SIN-C15",
+   "domain": "sinema-guncel",
+   "kind": "candidate",
+   "text": "Özge Gürel",
+   "tier": null,
+   "stratum": "zirve",
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "SIN-C16",
+   "domain": "sinema-guncel",
+   "kind": "candidate",
+   "text": "Mehmet Günsür",
+   "tier": null,
+   "stratum": "zirve",
+   "status": "azalt",
+   "why": "aday sayısı katman başına 1–2’ye indi; bütçe yeni eğlence bloklarına aktarıldı"
+  },
+  {
+   "id": "SIN-F01",
+   "domain": "sinema-guncel",
+   "kind": "foil",
+   "text": "Atakan Özyosun",
+   "tier": null,
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "SIN-F02",
+   "domain": "sinema-guncel",
+   "kind": "foil",
+   "text": "Cansın Avanoğlu",
+   "tier": null,
+   "stratum": null,
+   "status": "azalt",
+   "why": "blok küçüldü; blokta daha az uydurma ad yeterli"
+  },
+  {
+   "id": "SIN-F03",
+   "domain": "sinema-guncel",
+   "kind": "foil",
+   "text": "Dağhan Kangı",
+   "tier": null,
+   "stratum": null,
+   "status": "azalt",
+   "why": "blok küçüldü; blokta daha az uydurma ad yeterli"
+  },
+  {
+   "id": "SIN-F04",
+   "domain": "sinema-guncel",
+   "kind": "foil",
+   "text": "Nihan Töker",
+   "tier": null,
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "SIN-F05",
+   "domain": "sinema-guncel",
+   "kind": "foil",
+   "text": "Beril Göksever",
+   "tier": null,
+   "stratum": null,
+   "status": "azalt",
+   "why": "blok küçüldü; blokta daha az uydurma ad yeterli"
+  },
+  {
+   "id": "MUZ-E01",
+   "domain": "muzik",
+   "kind": "existing",
+   "text": "Ceza",
+   "tier": "Yüzey",
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "MUZ-E02",
+   "domain": "muzik",
+   "kind": "existing",
+   "text": "Tarkan",
+   "tier": "Yüzey",
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "MUZ-E03",
+   "domain": "muzik",
+   "kind": "existing",
+   "text": "Sagopa Kajmer",
+   "tier": "Resif",
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "MUZ-E04",
+   "domain": "muzik",
+   "kind": "existing",
+   "text": "Sezen Aksu",
+   "tier": "Resif",
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "MUZ-E05",
+   "domain": "muzik",
+   "kind": "existing",
+   "text": "Hadise",
+   "tier": "Alacakaranlık",
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "MUZ-E06",
+   "domain": "muzik",
+   "kind": "existing",
+   "text": "Ben Fero",
+   "tier": "Alacakaranlık",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "MUZ-E07",
+   "domain": "muzik",
+   "kind": "existing",
+   "text": "Ajda Pekkan",
+   "tier": "Alacakaranlık",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "MUZ-E08",
+   "domain": "muzik",
+   "kind": "existing",
+   "text": "Ezhel",
+   "tier": "Alacakaranlık",
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "MUZ-E09",
+   "domain": "muzik",
+   "kind": "existing",
+   "text": "Şanışer",
+   "tier": "Gece Yarısı",
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "MUZ-E10",
+   "domain": "muzik",
+   "kind": "existing",
+   "text": "Kenan Doğulu",
+   "tier": "Gece Yarısı",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "MUZ-E11",
+   "domain": "muzik",
+   "kind": "existing",
+   "text": "Hande Yener",
+   "tier": "Gece Yarısı",
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "MUZ-E12",
+   "domain": "muzik",
+   "kind": "existing",
+   "text": "Sertab Erener",
+   "tier": "Gece Yarısı",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "MUZ-E13",
+   "domain": "muzik",
+   "kind": "existing",
+   "text": "Server Uraz",
+   "tier": "Abis",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "MUZ-E14",
+   "domain": "muzik",
+   "kind": "existing",
+   "text": "Dr. Fuchs",
+   "tier": "Abis",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "MUZ-E15",
+   "domain": "muzik",
+   "kind": "existing",
+   "text": "Kolera",
+   "tier": "Abis",
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "MUZ-E16",
+   "domain": "muzik",
+   "kind": "existing",
+   "text": "Zeynep Bastık",
+   "tier": "Abis",
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "MUZ-E17",
+   "domain": "muzik",
+   "kind": "existing",
+   "text": "Kalben",
+   "tier": "Hadal",
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "MUZ-E18",
+   "domain": "muzik",
+   "kind": "existing",
+   "text": "Eypio",
+   "tier": "Hadal",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "MUZ-E19",
+   "domain": "muzik",
+   "kind": "existing",
+   "text": "Mode XL",
+   "tier": "Hadal",
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "MUZ-E20",
+   "domain": "muzik",
+   "kind": "existing",
+   "text": "Petek Dinçöz",
+   "tier": "Hadal",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "MUZ-C01",
+   "domain": "muzik",
+   "kind": "candidate",
+   "text": "Kamufle",
+   "tier": null,
+   "stratum": "düşük",
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "MUZ-C02",
+   "domain": "muzik",
+   "kind": "candidate",
+   "text": "Aydın Kurtoğlu",
+   "tier": null,
+   "stratum": "düşük",
+   "status": "azalt",
+   "why": "aday sayısı katman başına 1–2’ye indi; bütçe yeni eğlence bloklarına aktarıldı"
+  },
+  {
+   "id": "MUZ-C03",
+   "domain": "muzik",
+   "kind": "candidate",
+   "text": "Keişan",
+   "tier": null,
+   "stratum": "düşük",
+   "status": "azalt",
+   "why": "aday sayısı katman başına 1–2’ye indi; bütçe yeni eğlence bloklarına aktarıldı"
+  },
+  {
+   "id": "MUZ-C04",
+   "domain": "muzik",
+   "kind": "candidate",
+   "text": "Saian",
+   "tier": null,
+   "stratum": "düşük",
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "MUZ-C05",
+   "domain": "muzik",
+   "kind": "candidate",
+   "text": "Mehmet Seyitoğlu",
+   "tier": null,
+   "stratum": "orta",
+   "status": "azalt",
+   "why": "aday sayısı katman başına 1–2’ye indi; bütçe yeni eğlence bloklarına aktarıldı"
+  },
+  {
+   "id": "MUZ-C06",
+   "domain": "muzik",
+   "kind": "candidate",
+   "text": "Arzu Şahin",
+   "tier": null,
+   "stratum": "orta",
+   "status": "azalt",
+   "why": "aday sayısı katman başına 1–2’ye indi; bütçe yeni eğlence bloklarına aktarıldı"
+  },
+  {
+   "id": "MUZ-C07",
+   "domain": "muzik",
+   "kind": "candidate",
+   "text": "Yasemin Mori",
+   "tier": null,
+   "stratum": "orta",
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "MUZ-C08",
+   "domain": "muzik",
+   "kind": "candidate",
+   "text": "Aslı Güngör",
+   "tier": null,
+   "stratum": "orta",
+   "status": "azalt",
+   "why": "aday sayısı katman başına 1–2’ye indi; bütçe yeni eğlence bloklarına aktarıldı"
+  },
+  {
+   "id": "MUZ-C09",
+   "domain": "muzik",
+   "kind": "candidate",
+   "text": "Tuğba Ekinci",
+   "tier": null,
+   "stratum": "yüksek",
+   "status": "azalt",
+   "why": "aday sayısı katman başına 1–2’ye indi; bütçe yeni eğlence bloklarına aktarıldı"
+  },
+  {
+   "id": "MUZ-C10",
+   "domain": "muzik",
+   "kind": "candidate",
+   "text": "Ebru Polat",
+   "tier": null,
+   "stratum": "yüksek",
+   "status": "azalt",
+   "why": "aday sayısı katman başına 1–2’ye indi; bütçe yeni eğlence bloklarına aktarıldı"
+  },
+  {
+   "id": "MUZ-C11",
+   "domain": "muzik",
+   "kind": "candidate",
+   "text": "Simge Sağın",
+   "tier": null,
+   "stratum": "yüksek",
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "MUZ-C12",
+   "domain": "muzik",
+   "kind": "candidate",
+   "text": "Ayşe Hatun Önal",
+   "tier": null,
+   "stratum": "yüksek",
+   "status": "azalt",
+   "why": "aday sayısı katman başına 1–2’ye indi; bütçe yeni eğlence bloklarına aktarıldı"
+  },
+  {
+   "id": "MUZ-C13",
+   "domain": "muzik",
+   "kind": "candidate",
+   "text": "Emina Sandal",
+   "tier": null,
+   "stratum": "zirve",
+   "status": "azalt",
+   "why": "aday sayısı katman başına 1–2’ye indi; bütçe yeni eğlence bloklarına aktarıldı"
+  },
+  {
+   "id": "MUZ-C14",
+   "domain": "muzik",
+   "kind": "candidate",
+   "text": "Mustafa Ceceli",
+   "tier": null,
+   "stratum": "zirve",
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "MUZ-C15",
+   "domain": "muzik",
+   "kind": "candidate",
+   "text": "İrem Derici",
+   "tier": null,
+   "stratum": "zirve",
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "MUZ-F01",
+   "domain": "muzik",
+   "kind": "foil",
+   "text": "Jülide Kolivar",
+   "tier": null,
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "MUZ-F02",
+   "domain": "muzik",
+   "kind": "foil",
+   "text": "Gökalp Lermi",
+   "tier": null,
+   "stratum": null,
+   "status": "azalt",
+   "why": "blok küçüldü; blokta daha az uydurma ad yeterli"
+  },
+  {
+   "id": "MUZ-F03",
+   "domain": "muzik",
+   "kind": "foil",
+   "text": "Ayşenur Geçit",
+   "tier": null,
+   "stratum": null,
+   "status": "azalt",
+   "why": "blok küçüldü; blokta daha az uydurma ad yeterli"
+  },
+  {
+   "id": "MUZ-F04",
+   "domain": "muzik",
+   "kind": "foil",
+   "text": "Kubilay Dindar",
+   "tier": null,
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "MUZ-F05",
+   "domain": "muzik",
+   "kind": "foil",
+   "text": "Samira Norda",
+   "tier": null,
+   "stratum": null,
+   "status": "azalt",
+   "why": "blok küçüldü; blokta daha az uydurma ad yeterli"
+  },
+  {
+   "id": "TAR-E01",
+   "domain": "tarih",
+   "kind": "existing",
+   "text": "Mimar Sinan",
+   "tier": "Yüzey",
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "TAR-E02",
+   "domain": "tarih",
+   "kind": "existing",
+   "text": "Piri Reis",
+   "tier": "Resif",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "TAR-E03",
+   "domain": "tarih",
+   "kind": "existing",
+   "text": "Barbaros Hayreddin Paşa",
+   "tier": "Alacakaranlık",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "TAR-E04",
+   "domain": "tarih",
+   "kind": "existing",
+   "text": "Evliya Çelebi",
+   "tier": "Alacakaranlık",
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "TAR-E05",
+   "domain": "tarih",
+   "kind": "existing",
+   "text": "Pargalı İbrahim Paşa",
+   "tier": "Gece Yarısı",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "TAR-E06",
+   "domain": "tarih",
+   "kind": "existing",
+   "text": "Hürrem Sultan",
+   "tier": "Gece Yarısı",
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "TAR-E07",
+   "domain": "tarih",
+   "kind": "existing",
+   "text": "Katip Çelebi",
+   "tier": "Gece Yarısı",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "TAR-E08",
+   "domain": "tarih",
+   "kind": "existing",
+   "text": "Sokullu Mehmed Paşa",
+   "tier": "Gece Yarısı",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "TAR-E09",
+   "domain": "tarih",
+   "kind": "existing",
+   "text": "Merzifonlu Kara Mustafa Paşa",
+   "tier": "Abis",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "TAR-E10",
+   "domain": "tarih",
+   "kind": "existing",
+   "text": "Seydi Ali Reis",
+   "tier": "Abis",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "TAR-E11",
+   "domain": "tarih",
+   "kind": "existing",
+   "text": "Turgut Reis",
+   "tier": "Abis",
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "TAR-E12",
+   "domain": "tarih",
+   "kind": "existing",
+   "text": "Mihrimah Sultan",
+   "tier": "Abis",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "TAR-E13",
+   "domain": "tarih",
+   "kind": "existing",
+   "text": "Hatice Turhan Sultan",
+   "tier": "Hadal",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "TAR-E14",
+   "domain": "tarih",
+   "kind": "existing",
+   "text": "Tiryaki Hasan Paşa",
+   "tier": "Hadal",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "TAR-E15",
+   "domain": "tarih",
+   "kind": "existing",
+   "text": "Nevşehirli Damat İbrahim Paşa",
+   "tier": "Hadal",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "TAR-E16",
+   "domain": "tarih",
+   "kind": "existing",
+   "text": "Nurbanu Sultan",
+   "tier": "Hadal",
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "TAR-E17",
+   "domain": "tarih",
+   "kind": "existing",
+   "text": "Mustafa Kemal",
+   "tier": "Yüzey",
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "TAR-E18",
+   "domain": "tarih",
+   "kind": "existing",
+   "text": "İsmet İnönü",
+   "tier": "Resif",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "TAR-E19",
+   "domain": "tarih",
+   "kind": "existing",
+   "text": "Kazım Karabekir",
+   "tier": "Alacakaranlık",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "TAR-E20",
+   "domain": "tarih",
+   "kind": "existing",
+   "text": "Fevzi Çakmak",
+   "tier": "Alacakaranlık",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "TAR-E21",
+   "domain": "tarih",
+   "kind": "existing",
+   "text": "Nene Hatun",
+   "tier": "Gece Yarısı",
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "TAR-E22",
+   "domain": "tarih",
+   "kind": "existing",
+   "text": "Kara Fatma",
+   "tier": "Gece Yarısı",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "TAR-E23",
+   "domain": "tarih",
+   "kind": "existing",
+   "text": "Çerkez Ethem",
+   "tier": "Abis",
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "TAR-E24",
+   "domain": "tarih",
+   "kind": "existing",
+   "text": "Mürsel Bakü",
+   "tier": "Abis",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "TAR-E25",
+   "domain": "tarih",
+   "kind": "existing",
+   "text": "Tayyar Rahmiye",
+   "tier": "Hadal",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "TAR-C01",
+   "domain": "tarih",
+   "kind": "candidate",
+   "text": "Hekim İsmail Paşa",
+   "tier": null,
+   "stratum": "düşük",
+   "status": "ertele",
+   "why": "tartışmalı ya da oyuncu için düşük ilgi: kenara alındı, karar verilmedi"
+  },
+  {
+   "id": "TAR-C02",
+   "domain": "tarih",
+   "kind": "candidate",
+   "text": "Mazhar Müfit Kansu",
+   "tier": null,
+   "stratum": "düşük",
+   "status": "ertele",
+   "why": "tartışmalı ya da oyuncu için düşük ilgi: kenara alındı, karar verilmedi"
+  },
+  {
+   "id": "TAR-C03",
+   "domain": "tarih",
+   "kind": "candidate",
+   "text": "Ebubekir Efendi",
+   "tier": null,
+   "stratum": "düşük",
+   "status": "ertele",
+   "why": "tartışmalı ya da oyuncu için düşük ilgi: kenara alındı, karar verilmedi"
+  },
+  {
+   "id": "TAR-C04",
+   "domain": "tarih",
+   "kind": "candidate",
+   "text": "Mehmet Hayri Tarhan",
+   "tier": null,
+   "stratum": "düşük",
+   "status": "ertele",
+   "why": "tartışmalı ya da oyuncu için düşük ilgi: kenara alındı, karar verilmedi"
+  },
+  {
+   "id": "TAR-C05",
+   "domain": "tarih",
+   "kind": "candidate",
+   "text": "Naîmâ",
+   "tier": null,
+   "stratum": "orta",
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "TAR-C06",
+   "domain": "tarih",
+   "kind": "candidate",
+   "text": "Yenaki Mavrokordato",
+   "tier": null,
+   "stratum": "orta",
+   "status": "ertele",
+   "why": "tartışmalı ya da oyuncu için düşük ilgi: kenara alındı, karar verilmedi"
+  },
+  {
+   "id": "TAR-C07",
+   "domain": "tarih",
+   "kind": "candidate",
+   "text": "Kostaki Musurus Paşa",
+   "tier": null,
+   "stratum": "orta",
+   "status": "ertele",
+   "why": "tartışmalı ya da oyuncu için düşük ilgi: kenara alındı, karar verilmedi"
+  },
+  {
+   "id": "TAR-C08",
+   "domain": "tarih",
+   "kind": "candidate",
+   "text": "Muhyî-i Gülşenî",
+   "tier": null,
+   "stratum": "orta",
+   "status": "ertele",
+   "why": "tartışmalı ya da oyuncu için düşük ilgi: kenara alındı, karar verilmedi"
+  },
+  {
+   "id": "TAR-C09",
+   "domain": "tarih",
+   "kind": "candidate",
+   "text": "Koca Mehmed Nizâmüddin Paşa",
+   "tier": null,
+   "stratum": "yüksek",
+   "status": "ertele",
+   "why": "tartışmalı ya da oyuncu için düşük ilgi: kenara alındı, karar verilmedi"
+  },
+  {
+   "id": "TAR-C10",
+   "domain": "tarih",
+   "kind": "candidate",
+   "text": "Lala Mustafa Paşa",
+   "tier": null,
+   "stratum": "yüksek",
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "TAR-C11",
+   "domain": "tarih",
+   "kind": "candidate",
+   "text": "Tevfik Rüştü Aras",
+   "tier": null,
+   "stratum": "yüksek",
+   "status": "ertele",
+   "why": "tartışmalı ya da oyuncu için düşük ilgi: kenara alındı, karar verilmedi"
+  },
+  {
+   "id": "TAR-C12",
+   "domain": "tarih",
+   "kind": "candidate",
+   "text": "Şivekar Sultan",
+   "tier": null,
+   "stratum": "yüksek",
+   "status": "ertele",
+   "why": "tartışmalı ya da oyuncu için düşük ilgi: kenara alındı, karar verilmedi"
+  },
+  {
+   "id": "TAR-C13",
+   "domain": "tarih",
+   "kind": "candidate",
+   "text": "Tepedelenli Ali Paşa",
+   "tier": null,
+   "stratum": "zirve",
+   "status": "ertele",
+   "why": "tartışmalı ya da oyuncu için düşük ilgi: kenara alındı, karar verilmedi"
+  },
+  {
+   "id": "TAR-C14",
+   "domain": "tarih",
+   "kind": "candidate",
+   "text": "Said Nursî",
+   "tier": null,
+   "stratum": "zirve",
+   "status": "ertele",
+   "why": "tartışmalı ya da oyuncu için düşük ilgi: kenara alındı, karar verilmedi"
+  },
+  {
+   "id": "TAR-C15",
+   "domain": "tarih",
+   "kind": "candidate",
+   "text": "Enver Paşa",
+   "tier": null,
+   "stratum": "zirve",
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "TAR-C16",
+   "domain": "tarih",
+   "kind": "candidate",
+   "text": "Sabatay Sevi",
+   "tier": null,
+   "stratum": "zirve",
+   "status": "ertele",
+   "why": "tartışmalı ya da oyuncu için düşük ilgi: kenara alındı, karar verilmedi"
+  },
+  {
+   "id": "TAR-F01",
+   "domain": "tarih",
+   "kind": "foil",
+   "text": "Tacettin Paşa",
+   "tier": null,
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "TAR-F02",
+   "domain": "tarih",
+   "kind": "foil",
+   "text": "Rebii Çelebi",
+   "tier": null,
+   "stratum": null,
+   "status": "azalt",
+   "why": "blok küçüldü; blokta daha az uydurma ad yeterli"
+  },
+  {
+   "id": "TAR-F03",
+   "domain": "tarih",
+   "kind": "foil",
+   "text": "Hüsamettin Reis",
+   "tier": null,
+   "stratum": null,
+   "status": "azalt",
+   "why": "blok küçüldü; blokta daha az uydurma ad yeterli"
+  },
+  {
+   "id": "TAR-F04",
+   "domain": "tarih",
+   "kind": "foil",
+   "text": "Seyfullah Efe",
+   "tier": null,
+   "stratum": null,
+   "status": "azalt",
+   "why": "blok küçüldü; blokta daha az uydurma ad yeterli"
+  },
+  {
+   "id": "TAR-F05",
+   "domain": "tarih",
+   "kind": "foil",
+   "text": "Feyzi Ağa",
+   "tier": null,
+   "stratum": null,
+   "status": "azalt",
+   "why": "blok küçüldü; blokta daha az uydurma ad yeterli"
+  },
+  {
+   "id": "YES-E01",
+   "domain": "yesilcam",
+   "kind": "existing",
+   "text": "Kemal Sunal",
+   "tier": "Yüzey",
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "YES-E02",
+   "domain": "yesilcam",
+   "kind": "existing",
+   "text": "Türkan Şoray",
+   "tier": "Resif",
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "YES-E03",
+   "domain": "yesilcam",
+   "kind": "existing",
+   "text": "Tarık Akan",
+   "tier": "Alacakaranlık",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "YES-E04",
+   "domain": "yesilcam",
+   "kind": "existing",
+   "text": "Cüneyt Arkın",
+   "tier": "Alacakaranlık",
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "YES-E05",
+   "domain": "yesilcam",
+   "kind": "existing",
+   "text": "Fatma Girik",
+   "tier": "Gece Yarısı",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "YES-E06",
+   "domain": "yesilcam",
+   "kind": "existing",
+   "text": "Kadir İnanır",
+   "tier": "Gece Yarısı",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "YES-E07",
+   "domain": "yesilcam",
+   "kind": "existing",
+   "text": "Hülya Koçyiğit",
+   "tier": "Gece Yarısı",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "YES-E08",
+   "domain": "yesilcam",
+   "kind": "existing",
+   "text": "Şener Şen",
+   "tier": "Gece Yarısı",
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "YES-E09",
+   "domain": "yesilcam",
+   "kind": "existing",
+   "text": "Halit Akçatepe",
+   "tier": "Abis",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "YES-E10",
+   "domain": "yesilcam",
+   "kind": "existing",
+   "text": "Zeki Alasya",
+   "tier": "Abis",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "YES-E11",
+   "domain": "yesilcam",
+   "kind": "existing",
+   "text": "Öztürk Serengil",
+   "tier": "Abis",
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "YES-E12",
+   "domain": "yesilcam",
+   "kind": "existing",
+   "text": "Cahit Irgat",
+   "tier": "Abis",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "YES-E13",
+   "domain": "yesilcam",
+   "kind": "existing",
+   "text": "İzzet Günay",
+   "tier": "Hadal",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "YES-E14",
+   "domain": "yesilcam",
+   "kind": "existing",
+   "text": "Nebahat Çehre",
+   "tier": "Hadal",
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "YES-E15",
+   "domain": "yesilcam",
+   "kind": "existing",
+   "text": "Perihan Savaş",
+   "tier": "Hadal",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "YES-E16",
+   "domain": "yesilcam",
+   "kind": "existing",
+   "text": "Pakize Suda",
+   "tier": "Hadal",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "YES-C01",
+   "domain": "yesilcam",
+   "kind": "candidate",
+   "text": "Aynur Aydan",
+   "tier": null,
+   "stratum": "düşük",
+   "status": "azalt",
+   "why": "aday sayısı katman başına 1–2’ye indi; bütçe yeni eğlence bloklarına aktarıldı"
+  },
+  {
+   "id": "YES-C02",
+   "domain": "yesilcam",
+   "kind": "candidate",
+   "text": "Hasan Ceylan",
+   "tier": null,
+   "stratum": "düşük",
+   "status": "azalt",
+   "why": "aday sayısı katman başına 1–2’ye indi; bütçe yeni eğlence bloklarına aktarıldı"
+  },
+  {
+   "id": "YES-C03",
+   "domain": "yesilcam",
+   "kind": "candidate",
+   "text": "Şirin Devrim",
+   "tier": null,
+   "stratum": "düşük",
+   "status": "azalt",
+   "why": "aday sayısı katman başına 1–2’ye indi; bütçe yeni eğlence bloklarına aktarıldı"
+  },
+  {
+   "id": "YES-C04",
+   "domain": "yesilcam",
+   "kind": "candidate",
+   "text": "Çetin İpekkaya",
+   "tier": null,
+   "stratum": "düşük",
+   "status": "azalt",
+   "why": "aday sayısı katman başına 1–2’ye indi; bütçe yeni eğlence bloklarına aktarıldı"
+  },
+  {
+   "id": "YES-C05",
+   "domain": "yesilcam",
+   "kind": "candidate",
+   "text": "Halide Pişkin",
+   "tier": null,
+   "stratum": "orta",
+   "status": "azalt",
+   "why": "aday sayısı katman başına 1–2’ye indi; bütçe yeni eğlence bloklarına aktarıldı"
+  },
+  {
+   "id": "YES-C06",
+   "domain": "yesilcam",
+   "kind": "candidate",
+   "text": "Kadir Savun",
+   "tier": null,
+   "stratum": "orta",
+   "status": "azalt",
+   "why": "aday sayısı katman başına 1–2’ye indi; bütçe yeni eğlence bloklarına aktarıldı"
+  },
+  {
+   "id": "YES-C07",
+   "domain": "yesilcam",
+   "kind": "candidate",
+   "text": "Leman Çıdamlı",
+   "tier": null,
+   "stratum": "orta",
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "YES-C08",
+   "domain": "yesilcam",
+   "kind": "candidate",
+   "text": "Varol Ürkmez",
+   "tier": null,
+   "stratum": "orta",
+   "status": "azalt",
+   "why": "aday sayısı katman başına 1–2’ye indi; bütçe yeni eğlence bloklarına aktarıldı"
+  },
+  {
+   "id": "YES-C09",
+   "domain": "yesilcam",
+   "kind": "candidate",
+   "text": "Tamer Balcı",
+   "tier": null,
+   "stratum": "yüksek",
+   "status": "azalt",
+   "why": "aday sayısı katman başına 1–2’ye indi; bütçe yeni eğlence bloklarına aktarıldı"
+  },
+  {
+   "id": "YES-C10",
+   "domain": "yesilcam",
+   "kind": "candidate",
+   "text": "Lale Oraloğlu",
+   "tier": null,
+   "stratum": "yüksek",
+   "status": "azalt",
+   "why": "aday sayısı katman başına 1–2’ye indi; bütçe yeni eğlence bloklarına aktarıldı"
+  },
+  {
+   "id": "YES-C11",
+   "domain": "yesilcam",
+   "kind": "candidate",
+   "text": "Tomris İncer",
+   "tier": null,
+   "stratum": "yüksek",
+   "status": "azalt",
+   "why": "aday sayısı katman başına 1–2’ye indi; bütçe yeni eğlence bloklarına aktarıldı"
+  },
+  {
+   "id": "YES-C12",
+   "domain": "yesilcam",
+   "kind": "candidate",
+   "text": "Arif Erkin Güzelbeyoğlu",
+   "tier": null,
+   "stratum": "yüksek",
+   "status": "azalt",
+   "why": "aday sayısı katman başına 1–2’ye indi; bütçe yeni eğlence bloklarına aktarıldı"
+  },
+  {
+   "id": "YES-C13",
+   "domain": "yesilcam",
+   "kind": "candidate",
+   "text": "Çolpan İlhan",
+   "tier": null,
+   "stratum": "zirve",
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "YES-C14",
+   "domain": "yesilcam",
+   "kind": "candidate",
+   "text": "Cahide Sonku",
+   "tier": null,
+   "stratum": "zirve",
+   "status": "azalt",
+   "why": "aday sayısı katman başına 1–2’ye indi; bütçe yeni eğlence bloklarına aktarıldı"
+  },
+  {
+   "id": "YES-C15",
+   "domain": "yesilcam",
+   "kind": "candidate",
+   "text": "Güven Hokna",
+   "tier": null,
+   "stratum": "zirve",
+   "status": "azalt",
+   "why": "aday sayısı katman başına 1–2’ye indi; bütçe yeni eğlence bloklarına aktarıldı"
+  },
+  {
+   "id": "YES-C16",
+   "domain": "yesilcam",
+   "kind": "candidate",
+   "text": "Çetin Tekindor",
+   "tier": null,
+   "stratum": "zirve",
+   "status": "azalt",
+   "why": "aday sayısı katman başına 1–2’ye indi; bütçe yeni eğlence bloklarına aktarıldı"
+  },
+  {
+   "id": "YES-F01",
+   "domain": "yesilcam",
+   "kind": "foil",
+   "text": "Mürüvvet Sayıner",
+   "tier": null,
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "YES-F02",
+   "domain": "yesilcam",
+   "kind": "foil",
+   "text": "Rüçhan Atav",
+   "tier": null,
+   "stratum": null,
+   "status": "azalt",
+   "why": "blok küçüldü; blokta daha az uydurma ad yeterli"
+  },
+  {
+   "id": "YES-F03",
+   "domain": "yesilcam",
+   "kind": "foil",
+   "text": "Belkıs Erakalın",
+   "tier": null,
+   "stratum": null,
+   "status": "azalt",
+   "why": "blok küçüldü; blokta daha az uydurma ad yeterli"
+  },
+  {
+   "id": "YES-F04",
+   "domain": "yesilcam",
+   "kind": "foil",
+   "text": "Vahit Çalışkur",
+   "tier": null,
+   "stratum": null,
+   "status": "azalt",
+   "why": "blok küçüldü; blokta daha az uydurma ad yeterli"
+  },
+  {
+   "id": "YES-F05",
+   "domain": "yesilcam",
+   "kind": "foil",
+   "text": "Nurhan Toyon",
+   "tier": null,
+   "stratum": null,
+   "status": "azalt",
+   "why": "blok küçüldü; blokta daha az uydurma ad yeterli"
+  },
+  {
+   "id": "INT-C01",
+   "domain": "internet",
+   "kind": "candidate",
+   "text": "Emre Uçar",
+   "tier": null,
+   "stratum": "düşük",
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "INT-C02",
+   "domain": "internet",
+   "kind": "candidate",
+   "text": "Sabri Can Onay Yontar",
+   "tier": null,
+   "stratum": "düşük",
+   "status": "azalt",
+   "why": "aday sayısı katman başına 1–2’ye indi; bütçe yeni eğlence bloklarına aktarıldı"
+  },
+  {
+   "id": "INT-C03",
+   "domain": "internet",
+   "kind": "candidate",
+   "text": "Aytuğ Ergen",
+   "tier": null,
+   "stratum": "düşük",
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "INT-C04",
+   "domain": "internet",
+   "kind": "candidate",
+   "text": "Gökmen Dereli",
+   "tier": null,
+   "stratum": "orta",
+   "status": "azalt",
+   "why": "aday sayısı katman başına 1–2’ye indi; bütçe yeni eğlence bloklarına aktarıldı"
+  },
+  {
+   "id": "INT-C05",
+   "domain": "internet",
+   "kind": "candidate",
+   "text": "Deniz Bağdaş",
+   "tier": null,
+   "stratum": "orta",
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "INT-C06",
+   "domain": "internet",
+   "kind": "candidate",
+   "text": "Tolunay Ören",
+   "tier": null,
+   "stratum": "orta",
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "INT-C07",
+   "domain": "internet",
+   "kind": "candidate",
+   "text": "Arif Kocabıyık",
+   "tier": null,
+   "stratum": "yüksek",
+   "status": "azalt",
+   "why": "aday sayısı katman başına 1–2’ye indi; bütçe yeni eğlence bloklarına aktarıldı"
+  },
+  {
+   "id": "INT-C08",
+   "domain": "internet",
+   "kind": "candidate",
+   "text": "Saygın Yalçın",
+   "tier": null,
+   "stratum": "yüksek",
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "INT-C09",
+   "domain": "internet",
+   "kind": "candidate",
+   "text": "Pqueen",
+   "tier": null,
+   "stratum": "yüksek",
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "INT-C10",
+   "domain": "internet",
+   "kind": "candidate",
+   "text": "Jahrein",
+   "tier": null,
+   "stratum": "zirve",
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "INT-C11",
+   "domain": "internet",
+   "kind": "candidate",
+   "text": "Cem Korkmaz",
+   "tier": null,
+   "stratum": "zirve",
+   "status": "azalt",
+   "why": "aday sayısı katman başına 1–2’ye indi; bütçe yeni eğlence bloklarına aktarıldı"
+  },
+  {
+   "id": "INT-C12",
+   "domain": "internet",
+   "kind": "candidate",
+   "text": "Ece Mumay",
+   "tier": null,
+   "stratum": "zirve",
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "INT-F01",
+   "domain": "internet",
+   "kind": "foil",
+   "text": "Barkın Özyurt",
+   "tier": null,
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "INT-F02",
+   "domain": "internet",
+   "kind": "foil",
+   "text": "Selen Bayoğlu",
+   "tier": null,
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "INT-F03",
+   "domain": "internet",
+   "kind": "foil",
+   "text": "Alihan Külegeç",
+   "tier": null,
+   "stratum": null,
+   "status": "azalt",
+   "why": "blok küçüldü; blokta daha az uydurma ad yeterli"
+  },
+  {
+   "id": "INT-F04",
+   "domain": "internet",
+   "kind": "foil",
+   "text": "Ayşecan Öngel",
+   "tier": null,
+   "stratum": null,
+   "status": "azalt",
+   "why": "blok küçüldü; blokta daha az uydurma ad yeterli"
+  },
+  {
+   "id": "INT-F05",
+   "domain": "internet",
+   "kind": "foil",
+   "text": "Olgun Taygur",
+   "tier": null,
+   "stratum": null,
+   "status": "azalt",
+   "why": "blok küçüldü; blokta daha az uydurma ad yeterli"
+  },
+  {
+   "id": "GUN-E01",
+   "domain": "gundelik",
+   "kind": "existing",
+   "text": "BİM",
+   "tier": "Yüzey",
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "GUN-E02",
+   "domain": "gundelik",
+   "kind": "existing",
+   "text": "Ülker",
+   "tier": "Yüzey",
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "GUN-E03",
+   "domain": "gundelik",
+   "kind": "existing",
+   "text": "Eti",
+   "tier": "Resif",
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "GUN-E04",
+   "domain": "gundelik",
+   "kind": "existing",
+   "text": "A101",
+   "tier": "Resif",
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "GUN-E05",
+   "domain": "gundelik",
+   "kind": "existing",
+   "text": "ŞOK",
+   "tier": "Alacakaranlık",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "GUN-E06",
+   "domain": "gundelik",
+   "kind": "existing",
+   "text": "Torku",
+   "tier": "Alacakaranlık",
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "GUN-E07",
+   "domain": "gundelik",
+   "kind": "existing",
+   "text": "Migros",
+   "tier": "Alacakaranlık",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "GUN-E08",
+   "domain": "gundelik",
+   "kind": "existing",
+   "text": "Pınar",
+   "tier": "Alacakaranlık",
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "GUN-E09",
+   "domain": "gundelik",
+   "kind": "existing",
+   "text": "Sütaş",
+   "tier": "Gece Yarısı",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "GUN-E10",
+   "domain": "gundelik",
+   "kind": "existing",
+   "text": "Happy Center",
+   "tier": "Gece Yarısı",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "GUN-E11",
+   "domain": "gundelik",
+   "kind": "existing",
+   "text": "File",
+   "tier": "Gece Yarısı",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "GUN-E12",
+   "domain": "gundelik",
+   "kind": "existing",
+   "text": "Macrocenter",
+   "tier": "Gece Yarısı",
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "GUN-E13",
+   "domain": "gundelik",
+   "kind": "existing",
+   "text": "Dimes",
+   "tier": "Abis",
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "GUN-E14",
+   "domain": "gundelik",
+   "kind": "existing",
+   "text": "Komili",
+   "tier": "Abis",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "GUN-E15",
+   "domain": "gundelik",
+   "kind": "existing",
+   "text": "Tansaş",
+   "tier": "Abis",
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "GUN-E16",
+   "domain": "gundelik",
+   "kind": "existing",
+   "text": "Kızılay",
+   "tier": "Abis",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "GUN-E17",
+   "domain": "gundelik",
+   "kind": "existing",
+   "text": "Makromarket",
+   "tier": "Hadal",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "GUN-E18",
+   "domain": "gundelik",
+   "kind": "existing",
+   "text": "Fiskobirlik",
+   "tier": "Hadal",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "GUN-E19",
+   "domain": "gundelik",
+   "kind": "existing",
+   "text": "Banvit",
+   "tier": "Hadal",
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "GUN-E20",
+   "domain": "gundelik",
+   "kind": "existing",
+   "text": "Sek",
+   "tier": "Hadal",
+   "stratum": null,
+   "status": "azalt",
+   "why": "kademe başına 1–2 ad yeterli; bu cevap oyun verisiyle izlenecek"
+  },
+  {
+   "id": "GUN-F01",
+   "domain": "gundelik",
+   "kind": "foil",
+   "text": "Tazemar",
+   "tier": null,
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "GUN-F02",
+   "domain": "gundelik",
+   "kind": "foil",
+   "text": "Kervanlı",
+   "tier": null,
+   "stratum": null,
+   "status": "azalt",
+   "why": "blok küçüldü; blokta daha az uydurma ad yeterli"
+  },
+  {
+   "id": "GUN-F03",
+   "domain": "gundelik",
+   "kind": "foil",
+   "text": "Ovalım",
+   "tier": null,
+   "stratum": null,
+   "status": "azalt",
+   "why": "blok küçüldü; blokta daha az uydurma ad yeterli"
+  },
+  {
+   "id": "GUN-F04",
+   "domain": "gundelik",
+   "kind": "foil",
+   "text": "Nefista",
+   "tier": null,
+   "stratum": null,
+   "status": "tut",
+   "why": "ürün bloğunda tutuldu"
+  },
+  {
+   "id": "GUN-F05",
+   "domain": "gundelik",
+   "kind": "foil",
+   "text": "Yöremar",
+   "tier": null,
+   "stratum": null,
+   "status": "azalt",
+   "why": "blok küçüldü; blokta daha az uydurma ad yeterli"
+  }
+ ],
+ "dispositionCounts": {
+  "tut": 93,
+  "azalt": 133,
+  "ertele": 13
+ },
+ "revised": {
+  "blocks": [
+   {
+    "id": "spor",
+    "name": "Futbol ve diğer sporlar",
+    "anchors": 1,
+    "parts": [
+     {
+      "label": "Türk futbolu (mevcut + aday)",
+      "E": 10,
+      "C": 6,
+      "F": 2,
+      "source": "mevcut 1. aşama setinden tutulanlar"
+     },
+     {
+      "label": "Diğer Türk sporları (voleybol, olimpiyat, NBA)",
+      "E": 6,
+      "C": 0,
+      "F": 0,
+      "source": "banka: spor-voleybol, spor-olimpiyat, spor-nba; kademe başına dağıtılır"
+     },
+     {
+      "label": "Yabancı futbolcular ve sporcular",
+      "E": 0,
+      "C": 10,
+      "F": 2,
+      "source": "Wikidata uluslararası sporcu havuzu (8.226 kişi, calibration-design.mjs); katmanlı çekiliş"
+     }
+    ]
+   },
+   {
+    "id": "muzik",
+    "name": "Türk ve yabancı müzik",
+    "anchors": 1,
+    "parts": [
+     {
+      "label": "Türk pop ve rap",
+      "E": 12,
+      "C": 6,
+      "F": 2,
+      "source": "mevcut setten tutulanlar"
+     },
+     {
+      "label": "Yabancı pop, rap ve gruplar",
+      "E": 0,
+      "C": 10,
+      "F": 2,
+      "source": "yeni Wikidata havuzu (Türk olmayan şarkıcı/rapçi/grup, 1970 sonrası aktif); katmanlı çekiliş"
+     }
+    ]
+   },
+   {
+    "id": "ekran",
+    "name": "Türk ve yabancı sinema, dizi, TV",
+    "anchors": 1,
+    "parts": [
+     {
+      "label": "Türk oyuncular",
+      "E": 6,
+      "C": 4,
+      "F": 2,
+      "source": "mevcut setten tutulanlar"
+     },
+     {
+      "label": "Türk dizileri",
+      "E": 6,
+      "C": 0,
+      "F": 0,
+      "source": "banka: sin-dizi; kademe başına dağıtılır"
+     },
+     {
+      "label": "Yabancı oyuncular, diziler ve filmler",
+      "E": 0,
+      "C": 12,
+      "F": 2,
+      "source": "yeni Wikidata havuzu; katmanlı çekiliş"
+     }
+    ]
+   },
+   {
+    "id": "internet",
+    "name": "İnternet, sosyal medya ve oyun",
+    "anchors": 0,
+    "parts": [
+     {
+      "label": "Türk içerik üreticileri ve yayıncılar",
+      "E": 0,
+      "C": 8,
+      "F": 2,
+      "source": "mevcut setten tutulanlar; soft launch serbest hatırlamasından en çok 4 ad eklenebilir (kural §5.4)"
+     },
+     {
+      "label": "Yabancı içerik üreticileri",
+      "E": 0,
+      "C": 4,
+      "F": 0,
+      "source": "yeni Wikidata havuzu"
+     },
+     {
+      "label": "Video oyunları",
+      "E": 0,
+      "C": 12,
+      "F": 2,
+      "source": "yeni Wikidata havuzu (video oyunu, sitelink katmanlı); uydurma oyun adları elle"
+     }
+    ]
+   },
+   {
+    "id": "marka",
+    "name": "Markalar ve gündelik ürünler",
+    "anchors": 1,
+    "parts": [
+     {
+      "label": "Türk gıda ve market markaları",
+      "E": 10,
+      "C": 0,
+      "F": 2,
+      "source": "mevcut setten tutulanlar"
+     },
+     {
+      "label": "Giyim ve otomobil",
+      "E": 4,
+      "C": 0,
+      "F": 0,
+      "source": "banka: gun-giyim, gun-otomobil"
+     },
+     {
+      "label": "Yabancı markalar",
+      "E": 0,
+      "C": 2,
+      "F": 0,
+      "source": "elle seçilecek, Türkiye’de satılan"
+     }
+    ]
+   },
+   {
+    "id": "yemek",
+    "name": "Yemek ve gündelik kültür",
+    "anchors": 1,
+    "parts": [
+     {
+      "label": "Sokak lezzetleri ve tatlılar (baş ve kuyruk)",
+      "E": 10,
+      "C": 0,
+      "F": 0,
+      "source": "banka: mutfak-sokak, mutfak-tatli; kademe başına dağıtılır"
+     }
+    ]
+   },
+   {
+    "id": "kultur",
+    "name": "Türk kültürü: Yeşilçam ve unutulmaz karakterler",
+    "anchors": 1,
+    "parts": [
+     {
+      "label": "Yeşilçam",
+      "E": 6,
+      "C": 2,
+      "F": 1,
+      "source": "mevcut setten tutulanlar"
+     },
+     {
+      "label": "Türk dizi ve film karakterleri",
+      "E": 4,
+      "C": 0,
+      "F": 0,
+      "source": "banka: sin-karakter"
+     }
+    ]
+   },
+   {
+    "id": "tarih",
+    "name": "Tarihî kişiler (küçük blok)",
+    "anchors": 1,
+    "parts": [
+     {
+      "label": "Osmanlı ve Kurtuluş, açıkça ilgili adlar",
+      "E": 8,
+      "C": 3,
+      "F": 1,
+      "source": "mevcut setten tutulanlar; tartışmalı adaylar kenara alındı"
+     }
+    ]
+   }
+  ],
+  "totalNames": 181,
+  "shares": {
+   "spor": 19.9,
+   "muzik": 17.7,
+   "ekran": 17.7,
+   "internet": 15.5,
+   "marka": 9.9,
+   "yemek": 5.5,
+   "kultur": 7.2,
+   "tarih": 6.6
+  },
+  "intlNames": 58,
+  "recall": [
+   {
+    "id": "R1",
+    "prompt": "Türk milli takımında oynamış bir futbolcu söyle.",
+    "source": "spor-futbolcu"
+   },
+   {
+    "id": "R2",
+    "prompt": "Yabancı bir futbolcu söyle.",
+    "source": "yeni"
+   },
+   {
+    "id": "R3",
+    "prompt": "Bir Türk pop şarkıcısı söyle.",
+    "source": "muz-pop"
+   },
+   {
+    "id": "R4",
+    "prompt": "Yabancı bir şarkıcı ya da grup söyle.",
+    "source": "yeni"
+   },
+   {
+    "id": "R5",
+    "prompt": "Türk dizi ya da filmlerinden bir karakter söyle.",
+    "source": "sin-karakter"
+   },
+   {
+    "id": "R6",
+    "prompt": "Yabancı bir dizi söyle.",
+    "source": "yeni"
+   },
+   {
+    "id": "R7",
+    "prompt": "Bir Türk YouTuber’ı, yayıncı ya da sosyal medya fenomeni söyle.",
+    "source": "yeni"
+   },
+   {
+    "id": "R8",
+    "prompt": "Bir video oyunu söyle.",
+    "source": "yeni"
+   },
+   {
+    "id": "R9",
+    "prompt": "Bir sokak lezzeti söyle.",
+    "source": "mutfak-sokak"
+   },
+   {
+    "id": "R10",
+    "prompt": "Padişah olmayan ünlü bir Osmanlı söyle.",
+    "source": "tarih-osmanli-kisi"
+   }
+  ],
+  "recallPerPerson": 6,
+  "formStats": [
+   {
+    "form": 1,
+    "items": 78,
+    "foils": 9,
+    "minutes": {
+     "alt": 11,
+     "merkez": 14.2,
+     "ust": 18.6
+    }
+   },
+   {
+    "form": 2,
+    "items": 78,
+    "foils": 9,
+    "minutes": {
+     "alt": 11,
+     "merkez": 14.2,
+     "ust": 18.6
+    }
+   },
+   {
+    "form": 3,
+    "items": 81,
+    "foils": 9,
+    "minutes": {
+     "alt": 11.1,
+     "merkez": 14.4,
+     "ust": 18.8
+    }
+   },
+   {
+    "form": 4,
+    "items": 77,
+    "foils": 9,
+    "minutes": {
+     "alt": 10.9,
+     "merkez": 14.2,
+     "ust": 18.5
+    }
+   },
+   {
+    "form": 5,
+    "items": 78,
+    "foils": 8,
+    "minutes": {
+     "alt": 11,
+     "merkez": 14.2,
+     "ust": 18.6
+    }
+   },
+   {
+    "form": 6,
+    "items": 79,
+    "foils": 7,
+    "minutes": {
+     "alt": 11,
+     "merkez": 14.3,
+     "ust": 18.7
+    }
+   },
+   {
+    "form": 7,
+    "items": 78,
+    "foils": 6,
+    "minutes": {
+     "alt": 11,
+     "merkez": 14.2,
+     "ust": 18.6
+    }
+   },
+   {
+    "form": 8,
+    "items": 79,
+    "foils": 7,
+    "minutes": {
+     "alt": 11,
+     "merkez": 14.3,
+     "ust": 18.7
+    }
+   },
+   {
+    "form": 9,
+    "items": 79,
+    "foils": 7,
+    "minutes": {
+     "alt": 11,
+     "merkez": 14.3,
+     "ust": 18.7
+    }
+   },
+   {
+    "form": 10,
+    "items": 79,
+    "foils": 9,
+    "minutes": {
+     "alt": 11,
+     "merkez": 14.3,
+     "ust": 18.7
+    }
+   }
+  ],
+  "exposure": [
+   1,
+   0.4
+  ],
+  "precision": {
+   "rotated": {
+    "views": 240,
+    "ci50": 7.1,
+    "ci20": 5.7,
+    "ci5": 3.2
+   },
+   "anchor": {
+    "views": 600,
+    "ci50": 4.5,
+    "ci20": 3.6,
+    "ci5": 2
+   },
+   "recall": {
+    "views": 360,
+    "p30": "24.9–35.6",
+    "p10": "7.0–14.1",
+    "p5": "3.0–8.2",
+    "p2": "0.9–4.4"
+   },
+   "recallOld": {
+    "p10": "7.6–13.1"
+   }
+  },
+  "scenario": {
+   "18-20": 175,
+   "21-24": 425,
+   "25-34": 150
+  },
+  "deff": 1.3
+ }
+}

@@ -1,0 +1,3 @@
+# Raw Wikimedia API responses (re-creatable, large). Never commit.
+cache/
+*.cache.json

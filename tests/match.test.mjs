@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { createMatcher, normalize, fold, editDistance } from '../src/core/match.js';
+import { createMatcher, normalize, fold, editDistance, wordBudget, tokenPlausible } from '../src/core/match.js';
 
 const ans = (text, aliases = []) => ({ text, aliases, pop: 1 });
 
@@ -174,4 +174,66 @@ test('empty, one-letter and emoji-only input is ignored', () => {
 test('editDistance handles swaps and caps', () => {
   assert.equal(editDistance('ankara', 'ankraa'), 1);
   assert.equal(editDistance('abc', 'xyz12345', 2), 3);
+});
+
+// ---- A: one slip per word (token guard) --------------------------------------------
+
+test('word budget: short words take no edit, mid words one, long words two', () => {
+  assert.deepEqual([2, 3, 4, 7, 8, 12].map(wordBudget), [0, 0, 1, 1, 2, 2]);
+  assert.equal(tokenPlausible('metin aktas', 'metin oktay'), false); // both edits in one 5-letter word
+  assert.equal(tokenPlausible('metn oktay', 'metin oktay'), true);
+  assert.equal(tokenPlausible('metin oktai', 'metin oktay'), true);
+  assert.equal(tokenPlausible('metinoktay', 'metin oktay'), true);   // merged words, 1 edit
+  assert.equal(tokenPlausible('metinaktas', 'metin oktay'), false);  // merged words, 2 edits
+});
+
+const players = {
+  id: 't-futbolcu', setType: 'curated',
+  answers: [ans('Metin Oktay'), ans('Ergün Penbe'), ans('Emre Belözoğlu'), ans('Mehmet Topal')],
+};
+test('a different surname is not a typo, real typos still are', () => {
+  const mm = createMatcher({ questions: [players] });
+  assert.equal(mm.check(players, 'Metin Aktaş').status, 'miss');
+  assert.equal(mm.check(players, 'Mehmet Topuz').status, 'miss');
+  for (const [input, want] of [['Metin Oktai', 'Metin Oktay'], ['Metin Oktayy', 'Metin Oktay'], ['Metn Oktay', 'Metin Oktay'],
+    ['Ergün Pembe', 'Ergün Penbe'], ['Emre Belezoğlu', 'Emre Belözoğlu'], ['Mehmet Topall', 'Mehmet Topal']]) {
+    const r = mm.check(players, input);
+    assert.equal(r.status, 'ok', input);
+    assert.equal(r.matched, want, input);
+    assert.equal(r.via, 'fuzzy', input);
+  }
+});
+
+// ---- B: answers of other questions are rejected neutrally ---------------------------
+
+test('an answer of another question is known-elsewhere, not "not the answer"', () => {
+  const r = rejected(europe, 'Irak');
+  assert.equal(r.status, 'known-elsewhere');
+  assert.equal(r.entity, 'Irak');
+  assert.deepEqual(r.questions, ['t-komsu']);
+  assert.equal(r.desc, undefined);
+  // A name shared by several questions lists each of them once.
+  assert.deepEqual(rejected(neighbours, 'Avusturya').questions, ['t-avrupa', 't-both']);
+});
+
+test('closed lists keep "not the answer" for answers of other questions', () => {
+  const closedEurope = { ...europe, id: 't-avrupa-kapali', setType: 'closed' };
+  const mm = createMatcher({ questions: [closedEurope, neighbours] });
+  assert.deepEqual(mm.check(closedEurope, 'Irak'), { status: 'known-wrong', entity: 'Irak', desc: null });
+  const openEurope = { ...europe, id: 't-avrupa-acik', setType: 'curated' };
+  const mo = createMatcher({ questions: [openEurope, neighbours] });
+  assert.equal(mo.check(openEurope, 'Irak').status, 'known-elsewhere');
+});
+
+test('the gazetteer wins: a place that is also an answer keeps known-wrong and its description', () => {
+  const r = rejected(europe, 'Avustralya'); // in the gazetteer and an answer of t-both
+  assert.equal(r.status, 'known-wrong');
+  assert.equal(r.desc, 'bir ülke');
+});
+
+test('known-elsewhere is never fuzzed into an answer of this question', () => {
+  const q = { id: 't-k', answers: [ans('Kartalkaya')] };
+  const other = { id: 't-o', answers: [ans('Kartalkoy')] };
+  const mm = createMatcher({ questions: [q, other] });
+  assert.equal(mm.check(q, 'Kartalkoy').status, 'known-elsewhere');
 });

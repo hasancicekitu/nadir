@@ -81,7 +81,7 @@ export function createGame({ mode, deck, matcher, provider, config = CONFIG, see
       return Math.max(0, limitMs - (now - state.current.startedAt));
     },
 
-    /** Returns { kind: 'ignored'|'repeat'|'miss'|'known-wrong'|'ambiguous'|'correct'|'locked', ... } */
+    /** Returns { kind: 'ignored'|'repeat'|'miss'|'known-wrong'|'known-elsewhere'|'ambiguous'|'correct'|'locked', ... } */
     submit(input, now) {
       if (state.phase !== 'question') return { kind: 'locked' };
       if (now - state.current.startedAt >= limitMs) return { kind: 'locked', round: this.tick(now) };

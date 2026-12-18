@@ -1,0 +1,1421 @@
+{
+ "generatedAt": "2026-12-18T20:35:39.667Z",
+ "results": [
+  {
+   "questionId": "il-herhangi",
+   "prompt": "Türkiye’nin 81 ilinden birini söyle.",
+   "info": null,
+   "bankCount": 81,
+   "expected": 81,
+   "kind": "wikidata",
+   "automation": "full",
+   "note": "Wikidata il sınıfı (Q48336). İl sayısı yasayla değişir; kaynak bunu doğrudan izler.",
+   "sourceCount": 81,
+   "matched": 81,
+   "sourceOnly": [],
+   "bankOnly": [],
+   "merged": [],
+   "fuzzyLinks": []
+  },
+  {
+   "questionId": "il-k",
+   "prompt": "Adı K harfiyle başlayan bir il söyle.",
+   "info": null,
+   "bankCount": 13,
+   "expected": null,
+   "kind": "wikidata",
+   "automation": "full",
+   "note": "İl listesinden türetilir (adı K ile başlayanlar); ayrı kaynak gerekmez.",
+   "sourceCount": 13,
+   "matched": 13,
+   "sourceOnly": [],
+   "bankOnly": [],
+   "merged": [],
+   "fuzzyLinks": []
+  },
+  {
+   "questionId": "il-b",
+   "prompt": "Adı B harfiyle başlayan bir il söyle.",
+   "info": null,
+   "bankCount": 10,
+   "expected": null,
+   "kind": "wikidata",
+   "automation": "full",
+   "note": "İl listesinden türetilir (adı B ile başlayanlar).",
+   "sourceCount": 10,
+   "matched": 10,
+   "sourceOnly": [],
+   "bankOnly": [],
+   "merged": [],
+   "fuzzyLinks": []
+  },
+  {
+   "questionId": "il-plaka",
+   "prompt": "Plaka kodu 01 ile 20 arasında olan bir il söyle.",
+   "info": "01 Adana’dan 20 Denizli’ye.",
+   "bankCount": 20,
+   "expected": 20,
+   "kind": "wikidata",
+   "automation": "full",
+   "note": "Plaka kodu (P395) 01–20.",
+   "sourceCount": 20,
+   "matched": 20,
+   "sourceOnly": [],
+   "bankOnly": [],
+   "merged": [],
+   "fuzzyLinks": []
+  },
+  {
+   "questionId": "il-karadeniz",
+   "prompt": "Karadeniz Bölgesi’nde yer alan bir il söyle.",
+   "info": null,
+   "bankCount": 18,
+   "expected": null,
+   "kind": "wikidata",
+   "automation": "none",
+   "note": "Wikidata il → coğrafi bölge ilişkisini neredeyse hiç tutmuyor (sorgu bunu gösteriyor). Bölgeler 1941’den beri sabit; birkaç il iki bölgeye yayılır, hangi bölgeye sayılacağı editoryal kural (genelde il merkezi). Kaynak: tek seferlik editör listesi + trwiki bölge maddeleri; düzenli bakım gerekmez.",
+   "sourceCount": 2,
+   "matched": 2,
+   "sourceOnly": [],
+   "bankOnly": [
+    "Trabzon",
+    "Rize",
+    "Samsun",
+    "Ordu",
+    "Giresun",
+    "Artvin",
+    "Zonguldak",
+    "Sinop",
+    "Kastamonu",
+    "Bolu",
+    "Düzce",
+    "Amasya",
+    "Karabük",
+    "Bartın",
+    "Gümüşhane",
+    "Bayburt"
+   ],
+   "merged": [],
+   "fuzzyLinks": []
+  },
+  {
+   "questionId": "il-ege",
+   "prompt": "Ege Bölgesi’nde yer alan bir il söyle.",
+   "info": null,
+   "bankCount": 8,
+   "expected": null,
+   "kind": "wikidata",
+   "automation": "none",
+   "note": "Aynı durum: Wikidata’da ilişki yok; sabit editör listesi.",
+   "sourceCount": 2,
+   "matched": 2,
+   "sourceOnly": [],
+   "bankOnly": [
+    "Muğla",
+    "Denizli",
+    "Manisa",
+    "Afyonkarahisar",
+    "Kütahya",
+    "Uşak"
+   ],
+   "merged": [],
+   "fuzzyLinks": []
+  },
+  {
+   "questionId": "il-dogu",
+   "prompt": "Doğu Anadolu Bölgesi’nde yer alan bir il söyle.",
+   "info": null,
+   "bankCount": 14,
+   "expected": null,
+   "kind": "wikidata",
+   "automation": "none",
+   "note": "Aynı durum: Wikidata’da ilişki yok; sabit editör listesi.",
+   "sourceCount": 2,
+   "matched": 2,
+   "sourceOnly": [],
+   "bankOnly": [
+    "Erzurum",
+    "Van",
+    "Kars",
+    "Malatya",
+    "Ağrı",
+    "Elazığ",
+    "Bitlis",
+    "Muş",
+    "Bingöl",
+    "Hakkari",
+    "Ardahan",
+    "Iğdır"
+   ],
+   "merged": [],
+   "fuzzyLinks": []
+  },
+  {
+   "questionId": "il-icanadolu",
+   "prompt": "İç Anadolu Bölgesi’nde yer alan bir il söyle.",
+   "info": null,
+   "bankCount": 13,
+   "expected": null,
+   "kind": "wikidata",
+   "automation": "none",
+   "note": "Aynı durum: Wikidata’da ilişki yok; sabit editör listesi.",
+   "sourceCount": 4,
+   "matched": 4,
+   "sourceOnly": [],
+   "bankOnly": [
+    "Konya",
+    "Eskişehir",
+    "Nevşehir",
+    "Yozgat",
+    "Aksaray",
+    "Niğde",
+    "Kırıkkale",
+    "Karaman",
+    "Çankırı"
+   ],
+   "merged": [],
+   "fuzzyLinks": []
+  },
+  {
+   "questionId": "il-sinir",
+   "prompt": "Başka bir ülkeyle kara sınırı olan bir il söyle.",
+   "info": null,
+   "bankCount": 15,
+   "expected": null,
+   "kind": "wikidata",
+   "automation": "partial",
+   "note": "“Komşu” (P47) ilişkisi Wikidata’da eksik ya da fazla girilebiliyor; resmî sınır listesiyle doğrulanmalı.",
+   "sourceCount": 15,
+   "matched": 15,
+   "sourceOnly": [],
+   "bankOnly": [],
+   "merged": [],
+   "fuzzyLinks": []
+  },
+  {
+   "questionId": "il-buyuksehir",
+   "prompt": "Büyükşehir belediyesi olan 30 ilden birini söyle.",
+   "info": null,
+   "bankCount": 30,
+   "expected": 30,
+   "kind": "wikidata",
+   "automation": "full",
+   "note": "Büyükşehir belediyesi sınıfı (Q2716259); ad “… Büyükşehir Belediyesi” ekinden ayıklanır.",
+   "sourceCount": 56,
+   "matched": 30,
+   "sourceOnly": [],
+   "bankOnly": [],
+   "merged": [
+    {
+     "answer": "Ankara",
+     "members": [
+      "Ankara",
+      "Ankara Büyükşehir Belediyesi"
+     ]
+    },
+    {
+     "answer": "İstanbul",
+     "members": [
+      "İstanbul",
+      "İstanbul Büyükşehir Belediyesi"
+     ]
+    },
+    {
+     "answer": "Antalya",
+     "members": [
+      "Antalya",
+      "Antalya Büyükşehir Belediyesi"
+     ]
+    },
+    {
+     "answer": "Muğla",
+     "members": [
+      "Muğla",
+      "Muğla Büyükşehir Belediyesi"
+     ]
+    },
+    {
+     "answer": "Kocaeli",
+     "members": [
+      "Kocaeli Büyükşehir Belediyesi",
+      "Kocaeli"
+     ]
+    },
+    {
+     "answer": "İzmir",
+     "members": [
+      "İzmir Büyükşehir Belediyesi",
+      "İzmir"
+     ]
+    },
+    {
+     "answer": "Adana",
+     "members": [
+      "Adana Büyükşehir Belediyesi",
+      "Adana"
+     ]
+    },
+    {
+     "answer": "Aydın",
+     "members": [
+      "Aydın Büyükşehir Belediyesi",
+      "Aydın"
+     ]
+    },
+    {
+     "answer": "Balıkesir",
+     "members": [
+      "Balıkesir Büyükşehir Belediyesi",
+      "Balıkesir"
+     ]
+    },
+    {
+     "answer": "Denizli",
+     "members": [
+      "Denizli Büyükşehir Belediyesi",
+      "Denizli"
+     ]
+    },
+    {
+     "answer": "Diyarbakır",
+     "members": [
+      "Diyarbakır Büyükşehir Belediyesi",
+      "Diyarbakır"
+     ]
+    },
+    {
+     "answer": "Erzurum",
+     "members": [
+      "Erzurum Büyükşehir Belediyesi",
+      "Erzurum"
+     ]
+    },
+    {
+     "answer": "Gaziantep",
+     "members": [
+      "Gaziantep Büyükşehir Belediyesi",
+      "Gaziantep"
+     ]
+    },
+    {
+     "answer": "Kahramanmaraş",
+     "members": [
+      "Kahramanmaraş Büyükşehir Belediyesi",
+      "Kahramanmaraş"
+     ]
+    },
+    {
+     "answer": "Kayseri",
+     "members": [
+      "Kayseri Büyükşehir Belediyesi",
+      "Kayseri"
+     ]
+    },
+    {
+     "answer": "Malatya",
+     "members": [
+      "Malatya Büyükşehir Belediyesi",
+      "Malatya"
+     ]
+    },
+    {
+     "answer": "Mardin",
+     "members": [
+      "Mardin Büyükşehir Belediyesi",
+      "Mardin"
+     ]
+    },
+    {
+     "answer": "Mersin",
+     "members": [
+      "T.C. Mersin Büyükşehir Belediyesi",
+      "Mersin"
+     ]
+    },
+    {
+     "answer": "Ordu",
+     "members": [
+      "Ordu Büyükşehir Belediyesi",
+      "Ordu"
+     ]
+    },
+    {
+     "answer": "Samsun",
+     "members": [
+      "Samsun Büyükşehir Belediyesi",
+      "Samsun"
+     ]
+    },
+    {
+     "answer": "Trabzon",
+     "members": [
+      "Trabzon Büyükşehir Belediyesi",
+      "Trabzon"
+     ]
+    },
+    {
+     "answer": "Van",
+     "members": [
+      "Van Büyükşehir Belediyesi",
+      "Van"
+     ]
+    },
+    {
+     "answer": "Şanlıurfa",
+     "members": [
+      "Şanlıurfa Büyükşehir Belediyesi",
+      "Şanlıurfa"
+     ]
+    },
+    {
+     "answer": "Eskişehir",
+     "members": [
+      "Eskişehir Büyükşehir Belediyesi",
+      "Eskişehir"
+     ]
+    },
+    {
+     "answer": "Konya",
+     "members": [
+      "Konya Büyükşehir Belediyesi",
+      "Konya"
+     ]
+    },
+    {
+     "answer": "Bursa",
+     "members": [
+      "Bursa Büyükşehir Belediyesi",
+      "Bursa"
+     ]
+    }
+   ],
+   "fuzzyLinks": []
+  },
+  {
+   "questionId": "il-kiyi",
+   "prompt": "Ege Denizi’ne ya da Akdeniz’e kıyısı olan bir il söyle.",
+   "info": null,
+   "bankCount": 10,
+   "expected": null,
+   "kind": "wikidata",
+   "automation": "partial",
+   "note": "Kıyı (P206) illerde tutarsız girilir; kıyı şeridi verisi (ör. OpenStreetMap) ya da editör listesiyle doğrulanmalı.",
+   "sourceCount": 10,
+   "matched": 10,
+   "sourceOnly": [],
+   "bankOnly": [],
+   "merged": [],
+   "fuzzyLinks": []
+  },
+  {
+   "questionId": "ilce-istanbul",
+   "prompt": "İstanbul’un 39 ilçesinden birini söyle.",
+   "info": null,
+   "bankCount": 39,
+   "expected": 39,
+   "kind": "wikidata",
+   "automation": "full",
+   "note": "İlçe sınıfı (Q1147395), il = İstanbul (plaka 34).",
+   "sourceCount": 38,
+   "matched": 35,
+   "sourceOnly": [
+    {
+     "qid": "Q49103426",
+     "label": "Q49103426",
+     "extra": null
+    },
+    {
+     "qid": "Q49110456",
+     "label": "Q49110456",
+     "extra": null
+    }
+   ],
+   "bankOnly": [
+    "Eyüpsultan",
+    "Şile",
+    "Gaziosmanpaşa",
+    "Çekmeköy"
+   ],
+   "merged": [
+    {
+     "answer": "Zeytinburnu",
+     "members": [
+      "Zeytinburnu",
+      "Zeytinburnu (ilçe)"
+     ]
+    }
+   ],
+   "fuzzyLinks": []
+  },
+  {
+   "questionId": "ilce-ankara",
+   "prompt": "Ankara’nın 25 ilçesinden birini söyle.",
+   "info": null,
+   "bankCount": 25,
+   "expected": 25,
+   "kind": "wikidata",
+   "automation": "full",
+   "note": "İl = Ankara (06).",
+   "sourceCount": 26,
+   "matched": 25,
+   "sourceOnly": [],
+   "bankOnly": [],
+   "merged": [
+    {
+     "answer": "Nallıhan",
+     "members": [
+      "Nallıhan",
+      "Nallıhan ilçesi"
+     ]
+    }
+   ],
+   "fuzzyLinks": []
+  },
+  {
+   "questionId": "ilce-izmir",
+   "prompt": "İzmir’in 30 ilçesinden birini söyle.",
+   "info": null,
+   "bankCount": 30,
+   "expected": 30,
+   "kind": "wikidata",
+   "automation": "full",
+   "note": "İl = İzmir (35).",
+   "sourceCount": 33,
+   "matched": 30,
+   "sourceOnly": [],
+   "bankOnly": [],
+   "merged": [
+    {
+     "answer": "Bergama",
+     "members": [
+      "Bergama",
+      "Bergama (ilçe)"
+     ]
+    },
+    {
+     "answer": "Aliağa",
+     "members": [
+      "Aliağa",
+      "Aliağa"
+     ]
+    },
+    {
+     "answer": "Kemalpaşa",
+     "members": [
+      "Kemalpaşa",
+      "Kemalpaşa (ilçe)"
+     ]
+    }
+   ],
+   "fuzzyLinks": []
+  },
+  {
+   "questionId": "ilce-antalya",
+   "prompt": "Antalya’nın 19 ilçesinden birini söyle.",
+   "info": null,
+   "bankCount": 19,
+   "expected": 19,
+   "kind": "wikidata",
+   "automation": "full",
+   "note": "İl = Antalya (07).",
+   "sourceCount": 22,
+   "matched": 16,
+   "sourceOnly": [
+    {
+     "qid": "Q13429760",
+     "label": "Merkez (Antalya)",
+     "extra": null
+    },
+    {
+     "qid": "Q15995623",
+     "label": "Q15995623",
+     "extra": null
+    },
+    {
+     "qid": "Q15995624",
+     "label": "Q15995624",
+     "extra": null
+    },
+    {
+     "qid": "Q49103145",
+     "label": "Q49103145",
+     "extra": null
+    },
+    {
+     "qid": "Q49106734",
+     "label": "Q49106734",
+     "extra": null
+    }
+   ],
+   "bankOnly": [
+    "Muratpaşa",
+    "Konyaaltı",
+    "Döşemealtı"
+   ],
+   "merged": [
+    {
+     "answer": "İbradı",
+     "members": [
+      "İbradı",
+      "İbradı ilçesi"
+     ]
+    }
+   ],
+   "fuzzyLinks": []
+  },
+  {
+   "questionId": "ilce-mugla",
+   "prompt": "Muğla’nın 13 ilçesinden birini söyle.",
+   "info": null,
+   "bankCount": 13,
+   "expected": 13,
+   "kind": "wikidata",
+   "automation": "full",
+   "note": "İl = Muğla (48).",
+   "sourceCount": 18,
+   "matched": 12,
+   "sourceOnly": [
+    {
+     "qid": "Q3032978",
+     "label": "Muğla (ilçe)",
+     "extra": null
+    },
+    {
+     "qid": "Q25399086",
+     "label": "Q25399086",
+     "extra": null
+    }
+   ],
+   "bankOnly": [
+    "Kavaklıdere"
+   ],
+   "merged": [
+    {
+     "answer": "Fethiye",
+     "members": [
+      "Q207998",
+      "Fethiye (ilçe)"
+     ]
+    },
+    {
+     "answer": "Dalaman",
+     "members": [
+      "Dalaman",
+      "Dalaman"
+     ]
+    },
+    {
+     "answer": "Milas",
+     "members": [
+      "Milas",
+      "Milas (ilçe)"
+     ]
+    },
+    {
+     "answer": "Datça",
+     "members": [
+      "Datça",
+      "Datça (ilçe)"
+     ]
+    }
+   ],
+   "fuzzyLinks": []
+  },
+  {
+   "questionId": "ilce-bursa",
+   "prompt": "Bursa’nın 17 ilçesinden birini söyle.",
+   "info": null,
+   "bankCount": 17,
+   "expected": 17,
+   "kind": "wikidata",
+   "automation": "full",
+   "note": "İl = Bursa (16).",
+   "sourceCount": 18,
+   "matched": 17,
+   "sourceOnly": [],
+   "bankOnly": [],
+   "merged": [
+    {
+     "answer": "Mudanya",
+     "members": [
+      "Mudanya",
+      "Mudanya (ilçe)"
+     ]
+    }
+   ],
+   "fuzzyLinks": []
+  },
+  {
+   "questionId": "yer-unesco",
+   "prompt": "Türkiye’de UNESCO Dünya Mirası Listesi’ndeki bir yer söyle.",
+   "info": "Listedeki 21 alan (2023 itibarıyla).",
+   "bankCount": 21,
+   "expected": 21,
+   "kind": "wikidata",
+   "automation": "partial",
+   "note": "Dünya Mirası (P1435) + UNESCO alan kimliği (P757, bileşen alanlar hariç). Yeni alanlar yılda bir eklenir. Bankadaki “bir alan = bir cevap + bileşen adları yazım” kuralı editoryal.",
+   "sourceCount": 22,
+   "matched": 16,
+   "sourceOnly": [
+    {
+     "qid": "Q64705367",
+     "label": "Göreme Millî Parkı ve Kapadokya",
+     "extra": "357"
+    },
+    {
+     "qid": "Q64735123",
+     "label": "Anadolu'nun Orta Çağ Dönemi Ahşap Hipostil Camileri",
+     "extra": "1694"
+    },
+    {
+     "qid": "Q20963673",
+     "label": "Diyarbakır Kalesi ve Hevsel Bahçeleri Kültürel Peyzajı",
+     "extra": "1488"
+    },
+    {
+     "qid": "Q64705007",
+     "label": "Pergamon and its Multi-Layered Cultural Landscape",
+     "extra": "1457"
+    },
+    {
+     "qid": "Q64705254",
+     "label": "Safranbolu Şehri",
+     "extra": "614"
+    },
+    {
+     "qid": "Q64735723",
+     "label": "Sardis ve Bin Tepe Lidya Tümülüsleri",
+     "extra": "1731"
+    }
+   ],
+   "bankOnly": [
+    "Kapadokya",
+    "Safranbolu",
+    "Bergama",
+    "Diyarbakır Kalesi ve Hevsel Bahçeleri",
+    "Anadolu’nun Ahşap Hipostil Camileri"
+   ],
+   "merged": [],
+   "fuzzyLinks": [
+    {
+     "qid": "Q16912661",
+     "label": "Xanthos-Letoon",
+     "extra": "484",
+     "answer": "Ksanthos-Letoon",
+     "name": "Xanthos-Letoon"
+    }
+   ]
+  },
+  {
+   "questionId": "tarih-padisah",
+   "prompt": "Bir Osmanlı padişahı söyle.",
+   "info": "36 padişah. Aynı adı taşıyanlar için sırasını yaz: II. Mehmed, IV. Murad…",
+   "bankCount": 36,
+   "expected": 36,
+   "kind": "wikidata",
+   "automation": "full",
+   "note": "Pozisyon: Osmanlı padişahı (Q15315411). Sabit liste; sıra sayılı adlar oyunun kurallarıyla eşleşir.",
+   "sourceCount": 45,
+   "matched": 36,
+   "sourceOnly": [
+    {
+     "qid": "Q922847",
+     "label": "Mehmed Orhan Osmanoğlu",
+     "extra": null
+    },
+    {
+     "qid": "Q1085744",
+     "label": "İsa Çelebi",
+     "extra": null
+    },
+    {
+     "qid": "Q1095287",
+     "label": "Musa Çelebi",
+     "extra": null
+    },
+    {
+     "qid": "Q2561556",
+     "label": "Şehzade Mehmed Abdulaziz",
+     "extra": null
+    },
+    {
+     "qid": "Q2666876",
+     "label": "Ahmed Nihad Osmanoğlu",
+     "extra": null
+    },
+    {
+     "qid": "Q2667099",
+     "label": "Ali Vasıb Osmanoğlu",
+     "extra": null
+    },
+    {
+     "qid": "Q2667123",
+     "label": "Osman Fuat Osmanoğlu",
+     "extra": null
+    },
+    {
+     "qid": "Q4819583",
+     "label": "Şehzade Mehmed Ertuğrul",
+     "extra": null
+    },
+    {
+     "qid": "Q441311",
+     "label": "Cem Sultan",
+     "extra": null
+    }
+   ],
+   "bankOnly": [],
+   "merged": [],
+   "fuzzyLinks": []
+  },
+  {
+   "questionId": "tarih-cumhurbaskani",
+   "prompt": "Türkiye Cumhuriyeti’nin cumhurbaşkanlarından birini söyle.",
+   "info": null,
+   "bankCount": 12,
+   "expected": null,
+   "kind": "wikidata",
+   "automation": "full",
+   "note": "Pozisyon: Türkiye Cumhurbaşkanı (Q1922067). Vekâleten görev yapanların sayılıp sayılmayacağı soru kuralı.",
+   "sourceCount": 15,
+   "matched": 12,
+   "sourceOnly": [
+    {
+     "qid": "Q343514",
+     "label": "İhsan Sabri Çağlayangil",
+     "extra": "1980-04-06T00:00:00Z"
+    },
+    {
+     "qid": "Q4544707",
+     "label": "Tekin Arıburun",
+     "extra": "1973-03-28T00:00:00Z"
+    },
+    {
+     "qid": "Q12812897",
+     "label": "İbrahim Şevki Atasagun",
+     "extra": "1966-02-02T00:00:00Z"
+    }
+   ],
+   "bankOnly": [],
+   "merged": [],
+   "fuzzyLinks": []
+  },
+  {
+   "questionId": "tarih-basbakan",
+   "prompt": "1923–2018 arasında görev yapmış bir başbakan söyle.",
+   "info": null,
+   "bankCount": 27,
+   "expected": null,
+   "kind": "wikidata",
+   "automation": "full",
+   "note": "Pozisyon: Türkiye Başbakanı (Q2430415), başlangıç 1923–2018. Sabit liste.",
+   "sourceCount": 28,
+   "matched": 27,
+   "sourceOnly": [
+    {
+     "qid": "Q459130",
+     "label": "Ali Bozer",
+     "extra": "1989-10-31T00:00:00Z"
+    }
+   ],
+   "bankOnly": [],
+   "merged": [],
+   "fuzzyLinks": []
+  },
+  {
+   "questionId": "tarih-selcuklu",
+   "prompt": "Bir Selçuklu hükümdarı söyle (Büyük ya da Anadolu Selçuklu).",
+   "info": "Aynı adı taşıyanlar (I., II. Kılıç Arslan…) tek cevap sayılır.",
+   "bankCount": 14,
+   "expected": null,
+   "kind": "wikidata",
+   "automation": "partial",
+   "note": "Büyük Selçuklu sultanı (Q28477721) + Anadolu (Rum) Selçuklu sultanı (Q28478595). Soru aynı adlı hükümdarları tek cevap sayıyor (editoryal birleştirme); Tuğrul/Çağrı Bey gibi “bey” unvanlılar pozisyonda olmayabilir.",
+   "sourceCount": 44,
+   "matched": 11,
+   "sourceOnly": [
+    {
+     "qid": "Q61591",
+     "label": "I. Keyhüsrev",
+     "extra": null
+    },
+    {
+     "qid": "Q280697",
+     "label": "III. Tuğrul",
+     "extra": null
+    },
+    {
+     "qid": "Q61595",
+     "label": "II. Süleyman Şah",
+     "extra": null
+    },
+    {
+     "qid": "Q61593",
+     "label": "I. Keykavus",
+     "extra": null
+    },
+    {
+     "qid": "Q61596",
+     "label": "III. Kılıçarslan",
+     "extra": null
+    },
+    {
+     "qid": "Q370032",
+     "label": "II. Mesud",
+     "extra": null
+    },
+    {
+     "qid": "Q2720703",
+     "label": "Kutalmış",
+     "extra": null
+    },
+    {
+     "qid": "Q2915023",
+     "label": "Gürcü Hatun",
+     "extra": null
+    },
+    {
+     "qid": "Q3104911",
+     "label": "Davud (Irak sultanı)",
+     "extra": null
+    },
+    {
+     "qid": "Q3530371",
+     "label": "II. Tuğrul",
+     "extra": null
+    },
+    {
+     "qid": "Q4055153",
+     "label": "Ebu'l-Kasım",
+     "extra": null
+    },
+    {
+     "qid": "Q11937804",
+     "label": "II. Muhammed (Irak Selçuklu meliki)",
+     "extra": null
+    },
+    {
+     "qid": "Q28478392",
+     "label": "Arslanşah b. Tuğrul",
+     "extra": null
+    },
+    {
+     "qid": "Q47015928",
+     "label": "III. Mesud",
+     "extra": null
+    },
+    {
+     "qid": "Q47016571",
+     "label": "V. Kılıç Arslan",
+     "extra": null
+    },
+    {
+     "qid": "Q467001",
+     "label": "II. Keyhüsrev",
+     "extra": null
+    },
+    {
+     "qid": "Q770205",
+     "label": "IV. Kılıçarslan",
+     "extra": null
+    },
+    {
+     "qid": "Q1378313",
+     "label": "II. Keykubad",
+     "extra": null
+    },
+    {
+     "qid": "Q1378353",
+     "label": "III. Keykubad",
+     "extra": null
+    },
+    {
+     "qid": "Q1378402",
+     "label": "Müizzeddin Melikşah",
+     "extra": null
+    },
+    {
+     "qid": "Q1378714",
+     "label": "III. Keyhüsrev",
+     "extra": null
+    },
+    {
+     "qid": "Q1385575",
+     "label": "II. Keykavus",
+     "extra": null
+    },
+    {
+     "qid": "Q1658770",
+     "label": "II. Mahmud",
+     "extra": null
+    },
+    {
+     "qid": "Q11929711",
+     "label": "Kaykubad III",
+     "extra": null
+    },
+    {
+     "qid": "Q11934731",
+     "label": "Malik Xah II ibn Kilidj Arslan II",
+     "extra": null
+    },
+    {
+     "qid": "Q12899453",
+     "label": "Q12899453",
+     "extra": null
+    }
+   ],
+   "bankOnly": [
+    "Çağrı Bey",
+    "Gıyaseddin Keyhüsrev",
+    "İzzeddin Keykavus"
+   ],
+   "merged": [
+    {
+     "answer": "Mesud",
+     "members": [
+      "I. Mesud",
+      "Gıyaseddin Mesud (Irak Selçuklu)"
+     ]
+    },
+    {
+     "answer": "Kılıç Arslan",
+     "members": [
+      "II. Kılıçarslan",
+      "I. Kılıçarslan",
+      "Kızılarslan"
+     ]
+    },
+    {
+     "answer": "Melikşah",
+     "members": [
+      "Melikşah",
+      "III. Melikşah",
+      "Melikşah"
+     ]
+    },
+    {
+     "answer": "Tuğrul Bey",
+     "members": [
+      "Tuğrul Bey",
+      "Tuğrul Şah"
+     ]
+    },
+    {
+     "answer": "Kutalmışoğlu Süleyman",
+     "members": [
+      "Kutalmışoğlu Süleyman Şah",
+      "Süleyman Şah"
+     ]
+    }
+   ],
+   "fuzzyLinks": [
+    {
+     "qid": "Q3412494",
+     "label": "Kızılarslan",
+     "extra": null,
+     "answer": "Kılıç Arslan",
+     "name": "Kızılarslan"
+    }
+   ]
+  },
+  {
+   "questionId": "edb-sabahattinali",
+   "prompt": "Sabahattin Ali’nin bir eserini söyle.",
+   "info": null,
+   "bankCount": 11,
+   "expected": null,
+   "kind": "wikidata",
+   "automation": "partial",
+   "note": "Yazar (P50) = Sabahattin Ali. Wikidata’da öykü ve şiir kitapları eksik olabilir; tür (roman/öykü) soru kuralı.",
+   "sourceCount": 22,
+   "matched": 10,
+   "sourceOnly": [
+    {
+     "qid": "Q6061506",
+     "label": "Büyümenin Türkçe Tarihi",
+     "extra": "edebiyat eseri"
+    },
+    {
+     "qid": "Q61072188",
+     "label": "Eşkıya Dünyaya Hükümdar Olmaz",
+     "extra": "güfte"
+    },
+    {
+     "qid": "Q108504184",
+     "label": "Birdenbire Sönen Kandilin Hikâyesi",
+     "extra": "edebiyat eseri"
+    },
+    {
+     "qid": "Q123185897",
+     "label": "Gramofon Avrat",
+     "extra": "edebiyat eseri"
+    },
+    {
+     "qid": "Q131419074",
+     "label": "Çilli",
+     "extra": "edebiyat eseri"
+    },
+    {
+     "qid": "Q131419103",
+     "label": "Hanende Melek",
+     "extra": "edebiyat eseri"
+    },
+    {
+     "qid": "Q136429434",
+     "label": "İki Gözüm Ayşe",
+     "extra": "sürüm, baskı veya çeviri"
+    },
+    {
+     "qid": "Q136429883",
+     "label": "Marko Paşa Yazıları ve Ötekiler",
+     "extra": "yazma"
+    }
+   ],
+   "bankOnly": [
+    "Kanal"
+   ],
+   "merged": [
+    {
+     "answer": "Sırça Köşk",
+     "members": [
+      "Sırça Köşk",
+      "Sırça Köşk"
+     ]
+    },
+    {
+     "answer": "Kürk Mantolu Madonna",
+     "members": [
+      "Kürk Mantolu Madonna",
+      "Kürk Mantolu Madonna",
+      "Kürk Mantolu Madonna"
+     ]
+    },
+    {
+     "answer": "Yeni Dünya",
+     "members": [
+      "Yeni Dünya",
+      "Yeni Dünya"
+     ]
+    }
+   ],
+   "fuzzyLinks": []
+  },
+  {
+   "questionId": "edb-pamuk",
+   "prompt": "Orhan Pamuk’un bir romanını söyle.",
+   "info": null,
+   "bankCount": 11,
+   "expected": null,
+   "kind": "wikidata",
+   "automation": "full",
+   "note": "Yazar (P50) = Orhan Pamuk. Soru yalnız romanları istiyor; deneme/anı kitapları ayıklanmalı. Yeni roman çıkınca liste büyür.",
+   "sourceCount": 40,
+   "matched": 11,
+   "sourceOnly": [
+    {
+     "qid": "Q25474905",
+     "label": "Ben Bir Ağacım",
+     "extra": "edebiyat eseri"
+    },
+    {
+     "qid": "Q557511",
+     "label": "İstanbul: Hatıralar ve Şehir",
+     "extra": "edebiyat eseri"
+    },
+    {
+     "qid": "Q6033265",
+     "label": "Babamın Bavulu",
+     "extra": "edebiyat eseri"
+    },
+    {
+     "qid": "Q6041772",
+     "label": "Saf ve Düşünceli Romancı",
+     "extra": "edebiyat eseri"
+    },
+    {
+     "qid": "Q6061417",
+     "label": "Manzaradan Parçalar",
+     "extra": "edebiyat eseri"
+    },
+    {
+     "qid": "Q6096130",
+     "label": "Öteki Renkler",
+     "extra": "edebiyat eseri"
+    },
+    {
+     "qid": "Q25474893",
+     "label": "Şeylerin Masumiyeti",
+     "extra": "edebiyat eseri"
+    },
+    {
+     "qid": "Q121963586",
+     "label": "Q121963586",
+     "extra": "sürüm, baskı veya çeviri"
+    },
+    {
+     "qid": "Q121997066",
+     "label": "Q121997066",
+     "extra": "sürüm, baskı veya çeviri"
+    },
+    {
+     "qid": "Q122040709",
+     "label": "Q122040709",
+     "extra": "sürüm, baskı veya çeviri"
+    },
+    {
+     "qid": "Q122081777",
+     "label": "Q122081777",
+     "extra": "sürüm, baskı veya çeviri"
+    },
+    {
+     "qid": "Q126707624",
+     "label": "Q126707624",
+     "extra": "sürüm, baskı veya çeviri"
+    },
+    {
+     "qid": "Q136429977",
+     "label": "Balkon",
+     "extra": "yazma"
+    },
+    {
+     "qid": "Q136429999",
+     "label": "Hatıraların Masumiyeti",
+     "extra": "yazma"
+    },
+    {
+     "qid": "Q136430000",
+     "label": "Hatıraların Masumiyeti",
+     "extra": "yazma"
+    },
+    {
+     "qid": "Q136430008",
+     "label": "Kara Kitap'ın Sırları",
+     "extra": "yazma"
+    },
+    {
+     "qid": "Q136430088",
+     "label": "Gizli Yüz",
+     "extra": "yazma"
+    },
+    {
+     "qid": "Q136555765",
+     "label": "Q136555765",
+     "extra": "sürüm, baskı veya çeviri"
+    },
+    {
+     "qid": "Q140936177",
+     "label": "Q140936177",
+     "extra": "sürüm, baskı veya çeviri"
+    },
+    {
+     "qid": "Q141124784",
+     "label": "Q141124784",
+     "extra": "sürüm, baskı veya çeviri"
+    },
+    {
+     "qid": "Q141201189",
+     "label": "Q141201189",
+     "extra": "sürüm, baskı veya çeviri"
+    },
+    {
+     "qid": "Q141201261",
+     "label": "Q141201261",
+     "extra": "sürüm, baskı veya çeviri"
+    },
+    {
+     "qid": "Q141620977",
+     "label": "Q141620977",
+     "extra": "sürüm, baskı veya çeviri"
+    },
+    {
+     "qid": "Q141662908",
+     "label": "Q141662908",
+     "extra": "sürüm, baskı veya çeviri"
+    }
+   ],
+   "bankOnly": [],
+   "merged": [
+    {
+     "answer": "Veba Geceleri",
+     "members": [
+      "Veba Geceleri",
+      "Veba Geceleri"
+     ]
+    },
+    {
+     "answer": "Kara Kitap",
+     "members": [
+      "Kara Kitap",
+      "Kara Kitap"
+     ]
+    },
+    {
+     "answer": "Benim Adım Kırmızı",
+     "members": [
+      "Benim Adım Kırmızı",
+      "Benim Adım Kırmızı"
+     ]
+    },
+    {
+     "answer": "Masumiyet Müzesi",
+     "members": [
+      "Masumiyet Müzesi",
+      "Masumiyet Müzesi"
+     ]
+    },
+    {
+     "answer": "Cevdet Bey ve Oğulları",
+     "members": [
+      "Cevdet Bey ve Oğulları",
+      "Cevdet Bey ve ogullari"
+     ]
+    }
+   ],
+   "fuzzyLinks": []
+  },
+  {
+   "questionId": "muz-eurovision",
+   "prompt": "Eurovision’da Türkiye’yi temsil etmiş bir sanatçı ya da grup söyle.",
+   "info": "1975–2012 arası katılımlar.",
+   "bankCount": 35,
+   "expected": null,
+   "kind": "wikidata",
+   "automation": "partial",
+   "note": "Katılım (P1344) yarışma edisyonuna (P179 = Eurovision) bağlı; Wikidata’da bazen icracı, bazen şarkı katılımcı olarak giriliyor, ikisi de sorgulanıyor. Kapsam eksik; resmî katılım listesi (EBU / eurovision.tv) ya da trwiki “Türkiye’nin Eurovision katılımları” maddesiyle tamamlanmalı. Türkiye 2013’ten beri katılmıyor; liste fiilen sabit.",
+   "sourceCount": 36,
+   "matched": 28,
+   "sourceOnly": [
+    {
+     "qid": "Q139128",
+     "label": "Reyhan Karaca",
+     "extra": "1991"
+    },
+    {
+     "qid": "Q630362",
+     "label": "Sürpriz",
+     "extra": "1999"
+    },
+    {
+     "qid": "Q743959",
+     "label": "Can Uğurluer",
+     "extra": "1991"
+    },
+    {
+     "qid": "Q2476025",
+     "label": "Harun Tekin",
+     "extra": "2008"
+    },
+    {
+     "qid": "Q4206484",
+     "label": "Kerem Kabadayı",
+     "extra": "2008"
+    },
+    {
+     "qid": "Q4331948",
+     "label": "Kerem Özyeğen",
+     "extra": "2008"
+    },
+    {
+     "qid": "Q19013317",
+     "label": "Buket Bengisu & Group Safir",
+     "extra": "2002"
+    }
+   ],
+   "bankOnly": [
+    "Seyyal Taner",
+    "Aylin Vatankoş",
+    "Buket Bengisu",
+    "Pan",
+    "Modern Folk Üçlüsü",
+    "Grup Etnik",
+    "Grup Mistik"
+   ],
+   "merged": [
+    {
+     "answer": "Nilüfer",
+     "members": [
+      "Nilüfer",
+      "Nazar"
+     ]
+    }
+   ],
+   "fuzzyLinks": []
+  },
+  {
+   "questionId": "spor-nba",
+   "prompt": "NBA’de forma giymiş bir Türk basketbolcu söyle.",
+   "info": null,
+   "bankCount": 13,
+   "expected": null,
+   "kind": "wikidata",
+   "automation": "full",
+   "note": "NBA takımında oynamış (P54 → P118 NBA), vatandaşlık ya da spor vatandaşlığı Türkiye. Yeni oyuncular her sezon eklenir; draft edilip oynamayanlar ayıklanmalı.",
+   "sourceCount": 16,
+   "matched": 12,
+   "sourceOnly": [
+    {
+     "qid": "Q42079",
+     "label": "Ricky Winslow",
+     "extra": null
+    },
+    {
+     "qid": "Q319614",
+     "label": "Zaza Paçulia",
+     "extra": null
+    },
+    {
+     "qid": "Q7488132",
+     "label": "Shane Larkin",
+     "extra": null
+    },
+    {
+     "qid": "Q471572",
+     "label": "Antonis Fotsis",
+     "extra": null
+    }
+   ],
+   "bankOnly": [
+    "Adem Bona"
+   ],
+   "merged": [],
+   "fuzzyLinks": []
+  },
+  {
+   "questionId": "spor-dal",
+   "prompt": "Türkiye’nin olimpiyat madalyası kazandığı bir spor dalı söyle.",
+   "info": "Yaz Olimpiyatları, 2024 dahil.",
+   "bankCount": 9,
+   "expected": null,
+   "kind": "none",
+   "automation": "none",
+   "note": null,
+   "why": "Wikidata’da olimpiyat madalyaları spor dalına göre tutarlı biçimde yok.",
+   "other": "IOC / Olympedia madalya tabloları ya da Vikipedi “Türkiye olimpiyatlarda” liste maddesi; her yaz oyunlarından sonra editör kontrolü."
+  },
+  {
+   "questionId": "mutfak-bakliyat",
+   "prompt": "Bir baklagil söyle.",
+   "info": null,
+   "bankCount": 13,
+   "expected": null,
+   "kind": "none",
+   "automation": "none",
+   "note": null,
+   "why": "“Bakliyat” bir mutfak kategorisi, botanik bir sınıf değil (yer fıstığı baklagil ama bakliyat sayılmayabilir); Wikidata’da bu anlamda bir sınıf yok.",
+   "other": "Editör listesi (TS bakliyat standartları, TMO/ticaret sınıflandırması); kapalı liste yerine derlenmiş liste olarak düşünülebilir."
+  },
+  {
+   "questionId": "gun-bayram",
+   "prompt": "Türkiye’de bir resmi tatil ya da bayram söyle.",
+   "info": null,
+   "bankCount": 10,
+   "expected": null,
+   "kind": "none",
+   "automation": "none",
+   "note": null,
+   "why": "Resmî tatiller kanunla belirlenir; Wikidata’daki tatil öğeleri ülke bağlamı ve resmî/geleneksel ayrımı için güvenilir değil.",
+   "other": "2429 sayılı Ulusal Bayram ve Genel Tatiller Hakkında Kanun; değişiklik olduğunda editör günceller. Arife (yarım gün) gibi sınır durumlar soru kuralı."
+  }
+ ]
+}

@@ -369,12 +369,16 @@
     },
     {
      "text": "Hakan Çalhanoğlu",
-     "aliases": [],
+     "aliases": [
+      "Çalhanoğlu"
+     ],
      "pop": 5.61
     },
     {
      "text": "Rüştü Reçber",
-     "aliases": [],
+     "aliases": [
+      "Rüştü"
+     ],
      "pop": 4.34
     },
     {
@@ -395,7 +399,8 @@
     {
      "text": "Lefter Küçükandonyadis",
      "aliases": [
-      "Lefter"
+      "Lefter",
+      "Küçükandonyadis"
      ],
      "pop": 2.21
     },
@@ -411,7 +416,9 @@
     },
     {
      "text": "Alpay Özalan",
-     "aliases": [],
+     "aliases": [
+      "Alpay"
+     ],
      "pop": 1.58
     },
     {
@@ -421,27 +428,37 @@
     },
     {
      "text": "Tugay Kerimoğlu",
-     "aliases": [],
+     "aliases": [
+      "Tugay"
+     ],
      "pop": 1.33
     },
     {
      "text": "Ümit Davala",
-     "aliases": [],
+     "aliases": [
+      "Ümit Aydın Davala"
+     ],
      "pop": 1.22
     },
     {
      "text": "Hasan Şaş",
-     "aliases": [],
+     "aliases": [
+      "Hasan Gökhan Şaş"
+     ],
      "pop": 1.14
     },
     {
      "text": "Sergen Yalçın",
-     "aliases": [],
+     "aliases": [
+      "Sergen"
+     ],
      "pop": 1.06
     },
     {
      "text": "Tanju Çolak",
-     "aliases": [],
+     "aliases": [
+      "Tanju"
+     ],
      "pop": 0.99
     },
     {
@@ -451,12 +468,16 @@
     },
     {
      "text": "Oğuz Çetin",
-     "aliases": [],
+     "aliases": [
+      "Ahmet Oğuz Çetin"
+     ],
      "pop": 0.88
     },
     {
      "text": "Feyyaz Uçar",
-     "aliases": [],
+     "aliases": [
+      "Feyyaz"
+     ],
      "pop": 0.83
     },
     {
@@ -521,17 +542,23 @@
     },
     {
      "text": "Merih Demiral",
-     "aliases": [],
+     "aliases": [
+      "Merih"
+     ],
      "pop": 0.47
     },
     {
      "text": "Ferdi Kadıoğlu",
-     "aliases": [],
+     "aliases": [
+      "Ferdi Erenay Kadıoğlu"
+     ],
      "pop": 0.46
     },
     {
      "text": "Kerem Aktürkoğlu",
-     "aliases": [],
+     "aliases": [
+      "Muhammed Kerem Aktürkoğlu"
+     ],
      "pop": 0.44
     },
     {
@@ -606,7 +633,9 @@
     },
     {
      "text": "Gökdeniz Karadeniz",
-     "aliases": [],
+     "aliases": [
+      "Gökdeniz"
+     ],
      "pop": 0.3
     },
     {
@@ -631,7 +660,9 @@
     },
     {
      "text": "Zeki Rıza Sporel",
-     "aliases": [],
+     "aliases": [
+      "Mehmed Zeki Sporel"
+     ],
      "pop": 0.27,
      "note": "Milli takımın ilk golünü atan futbolcu (1923)."
     }
