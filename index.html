@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<title>Nadir</title>
+<meta name="claude:search" content="Nadir is a Turkish-language trivia game where you answer open-ended questions with one correct answer in 25 seconds, and rarer answers score more. Answers sink through six ocean depth zones from Yüzey to Hadal, shown on a dark deep-sea interface with drifting particles. It has a 7-question Classic mode and a 3-life Endless mode, similar to rare-answer quiz shows.">
+<meta name="theme-color" content="#031527">
+<meta name="description" content="Nadir: herkesin değil, kimsenin aklına gelmeyen cevabı bul. Türkçe nadir cevap bilgi yarışması.">
+<link rel="preload" href="fonts/fraunces-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/ocean.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/screens.css">
+</head>
+<body>
+<div id="sea" aria-hidden="true">
+  <div class="caustic"></div>
+  <div class="rays"></div>
+  <div class="rays b"></div>
+  <canvas id="snow"></canvas>
+  <div class="floor"></div>
+</div>
+
+<main id="app">
+  <!-- ───────── Menu ───────── -->
+  <section id="s-menu" class="screen on" aria-labelledby="menu-title">
+    <div class="menu wrap">
+      <header class="menu-top">
+        <span class="brand-mark">
+          <svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="none" stroke="currentColor" stroke-opacity=".35"/><path d="M13 3v13" stroke="currentColor" stroke-width="1.4"/><circle cx="13" cy="18" r="3.4" fill="#6ff3e2"/></svg>
+          Türkçe nadir cevap oyunu
+        </span>
+        <button class="icon-btn" id="btn-settings" type="button" aria-label="Ayarlar" data-icon="settings"></button>
+      </header>
+
+      <div class="hero" aria-hidden="true">
+        <svg viewBox="0 0 400 520" preserveAspectRatio="xMidYMid meet">
+          <defs>
+            <clipPath id="col"><rect x="40" y="34" width="320" height="470" rx="28"/></clipPath>
+            <radialGradient id="orb"><stop offset="0" stop-color="#fff"/><stop offset=".35" stop-color="#b8fff5"/><stop offset=".7" stop-color="#6ff3e2" stop-opacity=".55"/><stop offset="1" stop-color="#6ff3e2" stop-opacity="0"/></radialGradient>
+            <radialGradient id="angler"><stop offset="0" stop-color="#ffe6a3"/><stop offset=".4" stop-color="#ffe6a3" stop-opacity=".5"/><stop offset="1" stop-color="#ffe6a3" stop-opacity="0"/></radialGradient>
+            <linearGradient id="shaft" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9fbff" stop-opacity=".28"/><stop offset="1" stop-color="#d9fbff" stop-opacity="0"/></linearGradient>
+            <linearGradient id="jelly" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9fd8ff" stop-opacity=".9"/><stop offset="1" stop-color="#4fa8ff" stop-opacity=".2"/></linearGradient>
+          </defs>
+          <g clip-path="url(#col)">
+            <rect x="40" y="34" width="320" height="79" fill="#2c8fb0"/>
+            <rect x="40" y="112" width="320" height="79" fill="#1b6f96"/>
+            <rect x="40" y="190" width="320" height="79" fill="#11527c"/>
+            <rect x="40" y="268" width="320" height="79" fill="#0a335c"/>
+            <rect x="40" y="346" width="320" height="79" fill="#061a38"/>
+            <rect x="40" y="424" width="320" height="80" fill="#020914"/>
+            <path d="M40 46c27-10 53 10 80 0s53-10 80 0 53 10 80 0 53-10 80 0V34H40z" fill="#7cd3e8" fill-opacity=".55"/>
+            <path d="M70 34l40 0-60 300zM170 34l30 0-10 260zM270 34l50 0 10 230z" fill="url(#shaft)"/>
+            <g fill="#04304d" fill-opacity=".75">
+              <path d="M110 150c10-9 26-9 36 0-10 9-26 9-36 0zm36 0 10-7v14z"/>
+              <path d="M150 170c7-6 18-6 25 0-7 6-18 6-25 0zm25 0 7-5v10z"/>
+              <path d="M88 168c6-5 15-5 21 0-6 5-15 5-21 0zm21 0 6-4v8z"/>
+            </g>
+            <g transform="translate(300 222)">
+              <path d="M-18 6a18 16 0 0 1 36 0c-6 3-12 3-18 0s-12-3-18 0z" fill="url(#jelly)"/>
+              <path d="M-12 9c-2 10 3 18-1 28M-4 9c2 12-3 20 1 32M5 9c-2 10 3 18-1 26M12 9c2 9-2 16 1 22" fill="none" stroke="#9fd8ff" stroke-opacity=".55" stroke-width="1.4" stroke-linecap="round"/>
+            </g>
+            <g transform="translate(110 470)">
+              <path d="M30 26c-30 6-58-6-60-22 18-12 46-10 60 4 8-6 16-8 22-4-4 6-4 14 0 20-6 4-14 2-22 2z" fill="#0b1626"/>
+              <path d="M-4 -2c6-18 22-26 36-24" fill="none" stroke="#1d2f45" stroke-width="2"/>
+              <circle cx="34" cy="-26" r="14" fill="url(#angler)" class="lure-glow"/>
+              <circle cx="34" cy="-26" r="3" fill="#fff3cf"/>
+            </g>
+            <g fill="#cdeefa">
+              <circle cx="80" cy="250" r="1.4" fill-opacity=".5"/><circle cx="330" cy="300" r="1" fill-opacity=".4"/><circle cx="220" cy="360" r="1.2" fill-opacity=".35"/>
+              <circle cx="300" cy="420" r="1" fill-opacity=".3"/><circle cx="150" cy="400" r="1.3" fill-opacity=".35"/><circle cx="260" cy="150" r="1.2" fill-opacity=".5"/>
+            </g>
+            <g stroke="#ffffff" stroke-opacity=".09"><path d="M40 112h320M40 190h320M40 268h320M40 346h320M40 424h320"/></g>
+          </g>
+          <rect x="40" y="34" width="320" height="470" rx="28" fill="none" stroke="#aee1f0" stroke-opacity=".25"/>
+          <g font-family="Manrope, system-ui, sans-serif" font-weight="700" font-size="14">
+            <text x="60" y="72" fill="#eafcff">Yüzey</text>
+            <text x="60" y="140" fill="#3fe0c5">Resif</text>
+            <text x="60" y="218" fill="#7fc0ff">Alacakaranlık</text>
+            <text x="60" y="296" fill="#b39cff">Gece Yarısı</text>
+            <text x="60" y="374" fill="#ff7fdc">Abis</text>
+            <text x="60" y="452" fill="#ffe6a3">Hadal</text>
+          </g>
+          <g font-family="Manrope, system-ui, sans-serif" font-weight="600" font-size="12" fill="#cfe8f0" fill-opacity=".6" text-anchor="end">
+            <text x="342" y="72">10 puan</text><text x="342" y="140">20</text><text x="342" y="218">35</text>
+            <text x="342" y="296">55</text><text x="342" y="374">80</text><text x="342" y="452">100 puan</text>
+          </g>
+          <g class="lure-drop" style="--drop: 360px">
+            <path d="M240 -40V62" stroke="#bff8f0" stroke-opacity=".45" stroke-width="1"/>
+            <circle cx="240" cy="70" r="20" fill="url(#orb)" class="lure-glow"/>
+            <circle cx="240" cy="70" r="5" fill="#fff"/>
+          </g>
+        </svg>
+      </div>
+
+      <div class="menu-text">
+        <h1 id="menu-title" class="logo">Nadir<span class="dot">.</span></h1>
+        <p class="lede">Açık uçlu soruya 25 saniyede tek bir doğru cevap ver. Cevabın ne kadar az kişinin aklına gelirse o kadar derine batar, o kadar çok puan alırsın.</p>
+      </div>
+
+      <div class="modes">
+        <button class="btn primary mode" id="btn-classic" type="button" disabled>
+          <span class="mi" data-icon="dive"></span>
+          <span><strong>Klasik</strong><small>7 soru, 7 farklı kategori</small></span>
+          <span data-icon="next"></span>
+        </button>
+        <button class="btn mode" id="btn-endless" type="button" disabled>
+          <span class="mi" data-icon="infinite"></span>
+          <span><strong>Sonsuz</strong><small>3 can, süre biterse biri gider</small></span>
+          <span data-icon="next"></span>
+        </button>
+      </div>
+
+      <footer class="menu-foot">
+        <button class="link-btn" id="btn-help" type="button">Nasıl oynanır, puanlar nasıl hesaplanır?</button>
+        <span id="load-status" role="status">Sorular yükleniyor…</span>
+      </footer>
+    </div>
+  </section>
+
+  <!-- ───────── Question ───────── -->
+  <section id="s-question" class="screen" aria-labelledby="q-prompt" inert>
+    <div class="bar">
+      <button class="icon-btn" id="btn-quit" type="button" aria-label="Oyundan çık" data-icon="close"></button>
+      <div class="mid" id="q-progress"></div>
+      <div class="score"><b id="q-score" class="num">0</b><span>puan</span></div>
+    </div>
+    <div class="q-layout">
+      <div class="q">
+        <div class="q-head">
+          <div class="q-meta">
+            <span class="chip" id="q-cat"></span>
+            <span class="set" id="q-set"></span>
+          </div>
+          <div class="timer" id="q-timer" role="timer" aria-label="Kalan süre">
+            <svg viewBox="0 0 80 80"><circle class="track" cx="40" cy="40" r="34" fill="none" stroke-width="5"/><circle class="arc" cx="40" cy="40" r="34" fill="none" stroke-width="5"/></svg>
+            <b class="num">25</b>
+          </div>
+        </div>
+        <h2 class="prompt" id="q-prompt"></h2>
+        <p class="info" id="q-info"></p>
+        <div class="tries" id="q-tries" aria-label="Denediğin cevaplar"></div>
+        <p class="msg" id="q-msg" role="status" aria-live="polite"></p>
+        <div class="spacer"></div>
+        <div class="dock">
+          <form class="answer" id="q-form" autocomplete="off">
+            <label class="sr" for="q-input">Cevabın</label>
+            <input id="q-input" name="answer" type="text" inputmode="text" enterkeyhint="send" autocapitalize="words" autocorrect="off" spellcheck="false" maxlength="60" placeholder="Cevabını yaz…">
+            <button class="icon-btn" type="submit" aria-label="Gönder" data-icon="enter"></button>
+          </form>
+        </div>
+      </div>
+      <aside class="q-side" aria-label="Bu dalıştaki cevapların">
+        <div class="gauge mini" id="q-track"></div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ───────── Feedback ───────── -->
+  <section id="s-feedback" class="screen" aria-labelledby="fb-title" inert>
+    <div class="bar">
+      <span></span>
+      <div class="mid" id="fb-progress"></div>
+      <div class="score"><b id="fb-score" class="num">0</b><span>puan</span></div>
+    </div>
+    <div class="fb">
+      <h2 class="sr" id="fb-title">Sonuç</h2>
+      <div id="fb-body"></div>
+      <div class="spacer"></div>
+      <div class="dock"><button class="btn primary" id="btn-next" type="button" style="width:100%">Devam <span data-icon="next"></span></button></div>
+    </div>
+  </section>
+
+  <!-- ───────── Results ───────── -->
+  <section id="s-results" class="screen" aria-labelledby="res-rank" inert>
+    <div class="res">
+      <div class="res-hero">
+        <p class="mode-l" id="res-mode"></p>
+        <p class="big"><span id="res-score" class="num">0</span><small id="res-max"></small></p>
+        <h2 id="res-rank"></h2>
+        <p id="res-line"></p>
+      </div>
+      <section class="divelog panel" aria-labelledby="dl-title">
+        <h3 id="dl-title">Dalış kaydı</h3>
+        <svg id="res-dive" role="img" aria-label="Her sorudaki cevabının derinliği"></svg>
+      </section>
+      <div class="res-grid">
+        <section class="res-card panel deep-card" id="res-deep" aria-label="En derin cevabın"></section>
+        <section class="res-card panel" aria-labelledby="tc-title">
+          <h3 id="tc-title">Derinliklere göre cevapların</h3>
+          <div class="bars" id="res-tiers"></div>
+        </section>
+      </div>
+      <div class="stats" id="res-stats"></div>
+      <section class="panel" aria-labelledby="rl-title">
+        <h3 class="sr" id="rl-title">Sorular</h3>
+        <ol class="rounds" id="res-rounds"></ol>
+      </section>
+      <p class="copied" id="res-copied" role="status"></p>
+      <div class="res-actions">
+        <button class="btn primary" id="btn-again" type="button"><span data-icon="replay"></span>Tekrar dal</button>
+        <button class="btn" id="btn-share" type="button"><span data-icon="share"></span>Paylaş</button>
+        <button class="btn" id="btn-home" type="button"><span data-icon="home"></span>Ana menü</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- Help -->
+<dialog id="dlg-help" aria-labelledby="help-title">
+  <div class="dlg">
+    <header><h2 id="help-title">Nasıl oynanır?</h2><button class="icon-btn" type="button" data-close aria-label="Kapat" data-icon="close"></button></header>
+    <p>Her soruda açık uçlu bir istek var: “Bir Türk tatlısı söyle” gibi. 25 saniye içinde doğru bir cevap yaz. Yanlış denemeler puan götürmez; süre bitene kadar tekrar deneyebilirsin.</p>
+    <p>Puanı cevabın <strong>ne kadar nadir</strong> olduğu belirler, hızın değil. Herkesin aklına gelen cevap yüzeyde kalır; az kişinin bileceği cevap derine batar.</p>
+    <div class="zones" id="help-zones"></div>
+    <p><strong>Yüzdeler tahminidir.</strong> Her cevabın yanındaki oran, Türk oyunculardan kaçının o cevabı vereceğine dair editör tahminidir; gerçek oyuncu verisi değildir. Gerçek veriler eklendiğinde “oyuncu verisi” etiketiyle gösterilecek.</p>
+    <p><strong>Klasik:</strong> 7 farklı kategoriden 7 soru. <strong>Sonsuz:</strong> 3 canla başlarsın; süre biterse bir can gider.</p>
+    <p>Türkçe karakter kullanmadan da yazabilirsin (Eskisehir → Eskişehir). Küçük yazım hatalarını tanırız, ama başka bir şeye benzeyen cevapları kabul etmeyiz.</p>
+  </div>
+</dialog>
+
+<!-- Settings -->
+<dialog id="dlg-settings" aria-labelledby="set-title">
+  <div class="dlg">
+    <header><h2 id="set-title">Ayarlar</h2><button class="icon-btn" type="button" data-close aria-label="Kapat" data-icon="close"></button></header>
+    <label class="toggle" for="set-motion"><span>Hareketi azalt<small>Geçişleri ve animasyonları kapatır.</small></span><input type="checkbox" id="set-motion"></label>
+    <label class="toggle" for="set-particles"><span>Su parçacıkları<small>Kapatmak eski telefonlarda pili korur.</small></span><input type="checkbox" id="set-particles" checked></label>
+    <p>Ayarlar yalnızca bu oturum için geçerlidir; hiçbir şey kaydedilmez.</p>
+  </div>
+</dialog>
+
+<!-- Quit -->
+<dialog id="dlg-quit" aria-labelledby="quit-title">
+  <div class="dlg">
+    <h2 id="quit-title">Yüzeye çıkılsın mı?</h2>
+    <p>Bu dalış biter ve puanın kaydedilmez. Süre sen karar verene kadar durdu.</p>
+    <div class="dlg-actions">
+      <button class="btn" type="button" data-close>Devam et</button>
+      <button class="btn primary" type="button" id="btn-quit-yes">Çık</button>
+    </div>
+  </div>
+</dialog>
+
+<div id="live" class="sr" aria-live="assertive"></div>
+<noscript><p style="padding:24px">Nadir’i oynamak için JavaScript gerekiyor.</p></noscript>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

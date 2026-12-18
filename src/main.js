@@ -1,0 +1,203 @@
+// Bootstrap: load the bank, wire repository → matcher → deck → engine → screens.
+// The core stays pure; everything browser-specific lives here and in src/ui/.
+
+import { CONFIG } from './config.js';
+import { createGame } from './core/engine.js';
+import { createDeck } from './core/selector.js';
+import { createMatcher } from './core/match.js';
+import { mulberry32, randomSeed } from './core/rng.js';
+import { LocalJsonRepository } from './data/questionRepo.js';
+import { EstimateProvider } from './data/popularity.js';
+import { createEventLog } from './data/eventLog.js';
+import { icon } from './ui/icons.js';
+import { createOcean } from './ui/ocean.js';
+import { createClock, trackViewport, showScreen, enableRipples, announce } from './ui/platform.js';
+import { createMenu } from './ui/screens/menu.js';
+import { createQuestionScreen } from './ui/screens/question.js';
+import { createFeedbackScreen } from './ui/screens/feedback.js';
+import { createResultsScreen } from './ui/screens/results.js';
+
+const $ = (id) => document.getElementById(id);
+const root = document.documentElement;
+
+// ── Static chrome ─────────────────────────────────────────────────────────
+for (const el of document.querySelectorAll('[data-icon]')) el.insertAdjacentHTML('beforeend', icon(el.dataset.icon));
+trackViewport();
+enableRipples();
+const ocean = createOcean($('snow'));
+
+// ── Settings (this session only; nothing is stored) ───────────────────────
+const motionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+const settings = { reduced: motionQuery.matches, particles: true };
+function applySettings() {
+  root.classList.toggle('rm', settings.reduced);
+  ocean.setReduced(settings.reduced);
+  ocean.setEnabled(settings.particles);
+  $('set-motion').checked = settings.reduced;
+  $('set-particles').checked = settings.particles;
+}
+$('set-motion').addEventListener('change', (e) => { settings.reduced = e.target.checked; applySettings(); });
+$('set-particles').addEventListener('change', (e) => { settings.particles = e.target.checked; applySettings(); });
+motionQuery.addEventListener?.('change', (e) => { settings.reduced = e.matches; applySettings(); });
+applySettings();
+
+// ── Session state ─────────────────────────────────────────────────────────
+const provider = new EstimateProvider();
+const log = createEventLog();
+const seen = new Set();   // question ids seen this session, shared across games
+const clock = createClock();
+let bank = null;          // { questions, matcher, categories }
+let game = null;
+let deck = null;
+let raf = 0;
+let feedbackAt = 0;
+
+const menu = createMenu({ onStart: startGame });
+const question = createQuestionScreen({ onSubmit: submit, onQuit: askQuit });
+const feedback = createFeedbackScreen({ provider });
+const results = createResultsScreen({ onAgain: startGame, onHome: goHome });
+
+function setDive(v) { root.style.setProperty('--dive', Math.max(0, Math.min(1, v)).toFixed(3)); }
+function diveLevel() {
+  const n = game.state.rounds.length;
+  return game.state.mode === 'classic' ? n / CONFIG.classicLength : Math.min(n / 12, 1);
+}
+
+// ── Flow ──────────────────────────────────────────────────────────────────
+function startGame(mode) {
+  if (!bank) return;
+  results.hide();
+  const seed = randomSeed();
+  deck = createDeck({ questions: bank.questions, mode, rand: mulberry32(seed), seen });
+  game = createGame({ mode, deck, matcher: bank.matcher, provider, seed, log });
+  clock.reset();
+  clock.start();
+  game.start(clock.now());
+  setDive(0);
+  showQuestion();
+}
+
+function showQuestion() {
+  const s = game.state;
+  question.show(s, deck.length);
+  showScreen('s-question');
+  question.focus();
+  announce(`Soru ${s.rounds.length + 1}. ${s.current.question.prompt}`);
+  clock.start();
+  loop();
+}
+
+function loop() {
+  cancelAnimationFrame(raf);
+  let lastAnnounced = null;
+  const frame = () => {
+    if (!game || game.state.phase !== 'question') return;
+    const now = clock.now();
+    const round = game.tick(now);
+    if (round) { showFeedback(round); return; }
+    const s = question.time(game.timeLeft(now), clock.running);
+    if (CONFIG.announceAt.includes(s) && s !== lastAnnounced) {
+      lastAnnounced = s;
+      announce(`${s} saniye`);
+    }
+    raf = requestAnimationFrame(frame);
+  };
+  raf = requestAnimationFrame(frame);
+}
+
+function submit(input) {
+  if (!game || game.state.phase !== 'question' || !clock.running) return;
+  const q = game.state.current.question;
+  const res = game.submit(input, clock.now());
+  if (res.kind === 'correct') return showFeedback(res.round);
+  if (res.round) return showFeedback(res.round); // time ran out as they pressed enter
+  question.attempt(res, q);
+}
+
+function showFeedback(round) {
+  cancelAnimationFrame(raf);
+  question.lock();
+  clock.pause();
+  setDive(diveLevel());
+  const last = game.isOver();
+  feedback.show(round, game.state, deck.length, { last });
+  showScreen('s-feedback');
+  feedbackAt = performance.now();
+  feedback.focus();
+  announce(round.result === 'correct'
+    ? `${round.answer.text}: ${round.tier.name}, ${round.points} puan.`
+    : `Süre doldu.${game.state.lives !== null ? ` ${game.state.lives} can kaldı.` : ''}`);
+}
+
+$('btn-next').addEventListener('click', () => {
+  if (performance.now() - feedbackAt < 350) return; // swallow a held Enter from the answer bar
+  if (!game) return;
+  clock.start();
+  const q = game.next(clock.now());
+  if (q) showQuestion();
+  else showResults();
+});
+
+function showResults() {
+  clock.pause();
+  setDive(diveLevel());
+  const s = game.summary();
+  showScreen('s-results');
+  results.show(s, { reduced: settings.reduced });
+  announce(`${s.score} puan. ${s.rank.title}.`);
+}
+
+function goHome() {
+  cancelAnimationFrame(raf);
+  results.hide();
+  game = null;
+  clock.reset();
+  setDive(0);
+  showScreen('s-menu');
+  menu.focus();
+}
+
+// ── Quit dialog (pauses the clock) ────────────────────────────────────────
+const quitDlg = $('dlg-quit');
+function askQuit() {
+  clock.pause();
+  question.time(game.timeLeft(clock.now()), false);
+  quitDlg.showModal();
+}
+quitDlg.addEventListener('close', () => {
+  if (game && game.state.phase === 'question' && !document.hidden) {
+    clock.start();
+    question.focus();
+  }
+});
+$('btn-quit-yes').addEventListener('click', () => {
+  if (game) game.end();
+  quitDlg.close();
+  goHome();
+});
+
+// Tab hidden: the clock stops, so nobody loses time (or looks answers up for free).
+document.addEventListener('visibilitychange', () => {
+  if (!game || game.state.phase !== 'question') return;
+  if (document.hidden) clock.pause();
+  else if (!quitDlg.open) clock.start();
+});
+
+// ── Load the bank ─────────────────────────────────────────────────────────
+async function boot() {
+  try {
+    const repo = new LocalJsonRepository({ baseUrl: './data/' });
+    const [categories, questions, gazetteer] = await Promise.all([repo.getCategories(), repo.getQuestions(), repo.getGazetteer()]);
+    const matcher = createMatcher({ questions, gazetteer });
+    bank = { questions, matcher, categories };
+    question.setCategories(categories);
+    menu.ready(questions.length);
+  } catch (err) {
+    console.error(err);
+    menu.error(location.protocol === 'file:'
+      ? 'Sorular yüklenemedi: oyunu bir sunucu üzerinden aç (npm run serve).'
+      : 'Sorular yüklenemedi. Sayfayı yenilemeyi dene.');
+  }
+}
+
+boot();
