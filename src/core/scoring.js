@@ -1,0 +1,42 @@
+import { TIERS, RANKS } from '../config.js';
+
+/** Tier for an estimated popularity percentage. */
+export function tierFor(pct, tiers = TIERS) {
+  for (const t of tiers) {
+    if (pct >= t.min && pct < t.max) return t;
+  }
+  return pct >= tiers[0].min ? tiers[0] : tiers[tiers.length - 1];
+}
+
+/**
+ * Depth in metres for a percentage: interpolated inside the tier's depth band
+ * on a log scale, so small differences among rare answers stay visible.
+ */
+export function depthFor(pct, tiers = TIERS) {
+  const t = tierFor(pct, tiers);
+  const hi = Number.isFinite(t.max) ? t.max : 60;   // treat 60% as "fully surfaced"
+  const lo = t.min > 0 ? t.min : 0.05;
+  const p = Math.min(Math.max(pct, lo), hi);
+  const f = (Math.log(hi) - Math.log(p)) / (Math.log(hi) - Math.log(lo)); // 0 at top of zone, 1 at bottom
+  return Math.round(t.depthFrom + f * (t.depthTo - t.depthFrom));
+}
+
+export function rankFor(avgPoints, ranks = RANKS) {
+  let r = ranks[0];
+  for (const x of ranks) if (avgPoints >= x.minAvg) r = x;
+  return r;
+}
+
+/** Human explanation of why a pct landed in its tier, e.g. "%2–5". */
+export function tierRangeLabel(t) {
+  const f = (n) => String(n).replace('.', ',');
+  if (!Number.isFinite(t.max)) return `%${f(t.min)} ve üstü`;
+  if (t.min === 0) return `%${f(t.max)} altı`;
+  return `%${f(t.min)}–${f(t.max)}`;
+}
+
+export function formatPct(pct) {
+  if (pct < 0.1) return '%0,1 altı';
+  const digits = pct < 10 ? 1 : 0;
+  return '%' + pct.toFixed(digits).replace('.', ',');
+}

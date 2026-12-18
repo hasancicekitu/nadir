@@ -1,0 +1,2237 @@
+{
+ "category": "sinema",
+ "questions": [
+  {
+   "id": "sin-yesilcam",
+   "prompt": "Bir Yeşilçam oyuncusu söyle.",
+   "setType": "curated",
+   "pattern": "actor",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Kemal Sunal",
+     "aliases": [],
+     "pop": 28.41
+    },
+    {
+     "text": "Türkan Şoray",
+     "aliases": [],
+     "pop": 12.8
+    },
+    {
+     "text": "Tarık Akan",
+     "aliases": [],
+     "pop": 8.03
+    },
+    {
+     "text": "Cüneyt Arkın",
+     "aliases": [],
+     "pop": 5.77
+    },
+    {
+     "text": "Kadir İnanır",
+     "aliases": [],
+     "pop": 4.46
+    },
+    {
+     "text": "Hülya Koçyiğit",
+     "aliases": [],
+     "pop": 3.62
+    },
+    {
+     "text": "Şener Şen",
+     "aliases": [],
+     "pop": 3.03
+    },
+    {
+     "text": "Münir Özkul",
+     "aliases": [],
+     "pop": 2.6
+    },
+    {
+     "text": "Adile Naşit",
+     "aliases": [],
+     "pop": 2.27
+    },
+    {
+     "text": "Fatma Girik",
+     "aliases": [],
+     "pop": 2.01
+    },
+    {
+     "text": "Filiz Akın",
+     "aliases": [],
+     "pop": 1.8
+    },
+    {
+     "text": "Ayhan Işık",
+     "aliases": [],
+     "pop": 1.63
+    },
+    {
+     "text": "Sadri Alışık",
+     "aliases": [],
+     "pop": 1.48
+    },
+    {
+     "text": "Ediz Hun",
+     "aliases": [],
+     "pop": 1.36
+    },
+    {
+     "text": "Belgin Doruk",
+     "aliases": [],
+     "pop": 1.26
+    },
+    {
+     "text": "Müjde Ar",
+     "aliases": [],
+     "pop": 1.17
+    },
+    {
+     "text": "Yılmaz Güney",
+     "aliases": [],
+     "pop": 1.09
+    },
+    {
+     "text": "Hale Soygazi",
+     "aliases": [],
+     "pop": 1.02
+    },
+    {
+     "text": "Gülşen Bubikoğlu",
+     "aliases": [],
+     "pop": 0.96
+    },
+    {
+     "text": "Halit Akçatepe",
+     "aliases": [],
+     "pop": 0.9
+    },
+    {
+     "text": "Zeki Alasya",
+     "aliases": [],
+     "pop": 0.85
+    },
+    {
+     "text": "Metin Akpınar",
+     "aliases": [],
+     "pop": 0.81
+    },
+    {
+     "text": "Ayşen Gruda",
+     "aliases": [],
+     "pop": 0.77
+    },
+    {
+     "text": "Erol Taş",
+     "aliases": [],
+     "pop": 0.73,
+     "note": "Yeşilçam’ın en ünlü “kötü adamı”."
+    },
+    {
+     "text": "Hulusi Kentmen",
+     "aliases": [],
+     "pop": 0.7,
+     "note": "Yüzlerce filmde “baba” rolüyle tanınır."
+    },
+    {
+     "text": "Fikret Hakan",
+     "aliases": [],
+     "pop": 0.67
+    },
+    {
+     "text": "Göksel Arsoy",
+     "aliases": [],
+     "pop": 0.64
+    },
+    {
+     "text": "Ekrem Bora",
+     "aliases": [],
+     "pop": 0.61
+    },
+    {
+     "text": "Öztürk Serengil",
+     "aliases": [],
+     "pop": 0.59
+    },
+    {
+     "text": "Aliye Rona",
+     "aliases": [],
+     "pop": 0.56
+    },
+    {
+     "text": "Muhterem Nur",
+     "aliases": [],
+     "pop": 0.54
+    },
+    {
+     "text": "Cahit Irgat",
+     "aliases": [],
+     "pop": 0.52
+    },
+    {
+     "text": "Necla Nazır",
+     "aliases": [],
+     "pop": 0.5
+    },
+    {
+     "text": "Perihan Savaş",
+     "aliases": [],
+     "pop": 0.49
+    },
+    {
+     "text": "İzzet Günay",
+     "aliases": [],
+     "pop": 0.47
+    },
+    {
+     "text": "Salih Güney",
+     "aliases": [],
+     "pop": 0.46
+    },
+    {
+     "text": "Selma Güneri",
+     "aliases": [],
+     "pop": 0.44
+    },
+    {
+     "text": "Nebahat Çehre",
+     "aliases": [],
+     "pop": 0.43
+    },
+    {
+     "text": "Sevda Ferdağ",
+     "aliases": [],
+     "pop": 0.42
+    },
+    {
+     "text": "Ahmet Mekin",
+     "aliases": [],
+     "pop": 0.4
+    },
+    {
+     "text": "Leyla Sayar",
+     "aliases": [],
+     "pop": 0.39
+    },
+    {
+     "text": "Zeki Müren",
+     "aliases": [],
+     "pop": 0.38
+    },
+    {
+     "text": "Emel Sayın",
+     "aliases": [],
+     "pop": 0.37
+    },
+    {
+     "text": "Orhan Gencebay",
+     "aliases": [],
+     "pop": 0.36
+    },
+    {
+     "text": "Ferdi Tayfur",
+     "aliases": [],
+     "pop": 0.35
+    },
+    {
+     "text": "Hüseyin Peyda",
+     "aliases": [],
+     "pop": 0.34
+    },
+    {
+     "text": "Pakize Suda",
+     "aliases": [],
+     "pop": 0.33
+    }
+   ]
+  },
+  {
+   "id": "sin-sunal",
+   "prompt": "Kemal Sunal’ın oynadığı bir film söyle.",
+   "setType": "curated",
+   "pattern": "filmography",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Hababam Sınıfı",
+     "aliases": [],
+     "pop": 34.99
+    },
+    {
+     "text": "Tosun Paşa",
+     "aliases": [],
+     "pop": 14.21
+    },
+    {
+     "text": "Süt Kardeşler",
+     "aliases": [],
+     "pop": 8.39
+    },
+    {
+     "text": "Kapıcılar Kralı",
+     "aliases": [],
+     "pop": 5.77
+    },
+    {
+     "text": "Şaban Oğlu Şaban",
+     "aliases": [],
+     "pop": 4.31
+    },
+    {
+     "text": "İnek Şaban",
+     "aliases": [],
+     "pop": 3.4
+    },
+    {
+     "text": "Çöpçüler Kralı",
+     "aliases": [],
+     "pop": 2.78
+    },
+    {
+     "text": "Kibar Feyzo",
+     "aliases": [],
+     "pop": 2.34
+    },
+    {
+     "text": "Davaro",
+     "aliases": [],
+     "pop": 2.01
+    },
+    {
+     "text": "Gerzek Şaban",
+     "aliases": [],
+     "pop": 1.75
+    },
+    {
+     "text": "Sakar Şakir",
+     "aliases": [],
+     "pop": 1.54
+    },
+    {
+     "text": "Postacı",
+     "aliases": [],
+     "pop": 1.38
+    },
+    {
+     "text": "Yedi Bela Hüsnü",
+     "aliases": [],
+     "pop": 1.24
+    },
+    {
+     "text": "Doktor Civanım",
+     "aliases": [],
+     "pop": 1.13
+    },
+    {
+     "text": "Atla Gel Şaban",
+     "aliases": [],
+     "pop": 1.03
+    },
+    {
+     "text": "Zübük",
+     "aliases": [],
+     "pop": 0.95,
+     "note": "Aziz Nesin’in romanından uyarlandı (1980)."
+    },
+    {
+     "text": "Orta Direk Şaban",
+     "aliases": [],
+     "pop": 0.88
+    },
+    {
+     "text": "Garip",
+     "aliases": [],
+     "pop": 0.81
+    },
+    {
+     "text": "Polizei",
+     "aliases": [],
+     "pop": 0.76
+    },
+    {
+     "text": "Gol Kralı",
+     "aliases": [],
+     "pop": 0.71
+    },
+    {
+     "text": "Üç Kağıtçı",
+     "aliases": [],
+     "pop": 0.66
+    },
+    {
+     "text": "Sahte Kabadayı",
+     "aliases": [],
+     "pop": 0.62
+    },
+    {
+     "text": "Banker Bilo",
+     "aliases": [],
+     "pop": 0.59
+    },
+    {
+     "text": "Şark Bülbülü",
+     "aliases": [],
+     "pop": 0.56
+    },
+    {
+     "text": "Yoksul",
+     "aliases": [],
+     "pop": 0.53
+    },
+    {
+     "text": "Hanzo",
+     "aliases": [],
+     "pop": 0.5
+    },
+    {
+     "text": "Korkusuz Korkak",
+     "aliases": [],
+     "pop": 0.48
+    },
+    {
+     "text": "Kanlı Nigar",
+     "aliases": [],
+     "pop": 0.46
+    },
+    {
+     "text": "Talih Kuşu",
+     "aliases": [],
+     "pop": 0.43
+    },
+    {
+     "text": "Umudumuz Şaban",
+     "aliases": [],
+     "pop": 0.42
+    },
+    {
+     "text": "Salak Milyoner",
+     "aliases": [],
+     "pop": 0.4
+    },
+    {
+     "text": "Çarıklı Milyoner",
+     "aliases": [],
+     "pop": 0.38
+    },
+    {
+     "text": "Kiracı",
+     "aliases": [],
+     "pop": 0.37
+    },
+    {
+     "text": "Şabaniye",
+     "aliases": [],
+     "pop": 0.35
+    },
+    {
+     "text": "Cennetten Kovulan",
+     "aliases": [],
+     "pop": 0.34
+    },
+    {
+     "text": "Ah Nerede",
+     "aliases": [],
+     "pop": 0.33
+    },
+    {
+     "text": "Tokatçı",
+     "aliases": [],
+     "pop": 0.32
+    },
+    {
+     "text": "Şendul Şaban",
+     "aliases": [],
+     "pop": 0.3
+    },
+    {
+     "text": "Kılıbık",
+     "aliases": [],
+     "pop": 0.29
+    },
+    {
+     "text": "Yüz Numaralı Adam",
+     "aliases": [],
+     "pop": 0.28
+    },
+    {
+     "text": "Hababam Sınıfı Sınıfta Kaldı",
+     "aliases": [],
+     "pop": 0.28
+    },
+    {
+     "text": "Hababam Sınıfı Uyanıyor",
+     "aliases": [],
+     "pop": 0.27
+    },
+    {
+     "text": "Hababam Sınıfı Tatilde",
+     "aliases": [],
+     "pop": 0.26
+    }
+   ]
+  },
+  {
+   "id": "sin-dizi",
+   "prompt": "Bir Türk dizisi söyle.",
+   "setType": "curated",
+   "pattern": "series",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Muhteşem Yüzyıl",
+     "aliases": [],
+     "pop": 27.52
+    },
+    {
+     "text": "Aşk-ı Memnu",
+     "aliases": [],
+     "pop": 12.4
+    },
+    {
+     "text": "Kurtlar Vadisi",
+     "aliases": [],
+     "pop": 7.77
+    },
+    {
+     "text": "Ezel",
+     "aliases": [],
+     "pop": 5.58
+    },
+    {
+     "text": "Behzat Ç.",
+     "aliases": [
+      "Behzat Ç",
+      "Behzat"
+     ],
+     "pop": 4.32
+    },
+    {
+     "text": "Yaprak Dökümü",
+     "aliases": [],
+     "pop": 3.5
+    },
+    {
+     "text": "Avrupa Yakası",
+     "aliases": [],
+     "pop": 2.93
+    },
+    {
+     "text": "Leyla ile Mecnun",
+     "aliases": [],
+     "pop": 2.51
+    },
+    {
+     "text": "Çukur",
+     "aliases": [],
+     "pop": 2.19
+    },
+    {
+     "text": "Diriliş Ertuğrul",
+     "aliases": [
+      "Ertuğrul"
+     ],
+     "pop": 1.94
+    },
+    {
+     "text": "Kuruluş Osman",
+     "aliases": [],
+     "pop": 1.74
+    },
+    {
+     "text": "Kızılcık Şerbeti",
+     "aliases": [],
+     "pop": 1.57
+    },
+    {
+     "text": "Yargı",
+     "aliases": [],
+     "pop": 1.44
+    },
+    {
+     "text": "Bizimkiler",
+     "aliases": [],
+     "pop": 1.32
+    },
+    {
+     "text": "Ekmek Teknesi",
+     "aliases": [],
+     "pop": 1.22
+    },
+    {
+     "text": "Çocuklar Duymasın",
+     "aliases": [],
+     "pop": 1.13
+    },
+    {
+     "text": "Yalan Dünya",
+     "aliases": [],
+     "pop": 1.05
+    },
+    {
+     "text": "Kara Para Aşk",
+     "aliases": [],
+     "pop": 0.99
+    },
+    {
+     "text": "Masumlar Apartmanı",
+     "aliases": [],
+     "pop": 0.93
+    },
+    {
+     "text": "Sen Çal Kapımı",
+     "aliases": [],
+     "pop": 0.87
+    },
+    {
+     "text": "Kiralık Aşk",
+     "aliases": [],
+     "pop": 0.83
+    },
+    {
+     "text": "Medcezir",
+     "aliases": [],
+     "pop": 0.78
+    },
+    {
+     "text": "Gümüş",
+     "aliases": [],
+     "pop": 0.74
+    },
+    {
+     "text": "Binbir Gece",
+     "aliases": [],
+     "pop": 0.71
+    },
+    {
+     "text": "Kuzey Güney",
+     "aliases": [],
+     "pop": 0.67
+    },
+    {
+     "text": "Fatmagül’ün Suçu Ne",
+     "aliases": [],
+     "pop": 0.64
+    },
+    {
+     "text": "Bir Zamanlar Çukurova",
+     "aliases": [],
+     "pop": 0.62
+    },
+    {
+     "text": "Yedi Numara",
+     "aliases": [],
+     "pop": 0.59
+    },
+    {
+     "text": "Süper Baba",
+     "aliases": [],
+     "pop": 0.57
+    },
+    {
+     "text": "Kavak Yelleri",
+     "aliases": [],
+     "pop": 0.55
+    },
+    {
+     "text": "Asmalı Konak",
+     "aliases": [],
+     "pop": 0.53
+    },
+    {
+     "text": "Ihlamurlar Altında",
+     "aliases": [],
+     "pop": 0.51
+    },
+    {
+     "text": "Tatlı Hayat",
+     "aliases": [],
+     "pop": 0.49
+    },
+    {
+     "text": "Arka Sokaklar",
+     "aliases": [],
+     "pop": 0.47
+    },
+    {
+     "text": "Poyraz Karayel",
+     "aliases": [],
+     "pop": 0.46
+    },
+    {
+     "text": "Öyle Bir Geçer Zaman ki",
+     "aliases": [],
+     "pop": 0.44
+    },
+    {
+     "text": "Kardeş Payı",
+     "aliases": [],
+     "pop": 0.43
+    },
+    {
+     "text": "Seksenler",
+     "aliases": [],
+     "pop": 0.41
+    },
+    {
+     "text": "Jet Sosyete",
+     "aliases": [],
+     "pop": 0.4
+    },
+    {
+     "text": "Ufak Tefek Cinayetler",
+     "aliases": [],
+     "pop": 0.39
+    },
+    {
+     "text": "Perihan Abla",
+     "aliases": [],
+     "pop": 0.38
+    },
+    {
+     "text": "Sihirli Annem",
+     "aliases": [],
+     "pop": 0.37
+    },
+    {
+     "text": "Akasya Durağı",
+     "aliases": [],
+     "pop": 0.36
+    },
+    {
+     "text": "Kara Sevda",
+     "aliases": [],
+     "pop": 0.35
+    },
+    {
+     "text": "Erkenci Kuş",
+     "aliases": [],
+     "pop": 0.34
+    },
+    {
+     "text": "Doktorlar",
+     "aliases": [],
+     "pop": 0.33
+    },
+    {
+     "text": "Aşk Laftan Anlamaz",
+     "aliases": [],
+     "pop": 0.32
+    },
+    {
+     "text": "Elif",
+     "aliases": [],
+     "pop": 0.32
+    },
+    {
+     "text": "Gönül Dağı",
+     "aliases": [],
+     "pop": 0.31
+    },
+    {
+     "text": "Hekimoğlu",
+     "aliases": [],
+     "pop": 0.3
+    },
+    {
+     "text": "Sadakatsiz",
+     "aliases": [],
+     "pop": 0.29
+    },
+    {
+     "text": "Mucize Doktor",
+     "aliases": [],
+     "pop": 0.29
+    },
+    {
+     "text": "Şahsiyet",
+     "aliases": [],
+     "pop": 0.28
+    },
+    {
+     "text": "Bir Başkadır",
+     "aliases": [],
+     "pop": 0.28
+    },
+    {
+     "text": "Kulüp",
+     "aliases": [],
+     "pop": 0.27
+    },
+    {
+     "text": "Yalı Çapkını",
+     "aliases": [],
+     "pop": 0.26
+    },
+    {
+     "text": "Hayat Bilgisi",
+     "aliases": [],
+     "pop": 0.26
+    },
+    {
+     "text": "Kurt Seyit ve Şura",
+     "aliases": [],
+     "pop": 0.25
+    }
+   ]
+  },
+  {
+   "id": "sin-yonetmen",
+   "prompt": "Bir Türk film yönetmeni söyle.",
+   "setType": "curated",
+   "pattern": "director",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Nuri Bilge Ceylan",
+     "aliases": [],
+     "pop": 34.99,
+     "note": "“Kış Uykusu” ile 2014’te Cannes’da Altın Palmiye kazandı."
+    },
+    {
+     "text": "Yılmaz Güney",
+     "aliases": [],
+     "pop": 14.21
+    },
+    {
+     "text": "Ertem Eğilmez",
+     "aliases": [],
+     "pop": 8.39
+    },
+    {
+     "text": "Yılmaz Erdoğan",
+     "aliases": [],
+     "pop": 5.77
+    },
+    {
+     "text": "Cem Yılmaz",
+     "aliases": [],
+     "pop": 4.31
+    },
+    {
+     "text": "Fatih Akın",
+     "aliases": [],
+     "pop": 3.4
+    },
+    {
+     "text": "Çağan Irmak",
+     "aliases": [],
+     "pop": 2.78
+    },
+    {
+     "text": "Ferzan Özpetek",
+     "aliases": [],
+     "pop": 2.34
+    },
+    {
+     "text": "Atıf Yılmaz",
+     "aliases": [],
+     "pop": 2.01
+    },
+    {
+     "text": "Lütfi Akad",
+     "aliases": [
+      "Lütfi Ömer Akad"
+     ],
+     "pop": 1.75
+    },
+    {
+     "text": "Metin Erksan",
+     "aliases": [],
+     "pop": 1.54
+    },
+    {
+     "text": "Yavuz Turgul",
+     "aliases": [],
+     "pop": 1.38
+    },
+    {
+     "text": "Zeki Demirkubuz",
+     "aliases": [],
+     "pop": 1.24
+    },
+    {
+     "text": "Halit Refiğ",
+     "aliases": [],
+     "pop": 1.13
+    },
+    {
+     "text": "Semih Kaplanoğlu",
+     "aliases": [],
+     "pop": 1.03
+    },
+    {
+     "text": "Reha Erdem",
+     "aliases": [],
+     "pop": 0.95
+    },
+    {
+     "text": "Ömer Kavur",
+     "aliases": [],
+     "pop": 0.88
+    },
+    {
+     "text": "Şerif Gören",
+     "aliases": [],
+     "pop": 0.81
+    },
+    {
+     "text": "Kartal Tibet",
+     "aliases": [],
+     "pop": 0.76
+    },
+    {
+     "text": "Osman Sınav",
+     "aliases": [],
+     "pop": 0.71
+    },
+    {
+     "text": "Sinan Çetin",
+     "aliases": [],
+     "pop": 0.66
+    },
+    {
+     "text": "Tunç Başaran",
+     "aliases": [],
+     "pop": 0.62
+    },
+    {
+     "text": "Derviş Zaim",
+     "aliases": [],
+     "pop": 0.59
+    },
+    {
+     "text": "Ümit Ünal",
+     "aliases": [],
+     "pop": 0.56
+    },
+    {
+     "text": "Ali Özgentürk",
+     "aliases": [],
+     "pop": 0.53
+    },
+    {
+     "text": "Erden Kıral",
+     "aliases": [],
+     "pop": 0.5
+    },
+    {
+     "text": "Zeki Ökten",
+     "aliases": [],
+     "pop": 0.48
+    },
+    {
+     "text": "Togan Gökbakar",
+     "aliases": [],
+     "pop": 0.46
+    },
+    {
+     "text": "Ezel Akay",
+     "aliases": [],
+     "pop": 0.43
+    },
+    {
+     "text": "Mustafa Altıoklar",
+     "aliases": [],
+     "pop": 0.42
+    },
+    {
+     "text": "Onur Ünlü",
+     "aliases": [],
+     "pop": 0.4
+    },
+    {
+     "text": "Kutluğ Ataman",
+     "aliases": [],
+     "pop": 0.38
+    },
+    {
+     "text": "Pelin Esmer",
+     "aliases": [],
+     "pop": 0.37
+    },
+    {
+     "text": "Yeşim Ustaoğlu",
+     "aliases": [],
+     "pop": 0.35
+    },
+    {
+     "text": "Emin Alper",
+     "aliases": [],
+     "pop": 0.34
+    },
+    {
+     "text": "Ozan Açıktan",
+     "aliases": [],
+     "pop": 0.33
+    },
+    {
+     "text": "Hakan Algül",
+     "aliases": [],
+     "pop": 0.32
+    },
+    {
+     "text": "Memduh Ün",
+     "aliases": [],
+     "pop": 0.3
+    },
+    {
+     "text": "Natuk Baytan",
+     "aliases": [],
+     "pop": 0.29
+    },
+    {
+     "text": "Orhan Aksoy",
+     "aliases": [],
+     "pop": 0.28
+    },
+    {
+     "text": "Mahsun Kırmızıgül",
+     "aliases": [],
+     "pop": 0.28
+    },
+    {
+     "text": "Tolga Örnek",
+     "aliases": [],
+     "pop": 0.27
+    },
+    {
+     "text": "Deniz Gamze Ergüven",
+     "aliases": [],
+     "pop": 0.26
+    }
+   ]
+  },
+  {
+   "id": "sin-film",
+   "prompt": "Bir Türk filmi söyle.",
+   "setType": "curated",
+   "pattern": "film-title",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Hababam Sınıfı",
+     "aliases": [],
+     "pop": 27.45
+    },
+    {
+     "text": "Eşkıya",
+     "aliases": [],
+     "pop": 12.37
+    },
+    {
+     "text": "G.O.R.A.",
+     "aliases": [
+      "GORA"
+     ],
+     "pop": 7.76
+    },
+    {
+     "text": "Babam ve Oğlum",
+     "aliases": [],
+     "pop": 5.57
+    },
+    {
+     "text": "Vizontele",
+     "aliases": [],
+     "pop": 4.31
+    },
+    {
+     "text": "Selvi Boylum Al Yazmalım",
+     "aliases": [],
+     "pop": 3.49
+    },
+    {
+     "text": "Recep İvedik",
+     "aliases": [],
+     "pop": 2.92
+    },
+    {
+     "text": "Tosun Paşa",
+     "aliases": [],
+     "pop": 2.51
+    },
+    {
+     "text": "Organize İşler",
+     "aliases": [],
+     "pop": 2.19
+    },
+    {
+     "text": "Ayla",
+     "aliases": [],
+     "pop": 1.94
+    },
+    {
+     "text": "Müslüm",
+     "aliases": [],
+     "pop": 1.74
+    },
+    {
+     "text": "Hokkabaz",
+     "aliases": [],
+     "pop": 1.57
+    },
+    {
+     "text": "Kış Uykusu",
+     "aliases": [],
+     "pop": 1.43
+    },
+    {
+     "text": "Bir Zamanlar Anadolu’da",
+     "aliases": [],
+     "pop": 1.31
+    },
+    {
+     "text": "Yol",
+     "aliases": [],
+     "pop": 1.21
+    },
+    {
+     "text": "Süt Kardeşler",
+     "aliases": [],
+     "pop": 1.13
+    },
+    {
+     "text": "Sürü",
+     "aliases": [],
+     "pop": 1.05
+    },
+    {
+     "text": "Umut",
+     "aliases": [],
+     "pop": 0.98
+    },
+    {
+     "text": "Susuz Yaz",
+     "aliases": [],
+     "pop": 0.92
+    },
+    {
+     "text": "Uzak",
+     "aliases": [],
+     "pop": 0.87
+    },
+    {
+     "text": "Üç Maymun",
+     "aliases": [],
+     "pop": 0.82
+    },
+    {
+     "text": "Ahlat Ağacı",
+     "aliases": [],
+     "pop": 0.78
+    },
+    {
+     "text": "Kuru Otlar Üstüne",
+     "aliases": [],
+     "pop": 0.74
+    },
+    {
+     "text": "Ah Güzel İstanbul",
+     "aliases": [],
+     "pop": 0.71
+    },
+    {
+     "text": "Muhsin Bey",
+     "aliases": [],
+     "pop": 0.67
+    },
+    {
+     "text": "Gönül Yarası",
+     "aliases": [],
+     "pop": 0.64
+    },
+    {
+     "text": "Masumiyet",
+     "aliases": [],
+     "pop": 0.62
+    },
+    {
+     "text": "Dünyayı Kurtaran Adam",
+     "aliases": [],
+     "pop": 0.59
+    },
+    {
+     "text": "Kara Murat",
+     "aliases": [],
+     "pop": 0.57
+    },
+    {
+     "text": "Malkoçoğlu",
+     "aliases": [],
+     "pop": 0.54
+    },
+    {
+     "text": "Tarkan",
+     "aliases": [],
+     "pop": 0.52
+    },
+    {
+     "text": "Yahşi Batı",
+     "aliases": [],
+     "pop": 0.51
+    },
+    {
+     "text": "A.R.O.G.",
+     "aliases": [
+      "AROG"
+     ],
+     "pop": 0.49
+    },
+    {
+     "text": "Düğün Dernek",
+     "aliases": [],
+     "pop": 0.47
+    },
+    {
+     "text": "Eyyvah Eyvah",
+     "aliases": [],
+     "pop": 0.46
+    },
+    {
+     "text": "Kolpaçino",
+     "aliases": [],
+     "pop": 0.44
+    },
+    {
+     "text": "Bal",
+     "aliases": [],
+     "pop": 0.43
+    },
+    {
+     "text": "Yumurta",
+     "aliases": [],
+     "pop": 0.41
+    },
+    {
+     "text": "Ağır Roman",
+     "aliases": [],
+     "pop": 0.4
+    },
+    {
+     "text": "Hamam",
+     "aliases": [],
+     "pop": 0.39
+    },
+    {
+     "text": "Kelebeğin Rüyası",
+     "aliases": [],
+     "pop": 0.38
+    },
+    {
+     "text": "Ölümlü Dünya",
+     "aliases": [],
+     "pop": 0.37
+    },
+    {
+     "text": "Neşeli Günler",
+     "aliases": [],
+     "pop": 0.36
+    },
+    {
+     "text": "Bizim Aile",
+     "aliases": [],
+     "pop": 0.35
+    },
+    {
+     "text": "Gülen Gözler",
+     "aliases": [],
+     "pop": 0.34
+    },
+    {
+     "text": "Aile Şerefi",
+     "aliases": [],
+     "pop": 0.33
+    },
+    {
+     "text": "Canım Kardeşim",
+     "aliases": [],
+     "pop": 0.32
+    },
+    {
+     "text": "Kibar Feyzo",
+     "aliases": [],
+     "pop": 0.31
+    },
+    {
+     "text": "Çöpçüler Kralı",
+     "aliases": [],
+     "pop": 0.31
+    },
+    {
+     "text": "Mavi Boncuk",
+     "aliases": [],
+     "pop": 0.3
+    },
+    {
+     "text": "Arabesk",
+     "aliases": [],
+     "pop": 0.29
+    },
+    {
+     "text": "Vesikalı Yarim",
+     "aliases": [],
+     "pop": 0.29
+    },
+    {
+     "text": "Hudutların Kanunu",
+     "aliases": [],
+     "pop": 0.28
+    },
+    {
+     "text": "Kurtlar Vadisi Irak",
+     "aliases": [],
+     "pop": 0.27
+    },
+    {
+     "text": "Kardeşim Benim",
+     "aliases": [],
+     "pop": 0.27
+    },
+    {
+     "text": "Mustang",
+     "aliases": [],
+     "pop": 0.26
+    },
+    {
+     "text": "Bergen",
+     "aliases": [],
+     "pop": 0.26
+    },
+    {
+     "text": "Hayat Var",
+     "aliases": [],
+     "pop": 0.25
+    },
+    {
+     "text": "Yedi Kocalı Hürmüz",
+     "aliases": [],
+     "pop": 0.25
+    }
+   ]
+  },
+  {
+   "id": "sin-program",
+   "prompt": "Türk televizyonunda bir yarışma ya da eğlence programı söyle.",
+   "setType": "curated",
+   "pattern": "tvshow",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Kim Milyoner Olmak İster",
+     "aliases": [],
+     "pop": 35.97
+    },
+    {
+     "text": "Survivor",
+     "aliases": [],
+     "pop": 14.61
+    },
+    {
+     "text": "O Ses Türkiye",
+     "aliases": [],
+     "pop": 8.62
+    },
+    {
+     "text": "MasterChef",
+     "aliases": [],
+     "pop": 5.93
+    },
+    {
+     "text": "Yetenek Sizsiniz",
+     "aliases": [],
+     "pop": 4.43
+    },
+    {
+     "text": "Var mısın Yok musun",
+     "aliases": [],
+     "pop": 3.5
+    },
+    {
+     "text": "Kelime Oyunu",
+     "aliases": [],
+     "pop": 2.86
+    },
+    {
+     "text": "Güldür Güldür",
+     "aliases": [],
+     "pop": 2.4
+    },
+    {
+     "text": "Çok Güzel Hareketler Bunlar",
+     "aliases": [],
+     "pop": 2.06
+    },
+    {
+     "text": "Bir Kelime Bir İşlem",
+     "aliases": [],
+     "pop": 1.8
+    },
+    {
+     "text": "Çarkıfelek",
+     "aliases": [],
+     "pop": 1.59
+    },
+    {
+     "text": "Popstar",
+     "aliases": [],
+     "pop": 1.42
+    },
+    {
+     "text": "Biri Bizi Gözetliyor",
+     "aliases": [
+      "Big Brother Türkiye"
+     ],
+     "pop": 1.28
+    },
+    {
+     "text": "Yemekteyiz",
+     "aliases": [],
+     "pop": 1.16
+    },
+    {
+     "text": "Gelinim Mutfakta",
+     "aliases": [],
+     "pop": 1.06
+    },
+    {
+     "text": "Beyaz Show",
+     "aliases": [],
+     "pop": 0.97
+    },
+    {
+     "text": "Arkadaşım Hoşgeldin",
+     "aliases": [],
+     "pop": 0.9
+    },
+    {
+     "text": "Komedi Dükkanı",
+     "aliases": [],
+     "pop": 0.83
+    },
+    {
+     "text": "3 Adam",
+     "aliases": [],
+     "pop": 0.78
+    },
+    {
+     "text": "İbo Show",
+     "aliases": [],
+     "pop": 0.73
+    },
+    {
+     "text": "Disko Kralı",
+     "aliases": [],
+     "pop": 0.68
+    },
+    {
+     "text": "Muhabbet Kralı",
+     "aliases": [],
+     "pop": 0.64
+    },
+    {
+     "text": "Ben Bilmem Eşim Bilir",
+     "aliases": [],
+     "pop": 0.61
+    },
+    {
+     "text": "Büyük Risk",
+     "aliases": [],
+     "pop": 0.57
+    },
+    {
+     "text": "Saklambaç",
+     "aliases": [],
+     "pop": 0.54
+    },
+    {
+     "text": "Zuhal Topal’la",
+     "aliases": [],
+     "pop": 0.52
+    },
+    {
+     "text": "Esra Erol’da",
+     "aliases": [],
+     "pop": 0.49
+    },
+    {
+     "text": "Müge Anlı ile Tatlı Sert",
+     "aliases": [
+      "Müge Anlı"
+     ],
+     "pop": 0.47
+    },
+    {
+     "text": "Seda Sayan",
+     "aliases": [],
+     "pop": 0.45
+    },
+    {
+     "text": "Bu Tarz Benim",
+     "aliases": [],
+     "pop": 0.43
+    },
+    {
+     "text": "Kısmetse Olur",
+     "aliases": [],
+     "pop": 0.41
+    },
+    {
+     "text": "Haydi Gel Bizimle Ol",
+     "aliases": [],
+     "pop": 0.39
+    },
+    {
+     "text": "Gitarı Kim Çalacak",
+     "aliases": [],
+     "pop": 0.38
+    },
+    {
+     "text": "Kim 500 Milyar İster",
+     "aliases": [
+      "Kim 500 Bin İster"
+     ],
+     "pop": 0.36
+    }
+   ]
+  },
+  {
+   "id": "sin-karakter",
+   "prompt": "Türk dizi ya da filmlerinden bir karakter söyle.",
+   "setType": "curated",
+   "pattern": "character",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Polat Alemdar",
+     "aliases": [],
+     "pop": 35.72
+    },
+    {
+     "text": "Behzat Ç.",
+     "aliases": [
+      "Behzat"
+     ],
+     "pop": 14.5
+    },
+    {
+     "text": "Recep İvedik",
+     "aliases": [],
+     "pop": 8.56
+    },
+    {
+     "text": "İnek Şaban",
+     "aliases": [
+      "Şaban"
+     ],
+     "pop": 5.89
+    },
+    {
+     "text": "Ezel",
+     "aliases": [],
+     "pop": 4.4
+    },
+    {
+     "text": "Hürrem",
+     "aliases": [],
+     "pop": 3.47
+    },
+    {
+     "text": "Memati",
+     "aliases": [],
+     "pop": 2.84
+    },
+    {
+     "text": "Yamaç Koçovalı",
+     "aliases": [
+      "Yamaç"
+     ],
+     "pop": 2.39
+    },
+    {
+     "text": "Bihter",
+     "aliases": [],
+     "pop": 2.05
+    },
+    {
+     "text": "Behlül",
+     "aliases": [],
+     "pop": 1.79
+    },
+    {
+     "text": "Tosun Paşa",
+     "aliases": [],
+     "pop": 1.58
+    },
+    {
+     "text": "Kibar Feyzo",
+     "aliases": [],
+     "pop": 1.41
+    },
+    {
+     "text": "Arif Işık",
+     "aliases": [],
+     "pop": 1.27
+    },
+    {
+     "text": "Ertuğrul",
+     "aliases": [],
+     "pop": 1.15
+    },
+    {
+     "text": "Burhan Altıntaş",
+     "aliases": [],
+     "pop": 1.05
+    },
+    {
+     "text": "Mecnun",
+     "aliases": [],
+     "pop": 0.97
+    },
+    {
+     "text": "İsmail Abi",
+     "aliases": [],
+     "pop": 0.89
+    },
+    {
+     "text": "Erdal Bakkal",
+     "aliases": [],
+     "pop": 0.83
+    },
+    {
+     "text": "Feride",
+     "aliases": [],
+     "pop": 0.77
+    },
+    {
+     "text": "Fatmagül",
+     "aliases": [],
+     "pop": 0.72
+    },
+    {
+     "text": "Kerim",
+     "aliases": [],
+     "pop": 0.68
+    },
+    {
+     "text": "Mahmut Hoca",
+     "aliases": [
+      "Kel Mahmut"
+     ],
+     "pop": 0.64
+    },
+    {
+     "text": "Hafize Ana",
+     "aliases": [],
+     "pop": 0.6
+    },
+    {
+     "text": "Damat Ferit",
+     "aliases": [],
+     "pop": 0.57
+    },
+    {
+     "text": "Güdük Necmi",
+     "aliases": [],
+     "pop": 0.54
+    },
+    {
+     "text": "Abdülhey",
+     "aliases": [],
+     "pop": 0.51
+    },
+    {
+     "text": "Tatar Ramazan",
+     "aliases": [],
+     "pop": 0.49
+    },
+    {
+     "text": "Cingöz Recai",
+     "aliases": [],
+     "pop": 0.46
+    },
+    {
+     "text": "Ali Rıza Bey",
+     "aliases": [],
+     "pop": 0.44
+    },
+    {
+     "text": "Zübük",
+     "aliases": [],
+     "pop": 0.42
+    },
+    {
+     "text": "Hayta İsmail",
+     "aliases": [],
+     "pop": 0.41
+    },
+    {
+     "text": "Ramiz Dayı",
+     "aliases": [
+      "Ramiz Karaeski"
+     ],
+     "pop": 0.39
+    },
+    {
+     "text": "Defne",
+     "aliases": [],
+     "pop": 0.37
+    },
+    {
+     "text": "Ömer",
+     "aliases": [],
+     "pop": 0.36
+    },
+    {
+     "text": "Kurt Seyit",
+     "aliases": [],
+     "pop": 0.35
+    },
+    {
+     "text": "Şehzade Mustafa",
+     "aliases": [],
+     "pop": 0.33
+    }
+   ]
+  },
+  {
+   "id": "sin-oyuncu",
+   "prompt": "Günümüz Türk dizi ya da film oyuncusu söyle.",
+   "setType": "curated",
+   "pattern": "actor",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Kıvanç Tatlıtuğ",
+     "aliases": [],
+     "pop": 34.91
+    },
+    {
+     "text": "Beren Saat",
+     "aliases": [],
+     "pop": 14.17
+    },
+    {
+     "text": "Kenan İmirzalıoğlu",
+     "aliases": [],
+     "pop": 8.36
+    },
+    {
+     "text": "Haluk Bilginer",
+     "aliases": [],
+     "pop": 5.75
+    },
+    {
+     "text": "Burak Özçivit",
+     "aliases": [],
+     "pop": 4.3
+    },
+    {
+     "text": "Halit Ergenç",
+     "aliases": [],
+     "pop": 3.39
+    },
+    {
+     "text": "Tuba Büyüküstün",
+     "aliases": [],
+     "pop": 2.78
+    },
+    {
+     "text": "Engin Altan Düzyatan",
+     "aliases": [],
+     "pop": 2.33
+    },
+    {
+     "text": "Çağatay Ulusoy",
+     "aliases": [],
+     "pop": 2
+    },
+    {
+     "text": "Hande Erçel",
+     "aliases": [],
+     "pop": 1.74
+    },
+    {
+     "text": "Can Yaman",
+     "aliases": [],
+     "pop": 1.54
+    },
+    {
+     "text": "Kerem Bürsin",
+     "aliases": [],
+     "pop": 1.38
+    },
+    {
+     "text": "Demet Özdemir",
+     "aliases": [],
+     "pop": 1.24
+    },
+    {
+     "text": "Serenay Sarıkaya",
+     "aliases": [],
+     "pop": 1.12
+    },
+    {
+     "text": "Hazal Kaya",
+     "aliases": [],
+     "pop": 1.03
+    },
+    {
+     "text": "Engin Akyürek",
+     "aliases": [],
+     "pop": 0.94
+    },
+    {
+     "text": "Nejat İşler",
+     "aliases": [],
+     "pop": 0.87
+    },
+    {
+     "text": "Erdal Beşikçioğlu",
+     "aliases": [],
+     "pop": 0.81
+    },
+    {
+     "text": "Meryem Uzerli",
+     "aliases": [],
+     "pop": 0.75
+    },
+    {
+     "text": "Okan Yalabık",
+     "aliases": [],
+     "pop": 0.71
+    },
+    {
+     "text": "Uğur Yücel",
+     "aliases": [],
+     "pop": 0.66
+    },
+    {
+     "text": "Binnur Kaya",
+     "aliases": [],
+     "pop": 0.62
+    },
+    {
+     "text": "Demet Akbağ",
+     "aliases": [],
+     "pop": 0.59
+    },
+    {
+     "text": "Özge Özpirinçci",
+     "aliases": [],
+     "pop": 0.56
+    },
+    {
+     "text": "Fahriye Evcen",
+     "aliases": [],
+     "pop": 0.53
+    },
+    {
+     "text": "Burak Deniz",
+     "aliases": [],
+     "pop": 0.5
+    },
+    {
+     "text": "Aras Bulut İynemli",
+     "aliases": [],
+     "pop": 0.48
+    },
+    {
+     "text": "Kaan Urgancıoğlu",
+     "aliases": [],
+     "pop": 0.45
+    },
+    {
+     "text": "Ahmet Mümtaz Taylan",
+     "aliases": [],
+     "pop": 0.43
+    },
+    {
+     "text": "Fatih Artman",
+     "aliases": [],
+     "pop": 0.41
+    },
+    {
+     "text": "Bergüzar Korel",
+     "aliases": [],
+     "pop": 0.4
+    },
+    {
+     "text": "Songül Öden",
+     "aliases": [],
+     "pop": 0.38
+    },
+    {
+     "text": "Ezgi Mola",
+     "aliases": [],
+     "pop": 0.37
+    },
+    {
+     "text": "Gupse Özay",
+     "aliases": [],
+     "pop": 0.35
+    },
+    {
+     "text": "Barış Arduç",
+     "aliases": [],
+     "pop": 0.34
+    },
+    {
+     "text": "Elçin Sangu",
+     "aliases": [],
+     "pop": 0.33
+    },
+    {
+     "text": "Cansu Dere",
+     "aliases": [],
+     "pop": 0.31
+    },
+    {
+     "text": "Birce Akalay",
+     "aliases": [],
+     "pop": 0.3
+    },
+    {
+     "text": "Afra Saraçoğlu",
+     "aliases": [],
+     "pop": 0.29
+    },
+    {
+     "text": "Mert Ramazan Demir",
+     "aliases": [],
+     "pop": 0.28
+    },
+    {
+     "text": "Tuncel Kurtiz",
+     "aliases": [],
+     "pop": 0.27
+    },
+    {
+     "text": "Ata Demirer",
+     "aliases": [],
+     "pop": 0.27
+    },
+    {
+     "text": "Şükrü Özyıldız",
+     "aliases": [],
+     "pop": 0.26
+    },
+    {
+     "text": "Hilal Altınbilek",
+     "aliases": [],
+     "pop": 0.25
+    }
+   ]
+  },
+  {
+   "id": "sin-komedyen",
+   "prompt": "Bir Türk komedyen ya da stand-up sanatçısı söyle.",
+   "setType": "curated",
+   "pattern": "comedian",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Cem Yılmaz",
+     "aliases": [],
+     "pop": 35.72
+    },
+    {
+     "text": "Ata Demirer",
+     "aliases": [],
+     "pop": 14.5
+    },
+    {
+     "text": "Şahan Gökbakar",
+     "aliases": [],
+     "pop": 8.56
+    },
+    {
+     "text": "Tolga Çevik",
+     "aliases": [],
+     "pop": 5.89
+    },
+    {
+     "text": "Yılmaz Erdoğan",
+     "aliases": [],
+     "pop": 4.4
+    },
+    {
+     "text": "Gülse Birsel",
+     "aliases": [],
+     "pop": 3.47
+    },
+    {
+     "text": "Hasan Can Kaya",
+     "aliases": [],
+     "pop": 2.84
+    },
+    {
+     "text": "Kemal Sunal",
+     "aliases": [],
+     "pop": 2.39
+    },
+    {
+     "text": "Şafak Sezer",
+     "aliases": [],
+     "pop": 2.05
+    },
+    {
+     "text": "Metin Akpınar",
+     "aliases": [],
+     "pop": 1.79
+    },
+    {
+     "text": "Zeki Alasya",
+     "aliases": [],
+     "pop": 1.58
+    },
+    {
+     "text": "Levent Kırca",
+     "aliases": [],
+     "pop": 1.41
+    },
+    {
+     "text": "İlyas Salman",
+     "aliases": [],
+     "pop": 1.27
+    },
+    {
+     "text": "Müjdat Gezen",
+     "aliases": [],
+     "pop": 1.15
+    },
+    {
+     "text": "Mehmet Ali Erbil",
+     "aliases": [],
+     "pop": 1.05
+    },
+    {
+     "text": "Beyazıt Öztürk",
+     "aliases": [
+      "Beyaz"
+     ],
+     "pop": 0.97
+    },
+    {
+     "text": "Okan Bayülgen",
+     "aliases": [],
+     "pop": 0.89
+    },
+    {
+     "text": "Rasim Öztekin",
+     "aliases": [],
+     "pop": 0.83
+    },
+    {
+     "text": "Ersin Korkut",
+     "aliases": [],
+     "pop": 0.77
+    },
+    {
+     "text": "Ali Sunal",
+     "aliases": [],
+     "pop": 0.72
+    },
+    {
+     "text": "Eser Yenenler",
+     "aliases": [],
+     "pop": 0.68
+    },
+    {
+     "text": "Ali Atay",
+     "aliases": [],
+     "pop": 0.64
+    },
+    {
+     "text": "Feyyaz Yiğit",
+     "aliases": [],
+     "pop": 0.6
+    },
+    {
+     "text": "Bülent Polat",
+     "aliases": [],
+     "pop": 0.57
+    },
+    {
+     "text": "Burak Satıbol",
+     "aliases": [],
+     "pop": 0.54
+    },
+    {
+     "text": "İbrahim Büyükak",
+     "aliases": [],
+     "pop": 0.51
+    },
+    {
+     "text": "Oğuzhan Koç",
+     "aliases": [],
+     "pop": 0.49
+    },
+    {
+     "text": "Zafer Algöz",
+     "aliases": [],
+     "pop": 0.46
+    },
+    {
+     "text": "Cengiz Semercioğlu",
+     "aliases": [],
+     "pop": 0.44
+    },
+    {
+     "text": "Doğu Demirkol",
+     "aliases": [],
+     "pop": 0.42
+    },
+    {
+     "text": "Gökhan Ünver",
+     "aliases": [],
+     "pop": 0.41
+    },
+    {
+     "text": "Kerem Alışık",
+     "aliases": [],
+     "pop": 0.39
+    },
+    {
+     "text": "Peker Açıkalın",
+     "aliases": [],
+     "pop": 0.37
+    },
+    {
+     "text": "Ozan Güven",
+     "aliases": [],
+     "pop": 0.36
+    },
+    {
+     "text": "Güven Kıraç",
+     "aliases": [],
+     "pop": 0.35
+    },
+    {
+     "text": "Bican Günalan",
+     "aliases": [],
+     "pop": 0.33
+    }
+   ]
+  },
+  {
+   "id": "sin-cizgi",
+   "prompt": "Türk yapımı bir çizgi film, çizgi roman ya da animasyon karakteri söyle.",
+   "setType": "curated",
+   "pattern": "cartoon",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Pepee",
+     "aliases": [],
+     "pop": 38.4
+    },
+    {
+     "text": "Kral Şakir",
+     "aliases": [],
+     "pop": 15.59
+    },
+    {
+     "text": "Rafadan Tayfa",
+     "aliases": [],
+     "pop": 9.2
+    },
+    {
+     "text": "Keloğlan",
+     "aliases": [],
+     "pop": 6.33
+    },
+    {
+     "text": "Niloya",
+     "aliases": [],
+     "pop": 4.73
+    },
+    {
+     "text": "Kötü Kedi Şerafettin",
+     "aliases": [
+      "Şerafettin"
+     ],
+     "pop": 3.73
+    },
+    {
+     "text": "Karaoğlan",
+     "aliases": [],
+     "pop": 3.05
+    },
+    {
+     "text": "Tarkan",
+     "aliases": [],
+     "pop": 2.57
+    },
+    {
+     "text": "Akıllı Tavşan Momo",
+     "aliases": [
+      "Momo"
+     ],
+     "pop": 2.2
+    },
+    {
+     "text": "Kukuli",
+     "aliases": [],
+     "pop": 1.92
+    },
+    {
+     "text": "Limon ile Zeytin",
+     "aliases": [],
+     "pop": 1.7
+    },
+    {
+     "text": "Elif’in Düşleri",
+     "aliases": [],
+     "pop": 1.51
+    },
+    {
+     "text": "Abdülcanbaz",
+     "aliases": [],
+     "pop": 1.36
+    },
+    {
+     "text": "Avanak Avni",
+     "aliases": [],
+     "pop": 1.24
+    },
+    {
+     "text": "Maysa ve Bulut",
+     "aliases": [],
+     "pop": 1.13
+    },
+    {
+     "text": "Malkoçoğlu",
+     "aliases": [],
+     "pop": 1.04
+    },
+    {
+     "text": "Kara Murat",
+     "aliases": [],
+     "pop": 0.96
+    },
+    {
+     "text": "Karagöz",
+     "aliases": [],
+     "pop": 0.89
+    },
+    {
+     "text": "Hacivat",
+     "aliases": [],
+     "pop": 0.83
+    },
+    {
+     "text": "Nasreddin Hoca",
+     "aliases": [],
+     "pop": 0.78
+    },
+    {
+     "text": "Bayan Yanı",
+     "aliases": [],
+     "pop": 0.73
+    }
+   ]
+  }
+ ]
+}

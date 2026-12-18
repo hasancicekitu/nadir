@@ -1,0 +1,1994 @@
+{
+ "category": "edebiyat",
+ "questions": [
+  {
+   "id": "edb-sair",
+   "prompt": "Bir Türk şairi söyle.",
+   "setType": "curated",
+   "pattern": "poet",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Nazım Hikmet",
+     "aliases": [
+      "Nazım Hikmet Ran"
+     ],
+     "pop": 27.73
+    },
+    {
+     "text": "Orhan Veli",
+     "aliases": [
+      "Orhan Veli Kanık"
+     ],
+     "pop": 12.5,
+     "note": "Garip akımının kurucularından; “İstanbul’u Dinliyorum” onun."
+    },
+    {
+     "text": "Cemal Süreya",
+     "aliases": [],
+     "pop": 7.84
+    },
+    {
+     "text": "Can Yücel",
+     "aliases": [],
+     "pop": 5.63
+    },
+    {
+     "text": "Attila İlhan",
+     "aliases": [],
+     "pop": 4.35
+    },
+    {
+     "text": "Ahmed Arif",
+     "aliases": [
+      "Ahmet Arif"
+     ],
+     "pop": 3.53
+    },
+    {
+     "text": "Necip Fazıl Kısakürek",
+     "aliases": [
+      "Necip Fazıl"
+     ],
+     "pop": 2.95
+    },
+    {
+     "text": "Yunus Emre",
+     "aliases": [],
+     "pop": 2.53
+    },
+    {
+     "text": "Özdemir Asaf",
+     "aliases": [],
+     "pop": 2.21
+    },
+    {
+     "text": "Ümit Yaşar Oğuzcan",
+     "aliases": [],
+     "pop": 1.96
+    },
+    {
+     "text": "Yahya Kemal Beyatlı",
+     "aliases": [
+      "Yahya Kemal"
+     ],
+     "pop": 1.75
+    },
+    {
+     "text": "Mehmet Akif Ersoy",
+     "aliases": [
+      "Mehmet Akif"
+     ],
+     "pop": 1.59
+    },
+    {
+     "text": "Cahit Sıtkı Tarancı",
+     "aliases": [
+      "Cahit Sıtkı"
+     ],
+     "pop": 1.45
+    },
+    {
+     "text": "Aşık Veysel",
+     "aliases": [],
+     "pop": 1.33
+    },
+    {
+     "text": "Karacaoğlan",
+     "aliases": [],
+     "pop": 1.23
+    },
+    {
+     "text": "Pir Sultan Abdal",
+     "aliases": [],
+     "pop": 1.14
+    },
+    {
+     "text": "Tevfik Fikret",
+     "aliases": [],
+     "pop": 1.06
+    },
+    {
+     "text": "Turgut Uyar",
+     "aliases": [],
+     "pop": 0.99
+    },
+    {
+     "text": "Edip Cansever",
+     "aliases": [],
+     "pop": 0.93
+    },
+    {
+     "text": "Sezai Karakoç",
+     "aliases": [],
+     "pop": 0.88
+    },
+    {
+     "text": "Fazıl Hüsnü Dağlarca",
+     "aliases": [],
+     "pop": 0.83
+    },
+    {
+     "text": "Ahmet Haşim",
+     "aliases": [],
+     "pop": 0.79
+    },
+    {
+     "text": "Namık Kemal",
+     "aliases": [],
+     "pop": 0.75
+    },
+    {
+     "text": "Ataol Behramoğlu",
+     "aliases": [],
+     "pop": 0.71
+    },
+    {
+     "text": "Didem Madak",
+     "aliases": [],
+     "pop": 0.68,
+     "note": "“Grapon Kâğıtları” ile tanınan, genç yaşta ölen şair."
+    },
+    {
+     "text": "Gülten Akın",
+     "aliases": [],
+     "pop": 0.65
+    },
+    {
+     "text": "Behçet Necatigil",
+     "aliases": [],
+     "pop": 0.62
+    },
+    {
+     "text": "İlhan Berk",
+     "aliases": [],
+     "pop": 0.6
+    },
+    {
+     "text": "Melih Cevdet Anday",
+     "aliases": [],
+     "pop": 0.57
+    },
+    {
+     "text": "Oktay Rifat",
+     "aliases": [],
+     "pop": 0.55
+    },
+    {
+     "text": "Arif Nihat Asya",
+     "aliases": [],
+     "pop": 0.53
+    },
+    {
+     "text": "Faruk Nafiz Çamlıbel",
+     "aliases": [],
+     "pop": 0.51
+    },
+    {
+     "text": "Necati Cumalı",
+     "aliases": [],
+     "pop": 0.49
+    },
+    {
+     "text": "Ece Ayhan",
+     "aliases": [],
+     "pop": 0.48
+    },
+    {
+     "text": "Murathan Mungan",
+     "aliases": [],
+     "pop": 0.46
+    },
+    {
+     "text": "Küçük İskender",
+     "aliases": [],
+     "pop": 0.45
+    },
+    {
+     "text": "Birhan Keskin",
+     "aliases": [],
+     "pop": 0.43
+    },
+    {
+     "text": "Lale Müldür",
+     "aliases": [],
+     "pop": 0.42
+    },
+    {
+     "text": "Hasan Hüseyin Korkmazgil",
+     "aliases": [],
+     "pop": 0.41
+    },
+    {
+     "text": "Enver Gökçe",
+     "aliases": [],
+     "pop": 0.39
+    },
+    {
+     "text": "Rıfat Ilgaz",
+     "aliases": [],
+     "pop": 0.38
+    },
+    {
+     "text": "Cahit Külebi",
+     "aliases": [],
+     "pop": 0.37
+    },
+    {
+     "text": "Ziya Osman Saba",
+     "aliases": [],
+     "pop": 0.36
+    },
+    {
+     "text": "Bedri Rahmi Eyüboğlu",
+     "aliases": [
+      "Bedri Rahmi"
+     ],
+     "pop": 0.35
+    },
+    {
+     "text": "Cahit Zarifoğlu",
+     "aliases": [],
+     "pop": 0.34
+    },
+    {
+     "text": "Abdurrahim Karakoç",
+     "aliases": [],
+     "pop": 0.33
+    },
+    {
+     "text": "Ziya Paşa",
+     "aliases": [],
+     "pop": 0.33
+    },
+    {
+     "text": "Fuzuli",
+     "aliases": [],
+     "pop": 0.32
+    },
+    {
+     "text": "Baki",
+     "aliases": [],
+     "pop": 0.31
+    },
+    {
+     "text": "Nedim",
+     "aliases": [],
+     "pop": 0.3
+    },
+    {
+     "text": "Şeyh Galip",
+     "aliases": [
+      "Şeyh Galib"
+     ],
+     "pop": 0.3
+    },
+    {
+     "text": "Nef’i",
+     "aliases": [
+      "Nefi"
+     ],
+     "pop": 0.29
+    },
+    {
+     "text": "Sabahattin Ali",
+     "aliases": [],
+     "pop": 0.28
+    },
+    {
+     "text": "Yılmaz Odabaşı",
+     "aliases": [],
+     "pop": 0.28
+    },
+    {
+     "text": "Haydar Ergülen",
+     "aliases": [],
+     "pop": 0.27
+    }
+   ]
+  },
+  {
+   "id": "edb-romanci",
+   "prompt": "Bir Türk romancı söyle.",
+   "setType": "curated",
+   "pattern": "novelist",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Orhan Pamuk",
+     "aliases": [],
+     "pop": 28.32
+    },
+    {
+     "text": "Sabahattin Ali",
+     "aliases": [],
+     "pop": 12.76
+    },
+    {
+     "text": "Yaşar Kemal",
+     "aliases": [],
+     "pop": 8
+    },
+    {
+     "text": "Elif Şafak",
+     "aliases": [],
+     "pop": 5.75
+    },
+    {
+     "text": "Oğuz Atay",
+     "aliases": [],
+     "pop": 4.45
+    },
+    {
+     "text": "Ahmet Ümit",
+     "aliases": [],
+     "pop": 3.6
+    },
+    {
+     "text": "Zülfü Livaneli",
+     "aliases": [],
+     "pop": 3.02
+    },
+    {
+     "text": "Reşat Nuri Güntekin",
+     "aliases": [
+      "Reşat Nuri"
+     ],
+     "pop": 2.59
+    },
+    {
+     "text": "Ayşe Kulin",
+     "aliases": [],
+     "pop": 2.26
+    },
+    {
+     "text": "Ahmet Hamdi Tanpınar",
+     "aliases": [
+      "Tanpınar"
+     ],
+     "pop": 2
+    },
+    {
+     "text": "Halide Edib Adıvar",
+     "aliases": [
+      "Halide Edib"
+     ],
+     "pop": 1.79
+    },
+    {
+     "text": "Peyami Safa",
+     "aliases": [],
+     "pop": 1.62
+    },
+    {
+     "text": "Orhan Kemal",
+     "aliases": [],
+     "pop": 1.48
+    },
+    {
+     "text": "Kemal Tahir",
+     "aliases": [],
+     "pop": 1.36
+    },
+    {
+     "text": "Halit Ziya Uşaklıgil",
+     "aliases": [
+      "Halit Ziya"
+     ],
+     "pop": 1.25
+    },
+    {
+     "text": "Yakup Kadri Karaosmanoğlu",
+     "aliases": [
+      "Yakup Kadri"
+     ],
+     "pop": 1.16
+    },
+    {
+     "text": "Aziz Nesin",
+     "aliases": [],
+     "pop": 1.08
+    },
+    {
+     "text": "Refik Halit Karay",
+     "aliases": [],
+     "pop": 1.02
+    },
+    {
+     "text": "Tarık Buğra",
+     "aliases": [],
+     "pop": 0.95
+    },
+    {
+     "text": "Adalet Ağaoğlu",
+     "aliases": [],
+     "pop": 0.9
+    },
+    {
+     "text": "Yusuf Atılgan",
+     "aliases": [],
+     "pop": 0.85
+    },
+    {
+     "text": "Hakan Günday",
+     "aliases": [],
+     "pop": 0.8
+    },
+    {
+     "text": "Hasan Ali Toptaş",
+     "aliases": [],
+     "pop": 0.76
+    },
+    {
+     "text": "İhsan Oktay Anar",
+     "aliases": [],
+     "pop": 0.73
+    },
+    {
+     "text": "Murat Menteş",
+     "aliases": [],
+     "pop": 0.69
+    },
+    {
+     "text": "Buket Uzuner",
+     "aliases": [],
+     "pop": 0.66
+    },
+    {
+     "text": "Latife Tekin",
+     "aliases": [],
+     "pop": 0.63
+    },
+    {
+     "text": "Sevgi Soysal",
+     "aliases": [],
+     "pop": 0.61
+    },
+    {
+     "text": "Bilge Karasu",
+     "aliases": [],
+     "pop": 0.58
+    },
+    {
+     "text": "Selim İleri",
+     "aliases": [],
+     "pop": 0.56
+    },
+    {
+     "text": "Tezer Özlü",
+     "aliases": [],
+     "pop": 0.54
+    },
+    {
+     "text": "Leyla Erbil",
+     "aliases": [],
+     "pop": 0.52
+    },
+    {
+     "text": "Füruzan",
+     "aliases": [],
+     "pop": 0.5
+    },
+    {
+     "text": "Nazlı Eray",
+     "aliases": [],
+     "pop": 0.49
+    },
+    {
+     "text": "Ahmet Altan",
+     "aliases": [],
+     "pop": 0.47
+    },
+    {
+     "text": "Canan Tan",
+     "aliases": [],
+     "pop": 0.45
+    },
+    {
+     "text": "Mario Levi",
+     "aliases": [],
+     "pop": 0.44
+    },
+    {
+     "text": "Mustafa Kutlu",
+     "aliases": [],
+     "pop": 0.43
+    },
+    {
+     "text": "Ahmet Mithat Efendi",
+     "aliases": [
+      "Ahmet Mithat"
+     ],
+     "pop": 0.41
+    },
+    {
+     "text": "Kemal Bilbaşar",
+     "aliases": [],
+     "pop": 0.4
+    },
+    {
+     "text": "Fakir Baykurt",
+     "aliases": [],
+     "pop": 0.39
+    },
+    {
+     "text": "Rıfat Ilgaz",
+     "aliases": [],
+     "pop": 0.38
+    },
+    {
+     "text": "Attila İlhan",
+     "aliases": [],
+     "pop": 0.37
+    },
+    {
+     "text": "Vüs’at O. Bener",
+     "aliases": [
+      "Vüsat Bener"
+     ],
+     "pop": 0.36
+    },
+    {
+     "text": "Emine Sevgi Özdamar",
+     "aliases": [],
+     "pop": 0.35
+    },
+    {
+     "text": "Şule Gürbüz",
+     "aliases": [],
+     "pop": 0.34
+    },
+    {
+     "text": "Barış Bıçakçı",
+     "aliases": [],
+     "pop": 0.33
+    },
+    {
+     "text": "Burhan Sönmez",
+     "aliases": [],
+     "pop": 0.33
+    }
+   ]
+  },
+  {
+   "id": "edb-roman",
+   "prompt": "Türk edebiyatından bir roman adı söyle.",
+   "setType": "curated",
+   "pattern": "novel-title",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Kürk Mantolu Madonna",
+     "aliases": [],
+     "pop": 28.06,
+     "note": "1943’te yayımlandı, 2010’larda çok satanlar listesine yeniden girdi."
+    },
+    {
+     "text": "Tutunamayanlar",
+     "aliases": [],
+     "pop": 12.64
+    },
+    {
+     "text": "İnce Memed",
+     "aliases": [],
+     "pop": 7.93
+    },
+    {
+     "text": "Saatleri Ayarlama Enstitüsü",
+     "aliases": [],
+     "pop": 5.69
+    },
+    {
+     "text": "Çalıkuşu",
+     "aliases": [],
+     "pop": 4.4
+    },
+    {
+     "text": "Aşk-ı Memnu",
+     "aliases": [],
+     "pop": 3.57
+    },
+    {
+     "text": "Masumiyet Müzesi",
+     "aliases": [],
+     "pop": 2.99
+    },
+    {
+     "text": "Benim Adım Kırmızı",
+     "aliases": [],
+     "pop": 2.56
+    },
+    {
+     "text": "Kar",
+     "aliases": [],
+     "pop": 2.24
+    },
+    {
+     "text": "Sinekli Bakkal",
+     "aliases": [],
+     "pop": 1.98
+    },
+    {
+     "text": "Huzur",
+     "aliases": [],
+     "pop": 1.78
+    },
+    {
+     "text": "Yaban",
+     "aliases": [],
+     "pop": 1.61
+    },
+    {
+     "text": "Kiralık Konak",
+     "aliases": [],
+     "pop": 1.46
+    },
+    {
+     "text": "Fatih-Harbiye",
+     "aliases": [],
+     "pop": 1.34
+    },
+    {
+     "text": "Dokuzuncu Hariciye Koğuşu",
+     "aliases": [],
+     "pop": 1.24
+    },
+    {
+     "text": "İçimizdeki Şeytan",
+     "aliases": [],
+     "pop": 1.15
+    },
+    {
+     "text": "Kuyucaklı Yusuf",
+     "aliases": [],
+     "pop": 1.07
+    },
+    {
+     "text": "Aşk",
+     "aliases": [],
+     "pop": 1.01
+    },
+    {
+     "text": "Baba ve Piç",
+     "aliases": [],
+     "pop": 0.94
+    },
+    {
+     "text": "Mutluluk",
+     "aliases": [],
+     "pop": 0.89
+    },
+    {
+     "text": "Serenad",
+     "aliases": [],
+     "pop": 0.84
+    },
+    {
+     "text": "Puslu Kıtalar Atlası",
+     "aliases": [],
+     "pop": 0.8
+    },
+    {
+     "text": "Kara Kitap",
+     "aliases": [],
+     "pop": 0.76
+    },
+    {
+     "text": "Cevdet Bey ve Oğulları",
+     "aliases": [],
+     "pop": 0.72
+    },
+    {
+     "text": "Tehlikeli Oyunlar",
+     "aliases": [],
+     "pop": 0.69
+    },
+    {
+     "text": "Aylak Adam",
+     "aliases": [],
+     "pop": 0.66
+    },
+    {
+     "text": "Anayurt Oteli",
+     "aliases": [],
+     "pop": 0.63
+    },
+    {
+     "text": "Yılanların Öcü",
+     "aliases": [],
+     "pop": 0.6
+    },
+    {
+     "text": "Bereketli Topraklar Üzerinde",
+     "aliases": [],
+     "pop": 0.58
+    },
+    {
+     "text": "Devlet Ana",
+     "aliases": [],
+     "pop": 0.56
+    },
+    {
+     "text": "Yorgun Savaşçı",
+     "aliases": [],
+     "pop": 0.54
+    },
+    {
+     "text": "Eylül",
+     "aliases": [],
+     "pop": 0.52
+    },
+    {
+     "text": "Mai ve Siyah",
+     "aliases": [],
+     "pop": 0.5
+    },
+    {
+     "text": "Araba Sevdası",
+     "aliases": [],
+     "pop": 0.48
+    },
+    {
+     "text": "Felatun Bey ile Rakım Efendi",
+     "aliases": [],
+     "pop": 0.47
+    },
+    {
+     "text": "İntibah",
+     "aliases": [],
+     "pop": 0.45
+    },
+    {
+     "text": "Yaprak Dökümü",
+     "aliases": [],
+     "pop": 0.44
+    },
+    {
+     "text": "Ölmeye Yatmak",
+     "aliases": [],
+     "pop": 0.42
+    },
+    {
+     "text": "Bir Düğün Gecesi",
+     "aliases": [],
+     "pop": 0.41
+    },
+    {
+     "text": "Gölgesizler",
+     "aliases": [],
+     "pop": 0.4
+    },
+    {
+     "text": "Ağrıdağı Efsanesi",
+     "aliases": [],
+     "pop": 0.39
+    },
+    {
+     "text": "Orta Direk",
+     "aliases": [
+      "Ortadirek"
+     ],
+     "pop": 0.38
+    },
+    {
+     "text": "Yeşil Gece",
+     "aliases": [],
+     "pop": 0.37
+    },
+    {
+     "text": "Beyaz Kale",
+     "aliases": [],
+     "pop": 0.36
+    },
+    {
+     "text": "Sevdalinka",
+     "aliases": [],
+     "pop": 0.35
+    },
+    {
+     "text": "Bir Bilim Adamının Romanı",
+     "aliases": [],
+     "pop": 0.34
+    },
+    {
+     "text": "Ateşten Gömlek",
+     "aliases": [],
+     "pop": 0.33
+    },
+    {
+     "text": "Vurun Kahpeye",
+     "aliases": [],
+     "pop": 0.32
+    },
+    {
+     "text": "Hüküm Gecesi",
+     "aliases": [],
+     "pop": 0.31
+    },
+    {
+     "text": "Sözde Kızlar",
+     "aliases": [],
+     "pop": 0.31
+    },
+    {
+     "text": "Yalnızız",
+     "aliases": [],
+     "pop": 0.3
+    }
+   ]
+  },
+  {
+   "id": "edb-divan",
+   "prompt": "Bir divan şairi söyle.",
+   "setType": "curated",
+   "pattern": "divan",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Fuzuli",
+     "aliases": [
+      "Fuzûlî"
+     ],
+     "pop": 35.84
+    },
+    {
+     "text": "Baki",
+     "aliases": [
+      "Bâkî"
+     ],
+     "pop": 14.55
+    },
+    {
+     "text": "Nedim",
+     "aliases": [],
+     "pop": 8.59
+    },
+    {
+     "text": "Nef’i",
+     "aliases": [
+      "Nefi"
+     ],
+     "pop": 5.91
+    },
+    {
+     "text": "Şeyh Galip",
+     "aliases": [
+      "Şeyh Galib"
+     ],
+     "pop": 4.42
+    },
+    {
+     "text": "Nabi",
+     "aliases": [
+      "Nâbî"
+     ],
+     "pop": 3.49
+    },
+    {
+     "text": "Necati",
+     "aliases": [
+      "Necâtî"
+     ],
+     "pop": 2.85
+    },
+    {
+     "text": "Ahmed Paşa",
+     "aliases": [
+      "Ahmet Paşa"
+     ],
+     "pop": 2.4
+    },
+    {
+     "text": "Ahmedi",
+     "aliases": [],
+     "pop": 2.06
+    },
+    {
+     "text": "Şeyhi",
+     "aliases": [],
+     "pop": 1.79
+    },
+    {
+     "text": "Zati",
+     "aliases": [
+      "Zâtî"
+     ],
+     "pop": 1.58
+    },
+    {
+     "text": "Hayali",
+     "aliases": [
+      "Hayâlî"
+     ],
+     "pop": 1.41
+    },
+    {
+     "text": "Neşati",
+     "aliases": [],
+     "pop": 1.27
+    },
+    {
+     "text": "Naili",
+     "aliases": [],
+     "pop": 1.16
+    },
+    {
+     "text": "Kadı Burhaneddin",
+     "aliases": [],
+     "pop": 1.06
+    },
+    {
+     "text": "Nesimi",
+     "aliases": [
+      "Nesîmî"
+     ],
+     "pop": 0.97
+    },
+    {
+     "text": "Ali Şir Nevai",
+     "aliases": [
+      "Nevai"
+     ],
+     "pop": 0.9
+    },
+    {
+     "text": "Sabit",
+     "aliases": [],
+     "pop": 0.83
+    },
+    {
+     "text": "Leyla Hanım",
+     "aliases": [],
+     "pop": 0.77
+    },
+    {
+     "text": "Mihri Hatun",
+     "aliases": [],
+     "pop": 0.72
+    },
+    {
+     "text": "Zeynep Hatun",
+     "aliases": [],
+     "pop": 0.68
+    },
+    {
+     "text": "Taşlıcalı Yahya",
+     "aliases": [],
+     "pop": 0.64
+    },
+    {
+     "text": "Süleyman Çelebi",
+     "aliases": [],
+     "pop": 0.6
+    },
+    {
+     "text": "Enderunlu Vasıf",
+     "aliases": [],
+     "pop": 0.57
+    },
+    {
+     "text": "Fıtnat Hanım",
+     "aliases": [],
+     "pop": 0.54
+    },
+    {
+     "text": "Yenişehirli Avni",
+     "aliases": [],
+     "pop": 0.51
+    },
+    {
+     "text": "Keçecizade İzzet Molla",
+     "aliases": [
+      "İzzet Molla"
+     ],
+     "pop": 0.49
+    },
+    {
+     "text": "Nevizade Atai",
+     "aliases": [
+      "Atai"
+     ],
+     "pop": 0.47
+    },
+    {
+     "text": "Şeyhülislam Yahya",
+     "aliases": [],
+     "pop": 0.45
+    },
+    {
+     "text": "Ruhi",
+     "aliases": [],
+     "pop": 0.43
+    },
+    {
+     "text": "Ahmed-i Dai",
+     "aliases": [
+      "Ahmedi Dai"
+     ],
+     "pop": 0.41
+    },
+    {
+     "text": "Lamii Çelebi",
+     "aliases": [],
+     "pop": 0.39
+    },
+    {
+     "text": "Bağdatlı Ruhi",
+     "aliases": [],
+     "pop": 0.38
+    },
+    {
+     "text": "Sünbülzade Vehbi",
+     "aliases": [],
+     "pop": 0.36
+    },
+    {
+     "text": "Muhibbi",
+     "aliases": [
+      "Kanuni"
+     ],
+     "pop": 0.35,
+     "note": "Kanuni Sultan Süleyman’ın şiirlerinde kullandığı mahlas."
+    }
+   ]
+  },
+  {
+   "id": "edb-ozan",
+   "prompt": "Bir halk ozanı ya da âşık söyle.",
+   "setType": "curated",
+   "pattern": "folk-poet",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Aşık Veysel",
+     "aliases": [
+      "Veysel"
+     ],
+     "pop": 36.39
+    },
+    {
+     "text": "Karacaoğlan",
+     "aliases": [],
+     "pop": 14.77
+    },
+    {
+     "text": "Yunus Emre",
+     "aliases": [],
+     "pop": 8.72
+    },
+    {
+     "text": "Pir Sultan Abdal",
+     "aliases": [
+      "Pir Sultan"
+     ],
+     "pop": 6
+    },
+    {
+     "text": "Neşet Ertaş",
+     "aliases": [],
+     "pop": 4.49
+    },
+    {
+     "text": "Aşık Mahzuni Şerif",
+     "aliases": [
+      "Mahzuni Şerif",
+      "Mahzuni"
+     ],
+     "pop": 3.54
+    },
+    {
+     "text": "Köroğlu",
+     "aliases": [],
+     "pop": 2.89
+    },
+    {
+     "text": "Dadaloğlu",
+     "aliases": [],
+     "pop": 2.43
+    },
+    {
+     "text": "Kaygusuz Abdal",
+     "aliases": [],
+     "pop": 2.09
+    },
+    {
+     "text": "Dertli",
+     "aliases": [],
+     "pop": 1.82
+    },
+    {
+     "text": "Erzurumlu Emrah",
+     "aliases": [
+      "Emrah"
+     ],
+     "pop": 1.61
+    },
+    {
+     "text": "Âşık Seyrani",
+     "aliases": [
+      "Seyrani"
+     ],
+     "pop": 1.43
+    },
+    {
+     "text": "Gevheri",
+     "aliases": [],
+     "pop": 1.29
+    },
+    {
+     "text": "Âşık Ömer",
+     "aliases": [],
+     "pop": 1.17
+    },
+    {
+     "text": "Kul Himmet",
+     "aliases": [],
+     "pop": 1.07
+    },
+    {
+     "text": "Aşık Daimi",
+     "aliases": [
+      "Daimi"
+     ],
+     "pop": 0.99
+    },
+    {
+     "text": "Âşık Şenlik",
+     "aliases": [
+      "Şenlik"
+     ],
+     "pop": 0.91
+    },
+    {
+     "text": "Âşık Reyhani",
+     "aliases": [
+      "Reyhani"
+     ],
+     "pop": 0.84
+    },
+    {
+     "text": "Davut Sulari",
+     "aliases": [],
+     "pop": 0.79
+    },
+    {
+     "text": "Ruhsati",
+     "aliases": [],
+     "pop": 0.74
+    },
+    {
+     "text": "Bayburtlu Zihni",
+     "aliases": [
+      "Zihni"
+     ],
+     "pop": 0.69
+    },
+    {
+     "text": "Sümmani",
+     "aliases": [],
+     "pop": 0.65
+    },
+    {
+     "text": "Hatayi",
+     "aliases": [
+      "Şah İsmail"
+     ],
+     "pop": 0.61
+    },
+    {
+     "text": "Aşık Feyzullah Çınar",
+     "aliases": [],
+     "pop": 0.58
+    },
+    {
+     "text": "Muharrem Ertaş",
+     "aliases": [],
+     "pop": 0.55
+    },
+    {
+     "text": "Abdal Musa",
+     "aliases": [],
+     "pop": 0.52
+    },
+    {
+     "text": "Kul Nesimi",
+     "aliases": [],
+     "pop": 0.5
+    },
+    {
+     "text": "Aşık Murat Çobanoğlu",
+     "aliases": [
+      "Murat Çobanoğlu"
+     ],
+     "pop": 0.47
+    },
+    {
+     "text": "Âşık İhsani",
+     "aliases": [],
+     "pop": 0.45
+    },
+    {
+     "text": "Ozan Arif",
+     "aliases": [],
+     "pop": 0.43
+    },
+    {
+     "text": "Musa Eroğlu",
+     "aliases": [],
+     "pop": 0.41
+    }
+   ]
+  },
+  {
+   "id": "edb-masal",
+   "prompt": "Türk masallarından, destanlarından ya da halk hikâyelerinden bir kahraman söyle.",
+   "setType": "curated",
+   "pattern": "folk-tale",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Keloğlan",
+     "aliases": [],
+     "pop": 35.84
+    },
+    {
+     "text": "Nasreddin Hoca",
+     "aliases": [],
+     "pop": 14.55
+    },
+    {
+     "text": "Dede Korkut",
+     "aliases": [],
+     "pop": 8.59
+    },
+    {
+     "text": "Köroğlu",
+     "aliases": [],
+     "pop": 5.91
+    },
+    {
+     "text": "Karagöz",
+     "aliases": [],
+     "pop": 4.42
+    },
+    {
+     "text": "Hacivat",
+     "aliases": [],
+     "pop": 3.49
+    },
+    {
+     "text": "Ferhat ile Şirin",
+     "aliases": [
+      "Ferhat",
+      "Şirin"
+     ],
+     "pop": 2.85
+    },
+    {
+     "text": "Kerem ile Aslı",
+     "aliases": [
+      "Kerem",
+      "Aslı"
+     ],
+     "pop": 2.4
+    },
+    {
+     "text": "Leyla ile Mecnun",
+     "aliases": [
+      "Leyla",
+      "Mecnun"
+     ],
+     "pop": 2.06
+    },
+    {
+     "text": "Deli Dumrul",
+     "aliases": [],
+     "pop": 1.79,
+     "note": "Azrail’e meydan okuyan Dede Korkut kahramanı."
+    },
+    {
+     "text": "Tepegöz",
+     "aliases": [],
+     "pop": 1.58,
+     "note": "Tek gözlü dev; Basat tarafından yenilir."
+    },
+    {
+     "text": "Battal Gazi",
+     "aliases": [
+      "Seyyid Battal Gazi"
+     ],
+     "pop": 1.41
+    },
+    {
+     "text": "Oğuz Kağan",
+     "aliases": [],
+     "pop": 1.27
+    },
+    {
+     "text": "Asena",
+     "aliases": [
+      "Bozkurt"
+     ],
+     "pop": 1.16
+    },
+    {
+     "text": "Bamsı Beyrek",
+     "aliases": [],
+     "pop": 1.06
+    },
+    {
+     "text": "Basat",
+     "aliases": [],
+     "pop": 0.97
+    },
+    {
+     "text": "Tahir ile Zühre",
+     "aliases": [],
+     "pop": 0.9
+    },
+    {
+     "text": "Arzu ile Kamber",
+     "aliases": [],
+     "pop": 0.83
+    },
+    {
+     "text": "Şahmeran",
+     "aliases": [],
+     "pop": 0.77
+    },
+    {
+     "text": "Alp Er Tunga",
+     "aliases": [],
+     "pop": 0.72
+    },
+    {
+     "text": "Danişmend Gazi",
+     "aliases": [],
+     "pop": 0.68
+    },
+    {
+     "text": "Sarı Saltuk",
+     "aliases": [],
+     "pop": 0.64
+    },
+    {
+     "text": "Zümrüdüanka",
+     "aliases": [
+      "Simurg"
+     ],
+     "pop": 0.6
+    },
+    {
+     "text": "Dev Anası",
+     "aliases": [],
+     "pop": 0.57
+    },
+    {
+     "text": "Hızır",
+     "aliases": [],
+     "pop": 0.54
+    },
+    {
+     "text": "İncili Çavuş",
+     "aliases": [],
+     "pop": 0.51
+    },
+    {
+     "text": "Bekri Mustafa",
+     "aliases": [],
+     "pop": 0.49
+    },
+    {
+     "text": "Pişekar",
+     "aliases": [],
+     "pop": 0.47
+    },
+    {
+     "text": "Kavuklu",
+     "aliases": [],
+     "pop": 0.45
+    },
+    {
+     "text": "Alpamış",
+     "aliases": [],
+     "pop": 0.43
+    },
+    {
+     "text": "Manas",
+     "aliases": [],
+     "pop": 0.41
+    },
+    {
+     "text": "Ergenekon",
+     "aliases": [],
+     "pop": 0.39
+    },
+    {
+     "text": "Er Töştük",
+     "aliases": [],
+     "pop": 0.38
+    },
+    {
+     "text": "Boğaç Han",
+     "aliases": [],
+     "pop": 0.36
+    },
+    {
+     "text": "Salur Kazan",
+     "aliases": [
+      "Kazan Han"
+     ],
+     "pop": 0.35
+    }
+   ]
+  },
+  {
+   "id": "edb-sabahattinali",
+   "prompt": "Sabahattin Ali’nin bir eserini söyle.",
+   "setType": "closed",
+   "pattern": "bibliography",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Kürk Mantolu Madonna",
+     "aliases": [],
+     "pop": 47.73
+    },
+    {
+     "text": "İçimizdeki Şeytan",
+     "aliases": [],
+     "pop": 11.93
+    },
+    {
+     "text": "Kuyucaklı Yusuf",
+     "aliases": [],
+     "pop": 10.5
+    },
+    {
+     "text": "Değirmen",
+     "aliases": [],
+     "pop": 7.34
+    },
+    {
+     "text": "Kağnı",
+     "aliases": [],
+     "pop": 5.43
+    },
+    {
+     "text": "Ses",
+     "aliases": [],
+     "pop": 4.24
+    },
+    {
+     "text": "Yeni Dünya",
+     "aliases": [],
+     "pop": 3.45
+    },
+    {
+     "text": "Sırça Köşk",
+     "aliases": [],
+     "pop": 2.88,
+     "note": "1947’de yayımlanan, alegorik öykülerden oluşan son kitabı."
+    },
+    {
+     "text": "Dağlar ve Rüzgâr",
+     "aliases": [
+      "Dağlar ve Rüzgar"
+     ],
+     "pop": 2.45
+    },
+    {
+     "text": "Esirler",
+     "aliases": [],
+     "pop": 2.13
+    },
+    {
+     "text": "Kanal",
+     "aliases": [],
+     "pop": 1.87
+    }
+   ]
+  },
+  {
+   "id": "edb-pamuk",
+   "prompt": "Orhan Pamuk’un bir romanını söyle.",
+   "setType": "closed",
+   "pattern": "bibliography",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Masumiyet Müzesi",
+     "aliases": [],
+     "pop": 37.71
+    },
+    {
+     "text": "Benim Adım Kırmızı",
+     "aliases": [],
+     "pop": 30.16
+    },
+    {
+     "text": "Kar",
+     "aliases": [],
+     "pop": 8.55
+    },
+    {
+     "text": "Kara Kitap",
+     "aliases": [],
+     "pop": 5.8
+    },
+    {
+     "text": "Beyaz Kale",
+     "aliases": [],
+     "pop": 4.29
+    },
+    {
+     "text": "Kafamda Bir Tuhaflık",
+     "aliases": [],
+     "pop": 3.35
+    },
+    {
+     "text": "Kırmızı Saçlı Kadın",
+     "aliases": [],
+     "pop": 2.72
+    },
+    {
+     "text": "Cevdet Bey ve Oğulları",
+     "aliases": [],
+     "pop": 2.27,
+     "note": "İlk romanı (1982)."
+    },
+    {
+     "text": "Sessiz Ev",
+     "aliases": [],
+     "pop": 1.94
+    },
+    {
+     "text": "Yeni Hayat",
+     "aliases": [],
+     "pop": 1.68
+    },
+    {
+     "text": "Veba Geceleri",
+     "aliases": [],
+     "pop": 1.48,
+     "note": "2021’de yayımlandı."
+    }
+   ]
+  },
+  {
+   "id": "edb-yasarkemal",
+   "prompt": "Yaşar Kemal’in bir eserini söyle.",
+   "setType": "curated",
+   "pattern": "bibliography",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "İnce Memed",
+     "aliases": [],
+     "pop": 38.13
+    },
+    {
+     "text": "Ağrıdağı Efsanesi",
+     "aliases": [],
+     "pop": 15.48
+    },
+    {
+     "text": "Ortadirek",
+     "aliases": [
+      "Orta Direk"
+     ],
+     "pop": 9.14
+    },
+    {
+     "text": "Yer Demir Gök Bakır",
+     "aliases": [],
+     "pop": 6.29
+    },
+    {
+     "text": "Ölmez Otu",
+     "aliases": [],
+     "pop": 4.7
+    },
+    {
+     "text": "Binboğalar Efsanesi",
+     "aliases": [],
+     "pop": 3.71
+    },
+    {
+     "text": "Teneke",
+     "aliases": [],
+     "pop": 3.03
+    },
+    {
+     "text": "Demirciler Çarşısı Cinayeti",
+     "aliases": [],
+     "pop": 2.55
+    },
+    {
+     "text": "Yusufçuk Yusuf",
+     "aliases": [],
+     "pop": 2.19
+    },
+    {
+     "text": "Deniz Küstü",
+     "aliases": [],
+     "pop": 1.91
+    },
+    {
+     "text": "Kuşlar da Gitti",
+     "aliases": [],
+     "pop": 1.68
+    },
+    {
+     "text": "Çakırcalı Efe",
+     "aliases": [],
+     "pop": 1.5
+    },
+    {
+     "text": "Yılanı Öldürseler",
+     "aliases": [],
+     "pop": 1.35
+    },
+    {
+     "text": "Al Gözüm Seyreyle Salih",
+     "aliases": [],
+     "pop": 1.23
+    },
+    {
+     "text": "Fırat Suyu Kan Akıyor Baksana",
+     "aliases": [],
+     "pop": 1.12
+    },
+    {
+     "text": "Karıncanın Su İçtiği",
+     "aliases": [],
+     "pop": 1.03
+    },
+    {
+     "text": "Tanyeri Horozları",
+     "aliases": [],
+     "pop": 0.95
+    },
+    {
+     "text": "Kale Kapısı",
+     "aliases": [],
+     "pop": 0.89
+    },
+    {
+     "text": "Yağmurcuk Kuşu",
+     "aliases": [],
+     "pop": 0.82
+    },
+    {
+     "text": "Hüyükteki Nar Ağacı",
+     "aliases": [],
+     "pop": 0.77
+    },
+    {
+     "text": "Bir Ada Hikâyesi",
+     "aliases": [],
+     "pop": 0.72
+    },
+    {
+     "text": "Sarı Sıcak",
+     "aliases": [],
+     "pop": 0.68
+    }
+   ]
+  },
+  {
+   "id": "edb-akim",
+   "prompt": "Türk edebiyatında bir akım, topluluk ya da dönem söyle.",
+   "setType": "curated",
+   "pattern": "movement",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Divan edebiyatı",
+     "aliases": [],
+     "pop": 38.13
+    },
+    {
+     "text": "Tanzimat",
+     "aliases": [],
+     "pop": 15.48
+    },
+    {
+     "text": "Servet-i Fünun",
+     "aliases": [
+      "Edebiyat-ı Cedide"
+     ],
+     "pop": 9.14
+    },
+    {
+     "text": "Milli Edebiyat",
+     "aliases": [],
+     "pop": 6.29
+    },
+    {
+     "text": "Garip",
+     "aliases": [
+      "Birinci Yeni",
+      "Garipçiler"
+     ],
+     "pop": 4.7
+    },
+    {
+     "text": "İkinci Yeni",
+     "aliases": [],
+     "pop": 3.71
+    },
+    {
+     "text": "Halk edebiyatı",
+     "aliases": [],
+     "pop": 3.03
+    },
+    {
+     "text": "Fecr-i Ati",
+     "aliases": [],
+     "pop": 2.55
+    },
+    {
+     "text": "Beş Hececiler",
+     "aliases": [],
+     "pop": 2.19
+    },
+    {
+     "text": "Yedi Meşaleciler",
+     "aliases": [],
+     "pop": 1.91
+    },
+    {
+     "text": "Toplumcu Gerçekçilik",
+     "aliases": [],
+     "pop": 1.68
+    },
+    {
+     "text": "Tekke edebiyatı",
+     "aliases": [],
+     "pop": 1.5
+    },
+    {
+     "text": "Hisarcılar",
+     "aliases": [],
+     "pop": 1.35
+    },
+    {
+     "text": "Maviciler",
+     "aliases": [],
+     "pop": 1.23
+    },
+    {
+     "text": "Cumhuriyet dönemi",
+     "aliases": [],
+     "pop": 1.12
+    },
+    {
+     "text": "Mavi Anadoluculuk",
+     "aliases": [],
+     "pop": 1.03
+    },
+    {
+     "text": "Köy edebiyatı",
+     "aliases": [],
+     "pop": 0.95
+    },
+    {
+     "text": "Sembolizm",
+     "aliases": [],
+     "pop": 0.89
+    },
+    {
+     "text": "Mistisizm",
+     "aliases": [],
+     "pop": 0.82
+    },
+    {
+     "text": "Tasavvuf edebiyatı",
+     "aliases": [],
+     "pop": 0.77
+    },
+    {
+     "text": "Postmodernizm",
+     "aliases": [],
+     "pop": 0.72
+    },
+    {
+     "text": "Sözlü edebiyat",
+     "aliases": [],
+     "pop": 0.68
+    }
+   ]
+  },
+  {
+   "id": "edb-oyku",
+   "prompt": "Öyküleriyle bilinen bir Türk yazar söyle.",
+   "setType": "curated",
+   "pattern": "story-writer",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Sait Faik Abasıyanık",
+     "aliases": [
+      "Sait Faik"
+     ],
+     "pop": 36.39
+    },
+    {
+     "text": "Ömer Seyfettin",
+     "aliases": [],
+     "pop": 14.77
+    },
+    {
+     "text": "Sabahattin Ali",
+     "aliases": [],
+     "pop": 8.72
+    },
+    {
+     "text": "Memduh Şevket Esendal",
+     "aliases": [],
+     "pop": 6
+    },
+    {
+     "text": "Orhan Kemal",
+     "aliases": [],
+     "pop": 4.49
+    },
+    {
+     "text": "Haldun Taner",
+     "aliases": [],
+     "pop": 3.54
+    },
+    {
+     "text": "Aziz Nesin",
+     "aliases": [],
+     "pop": 2.89
+    },
+    {
+     "text": "Füruzan",
+     "aliases": [],
+     "pop": 2.43
+    },
+    {
+     "text": "Tomris Uyar",
+     "aliases": [],
+     "pop": 2.09
+    },
+    {
+     "text": "Vüs’at O. Bener",
+     "aliases": [
+      "Vüsat Bener"
+     ],
+     "pop": 1.82
+    },
+    {
+     "text": "Bilge Karasu",
+     "aliases": [],
+     "pop": 1.61
+    },
+    {
+     "text": "Sevim Burak",
+     "aliases": [],
+     "pop": 1.43
+    },
+    {
+     "text": "Ferit Edgü",
+     "aliases": [],
+     "pop": 1.29
+    },
+    {
+     "text": "Mustafa Kutlu",
+     "aliases": [],
+     "pop": 1.17
+    },
+    {
+     "text": "Rasim Özdenören",
+     "aliases": [],
+     "pop": 1.07
+    },
+    {
+     "text": "Sevgi Soysal",
+     "aliases": [],
+     "pop": 0.99
+    },
+    {
+     "text": "Nezihe Meriç",
+     "aliases": [],
+     "pop": 0.91
+    },
+    {
+     "text": "Selim İleri",
+     "aliases": [],
+     "pop": 0.84
+    },
+    {
+     "text": "Murathan Mungan",
+     "aliases": [],
+     "pop": 0.79
+    },
+    {
+     "text": "Hasan Ali Toptaş",
+     "aliases": [],
+     "pop": 0.74
+    },
+    {
+     "text": "Refik Halit Karay",
+     "aliases": [],
+     "pop": 0.69
+    },
+    {
+     "text": "Necati Tosuner",
+     "aliases": [],
+     "pop": 0.65
+    },
+    {
+     "text": "Samim Kocagöz",
+     "aliases": [],
+     "pop": 0.61
+    },
+    {
+     "text": "Fakir Baykurt",
+     "aliases": [],
+     "pop": 0.58
+    },
+    {
+     "text": "Leyla Erbil",
+     "aliases": [],
+     "pop": 0.55
+    },
+    {
+     "text": "Oktay Akbal",
+     "aliases": [],
+     "pop": 0.52
+    },
+    {
+     "text": "Tarık Dursun K.",
+     "aliases": [
+      "Tarık Dursun"
+     ],
+     "pop": 0.5
+    },
+    {
+     "text": "Bekir Yıldız",
+     "aliases": [],
+     "pop": 0.47
+    },
+    {
+     "text": "Feyza Hepçilingirler",
+     "aliases": [],
+     "pop": 0.45
+    },
+    {
+     "text": "Cemil Kavukçu",
+     "aliases": [],
+     "pop": 0.43
+    },
+    {
+     "text": "Ahmet Hamdi Tanpınar",
+     "aliases": [],
+     "pop": 0.41
+    }
+   ]
+  }
+ ]
+}

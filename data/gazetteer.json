@@ -1,0 +1,2753 @@
+{
+ "entries": [
+  {
+   "text": "İstanbul",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Ankara",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "İzmir",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Bursa",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Antalya",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Trabzon",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Adana",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Konya",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Eskişehir",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Samsun",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Gaziantep",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": [
+    "Antep"
+   ]
+  },
+  {
+   "text": "Kayseri",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Mersin",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": [
+    "İçel"
+   ]
+  },
+  {
+   "text": "Diyarbakır",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Erzurum",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Rize",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Muğla",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Denizli",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Hatay",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Sakarya",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Kocaeli",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": [
+    "İzmit"
+   ]
+  },
+  {
+   "text": "Van",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Malatya",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Sivas",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Edirne",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Çanakkale",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Balıkesir",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Manisa",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Aydın",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Tekirdağ",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Şanlıurfa",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": [
+    "Urfa"
+   ]
+  },
+  {
+   "text": "Kahramanmaraş",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": [
+    "Maraş",
+    "K. Maraş"
+   ]
+  },
+  {
+   "text": "Ordu",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Giresun",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Zonguldak",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Bolu",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Afyonkarahisar",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": [
+    "Afyon"
+   ]
+  },
+  {
+   "text": "Isparta",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Kütahya",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Elazığ",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Mardin",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Kastamonu",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Sinop",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Yalova",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Artvin",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Nevşehir",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Amasya",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Tokat",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Çorum",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Kars",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Ağrı",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Uşak",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Düzce",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Karabük",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Bartın",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Aksaray",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Niğde",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Karaman",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Kırşehir",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Kırıkkale",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Yozgat",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Çankırı",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Bilecik",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Burdur",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Osmaniye",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Kırklareli",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Batman",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Siirt",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Bitlis",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Muş",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Bingöl",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Tunceli",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": [
+    "Dersim"
+   ]
+  },
+  {
+   "text": "Erzincan",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Gümüşhane",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Bayburt",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Ardahan",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Iğdır",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Hakkari",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": [
+    "Hakkâri"
+   ]
+  },
+  {
+   "text": "Şırnak",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Adıyaman",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Kilis",
+   "desc": "Türkiye’nin bir ili",
+   "aliases": []
+  },
+  {
+   "text": "Kadıköy",
+   "desc": "İstanbul’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Beşiktaş",
+   "desc": "İstanbul’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Üsküdar",
+   "desc": "İstanbul’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Fatih",
+   "desc": "İstanbul’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Beyoğlu",
+   "desc": "İstanbul’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Şişli",
+   "desc": "İstanbul’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Bakırköy",
+   "desc": "İstanbul’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Sarıyer",
+   "desc": "İstanbul’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Kartal",
+   "desc": "İstanbul’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Pendik",
+   "desc": "İstanbul’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Maltepe",
+   "desc": "İstanbul’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Ataşehir",
+   "desc": "İstanbul’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Ümraniye",
+   "desc": "İstanbul’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Esenyurt",
+   "desc": "İstanbul’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Beylikdüzü",
+   "desc": "İstanbul’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Bağcılar",
+   "desc": "İstanbul’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Zeytinburnu",
+   "desc": "İstanbul’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Bahçelievler",
+   "desc": "İstanbul’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Küçükçekmece",
+   "desc": "İstanbul’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Büyükçekmece",
+   "desc": "İstanbul’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Avcılar",
+   "desc": "İstanbul’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Beykoz",
+   "desc": "İstanbul’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Eyüpsultan",
+   "desc": "İstanbul’un bir ilçesi",
+   "aliases": [
+    "Eyüp"
+   ]
+  },
+  {
+   "text": "Kağıthane",
+   "desc": "İstanbul’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Tuzla",
+   "desc": "İstanbul’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Şile",
+   "desc": "İstanbul’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Silivri",
+   "desc": "İstanbul’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Adalar",
+   "desc": "İstanbul’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Gaziosmanpaşa",
+   "desc": "İstanbul’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Esenler",
+   "desc": "İstanbul’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Güngören",
+   "desc": "İstanbul’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Bayrampaşa",
+   "desc": "İstanbul’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Başakşehir",
+   "desc": "İstanbul’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Sultanbeyli",
+   "desc": "İstanbul’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Sancaktepe",
+   "desc": "İstanbul’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Çekmeköy",
+   "desc": "İstanbul’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Arnavutköy",
+   "desc": "İstanbul’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Çatalca",
+   "desc": "İstanbul’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Sultangazi",
+   "desc": "İstanbul’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Çankaya",
+   "desc": "Ankara’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Keçiören",
+   "desc": "Ankara’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Yenimahalle",
+   "desc": "Ankara’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Mamak",
+   "desc": "Ankara’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Etimesgut",
+   "desc": "Ankara’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Sincan",
+   "desc": "Ankara’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Polatlı",
+   "desc": "Ankara’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Gölbaşı",
+   "desc": "Ankara’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Altındağ",
+   "desc": "Ankara’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Beypazarı",
+   "desc": "Ankara’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Pursaklar",
+   "desc": "Ankara’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Kızılcahamam",
+   "desc": "Ankara’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Çubuk",
+   "desc": "Ankara’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Elmadağ",
+   "desc": "Ankara’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Kahramankazan",
+   "desc": "Ankara’nın bir ilçesi",
+   "aliases": [
+    "Kazan"
+   ]
+  },
+  {
+   "text": "Akyurt",
+   "desc": "Ankara’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Ayaş",
+   "desc": "Ankara’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Nallıhan",
+   "desc": "Ankara’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Haymana",
+   "desc": "Ankara’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Kalecik",
+   "desc": "Ankara’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Şereflikoçhisar",
+   "desc": "Ankara’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Güdül",
+   "desc": "Ankara’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Bala",
+   "desc": "Ankara’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Çamlıdere",
+   "desc": "Ankara’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Evren",
+   "desc": "Ankara’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Karşıyaka",
+   "desc": "İzmir’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Bornova",
+   "desc": "İzmir’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Konak",
+   "desc": "İzmir’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Buca",
+   "desc": "İzmir’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Çeşme",
+   "desc": "İzmir’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Urla",
+   "desc": "İzmir’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Bayraklı",
+   "desc": "İzmir’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Çiğli",
+   "desc": "İzmir’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Gaziemir",
+   "desc": "İzmir’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Narlıdere",
+   "desc": "İzmir’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Balçova",
+   "desc": "İzmir’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Seferihisar",
+   "desc": "İzmir’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Foça",
+   "desc": "İzmir’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Menemen",
+   "desc": "İzmir’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Torbalı",
+   "desc": "İzmir’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Ödemiş",
+   "desc": "İzmir’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Bergama",
+   "desc": "İzmir’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Dikili",
+   "desc": "İzmir’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Selçuk",
+   "desc": "İzmir’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Tire",
+   "desc": "İzmir’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Menderes",
+   "desc": "İzmir’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Karaburun",
+   "desc": "İzmir’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Güzelbahçe",
+   "desc": "İzmir’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Aliağa",
+   "desc": "İzmir’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Kemalpaşa",
+   "desc": "İzmir’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Karabağlar",
+   "desc": "İzmir’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Bayındır",
+   "desc": "İzmir’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Kiraz",
+   "desc": "İzmir’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Kınık",
+   "desc": "İzmir’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Beydağ",
+   "desc": "İzmir’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Alanya",
+   "desc": "Antalya’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Manavgat",
+   "desc": "Antalya’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Kemer",
+   "desc": "Antalya’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Kaş",
+   "desc": "Antalya’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Muratpaşa",
+   "desc": "Antalya’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Konyaaltı",
+   "desc": "Antalya’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Serik",
+   "desc": "Antalya’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Kepez",
+   "desc": "Antalya’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Finike",
+   "desc": "Antalya’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Kumluca",
+   "desc": "Antalya’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Demre",
+   "desc": "Antalya’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Gazipaşa",
+   "desc": "Antalya’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Aksu",
+   "desc": "Antalya’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Döşemealtı",
+   "desc": "Antalya’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Elmalı",
+   "desc": "Antalya’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Korkuteli",
+   "desc": "Antalya’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Akseki",
+   "desc": "Antalya’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "İbradı",
+   "desc": "Antalya’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Gündoğmuş",
+   "desc": "Antalya’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Bodrum",
+   "desc": "Muğla’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Marmaris",
+   "desc": "Muğla’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Fethiye",
+   "desc": "Muğla’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Datça",
+   "desc": "Muğla’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Dalaman",
+   "desc": "Muğla’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Milas",
+   "desc": "Muğla’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Köyceğiz",
+   "desc": "Muğla’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Ortaca",
+   "desc": "Muğla’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Menteşe",
+   "desc": "Muğla’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Ula",
+   "desc": "Muğla’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Yatağan",
+   "desc": "Muğla’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Seydikemer",
+   "desc": "Muğla’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Kavaklıdere",
+   "desc": "Muğla’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Nilüfer",
+   "desc": "Bursa’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Osmangazi",
+   "desc": "Bursa’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "İnegöl",
+   "desc": "Bursa’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Mudanya",
+   "desc": "Bursa’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Gemlik",
+   "desc": "Bursa’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Yıldırım",
+   "desc": "Bursa’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "İznik",
+   "desc": "Bursa’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Mustafakemalpaşa",
+   "desc": "Bursa’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Karacabey",
+   "desc": "Bursa’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Orhangazi",
+   "desc": "Bursa’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Gürsu",
+   "desc": "Bursa’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Kestel",
+   "desc": "Bursa’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Yenişehir",
+   "desc": "Bursa’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Orhaneli",
+   "desc": "Bursa’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Keles",
+   "desc": "Bursa’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Harmancık",
+   "desc": "Bursa’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Büyükorhan",
+   "desc": "Bursa’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Kartepe",
+   "desc": "Kocaeli’nin bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Gebze",
+   "desc": "Kocaeli’nin bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Gölcük",
+   "desc": "Kocaeli’nin bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Körfez",
+   "desc": "Kocaeli’nin bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Derince",
+   "desc": "Kocaeli’nin bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Darıca",
+   "desc": "Kocaeli’nin bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Çayırova",
+   "desc": "Kocaeli’nin bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Dilovası",
+   "desc": "Kocaeli’nin bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Başiskele",
+   "desc": "Kocaeli’nin bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Kandıra",
+   "desc": "Kocaeli’nin bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Karamürsel",
+   "desc": "Kocaeli’nin bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Adapazarı",
+   "desc": "Sakarya’nın merkez ilçesi; il adı Sakarya",
+   "aliases": []
+  },
+  {
+   "text": "Serdivan",
+   "desc": "Sakarya’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Akyazı",
+   "desc": "Sakarya’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Hendek",
+   "desc": "Sakarya’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Karasu",
+   "desc": "Sakarya’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Sapanca",
+   "desc": "Sakarya’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Antakya",
+   "desc": "Hatay’ın merkez ilçesi; il adı Hatay",
+   "aliases": []
+  },
+  {
+   "text": "İskenderun",
+   "desc": "Hatay’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Dörtyol",
+   "desc": "Hatay’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Samandağ",
+   "desc": "Hatay’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Reyhanlı",
+   "desc": "Hatay’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Arsuz",
+   "desc": "Hatay’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Ereğli",
+   "desc": "hem Konya’nın hem Zonguldak’ın ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Akşehir",
+   "desc": "Konya’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Beyşehir",
+   "desc": "Konya’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Karapınar",
+   "desc": "Konya’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Seydişehir",
+   "desc": "Konya’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Cihanbeyli",
+   "desc": "Konya’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Selçuklu",
+   "desc": "Konya’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Meram",
+   "desc": "Konya’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Karatay",
+   "desc": "Konya’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Çaycuma",
+   "desc": "Zonguldak’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Devrek",
+   "desc": "Zonguldak’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Alaplı",
+   "desc": "Zonguldak’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Kozlu",
+   "desc": "Zonguldak’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Tarsus",
+   "desc": "Mersin’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Silifke",
+   "desc": "Mersin’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Anamur",
+   "desc": "Mersin’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Erdemli",
+   "desc": "Mersin’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Mezitli",
+   "desc": "Mersin’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Akdeniz",
+   "desc": "Mersin’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Ceyhan",
+   "desc": "Adana’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Kozan",
+   "desc": "Adana’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Seyhan",
+   "desc": "Adana’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Yüreğir",
+   "desc": "Adana’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Çukurova",
+   "desc": "Adana’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Sarıçam",
+   "desc": "Adana’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Ayvalık",
+   "desc": "Balıkesir’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Edremit",
+   "desc": "Balıkesir’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Bandırma",
+   "desc": "Balıkesir’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Gönen",
+   "desc": "Balıkesir’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Burhaniye",
+   "desc": "Balıkesir’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Erdek",
+   "desc": "Balıkesir’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Marmara",
+   "desc": "Balıkesir’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Gelibolu",
+   "desc": "Çanakkale’nin bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Ayvacık",
+   "desc": "Çanakkale’nin bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Biga",
+   "desc": "Çanakkale’nin bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Çan",
+   "desc": "Çanakkale’nin bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Ezine",
+   "desc": "Çanakkale’nin bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Eceabat",
+   "desc": "Çanakkale’nin bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Gökçeada",
+   "desc": "Çanakkale’nin bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Bozcaada",
+   "desc": "Çanakkale’nin bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Kuşadası",
+   "desc": "Aydın’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Didim",
+   "desc": "Aydın’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Söke",
+   "desc": "Aydın’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Nazilli",
+   "desc": "Aydın’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Efeler",
+   "desc": "Aydın’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Germencik",
+   "desc": "Aydın’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Akhisar",
+   "desc": "Manisa’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Turgutlu",
+   "desc": "Manisa’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Salihli",
+   "desc": "Manisa’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Alaşehir",
+   "desc": "Manisa’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Soma",
+   "desc": "Manisa’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Yunusemre",
+   "desc": "Manisa’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Şehzadeler",
+   "desc": "Manisa’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Akçaabat",
+   "desc": "Trabzon’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Of",
+   "desc": "Trabzon’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Sürmene",
+   "desc": "Trabzon’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Maçka",
+   "desc": "Trabzon’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Araklı",
+   "desc": "Trabzon’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Vakfıkebir",
+   "desc": "Trabzon’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Yomra",
+   "desc": "Trabzon’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Ortahisar",
+   "desc": "Trabzon’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Bafra",
+   "desc": "Samsun’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Çarşamba",
+   "desc": "Samsun’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Atakum",
+   "desc": "Samsun’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "İlkadım",
+   "desc": "Samsun’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Canik",
+   "desc": "Samsun’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Terme",
+   "desc": "Samsun’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Vezirköprü",
+   "desc": "Samsun’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Ünye",
+   "desc": "Ordu’nun bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Fatsa",
+   "desc": "Ordu’nun bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Altınordu",
+   "desc": "Ordu’nun bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Perşembe",
+   "desc": "Ordu’nun bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Ardeşen",
+   "desc": "Rize’nin bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Çamlıhemşin",
+   "desc": "Rize’nin bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Pazar",
+   "desc": "Rize’nin bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Fındıklı",
+   "desc": "Rize’nin bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Çayeli",
+   "desc": "Rize’nin bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Siverek",
+   "desc": "Şanlıurfa’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Viranşehir",
+   "desc": "Şanlıurfa’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Birecik",
+   "desc": "Şanlıurfa’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Harran",
+   "desc": "Şanlıurfa’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Suruç",
+   "desc": "Şanlıurfa’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Eyyübiye",
+   "desc": "Şanlıurfa’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Haliliye",
+   "desc": "Şanlıurfa’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Midyat",
+   "desc": "Mardin’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Nusaybin",
+   "desc": "Mardin’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Kızıltepe",
+   "desc": "Mardin’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Artuklu",
+   "desc": "Mardin’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Dara",
+   "desc": "Mardin’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Cizre",
+   "desc": "Şırnak’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Silopi",
+   "desc": "Şırnak’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "İdil",
+   "desc": "Şırnak’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Elbistan",
+   "desc": "Kahramanmaraş’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Afşin",
+   "desc": "Kahramanmaraş’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Pazarcık",
+   "desc": "Kahramanmaraş’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Dulkadiroğlu",
+   "desc": "Kahramanmaraş’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Onikişubat",
+   "desc": "Kahramanmaraş’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Nizip",
+   "desc": "Gaziantep’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Şahinbey",
+   "desc": "Gaziantep’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Şehitkamil",
+   "desc": "Gaziantep’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "İslahiye",
+   "desc": "Gaziantep’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Talas",
+   "desc": "Kayseri’nin bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Melikgazi",
+   "desc": "Kayseri’nin bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Kocasinan",
+   "desc": "Kayseri’nin bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Develi",
+   "desc": "Kayseri’nin bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "İncesu",
+   "desc": "Kayseri’nin bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Ürgüp",
+   "desc": "Nevşehir’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Avanos",
+   "desc": "Nevşehir’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Göreme",
+   "desc": "Nevşehir’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Uçhisar",
+   "desc": "Nevşehir’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Derinkuyu",
+   "desc": "Nevşehir’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Gerede",
+   "desc": "Bolu’nun bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Mengen",
+   "desc": "Bolu’nun bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Mudurnu",
+   "desc": "Bolu’nun bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Göynük",
+   "desc": "Bolu’nun bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Safranbolu",
+   "desc": "Karabük’ün bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Odunpazarı",
+   "desc": "Eskişehir’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Tepebaşı",
+   "desc": "Eskişehir’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Sivrihisar",
+   "desc": "Eskişehir’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Pamukkale",
+   "desc": "Denizli’nin bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Merkezefendi",
+   "desc": "Denizli’nin bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Çivril",
+   "desc": "Denizli’nin bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Buldan",
+   "desc": "Denizli’nin bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Çorlu",
+   "desc": "Tekirdağ’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Çerkezköy",
+   "desc": "Tekirdağ’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Süleymanpaşa",
+   "desc": "Tekirdağ’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Şarköy",
+   "desc": "Tekirdağ’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Malkara",
+   "desc": "Tekirdağ’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Keşan",
+   "desc": "Edirne’nin bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Uzunköprü",
+   "desc": "Edirne’nin bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Enez",
+   "desc": "Edirne’nin bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "İpsala",
+   "desc": "Edirne’nin bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Lüleburgaz",
+   "desc": "Kırklareli’nin bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Babaeski",
+   "desc": "Kırklareli’nin bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Vize",
+   "desc": "Kırklareli’nin bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Demirköy",
+   "desc": "Kırklareli’nin bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Bağlar",
+   "desc": "Diyarbakır’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Kayapınar",
+   "desc": "Diyarbakır’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Sur",
+   "desc": "Diyarbakır’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Ergani",
+   "desc": "Diyarbakır’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Silvan",
+   "desc": "Diyarbakır’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Bismil",
+   "desc": "Diyarbakır’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Erciş",
+   "desc": "Van’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Tuşba",
+   "desc": "Van’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "İpekyolu",
+   "desc": "Van’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Muradiye",
+   "desc": "Van’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Yakutiye",
+   "desc": "Erzurum’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Palandöken",
+   "desc": "Erzurum’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Aziziye",
+   "desc": "Erzurum’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Oltu",
+   "desc": "Erzurum’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Horasan",
+   "desc": "Erzurum’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Battalgazi",
+   "desc": "Malatya’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Yeşilyurt",
+   "desc": "Malatya’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Darende",
+   "desc": "Malatya’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Sarıkamış",
+   "desc": "Kars’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Kağızman",
+   "desc": "Kars’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Eğirdir",
+   "desc": "Isparta’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Yalvaç",
+   "desc": "Isparta’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Sandıklı",
+   "desc": "Afyonkarahisar’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Bolvadin",
+   "desc": "Afyonkarahisar’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Dinar",
+   "desc": "Afyonkarahisar’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Tavşanlı",
+   "desc": "Kütahya’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Simav",
+   "desc": "Kütahya’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Gediz",
+   "desc": "Kütahya’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Banaz",
+   "desc": "Uşak’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Eşme",
+   "desc": "Uşak’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Bucak",
+   "desc": "Burdur’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Akçakoca",
+   "desc": "Düzce’nin bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Amasra",
+   "desc": "Bartın’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Boyabat",
+   "desc": "Sinop’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Gerze",
+   "desc": "Sinop’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Bulancak",
+   "desc": "Giresun’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Espiye",
+   "desc": "Giresun’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Tirebolu",
+   "desc": "Giresun’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Hopa",
+   "desc": "Artvin’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Arhavi",
+   "desc": "Artvin’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Borçka",
+   "desc": "Artvin’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Yusufeli",
+   "desc": "Artvin’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Çınarcık",
+   "desc": "Yalova’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Termal",
+   "desc": "Yalova’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Bozüyük",
+   "desc": "Bilecik’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Söğüt",
+   "desc": "Bilecik’in bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Tosya",
+   "desc": "Kastamonu’nun bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "İnebolu",
+   "desc": "Kastamonu’nun bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Cide",
+   "desc": "Kastamonu’nun bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Ihlara",
+   "desc": "Aksaray’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Güzelyurt",
+   "desc": "Aksaray’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Kadirli",
+   "desc": "Osmaniye’nin bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Erbaa",
+   "desc": "Tokat’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Niksar",
+   "desc": "Tokat’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Turhal",
+   "desc": "Tokat’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Zile",
+   "desc": "Tokat’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Merzifon",
+   "desc": "Amasya’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Suluova",
+   "desc": "Amasya’nın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Sungurlu",
+   "desc": "Çorum’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "İskilip",
+   "desc": "Çorum’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Alaca",
+   "desc": "Çorum’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Osmancık",
+   "desc": "Çorum’un bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Divriği",
+   "desc": "Sivas’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Zara",
+   "desc": "Sivas’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Şarkışla",
+   "desc": "Sivas’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Suşehri",
+   "desc": "Sivas’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Sorgun",
+   "desc": "Yozgat’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Akdağmadeni",
+   "desc": "Yozgat’ın bir ilçesi",
+   "aliases": []
+  },
+  {
+   "text": "Almanya",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Fransa",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "İngiltere",
+   "desc": "bir ülke",
+   "aliases": [
+    "Birleşik Krallık"
+   ]
+  },
+  {
+   "text": "İtalya",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "İspanya",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Portekiz",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Hollanda",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Belçika",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Avusturya",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "İsviçre",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Yunanistan",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Bulgaristan",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Gürcistan",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Ermenistan",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Azerbaycan",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "İran",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Irak",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Suriye",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Rusya",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Ukrayna",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Polonya",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Romanya",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Macaristan",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Sırbistan",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Bosna Hersek",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Arnavutluk",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Kuzey Makedonya",
+   "desc": "bir ülke",
+   "aliases": [
+    "Makedonya"
+   ]
+  },
+  {
+   "text": "Hırvatistan",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Slovenya",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Çekya",
+   "desc": "bir ülke",
+   "aliases": [
+    "Çek Cumhuriyeti"
+   ]
+  },
+  {
+   "text": "Slovakya",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Danimarka",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "İsveç",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Norveç",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Finlandiya",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "İrlanda",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "İzlanda",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Amerika",
+   "desc": "bir ülke",
+   "aliases": [
+    "ABD",
+    "Amerika Birleşik Devletleri"
+   ]
+  },
+  {
+   "text": "Kanada",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Meksika",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Brezilya",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Arjantin",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Şili",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Kolombiya",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Peru",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Avustralya",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Yeni Zelanda",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Japonya",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Çin",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Hindistan",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Pakistan",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Afganistan",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Kazakistan",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Özbekistan",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Türkmenistan",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Kırgızistan",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Tacikistan",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Moğolistan",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Güney Kore",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Kuzey Kore",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Endonezya",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Malezya",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Tayland",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Vietnam",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Filipinler",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Mısır",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Libya",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Tunus",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Cezayir",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Fas",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Suudi Arabistan",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Katar",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Kuveyt",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Ürdün",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Lübnan",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "İsrail",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Filistin",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Yemen",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Umman",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Birleşik Arap Emirlikleri",
+   "desc": "bir ülke",
+   "aliases": [
+    "BAE"
+   ]
+  },
+  {
+   "text": "Nijerya",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Güney Afrika",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Etiyopya",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Kenya",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Somali",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Sudan",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Kıbrıs",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "KKTC",
+   "desc": "bir ülke",
+   "aliases": []
+  },
+  {
+   "text": "Kapadokya",
+   "desc": "bir bölge (Nevşehir çevresi)",
+   "aliases": []
+  },
+  {
+   "text": "Marmara Bölgesi",
+   "desc": "bir bölge",
+   "aliases": [
+    "Marmara"
+   ]
+  },
+  {
+   "text": "Akdeniz Bölgesi",
+   "desc": "bir bölge",
+   "aliases": []
+  },
+  {
+   "text": "Karadeniz Bölgesi",
+   "desc": "bir bölge",
+   "aliases": []
+  }
+ ]
+}

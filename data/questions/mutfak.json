@@ -1,0 +1,2392 @@
+{
+ "category": "mutfak",
+ "questions": [
+  {
+   "id": "mutfak-kebap",
+   "prompt": "Bir kebap çeşidi söyle.",
+   "setType": "curated",
+   "pattern": "kebab",
+   "popSource": "estimate",
+   "suffixes": [
+    "kebabı",
+    "kebap"
+   ],
+   "answers": [
+    {
+     "text": "Adana kebap",
+     "aliases": [
+      "Adana"
+     ],
+     "pop": 35.97
+    },
+    {
+     "text": "İskender",
+     "aliases": [
+      "Bursa kebabı"
+     ],
+     "pop": 14.61
+    },
+    {
+     "text": "Urfa kebap",
+     "aliases": [
+      "Urfa"
+     ],
+     "pop": 8.62
+    },
+    {
+     "text": "Döner",
+     "aliases": [],
+     "pop": 5.93
+    },
+    {
+     "text": "Şiş kebap",
+     "aliases": [
+      "Şiş"
+     ],
+     "pop": 4.43
+    },
+    {
+     "text": "Beyti",
+     "aliases": [],
+     "pop": 3.5
+    },
+    {
+     "text": "Patlıcan kebabı",
+     "aliases": [],
+     "pop": 2.86
+    },
+    {
+     "text": "Tavuk şiş",
+     "aliases": [],
+     "pop": 2.4
+    },
+    {
+     "text": "Çöp şiş",
+     "aliases": [],
+     "pop": 2.06
+    },
+    {
+     "text": "Testi kebabı",
+     "aliases": [],
+     "pop": 1.8
+    },
+    {
+     "text": "Ali Nazik",
+     "aliases": [],
+     "pop": 1.59,
+     "note": "Gaziantep’ten; közlenmiş patlıcanlı yoğurt üstünde kıyma."
+    },
+    {
+     "text": "Cağ kebabı",
+     "aliases": [
+      "Cağ"
+     ],
+     "pop": 1.42,
+     "note": "Erzurum’un yatay döneri; şişle yenir."
+    },
+    {
+     "text": "Tandır",
+     "aliases": [],
+     "pop": 1.28
+    },
+    {
+     "text": "Tokat kebabı",
+     "aliases": [],
+     "pop": 1.16
+    },
+    {
+     "text": "Kuyu kebabı",
+     "aliases": [],
+     "pop": 1.06
+    },
+    {
+     "text": "Orman kebabı",
+     "aliases": [],
+     "pop": 0.97
+    },
+    {
+     "text": "Kağıt kebabı",
+     "aliases": [],
+     "pop": 0.9
+    },
+    {
+     "text": "Tas kebabı",
+     "aliases": [],
+     "pop": 0.83
+    },
+    {
+     "text": "Halep işi",
+     "aliases": [],
+     "pop": 0.78
+    },
+    {
+     "text": "Simit kebabı",
+     "aliases": [],
+     "pop": 0.73
+    },
+    {
+     "text": "Yoğurtlu kebap",
+     "aliases": [],
+     "pop": 0.68
+    },
+    {
+     "text": "Fıstıklı kebap",
+     "aliases": [],
+     "pop": 0.64
+    },
+    {
+     "text": "Ciğer şiş",
+     "aliases": [
+      "Ciğer kebabı"
+     ],
+     "pop": 0.61
+    },
+    {
+     "text": "Kiremit kebabı",
+     "aliases": [],
+     "pop": 0.57
+    },
+    {
+     "text": "Çökertme kebabı",
+     "aliases": [],
+     "pop": 0.54
+    },
+    {
+     "text": "Kuşbaşı",
+     "aliases": [],
+     "pop": 0.52
+    },
+    {
+     "text": "Kaburga dolması",
+     "aliases": [],
+     "pop": 0.49
+    },
+    {
+     "text": "Sac kavurma",
+     "aliases": [],
+     "pop": 0.47
+    },
+    {
+     "text": "Kılıç şiş",
+     "aliases": [],
+     "pop": 0.45
+    },
+    {
+     "text": "Kebab-ı Mahşi",
+     "aliases": [],
+     "pop": 0.43
+    },
+    {
+     "text": "Elbasan tava",
+     "aliases": [],
+     "pop": 0.41
+    },
+    {
+     "text": "Tepsi kebabı",
+     "aliases": [],
+     "pop": 0.39
+    },
+    {
+     "text": "Haşhaşlı kebap",
+     "aliases": [],
+     "pop": 0.38
+    },
+    {
+     "text": "Kemikli kebap",
+     "aliases": [
+      "Kemik kebabı"
+     ],
+     "pop": 0.36
+    }
+   ]
+  },
+  {
+   "id": "mutfak-tatli",
+   "prompt": "Bir Türk tatlısı söyle.",
+   "setType": "curated",
+   "pattern": "dessert",
+   "popSource": "estimate",
+   "suffixes": [
+    "tatlısı"
+   ],
+   "answers": [
+    {
+     "text": "Baklava",
+     "aliases": [],
+     "pop": 28.51
+    },
+    {
+     "text": "Künefe",
+     "aliases": [],
+     "pop": 12.85
+    },
+    {
+     "text": "Sütlaç",
+     "aliases": [],
+     "pop": 8.06
+    },
+    {
+     "text": "Kazandibi",
+     "aliases": [],
+     "pop": 5.79
+    },
+    {
+     "text": "Revani",
+     "aliases": [],
+     "pop": 4.47
+    },
+    {
+     "text": "Lokum",
+     "aliases": [],
+     "pop": 3.63
+    },
+    {
+     "text": "Tulumba",
+     "aliases": [],
+     "pop": 3.04
+    },
+    {
+     "text": "Şekerpare",
+     "aliases": [],
+     "pop": 2.6
+    },
+    {
+     "text": "Aşure",
+     "aliases": [],
+     "pop": 2.27,
+     "note": "Nuh’un gemisinden kalanlarla yapıldığı anlatılır; komşulara dağıtılır."
+    },
+    {
+     "text": "Güllaç",
+     "aliases": [],
+     "pop": 2.01
+    },
+    {
+     "text": "Kadayıf",
+     "aliases": [],
+     "pop": 1.8
+    },
+    {
+     "text": "Tavuk göğsü",
+     "aliases": [],
+     "pop": 1.63
+    },
+    {
+     "text": "Helva",
+     "aliases": [],
+     "pop": 1.49
+    },
+    {
+     "text": "İrmik helvası",
+     "aliases": [],
+     "pop": 1.37
+    },
+    {
+     "text": "Kabak tatlısı",
+     "aliases": [],
+     "pop": 1.26
+    },
+    {
+     "text": "Lokma",
+     "aliases": [],
+     "pop": 1.17
+    },
+    {
+     "text": "Muhallebi",
+     "aliases": [],
+     "pop": 1.09
+    },
+    {
+     "text": "Ayva tatlısı",
+     "aliases": [],
+     "pop": 1.02
+    },
+    {
+     "text": "Keşkül",
+     "aliases": [],
+     "pop": 0.96
+    },
+    {
+     "text": "Katmer",
+     "aliases": [],
+     "pop": 0.9
+    },
+    {
+     "text": "Kemalpaşa",
+     "aliases": [],
+     "pop": 0.86
+    },
+    {
+     "text": "Höşmerim",
+     "aliases": [],
+     "pop": 0.81
+    },
+    {
+     "text": "Trileçe",
+     "aliases": [],
+     "pop": 0.77
+    },
+    {
+     "text": "Supangle",
+     "aliases": [],
+     "pop": 0.73
+    },
+    {
+     "text": "Profiterol",
+     "aliases": [],
+     "pop": 0.7
+    },
+    {
+     "text": "Zerde",
+     "aliases": [],
+     "pop": 0.67
+    },
+    {
+     "text": "Hanım göbeği",
+     "aliases": [],
+     "pop": 0.64
+    },
+    {
+     "text": "Dilber dudağı",
+     "aliases": [],
+     "pop": 0.61
+    },
+    {
+     "text": "Saray sarması",
+     "aliases": [],
+     "pop": 0.59
+    },
+    {
+     "text": "Şöbiyet",
+     "aliases": [],
+     "pop": 0.57
+    },
+    {
+     "text": "Fıstık sarma",
+     "aliases": [],
+     "pop": 0.54
+    },
+    {
+     "text": "Sarığı burma",
+     "aliases": [],
+     "pop": 0.52
+    },
+    {
+     "text": "Pişmaniye",
+     "aliases": [],
+     "pop": 0.51
+    },
+    {
+     "text": "Cezerye",
+     "aliases": [],
+     "pop": 0.49
+    },
+    {
+     "text": "Kalburabastı",
+     "aliases": [],
+     "pop": 0.47,
+     "note": "Adını hamurun kalbura bastırılarak şekillenmesinden alır."
+    },
+    {
+     "text": "Peynir tatlısı",
+     "aliases": [],
+     "pop": 0.46
+    },
+    {
+     "text": "Laz böreği",
+     "aliases": [],
+     "pop": 0.44
+    },
+    {
+     "text": "Ekmek kadayıfı",
+     "aliases": [],
+     "pop": 0.43
+    },
+    {
+     "text": "Tel kadayıf",
+     "aliases": [],
+     "pop": 0.42
+    },
+    {
+     "text": "Sakızlı muhallebi",
+     "aliases": [],
+     "pop": 0.4
+    },
+    {
+     "text": "Kaymaklı ekmek kadayıfı",
+     "aliases": [],
+     "pop": 0.39
+    },
+    {
+     "text": "Paluze",
+     "aliases": [],
+     "pop": 0.38
+    },
+    {
+     "text": "Gaziantep Burma kadayıf",
+     "aliases": [
+      "Burma kadayıf"
+     ],
+     "pop": 0.37
+    },
+    {
+     "text": "Halka tatlı",
+     "aliases": [],
+     "pop": 0.36
+    },
+    {
+     "text": "Un helvası",
+     "aliases": [],
+     "pop": 0.35
+    },
+    {
+     "text": "Cevizli sucuk",
+     "aliases": [
+      "Pestil"
+     ],
+     "pop": 0.34
+    }
+   ]
+  },
+  {
+   "id": "mutfak-corba",
+   "prompt": "Bir çorba çeşidi söyle.",
+   "setType": "curated",
+   "pattern": "soup",
+   "popSource": "estimate",
+   "suffixes": [
+    "çorbası"
+   ],
+   "answers": [
+    {
+     "text": "Mercimek",
+     "aliases": [],
+     "pop": 35.6
+    },
+    {
+     "text": "Ezogelin",
+     "aliases": [],
+     "pop": 14.46,
+     "note": "Adını Gaziantep’li Ezo Gelin’den aldığı anlatılır."
+    },
+    {
+     "text": "Tarhana",
+     "aliases": [],
+     "pop": 8.53
+    },
+    {
+     "text": "Yayla",
+     "aliases": [],
+     "pop": 5.87
+    },
+    {
+     "text": "İşkembe",
+     "aliases": [],
+     "pop": 4.39
+    },
+    {
+     "text": "Domates",
+     "aliases": [],
+     "pop": 3.46
+    },
+    {
+     "text": "Tavuk suyu",
+     "aliases": [
+      "Tavuk"
+     ],
+     "pop": 2.83
+    },
+    {
+     "text": "Kelle paça",
+     "aliases": [
+      "Paça"
+     ],
+     "pop": 2.38
+    },
+    {
+     "text": "Düğün çorbası",
+     "aliases": [
+      "Düğün"
+     ],
+     "pop": 2.04
+    },
+    {
+     "text": "Şehriye",
+     "aliases": [],
+     "pop": 1.78
+    },
+    {
+     "text": "Mantar",
+     "aliases": [],
+     "pop": 1.57
+    },
+    {
+     "text": "Sebze",
+     "aliases": [],
+     "pop": 1.4
+    },
+    {
+     "text": "Toyga",
+     "aliases": [],
+     "pop": 1.26
+    },
+    {
+     "text": "Beyran",
+     "aliases": [],
+     "pop": 1.15
+    },
+    {
+     "text": "Analı kızlı",
+     "aliases": [],
+     "pop": 1.05
+    },
+    {
+     "text": "Lebeniye",
+     "aliases": [],
+     "pop": 0.96
+    },
+    {
+     "text": "Yüksük",
+     "aliases": [],
+     "pop": 0.89
+    },
+    {
+     "text": "Kesme",
+     "aliases": [],
+     "pop": 0.83
+    },
+    {
+     "text": "Balık",
+     "aliases": [],
+     "pop": 0.77
+    },
+    {
+     "text": "Arabaşı",
+     "aliases": [],
+     "pop": 0.72,
+     "note": "Konya’da kış gecelerinde, donmuş hamurla yenir."
+    },
+    {
+     "text": "Bamya",
+     "aliases": [],
+     "pop": 0.68
+    },
+    {
+     "text": "Un çorbası",
+     "aliases": [],
+     "pop": 0.64
+    },
+    {
+     "text": "Tutmaç",
+     "aliases": [],
+     "pop": 0.6
+    },
+    {
+     "text": "Malhıta",
+     "aliases": [],
+     "pop": 0.57
+    },
+    {
+     "text": "Kabak",
+     "aliases": [],
+     "pop": 0.54
+    },
+    {
+     "text": "Brokoli",
+     "aliases": [],
+     "pop": 0.51
+    },
+    {
+     "text": "Kremalı mantar",
+     "aliases": [],
+     "pop": 0.49
+    },
+    {
+     "text": "Sulu köfte",
+     "aliases": [],
+     "pop": 0.46
+    },
+    {
+     "text": "Ekşili köfte",
+     "aliases": [],
+     "pop": 0.44
+    },
+    {
+     "text": "Hamsi çorbası",
+     "aliases": [],
+     "pop": 0.42
+    },
+    {
+     "text": "Yarma",
+     "aliases": [],
+     "pop": 0.41
+    },
+    {
+     "text": "Mahluta",
+     "aliases": [],
+     "pop": 0.39
+    },
+    {
+     "text": "Hanımağa",
+     "aliases": [],
+     "pop": 0.37
+    },
+    {
+     "text": "Kuru fasulye çorbası",
+     "aliases": [],
+     "pop": 0.36
+    },
+    {
+     "text": "Erişte",
+     "aliases": [],
+     "pop": 0.35
+    },
+    {
+     "text": "Pirinç çorbası",
+     "aliases": [],
+     "pop": 0.33
+    },
+    {
+     "text": "Börülce çorbası",
+     "aliases": [],
+     "pop": 0.32
+    }
+   ]
+  },
+  {
+   "id": "mutfak-borek",
+   "prompt": "Bir börek çeşidi söyle.",
+   "setType": "curated",
+   "pattern": "borek",
+   "popSource": "estimate",
+   "suffixes": [
+    "böreği",
+    "börek"
+   ],
+   "answers": [
+    {
+     "text": "Su böreği",
+     "aliases": [],
+     "pop": 36.1
+    },
+    {
+     "text": "Sigara böreği",
+     "aliases": [],
+     "pop": 14.66
+    },
+    {
+     "text": "Kol böreği",
+     "aliases": [],
+     "pop": 8.65
+    },
+    {
+     "text": "Kıymalı börek",
+     "aliases": [],
+     "pop": 5.95
+    },
+    {
+     "text": "Peynirli börek",
+     "aliases": [],
+     "pop": 4.45
+    },
+    {
+     "text": "Ispanaklı börek",
+     "aliases": [],
+     "pop": 3.51
+    },
+    {
+     "text": "Patatesli börek",
+     "aliases": [],
+     "pop": 2.87
+    },
+    {
+     "text": "Talaş böreği",
+     "aliases": [],
+     "pop": 2.41
+    },
+    {
+     "text": "Paçanga böreği",
+     "aliases": [],
+     "pop": 2.07
+    },
+    {
+     "text": "Gül böreği",
+     "aliases": [],
+     "pop": 1.8
+    },
+    {
+     "text": "Puf böreği",
+     "aliases": [],
+     "pop": 1.59
+    },
+    {
+     "text": "Çiğ börek",
+     "aliases": [
+      "Çibörek"
+     ],
+     "pop": 1.42
+    },
+    {
+     "text": "Muska böreği",
+     "aliases": [],
+     "pop": 1.28
+    },
+    {
+     "text": "Tepsi böreği",
+     "aliases": [],
+     "pop": 1.16
+    },
+    {
+     "text": "Sarıyer böreği",
+     "aliases": [],
+     "pop": 1.06
+    },
+    {
+     "text": "Arnavut böreği",
+     "aliases": [],
+     "pop": 0.98
+    },
+    {
+     "text": "Boşnak böreği",
+     "aliases": [],
+     "pop": 0.9
+    },
+    {
+     "text": "Saç böreği",
+     "aliases": [],
+     "pop": 0.84
+    },
+    {
+     "text": "Kalem böreği",
+     "aliases": [],
+     "pop": 0.78
+    },
+    {
+     "text": "Pırasalı börek",
+     "aliases": [],
+     "pop": 0.73
+    },
+    {
+     "text": "Kabak böreği",
+     "aliases": [],
+     "pop": 0.68
+    },
+    {
+     "text": "Laz böreği",
+     "aliases": [],
+     "pop": 0.64
+    },
+    {
+     "text": "Tatar böreği",
+     "aliases": [],
+     "pop": 0.61
+    },
+    {
+     "text": "Kürt böreği",
+     "aliases": [],
+     "pop": 0.57
+    },
+    {
+     "text": "Mantı böreği",
+     "aliases": [],
+     "pop": 0.54
+    },
+    {
+     "text": "Burma börek",
+     "aliases": [],
+     "pop": 0.52
+    },
+    {
+     "text": "Teçmeli börek",
+     "aliases": [],
+     "pop": 0.49
+    },
+    {
+     "text": "Kaşarlı börek",
+     "aliases": [],
+     "pop": 0.47
+    },
+    {
+     "text": "Biberli börek",
+     "aliases": [],
+     "pop": 0.45
+    },
+    {
+     "text": "Cevizli börek",
+     "aliases": [],
+     "pop": 0.43
+    },
+    {
+     "text": "Kayseri yağlaması",
+     "aliases": [
+      "Yağlama"
+     ],
+     "pop": 0.41
+    },
+    {
+     "text": "Gözleme",
+     "aliases": [],
+     "pop": 0.39
+    },
+    {
+     "text": "Pişi",
+     "aliases": [],
+     "pop": 0.38
+    }
+   ]
+  },
+  {
+   "id": "mutfak-kahvalti",
+   "prompt": "Kahvaltı sofrasında bulunan bir şey söyle.",
+   "setType": "curated",
+   "pattern": "breakfast",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Peynir",
+     "aliases": [
+      "Beyaz peynir"
+     ],
+     "pop": 28.14
+    },
+    {
+     "text": "Zeytin",
+     "aliases": [],
+     "pop": 12.68
+    },
+    {
+     "text": "Yumurta",
+     "aliases": [],
+     "pop": 7.95
+    },
+    {
+     "text": "Çay",
+     "aliases": [],
+     "pop": 5.71
+    },
+    {
+     "text": "Domates",
+     "aliases": [],
+     "pop": 4.42
+    },
+    {
+     "text": "Salatalık",
+     "aliases": [],
+     "pop": 3.58
+    },
+    {
+     "text": "Bal",
+     "aliases": [],
+     "pop": 3
+    },
+    {
+     "text": "Kaymak",
+     "aliases": [],
+     "pop": 2.57
+    },
+    {
+     "text": "Reçel",
+     "aliases": [],
+     "pop": 2.24
+    },
+    {
+     "text": "Sucuk",
+     "aliases": [],
+     "pop": 1.99
+    },
+    {
+     "text": "Menemen",
+     "aliases": [],
+     "pop": 1.78
+    },
+    {
+     "text": "Simit",
+     "aliases": [],
+     "pop": 1.61
+    },
+    {
+     "text": "Ekmek",
+     "aliases": [],
+     "pop": 1.47
+    },
+    {
+     "text": "Tereyağı",
+     "aliases": [],
+     "pop": 1.35
+    },
+    {
+     "text": "Kaşar",
+     "aliases": [],
+     "pop": 1.25
+    },
+    {
+     "text": "Pekmez",
+     "aliases": [],
+     "pop": 1.16
+    },
+    {
+     "text": "Tahin",
+     "aliases": [],
+     "pop": 1.08
+    },
+    {
+     "text": "Biber",
+     "aliases": [],
+     "pop": 1.01
+    },
+    {
+     "text": "Ceviz",
+     "aliases": [],
+     "pop": 0.95
+    },
+    {
+     "text": "Börek",
+     "aliases": [],
+     "pop": 0.89
+    },
+    {
+     "text": "Pişi",
+     "aliases": [],
+     "pop": 0.84
+    },
+    {
+     "text": "Omlet",
+     "aliases": [],
+     "pop": 0.8
+    },
+    {
+     "text": "Sahanda yumurta",
+     "aliases": [],
+     "pop": 0.76
+    },
+    {
+     "text": "Haşlanmış yumurta",
+     "aliases": [],
+     "pop": 0.72
+    },
+    {
+     "text": "Lor",
+     "aliases": [],
+     "pop": 0.69
+    },
+    {
+     "text": "Çökelek",
+     "aliases": [],
+     "pop": 0.66
+    },
+    {
+     "text": "Tulum peyniri",
+     "aliases": [],
+     "pop": 0.63
+    },
+    {
+     "text": "Gözleme",
+     "aliases": [],
+     "pop": 0.6
+    },
+    {
+     "text": "Kavurma",
+     "aliases": [],
+     "pop": 0.58
+    },
+    {
+     "text": "Pastırma",
+     "aliases": [],
+     "pop": 0.56
+    },
+    {
+     "text": "Salam",
+     "aliases": [],
+     "pop": 0.54
+    },
+    {
+     "text": "Sosis",
+     "aliases": [],
+     "pop": 0.52
+    },
+    {
+     "text": "Patates kızartması",
+     "aliases": [],
+     "pop": 0.5
+    },
+    {
+     "text": "Çılbır",
+     "aliases": [],
+     "pop": 0.48
+    },
+    {
+     "text": "Kuymak",
+     "aliases": [
+      "Muhlama"
+     ],
+     "pop": 0.47
+    },
+    {
+     "text": "Acuka",
+     "aliases": [],
+     "pop": 0.45
+    },
+    {
+     "text": "Haşhaş ezmesi",
+     "aliases": [],
+     "pop": 0.44
+    },
+    {
+     "text": "Fındık ezmesi",
+     "aliases": [],
+     "pop": 0.42
+    },
+    {
+     "text": "Labne",
+     "aliases": [],
+     "pop": 0.41
+    },
+    {
+     "text": "Krep",
+     "aliases": [],
+     "pop": 0.4
+    },
+    {
+     "text": "Poğaça",
+     "aliases": [],
+     "pop": 0.39
+    },
+    {
+     "text": "Açma",
+     "aliases": [],
+     "pop": 0.38
+    },
+    {
+     "text": "Kahve",
+     "aliases": [],
+     "pop": 0.37
+    },
+    {
+     "text": "Portakal suyu",
+     "aliases": [],
+     "pop": 0.36
+    },
+    {
+     "text": "Avokado",
+     "aliases": [],
+     "pop": 0.35
+    },
+    {
+     "text": "Kızarmış ekmek",
+     "aliases": [],
+     "pop": 0.34
+    },
+    {
+     "text": "Tost",
+     "aliases": [],
+     "pop": 0.33
+    },
+    {
+     "text": "Hellim",
+     "aliases": [],
+     "pop": 0.32
+    },
+    {
+     "text": "Roka",
+     "aliases": [],
+     "pop": 0.32
+    },
+    {
+     "text": "Maydanoz",
+     "aliases": [],
+     "pop": 0.31
+    }
+   ]
+  },
+  {
+   "id": "mutfak-meze",
+   "prompt": "Bir meze söyle.",
+   "setType": "curated",
+   "pattern": "meze",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Haydari",
+     "aliases": [],
+     "pop": 35.28
+    },
+    {
+     "text": "Acılı ezme",
+     "aliases": [
+      "Ezme"
+     ],
+     "pop": 14.33
+    },
+    {
+     "text": "Humus",
+     "aliases": [],
+     "pop": 8.45
+    },
+    {
+     "text": "Patlıcan salatası",
+     "aliases": [],
+     "pop": 5.82
+    },
+    {
+     "text": "Cacık",
+     "aliases": [],
+     "pop": 4.35
+    },
+    {
+     "text": "Şakşuka",
+     "aliases": [],
+     "pop": 3.43
+    },
+    {
+     "text": "Fava",
+     "aliases": [],
+     "pop": 2.81
+    },
+    {
+     "text": "Rus salatası",
+     "aliases": [],
+     "pop": 2.36
+    },
+    {
+     "text": "Babagannuş",
+     "aliases": [],
+     "pop": 2.02
+    },
+    {
+     "text": "Atom",
+     "aliases": [],
+     "pop": 1.76
+    },
+    {
+     "text": "Muhammara",
+     "aliases": [],
+     "pop": 1.56
+    },
+    {
+     "text": "Tarama",
+     "aliases": [],
+     "pop": 1.39
+    },
+    {
+     "text": "Yaprak sarma",
+     "aliases": [],
+     "pop": 1.25
+    },
+    {
+     "text": "Midye dolma",
+     "aliases": [],
+     "pop": 1.14
+    },
+    {
+     "text": "Deniz börülcesi",
+     "aliases": [],
+     "pop": 1.04
+    },
+    {
+     "text": "Çerkez tavuğu",
+     "aliases": [],
+     "pop": 0.95
+    },
+    {
+     "text": "Barbunya pilaki",
+     "aliases": [],
+     "pop": 0.88
+    },
+    {
+     "text": "Fasulye pilaki",
+     "aliases": [],
+     "pop": 0.82
+    },
+    {
+     "text": "Zeytinyağlı enginar",
+     "aliases": [],
+     "pop": 0.76
+    },
+    {
+     "text": "Topik",
+     "aliases": [],
+     "pop": 0.71,
+     "note": "Ermeni mutfağından gelen nohut ve soğanlı İstanbul mezesi."
+    },
+    {
+     "text": "Lakerda",
+     "aliases": [],
+     "pop": 0.67
+    },
+    {
+     "text": "Çiroz",
+     "aliases": [],
+     "pop": 0.63
+    },
+    {
+     "text": "Girit ezmesi",
+     "aliases": [],
+     "pop": 0.59
+    },
+    {
+     "text": "Köpoğlu",
+     "aliases": [],
+     "pop": 0.56,
+     "note": "Kızarmış patlıcan, biber ve yoğurtlu sos."
+    },
+    {
+     "text": "Kısır",
+     "aliases": [],
+     "pop": 0.53
+    },
+    {
+     "text": "Piyaz",
+     "aliases": [],
+     "pop": 0.51
+    },
+    {
+     "text": "Ahtapot salatası",
+     "aliases": [],
+     "pop": 0.48
+    },
+    {
+     "text": "Közlenmiş biber",
+     "aliases": [],
+     "pop": 0.46
+    },
+    {
+     "text": "Semizotu",
+     "aliases": [],
+     "pop": 0.44
+    },
+    {
+     "text": "Pancar salatası",
+     "aliases": [],
+     "pop": 0.42
+    },
+    {
+     "text": "Patates salatası",
+     "aliases": [],
+     "pop": 0.4
+    },
+    {
+     "text": "Yoğurtlu patlıcan",
+     "aliases": [],
+     "pop": 0.38
+    },
+    {
+     "text": "Mücver",
+     "aliases": [],
+     "pop": 0.37
+    },
+    {
+     "text": "Kalamar tava",
+     "aliases": [
+      "Kalamar"
+     ],
+     "pop": 0.36
+    },
+    {
+     "text": "Arnavut ciğeri",
+     "aliases": [],
+     "pop": 0.34
+    },
+    {
+     "text": "Beyin salatası",
+     "aliases": [],
+     "pop": 0.33
+    },
+    {
+     "text": "İmam bayıldı",
+     "aliases": [],
+     "pop": 0.32
+    },
+    {
+     "text": "Turşu",
+     "aliases": [],
+     "pop": 0.31
+    },
+    {
+     "text": "Kavun",
+     "aliases": [],
+     "pop": 0.3
+    },
+    {
+     "text": "Beyaz peynir",
+     "aliases": [],
+     "pop": 0.29
+    }
+   ]
+  },
+  {
+   "id": "mutfak-sokak",
+   "prompt": "Bir sokak lezzeti söyle.",
+   "setType": "curated",
+   "pattern": "street",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Simit",
+     "aliases": [],
+     "pop": 35.49
+    },
+    {
+     "text": "Kokoreç",
+     "aliases": [],
+     "pop": 14.41
+    },
+    {
+     "text": "Midye dolma",
+     "aliases": [],
+     "pop": 8.51
+    },
+    {
+     "text": "Balık ekmek",
+     "aliases": [],
+     "pop": 5.85
+    },
+    {
+     "text": "Kumpir",
+     "aliases": [],
+     "pop": 4.38
+    },
+    {
+     "text": "Döner",
+     "aliases": [],
+     "pop": 3.45
+    },
+    {
+     "text": "Çiğ köfte",
+     "aliases": [],
+     "pop": 2.82
+    },
+    {
+     "text": "Lahmacun",
+     "aliases": [],
+     "pop": 2.37
+    },
+    {
+     "text": "Tantuni",
+     "aliases": [],
+     "pop": 2.04
+    },
+    {
+     "text": "Islak hamburger",
+     "aliases": [],
+     "pop": 1.77
+    },
+    {
+     "text": "Gözleme",
+     "aliases": [],
+     "pop": 1.57
+    },
+    {
+     "text": "Dürüm",
+     "aliases": [],
+     "pop": 1.4
+    },
+    {
+     "text": "Kestane",
+     "aliases": [],
+     "pop": 1.26
+    },
+    {
+     "text": "Mısır",
+     "aliases": [],
+     "pop": 1.14
+    },
+    {
+     "text": "Nohutlu pilav",
+     "aliases": [
+      "Pilav üstü"
+     ],
+     "pop": 1.05
+    },
+    {
+     "text": "Boyoz",
+     "aliases": [],
+     "pop": 0.96,
+     "note": "İzmir’e Sefarad Yahudileri’nden kalan, yumurtayla yenen hamur işi."
+    },
+    {
+     "text": "Kumru",
+     "aliases": [],
+     "pop": 0.89,
+     "note": "İzmir’in sucuklu sandviçi."
+    },
+    {
+     "text": "Söğüş",
+     "aliases": [],
+     "pop": 0.82
+    },
+    {
+     "text": "Ciğer",
+     "aliases": [],
+     "pop": 0.77
+    },
+    {
+     "text": "Pide",
+     "aliases": [],
+     "pop": 0.72
+    },
+    {
+     "text": "Waffle",
+     "aliases": [],
+     "pop": 0.67
+    },
+    {
+     "text": "Tavuk pilav",
+     "aliases": [],
+     "pop": 0.63
+    },
+    {
+     "text": "Bici bici",
+     "aliases": [],
+     "pop": 0.6
+    },
+    {
+     "text": "Maraş dondurması",
+     "aliases": [
+      "Dondurma"
+     ],
+     "pop": 0.57
+    },
+    {
+     "text": "Lokma",
+     "aliases": [],
+     "pop": 0.54
+    },
+    {
+     "text": "Halka tatlı",
+     "aliases": [],
+     "pop": 0.51
+    },
+    {
+     "text": "Poğaça",
+     "aliases": [],
+     "pop": 0.48
+    },
+    {
+     "text": "Su böreği",
+     "aliases": [],
+     "pop": 0.46
+    },
+    {
+     "text": "Ayvalık tostu",
+     "aliases": [],
+     "pop": 0.44
+    },
+    {
+     "text": "Uykuluk",
+     "aliases": [],
+     "pop": 0.42
+    },
+    {
+     "text": "Kelle",
+     "aliases": [],
+     "pop": 0.4
+    },
+    {
+     "text": "Bomba",
+     "aliases": [],
+     "pop": 0.39
+    },
+    {
+     "text": "Pamuk şeker",
+     "aliases": [],
+     "pop": 0.37
+    },
+    {
+     "text": "Elma şekeri",
+     "aliases": [],
+     "pop": 0.36
+    },
+    {
+     "text": "Macun",
+     "aliases": [],
+     "pop": 0.34
+    },
+    {
+     "text": "Şalgam",
+     "aliases": [],
+     "pop": 0.33
+    },
+    {
+     "text": "Sahlep",
+     "aliases": [],
+     "pop": 0.32
+    },
+    {
+     "text": "Boza",
+     "aliases": [],
+     "pop": 0.31
+    }
+   ]
+  },
+  {
+   "id": "mutfak-icecek",
+   "prompt": "Geleneksel bir Türk içeceği söyle.",
+   "setType": "curated",
+   "pattern": "drink",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Ayran",
+     "aliases": [],
+     "pop": 36.1
+    },
+    {
+     "text": "Çay",
+     "aliases": [],
+     "pop": 14.66
+    },
+    {
+     "text": "Türk kahvesi",
+     "aliases": [],
+     "pop": 8.65
+    },
+    {
+     "text": "Şalgam",
+     "aliases": [],
+     "pop": 5.95
+    },
+    {
+     "text": "Boza",
+     "aliases": [],
+     "pop": 4.45
+    },
+    {
+     "text": "Sahlep",
+     "aliases": [
+      "Salep"
+     ],
+     "pop": 3.51
+    },
+    {
+     "text": "Rakı",
+     "aliases": [],
+     "pop": 2.87
+    },
+    {
+     "text": "Şıra",
+     "aliases": [],
+     "pop": 2.41
+    },
+    {
+     "text": "Şerbet",
+     "aliases": [],
+     "pop": 2.07
+    },
+    {
+     "text": "Limonata",
+     "aliases": [],
+     "pop": 1.8
+    },
+    {
+     "text": "Kefir",
+     "aliases": [],
+     "pop": 1.59
+    },
+    {
+     "text": "Hoşaf",
+     "aliases": [],
+     "pop": 1.42
+    },
+    {
+     "text": "Meyan şerbeti",
+     "aliases": [],
+     "pop": 1.28
+    },
+    {
+     "text": "Demirhindi şerbeti",
+     "aliases": [],
+     "pop": 1.16
+    },
+    {
+     "text": "Kızılcık şerbeti",
+     "aliases": [],
+     "pop": 1.06
+    },
+    {
+     "text": "Gül şerbeti",
+     "aliases": [],
+     "pop": 0.98
+    },
+    {
+     "text": "Menengiç kahvesi",
+     "aliases": [],
+     "pop": 0.9
+    },
+    {
+     "text": "Dibek kahvesi",
+     "aliases": [],
+     "pop": 0.84
+    },
+    {
+     "text": "Mırra",
+     "aliases": [],
+     "pop": 0.78,
+     "note": "Mardin ve Urfa’nın acı, koyu kahvesi; fincanı tam doldurulmaz."
+    },
+    {
+     "text": "Ihlamur",
+     "aliases": [],
+     "pop": 0.73
+    },
+    {
+     "text": "Ada çayı",
+     "aliases": [],
+     "pop": 0.68
+    },
+    {
+     "text": "Kuşburnu çayı",
+     "aliases": [],
+     "pop": 0.64
+    },
+    {
+     "text": "Kımız",
+     "aliases": [],
+     "pop": 0.61
+    },
+    {
+     "text": "Gazoz",
+     "aliases": [],
+     "pop": 0.57
+    },
+    {
+     "text": "Maden suyu",
+     "aliases": [
+      "Soda"
+     ],
+     "pop": 0.54
+    },
+    {
+     "text": "Kenger kahvesi",
+     "aliases": [],
+     "pop": 0.52
+    },
+    {
+     "text": "Kızılcık suyu",
+     "aliases": [],
+     "pop": 0.49
+    },
+    {
+     "text": "Köpüklü ayran",
+     "aliases": [],
+     "pop": 0.47
+    },
+    {
+     "text": "Osmanlı şerbeti",
+     "aliases": [],
+     "pop": 0.45
+    },
+    {
+     "text": "Tarçın şerbeti",
+     "aliases": [],
+     "pop": 0.43
+    },
+    {
+     "text": "Bıttım kahvesi",
+     "aliases": [],
+     "pop": 0.41
+    },
+    {
+     "text": "Meyve suyu",
+     "aliases": [],
+     "pop": 0.39
+    },
+    {
+     "text": "Elma çayı",
+     "aliases": [],
+     "pop": 0.38
+    }
+   ]
+  },
+  {
+   "id": "mutfak-bakliyat",
+   "prompt": "Bir baklagil söyle.",
+   "setType": "closed",
+   "pattern": "pulses",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Nohut",
+     "aliases": [],
+     "pop": 41.57
+    },
+    {
+     "text": "Mercimek",
+     "aliases": [
+      "Kırmızı mercimek",
+      "Yeşil mercimek",
+      "Sarı mercimek"
+     ],
+     "pop": 16.88
+    },
+    {
+     "text": "Kuru fasulye",
+     "aliases": [
+      "Fasulye"
+     ],
+     "pop": 9.96
+    },
+    {
+     "text": "Barbunya",
+     "aliases": [],
+     "pop": 6.85
+    },
+    {
+     "text": "Bezelye",
+     "aliases": [],
+     "pop": 5.13
+    },
+    {
+     "text": "Börülce",
+     "aliases": [],
+     "pop": 4.04
+    },
+    {
+     "text": "Bakla",
+     "aliases": [],
+     "pop": 3.31
+    },
+    {
+     "text": "Soya",
+     "aliases": [
+      "Soya fasulyesi"
+     ],
+     "pop": 2.78
+    },
+    {
+     "text": "Maş fasulyesi",
+     "aliases": [
+      "Maş"
+     ],
+     "pop": 2.38
+    },
+    {
+     "text": "Yer fıstığı",
+     "aliases": [],
+     "pop": 2.08
+    },
+    {
+     "text": "Acı bakla",
+     "aliases": [
+      "Lüpen"
+     ],
+     "pop": 1.84
+    },
+    {
+     "text": "Kara mercimek",
+     "aliases": [],
+     "pop": 1.64
+    },
+    {
+     "text": "Mürdümük",
+     "aliases": [],
+     "pop": 1.48
+    }
+   ]
+  },
+  {
+   "id": "mutfak-kofte",
+   "prompt": "Bir köfte çeşidi söyle.",
+   "setType": "curated",
+   "pattern": "kofte",
+   "popSource": "estimate",
+   "suffixes": [
+    "köftesi",
+    "köfte"
+   ],
+   "answers": [
+    {
+     "text": "İnegöl köfte",
+     "aliases": [],
+     "pop": 36.87
+    },
+    {
+     "text": "İçli köfte",
+     "aliases": [],
+     "pop": 14.97
+    },
+    {
+     "text": "Çiğ köfte",
+     "aliases": [],
+     "pop": 8.84
+    },
+    {
+     "text": "Akçaabat köfte",
+     "aliases": [],
+     "pop": 6.08
+    },
+    {
+     "text": "Izgara köfte",
+     "aliases": [],
+     "pop": 4.55
+    },
+    {
+     "text": "Tekirdağ köfte",
+     "aliases": [],
+     "pop": 3.59
+    },
+    {
+     "text": "İzmir köfte",
+     "aliases": [],
+     "pop": 2.93
+    },
+    {
+     "text": "Sulu köfte",
+     "aliases": [],
+     "pop": 2.47
+    },
+    {
+     "text": "Kadınbudu köfte",
+     "aliases": [],
+     "pop": 2.11
+    },
+    {
+     "text": "Mercimek köftesi",
+     "aliases": [],
+     "pop": 1.84
+    },
+    {
+     "text": "Dalyan köfte",
+     "aliases": [],
+     "pop": 1.63
+    },
+    {
+     "text": "Islama köfte",
+     "aliases": [],
+     "pop": 1.45
+    },
+    {
+     "text": "Sultanahmet köftesi",
+     "aliases": [],
+     "pop": 1.31
+    },
+    {
+     "text": "Ekşili köfte",
+     "aliases": [],
+     "pop": 1.19
+    },
+    {
+     "text": "Kuru köfte",
+     "aliases": [],
+     "pop": 1.09
+    },
+    {
+     "text": "Şiş köfte",
+     "aliases": [],
+     "pop": 1
+    },
+    {
+     "text": "Hasanpaşa köfte",
+     "aliases": [],
+     "pop": 0.92
+    },
+    {
+     "text": "Tire köfte",
+     "aliases": [],
+     "pop": 0.86
+    },
+    {
+     "text": "Cızbız",
+     "aliases": [],
+     "pop": 0.8
+    },
+    {
+     "text": "Terbiyeli köfte",
+     "aliases": [],
+     "pop": 0.75
+    },
+    {
+     "text": "Fırın köfte",
+     "aliases": [],
+     "pop": 0.7
+    },
+    {
+     "text": "Kaşarlı köfte",
+     "aliases": [],
+     "pop": 0.66
+    },
+    {
+     "text": "Patates köftesi",
+     "aliases": [],
+     "pop": 0.62
+    },
+    {
+     "text": "Analı kızlı",
+     "aliases": [],
+     "pop": 0.59
+    },
+    {
+     "text": "Yoğurtlu köfte",
+     "aliases": [],
+     "pop": 0.56
+    },
+    {
+     "text": "Sini köftesi",
+     "aliases": [],
+     "pop": 0.53
+    },
+    {
+     "text": "Bulgur köftesi",
+     "aliases": [],
+     "pop": 0.5
+    },
+    {
+     "text": "Sarımsaklı köfte",
+     "aliases": [],
+     "pop": 0.48
+    }
+   ]
+  },
+  {
+   "id": "mutfak-peynir",
+   "prompt": "Türkiye’de yapılan bir peynir çeşidi söyle.",
+   "setType": "curated",
+   "pattern": "cheese",
+   "popSource": "estimate",
+   "suffixes": [
+    "peyniri"
+   ],
+   "answers": [
+    {
+     "text": "Beyaz peynir",
+     "aliases": [],
+     "pop": 36.87
+    },
+    {
+     "text": "Kaşar",
+     "aliases": [],
+     "pop": 14.97
+    },
+    {
+     "text": "Tulum peyniri",
+     "aliases": [],
+     "pop": 8.84
+    },
+    {
+     "text": "Lor",
+     "aliases": [],
+     "pop": 6.08
+    },
+    {
+     "text": "Ezine peyniri",
+     "aliases": [],
+     "pop": 4.55
+    },
+    {
+     "text": "Çökelek",
+     "aliases": [],
+     "pop": 3.59
+    },
+    {
+     "text": "Örgü peyniri",
+     "aliases": [],
+     "pop": 2.93
+    },
+    {
+     "text": "Dil peyniri",
+     "aliases": [],
+     "pop": 2.47
+    },
+    {
+     "text": "Hellim",
+     "aliases": [],
+     "pop": 2.11
+    },
+    {
+     "text": "Çerkez peyniri",
+     "aliases": [],
+     "pop": 1.84
+    },
+    {
+     "text": "Otlu peynir",
+     "aliases": [],
+     "pop": 1.63
+    },
+    {
+     "text": "Mihaliç",
+     "aliases": [
+      "Kelle peyniri"
+     ],
+     "pop": 1.45
+    },
+    {
+     "text": "Kars gravyeri",
+     "aliases": [
+      "Gravyer"
+     ],
+     "pop": 1.31
+    },
+    {
+     "text": "Civil peyniri",
+     "aliases": [],
+     "pop": 1.19
+    },
+    {
+     "text": "Abaza peyniri",
+     "aliases": [],
+     "pop": 1.09
+    },
+    {
+     "text": "Çamur peyniri",
+     "aliases": [],
+     "pop": 1
+    },
+    {
+     "text": "Mengen peyniri",
+     "aliases": [],
+     "pop": 0.92
+    },
+    {
+     "text": "Erzincan tulum",
+     "aliases": [],
+     "pop": 0.86
+    },
+    {
+     "text": "İzmir tulum",
+     "aliases": [],
+     "pop": 0.8
+    },
+    {
+     "text": "Divle obruk peyniri",
+     "aliases": [],
+     "pop": 0.75
+    },
+    {
+     "text": "Golot",
+     "aliases": [],
+     "pop": 0.7
+    },
+    {
+     "text": "Telli peynir",
+     "aliases": [],
+     "pop": 0.66
+    },
+    {
+     "text": "Malakan peyniri",
+     "aliases": [],
+     "pop": 0.62
+    },
+    {
+     "text": "Antep peyniri",
+     "aliases": [],
+     "pop": 0.59
+    },
+    {
+     "text": "Urfa peyniri",
+     "aliases": [],
+     "pop": 0.56
+    },
+    {
+     "text": "Sürk",
+     "aliases": [
+      "Çökelek sürk"
+     ],
+     "pop": 0.53
+    },
+    {
+     "text": "Küflü peynir",
+     "aliases": [],
+     "pop": 0.5
+    },
+    {
+     "text": "Keçi peyniri",
+     "aliases": [],
+     "pop": 0.48
+    }
+   ]
+  },
+  {
+   "id": "mutfak-baharat",
+   "prompt": "Türk mutfağında kullanılan bir baharat ya da kuru ot söyle.",
+   "setType": "curated",
+   "pattern": "spice",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Pul biber",
+     "aliases": [],
+     "pop": 36.54
+    },
+    {
+     "text": "Kimyon",
+     "aliases": [],
+     "pop": 14.84
+    },
+    {
+     "text": "Nane",
+     "aliases": [],
+     "pop": 8.76
+    },
+    {
+     "text": "Kekik",
+     "aliases": [],
+     "pop": 6.02
+    },
+    {
+     "text": "Karabiber",
+     "aliases": [],
+     "pop": 4.5
+    },
+    {
+     "text": "Sumak",
+     "aliases": [],
+     "pop": 3.55
+    },
+    {
+     "text": "Tarçın",
+     "aliases": [],
+     "pop": 2.91
+    },
+    {
+     "text": "İsot",
+     "aliases": [],
+     "pop": 2.44
+    },
+    {
+     "text": "Kırmızı toz biber",
+     "aliases": [
+      "Toz biber"
+     ],
+     "pop": 2.1
+    },
+    {
+     "text": "Zerdeçal",
+     "aliases": [],
+     "pop": 1.83
+    },
+    {
+     "text": "Yenibahar",
+     "aliases": [],
+     "pop": 1.61
+    },
+    {
+     "text": "Karanfil",
+     "aliases": [],
+     "pop": 1.44
+    },
+    {
+     "text": "Zencefil",
+     "aliases": [],
+     "pop": 1.3
+    },
+    {
+     "text": "Çörek otu",
+     "aliases": [],
+     "pop": 1.18
+    },
+    {
+     "text": "Susam",
+     "aliases": [],
+     "pop": 1.08
+    },
+    {
+     "text": "Kişniş",
+     "aliases": [],
+     "pop": 0.99
+    },
+    {
+     "text": "Defne yaprağı",
+     "aliases": [],
+     "pop": 0.91
+    },
+    {
+     "text": "Muskat",
+     "aliases": [
+      "Hindistan cevizi"
+     ],
+     "pop": 0.85
+    },
+    {
+     "text": "Rezene",
+     "aliases": [],
+     "pop": 0.79
+    },
+    {
+     "text": "Anason",
+     "aliases": [],
+     "pop": 0.74
+    },
+    {
+     "text": "Mahlep",
+     "aliases": [],
+     "pop": 0.69
+    },
+    {
+     "text": "Safran",
+     "aliases": [],
+     "pop": 0.65
+    },
+    {
+     "text": "Biberiye",
+     "aliases": [],
+     "pop": 0.62
+    },
+    {
+     "text": "Fesleğen",
+     "aliases": [
+      "Reyhan"
+     ],
+     "pop": 0.58
+    },
+    {
+     "text": "Çemen",
+     "aliases": [],
+     "pop": 0.55
+    },
+    {
+     "text": "Vanilya",
+     "aliases": [],
+     "pop": 0.52
+    },
+    {
+     "text": "Dereotu",
+     "aliases": [],
+     "pop": 0.5
+    },
+    {
+     "text": "Köri",
+     "aliases": [],
+     "pop": 0.48
+    },
+    {
+     "text": "Kakule",
+     "aliases": [],
+     "pop": 0.45
+    },
+    {
+     "text": "Sarımsak tozu",
+     "aliases": [],
+     "pop": 0.43
+    }
+   ]
+  },
+  {
+   "id": "mutfak-dolma",
+   "prompt": "Bir dolma ya da sarma çeşidi söyle.",
+   "setType": "curated",
+   "pattern": "dolma",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Yaprak sarma",
+     "aliases": [
+      "Sarma",
+      "Asma yaprağı sarması"
+     ],
+     "pop": 37.89
+    },
+    {
+     "text": "Biber dolması",
+     "aliases": [],
+     "pop": 15.38
+    },
+    {
+     "text": "Lahana sarması",
+     "aliases": [
+      "Lahana dolması"
+     ],
+     "pop": 9.08
+    },
+    {
+     "text": "Kabak dolması",
+     "aliases": [],
+     "pop": 6.24
+    },
+    {
+     "text": "Patlıcan dolması",
+     "aliases": [],
+     "pop": 4.67
+    },
+    {
+     "text": "Domates dolması",
+     "aliases": [],
+     "pop": 3.68
+    },
+    {
+     "text": "Midye dolma",
+     "aliases": [],
+     "pop": 3.01
+    },
+    {
+     "text": "Pazı sarması",
+     "aliases": [],
+     "pop": 2.53
+    },
+    {
+     "text": "Enginar dolması",
+     "aliases": [],
+     "pop": 2.17
+    },
+    {
+     "text": "Kuru dolma",
+     "aliases": [],
+     "pop": 1.89
+    },
+    {
+     "text": "Mumbar",
+     "aliases": [],
+     "pop": 1.67
+    },
+    {
+     "text": "Soğan dolması",
+     "aliases": [],
+     "pop": 1.49
+    },
+    {
+     "text": "Ayva dolması",
+     "aliases": [],
+     "pop": 1.35
+    },
+    {
+     "text": "Elma dolması",
+     "aliases": [],
+     "pop": 1.22
+    },
+    {
+     "text": "Karalahana sarması",
+     "aliases": [],
+     "pop": 1.12
+    },
+    {
+     "text": "Uskumru dolması",
+     "aliases": [],
+     "pop": 1.03
+    },
+    {
+     "text": "Kalamar dolması",
+     "aliases": [],
+     "pop": 0.95
+    },
+    {
+     "text": "Kaburga dolması",
+     "aliases": [],
+     "pop": 0.88
+    },
+    {
+     "text": "Kelem dolması",
+     "aliases": [],
+     "pop": 0.82
+    },
+    {
+     "text": "Pancar sarması",
+     "aliases": [],
+     "pop": 0.77
+    },
+    {
+     "text": "Hamsi dolması",
+     "aliases": [],
+     "pop": 0.72
+    },
+    {
+     "text": "Havuç dolması",
+     "aliases": [],
+     "pop": 0.68
+    },
+    {
+     "text": "Pırasa dolması",
+     "aliases": [],
+     "pop": 0.64
+    }
+   ]
+  }
+ ]
+}

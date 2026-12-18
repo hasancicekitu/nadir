@@ -1,0 +1,1871 @@
+{
+ "category": "spor",
+ "questions": [
+  {
+   "id": "spor-kulup",
+   "prompt": "Süper Lig’de (1959’dan bu yana) en az bir sezon oynamış bir futbol kulübü söyle.",
+   "setType": "curated",
+   "pattern": "club",
+   "popSource": "estimate",
+   "info": "Bugün alt ligde olanlar da geçerli.",
+   "answers": [
+    {
+     "text": "Galatasaray",
+     "aliases": [
+      "Cimbom"
+     ],
+     "pop": 19.93
+    },
+    {
+     "text": "Fenerbahçe",
+     "aliases": [],
+     "pop": 18.94
+    },
+    {
+     "text": "Beşiktaş",
+     "aliases": [],
+     "pop": 16.94
+    },
+    {
+     "text": "Trabzonspor",
+     "aliases": [
+      "Trabzon"
+     ],
+     "pop": 9.96
+    },
+    {
+     "text": "Bursaspor",
+     "aliases": [],
+     "pop": 3.13
+    },
+    {
+     "text": "Başakşehir",
+     "aliases": [
+      "İstanbul Başakşehir",
+      "İstanbul BB"
+     ],
+     "pop": 2.53
+    },
+    {
+     "text": "Göztepe",
+     "aliases": [],
+     "pop": 2.12
+    },
+    {
+     "text": "Ankaragücü",
+     "aliases": [
+      "MKE Ankaragücü"
+     ],
+     "pop": 1.82
+    },
+    {
+     "text": "Gençlerbirliği",
+     "aliases": [],
+     "pop": 1.59
+    },
+    {
+     "text": "Sivasspor",
+     "aliases": [],
+     "pop": 1.41
+    },
+    {
+     "text": "Kayserispor",
+     "aliases": [],
+     "pop": 1.26
+    },
+    {
+     "text": "Konyaspor",
+     "aliases": [],
+     "pop": 1.14
+    },
+    {
+     "text": "Antalyaspor",
+     "aliases": [],
+     "pop": 1.04
+    },
+    {
+     "text": "Samsunspor",
+     "aliases": [],
+     "pop": 0.95
+    },
+    {
+     "text": "Denizlispor",
+     "aliases": [],
+     "pop": 0.88
+    },
+    {
+     "text": "Eskişehirspor",
+     "aliases": [],
+     "pop": 0.82
+    },
+    {
+     "text": "Kocaelispor",
+     "aliases": [],
+     "pop": 0.76
+    },
+    {
+     "text": "Sakaryaspor",
+     "aliases": [],
+     "pop": 0.71
+    },
+    {
+     "text": "Altay",
+     "aliases": [],
+     "pop": 0.67
+    },
+    {
+     "text": "Karşıyaka",
+     "aliases": [],
+     "pop": 0.63
+    },
+    {
+     "text": "Gaziantepspor",
+     "aliases": [],
+     "pop": 0.6
+    },
+    {
+     "text": "Gaziantep FK",
+     "aliases": [],
+     "pop": 0.57
+    },
+    {
+     "text": "Alanyaspor",
+     "aliases": [],
+     "pop": 0.54
+    },
+    {
+     "text": "Çaykur Rizespor",
+     "aliases": [
+      "Rizespor"
+     ],
+     "pop": 0.51
+    },
+    {
+     "text": "Kasımpaşa",
+     "aliases": [],
+     "pop": 0.49
+    },
+    {
+     "text": "Malatyaspor",
+     "aliases": [
+      "Yeni Malatyaspor"
+     ],
+     "pop": 0.47
+    },
+    {
+     "text": "Hatayspor",
+     "aliases": [],
+     "pop": 0.45
+    },
+    {
+     "text": "Adana Demirspor",
+     "aliases": [],
+     "pop": 0.43
+    },
+    {
+     "text": "Adanaspor",
+     "aliases": [],
+     "pop": 0.41
+    },
+    {
+     "text": "Giresunspor",
+     "aliases": [],
+     "pop": 0.39
+    },
+    {
+     "text": "Kardemir Karabükspor",
+     "aliases": [
+      "Karabükspor"
+     ],
+     "pop": 0.38
+    },
+    {
+     "text": "Akhisarspor",
+     "aliases": [
+      "Akhisar Belediyespor"
+     ],
+     "pop": 0.37
+    },
+    {
+     "text": "Mersin İdmanyurdu",
+     "aliases": [],
+     "pop": 0.35
+    },
+    {
+     "text": "Fatih Karagümrük",
+     "aliases": [
+      "Karagümrük"
+     ],
+     "pop": 0.34
+    },
+    {
+     "text": "Ümraniyespor",
+     "aliases": [],
+     "pop": 0.33
+    },
+    {
+     "text": "İstanbulspor",
+     "aliases": [],
+     "pop": 0.32
+    },
+    {
+     "text": "Pendikspor",
+     "aliases": [],
+     "pop": 0.31
+    },
+    {
+     "text": "Eyüpspor",
+     "aliases": [],
+     "pop": 0.3
+    },
+    {
+     "text": "Bodrum FK",
+     "aliases": [
+      "Bodrumspor"
+     ],
+     "pop": 0.29
+    },
+    {
+     "text": "Orduspor",
+     "aliases": [],
+     "pop": 0.28
+    },
+    {
+     "text": "Zonguldakspor",
+     "aliases": [],
+     "pop": 0.27
+    },
+    {
+     "text": "Boluspor",
+     "aliases": [],
+     "pop": 0.27
+    },
+    {
+     "text": "Elazığspor",
+     "aliases": [],
+     "pop": 0.26
+    },
+    {
+     "text": "Diyarbakırspor",
+     "aliases": [],
+     "pop": 0.25
+    },
+    {
+     "text": "Erzurumspor",
+     "aliases": [
+      "BB Erzurumspor"
+     ],
+     "pop": 0.25
+    },
+    {
+     "text": "Manisaspor",
+     "aliases": [
+      "Vestel Manisaspor"
+     ],
+     "pop": 0.24
+    },
+    {
+     "text": "Kayseri Erciyesspor",
+     "aliases": [
+      "Erciyesspor"
+     ],
+     "pop": 0.23
+    },
+    {
+     "text": "Vefa",
+     "aliases": [],
+     "pop": 0.23,
+     "note": "Lig 1959’da kurulduğunda ilk sezonda yer aldı."
+    },
+    {
+     "text": "Beykoz",
+     "aliases": [],
+     "pop": 0.22
+    },
+    {
+     "text": "Sarıyer",
+     "aliases": [],
+     "pop": 0.22,
+     "note": "1980’ler ve 90’larda Süper Lig’de (o zamanki 1. Lig) oynadı."
+    },
+    {
+     "text": "Zeytinburnuspor",
+     "aliases": [],
+     "pop": 0.21
+    },
+    {
+     "text": "Aydınspor",
+     "aliases": [],
+     "pop": 0.21
+    },
+    {
+     "text": "Vanspor",
+     "aliases": [],
+     "pop": 0.2
+    },
+    {
+     "text": "Çanakkale Dardanelspor",
+     "aliases": [
+      "Dardanelspor"
+     ],
+     "pop": 0.2
+    },
+    {
+     "text": "Yozgatspor",
+     "aliases": [],
+     "pop": 0.19
+    },
+    {
+     "text": "Şekerspor",
+     "aliases": [],
+     "pop": 0.19
+    },
+    {
+     "text": "Siirt Jetpa",
+     "aliases": [
+      "Jetpa"
+     ],
+     "pop": 0.19
+    },
+    {
+     "text": "İstanbul Büyükşehir Belediyespor",
+     "aliases": [],
+     "pop": 0.18
+    },
+    {
+     "text": "Petrol Ofisi",
+     "aliases": [],
+     "pop": 0.18
+    },
+    {
+     "text": "Feriköy",
+     "aliases": [],
+     "pop": 0.17
+    }
+   ]
+  },
+  {
+   "id": "spor-futbolcu",
+   "prompt": "Türk milli takımında oynamış bir futbolcu söyle.",
+   "setType": "curated",
+   "pattern": "footballer",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Hakan Şükür",
+     "aliases": [],
+     "pop": 27.66,
+     "note": "2002 Dünya Kupası’nda Güney Kore’ye 11. saniyede attığı golle tarihe geçti."
+    },
+    {
+     "text": "Arda Güler",
+     "aliases": [],
+     "pop": 12.46
+    },
+    {
+     "text": "Arda Turan",
+     "aliases": [],
+     "pop": 7.82
+    },
+    {
+     "text": "Hakan Çalhanoğlu",
+     "aliases": [],
+     "pop": 5.61
+    },
+    {
+     "text": "Rüştü Reçber",
+     "aliases": [],
+     "pop": 4.34
+    },
+    {
+     "text": "Kenan Yıldız",
+     "aliases": [],
+     "pop": 3.52
+    },
+    {
+     "text": "Emre Belözoğlu",
+     "aliases": [],
+     "pop": 2.95
+    },
+    {
+     "text": "Metin Oktay",
+     "aliases": [],
+     "pop": 2.53
+    },
+    {
+     "text": "Lefter Küçükandonyadis",
+     "aliases": [
+      "Lefter"
+     ],
+     "pop": 2.21
+    },
+    {
+     "text": "Tuncay Şanlı",
+     "aliases": [],
+     "pop": 1.95
+    },
+    {
+     "text": "Nihat Kahveci",
+     "aliases": [],
+     "pop": 1.75
+    },
+    {
+     "text": "Alpay Özalan",
+     "aliases": [],
+     "pop": 1.58
+    },
+    {
+     "text": "Bülent Korkmaz",
+     "aliases": [],
+     "pop": 1.44
+    },
+    {
+     "text": "Tugay Kerimoğlu",
+     "aliases": [],
+     "pop": 1.33
+    },
+    {
+     "text": "Ümit Davala",
+     "aliases": [],
+     "pop": 1.22
+    },
+    {
+     "text": "Hasan Şaş",
+     "aliases": [],
+     "pop": 1.14
+    },
+    {
+     "text": "Sergen Yalçın",
+     "aliases": [],
+     "pop": 1.06
+    },
+    {
+     "text": "Tanju Çolak",
+     "aliases": [],
+     "pop": 0.99
+    },
+    {
+     "text": "Rıdvan Dilmen",
+     "aliases": [],
+     "pop": 0.93
+    },
+    {
+     "text": "Oğuz Çetin",
+     "aliases": [],
+     "pop": 0.88
+    },
+    {
+     "text": "Feyyaz Uçar",
+     "aliases": [],
+     "pop": 0.83
+    },
+    {
+     "text": "Metin Tekin",
+     "aliases": [],
+     "pop": 0.79
+    },
+    {
+     "text": "Rıza Çalımbay",
+     "aliases": [],
+     "pop": 0.75
+    },
+    {
+     "text": "Fatih Terim",
+     "aliases": [],
+     "pop": 0.71
+    },
+    {
+     "text": "Can Bartu",
+     "aliases": [],
+     "pop": 0.68
+    },
+    {
+     "text": "Burak Yılmaz",
+     "aliases": [],
+     "pop": 0.65
+    },
+    {
+     "text": "Cenk Tosun",
+     "aliases": [],
+     "pop": 0.62
+    },
+    {
+     "text": "Volkan Demirel",
+     "aliases": [],
+     "pop": 0.59
+    },
+    {
+     "text": "Selçuk İnan",
+     "aliases": [],
+     "pop": 0.57
+    },
+    {
+     "text": "Hamit Altıntop",
+     "aliases": [],
+     "pop": 0.55
+    },
+    {
+     "text": "Halil Altıntop",
+     "aliases": [],
+     "pop": 0.53
+    },
+    {
+     "text": "Nuri Şahin",
+     "aliases": [],
+     "pop": 0.51
+    },
+    {
+     "text": "Gökhan Gönül",
+     "aliases": [],
+     "pop": 0.49
+    },
+    {
+     "text": "Merih Demiral",
+     "aliases": [],
+     "pop": 0.47
+    },
+    {
+     "text": "Ferdi Kadıoğlu",
+     "aliases": [],
+     "pop": 0.46
+    },
+    {
+     "text": "Kerem Aktürkoğlu",
+     "aliases": [],
+     "pop": 0.44
+    },
+    {
+     "text": "Barış Alper Yılmaz",
+     "aliases": [],
+     "pop": 0.43
+    },
+    {
+     "text": "Altay Bayındır",
+     "aliases": [],
+     "pop": 0.42
+    },
+    {
+     "text": "Uğurcan Çakır",
+     "aliases": [],
+     "pop": 0.4
+    },
+    {
+     "text": "Çağlar Söyüncü",
+     "aliases": [],
+     "pop": 0.39
+    },
+    {
+     "text": "Ozan Tufan",
+     "aliases": [],
+     "pop": 0.38
+    },
+    {
+     "text": "Yusuf Yazıcı",
+     "aliases": [],
+     "pop": 0.37
+    },
+    {
+     "text": "Oğuzhan Özyakup",
+     "aliases": [],
+     "pop": 0.36
+    },
+    {
+     "text": "Mehmet Topal",
+     "aliases": [],
+     "pop": 0.35
+    },
+    {
+     "text": "Semih Şentürk",
+     "aliases": [],
+     "pop": 0.34
+    },
+    {
+     "text": "Okan Buruk",
+     "aliases": [],
+     "pop": 0.33
+    },
+    {
+     "text": "Ergün Penbe",
+     "aliases": [],
+     "pop": 0.33
+    },
+    {
+     "text": "Ogün Temizkanoğlu",
+     "aliases": [],
+     "pop": 0.32
+    },
+    {
+     "text": "Turgay Şeren",
+     "aliases": [],
+     "pop": 0.31
+    },
+    {
+     "text": "Fatih Akyel",
+     "aliases": [],
+     "pop": 0.3
+    },
+    {
+     "text": "Gökdeniz Karadeniz",
+     "aliases": [],
+     "pop": 0.3
+    },
+    {
+     "text": "Mert Günok",
+     "aliases": [],
+     "pop": 0.29
+    },
+    {
+     "text": "Orkun Kökçü",
+     "aliases": [],
+     "pop": 0.28
+    },
+    {
+     "text": "Abdülkerim Bardakcı",
+     "aliases": [],
+     "pop": 0.28
+    },
+    {
+     "text": "Cemil Turan",
+     "aliases": [],
+     "pop": 0.27
+    },
+    {
+     "text": "Zeki Rıza Sporel",
+     "aliases": [],
+     "pop": 0.27,
+     "note": "Milli takımın ilk golünü atan futbolcu (1923)."
+    }
+   ]
+  },
+  {
+   "id": "spor-nba",
+   "prompt": "NBA’de forma giymiş bir Türk basketbolcu söyle.",
+   "setType": "closed",
+   "pattern": "nba",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Hidayet Türkoğlu",
+     "aliases": [
+      "Hedo Türkoğlu",
+      "Hedo"
+     ],
+     "pop": 31.65
+    },
+    {
+     "text": "Alperen Şengün",
+     "aliases": [
+      "Alperen"
+     ],
+     "pop": 25.32
+    },
+    {
+     "text": "Mehmet Okur",
+     "aliases": [
+      "Memo"
+     ],
+     "pop": 18.99,
+     "note": "2004’te Detroit Pistons ile NBA şampiyonu oldu."
+    },
+    {
+     "text": "Enes Kanter",
+     "aliases": [
+      "Enes Kanter Freedom"
+     ],
+     "pop": 5.22
+    },
+    {
+     "text": "Cedi Osman",
+     "aliases": [],
+     "pop": 3.9
+    },
+    {
+     "text": "Ömer Aşık",
+     "aliases": [],
+     "pop": 3.08
+    },
+    {
+     "text": "Ersan İlyasova",
+     "aliases": [],
+     "pop": 2.52
+    },
+    {
+     "text": "Furkan Korkmaz",
+     "aliases": [],
+     "pop": 2.12
+    },
+    {
+     "text": "Semih Erden",
+     "aliases": [],
+     "pop": 1.81
+    },
+    {
+     "text": "Mirsad Türkcan",
+     "aliases": [],
+     "pop": 1.58,
+     "note": "1999’da NBA’de oynayan ilk Türk basketbolcu."
+    },
+    {
+     "text": "Furkan Aldemir",
+     "aliases": [],
+     "pop": 1.4
+    },
+    {
+     "text": "Ömer Yurtseven",
+     "aliases": [],
+     "pop": 1.25
+    },
+    {
+     "text": "Adem Bona",
+     "aliases": [],
+     "pop": 1.12
+    }
+   ]
+  },
+  {
+   "id": "spor-olimpiyat",
+   "prompt": "Olimpiyat madalyası kazanmış bir Türk sporcu söyle.",
+   "setType": "curated",
+   "pattern": "olympian",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Naim Süleymanoğlu",
+     "aliases": [],
+     "pop": 32.64
+    },
+    {
+     "text": "Yusuf Dikeç",
+     "aliases": [],
+     "pop": 22.85,
+     "note": "2024 Paris’te karma takım atıcılıkta gümüş madalya."
+    },
+    {
+     "text": "Mete Gazoz",
+     "aliases": [],
+     "pop": 7.82
+    },
+    {
+     "text": "Halil Mutlu",
+     "aliases": [],
+     "pop": 5.38
+    },
+    {
+     "text": "Hamza Yerlikaya",
+     "aliases": [],
+     "pop": 4.02
+    },
+    {
+     "text": "Taha Akgül",
+     "aliases": [],
+     "pop": 3.17
+    },
+    {
+     "text": "Rıza Kayaalp",
+     "aliases": [],
+     "pop": 2.6
+    },
+    {
+     "text": "Busenaz Sürmeneli",
+     "aliases": [],
+     "pop": 2.18
+    },
+    {
+     "text": "Nurcan Taylan",
+     "aliases": [],
+     "pop": 1.87
+    },
+    {
+     "text": "Servet Tazegül",
+     "aliases": [],
+     "pop": 1.63
+    },
+    {
+     "text": "Yasemin Adar",
+     "aliases": [],
+     "pop": 1.44
+    },
+    {
+     "text": "Elvan Abeylegesse",
+     "aliases": [],
+     "pop": 1.29
+    },
+    {
+     "text": "Yaşar Doğu",
+     "aliases": [],
+     "pop": 1.16
+    },
+    {
+     "text": "Hamit Kaplan",
+     "aliases": [],
+     "pop": 1.05
+    },
+    {
+     "text": "Mahmut Atalay",
+     "aliases": [],
+     "pop": 0.96
+    },
+    {
+     "text": "Nur Tatar",
+     "aliases": [],
+     "pop": 0.88
+    },
+    {
+     "text": "Şevval İlayda Tarhan",
+     "aliases": [],
+     "pop": 0.82
+    },
+    {
+     "text": "Ahmet Ayık",
+     "aliases": [],
+     "pop": 0.76
+    },
+    {
+     "text": "Gazanfer Bilge",
+     "aliases": [],
+     "pop": 0.71
+    },
+    {
+     "text": "Mithat Bayrak",
+     "aliases": [],
+     "pop": 0.66
+    },
+    {
+     "text": "Mustafa Dağıstanlı",
+     "aliases": [],
+     "pop": 0.62
+    },
+    {
+     "text": "Hasan Gemici",
+     "aliases": [],
+     "pop": 0.58
+    },
+    {
+     "text": "Nasuh Akar",
+     "aliases": [],
+     "pop": 0.55
+    },
+    {
+     "text": "Celal Atik",
+     "aliases": [],
+     "pop": 0.52
+    },
+    {
+     "text": "Yaşar Erkan",
+     "aliases": [],
+     "pop": 0.49,
+     "note": "1936 Berlin’de Türkiye’nin ilk olimpiyat altınını kazandı."
+    },
+    {
+     "text": "Bahri Tanrıkulu",
+     "aliases": [],
+     "pop": 0.47
+    },
+    {
+     "text": "Hatice Akbaş",
+     "aliases": [],
+     "pop": 0.44
+    },
+    {
+     "text": "Ferhat Arıcan",
+     "aliases": [],
+     "pop": 0.42
+    },
+    {
+     "text": "Buse Naz Çakıroğlu",
+     "aliases": [
+      "Busenaz Çakıroğlu"
+     ],
+     "pop": 0.4
+    },
+    {
+     "text": "Hüseyin Akbaş",
+     "aliases": [],
+     "pop": 0.39
+    },
+    {
+     "text": "Tevfik Kış",
+     "aliases": [],
+     "pop": 0.37
+    },
+    {
+     "text": "Ramazan Şahin",
+     "aliases": [],
+     "pop": 0.36
+    },
+    {
+     "text": "Şeref Eroğlu",
+     "aliases": [],
+     "pop": 0.34
+    }
+   ]
+  },
+  {
+   "id": "spor-dal",
+   "prompt": "Türkiye’nin olimpiyat madalyası kazandığı bir spor dalı söyle.",
+   "setType": "closed",
+   "pattern": "olympic-sport",
+   "popSource": "estimate",
+   "info": "Yaz Olimpiyatları, 2024 dahil.",
+   "answers": [
+    {
+     "text": "Güreş",
+     "aliases": [],
+     "pop": 46.29,
+     "note": "Türkiye’nin olimpiyat madalyalarının yarısından fazlası güreşten."
+    },
+    {
+     "text": "Halter",
+     "aliases": [],
+     "pop": 18.16
+    },
+    {
+     "text": "Tekvando",
+     "aliases": [
+      "Taekwondo"
+     ],
+     "pop": 10.5
+    },
+    {
+     "text": "Boks",
+     "aliases": [],
+     "pop": 7.12
+    },
+    {
+     "text": "Atletizm",
+     "aliases": [],
+     "pop": 5.27
+    },
+    {
+     "text": "Okçuluk",
+     "aliases": [],
+     "pop": 4.12
+    },
+    {
+     "text": "Atıcılık",
+     "aliases": [],
+     "pop": 3.34
+    },
+    {
+     "text": "Karate",
+     "aliases": [],
+     "pop": 2.79
+    },
+    {
+     "text": "Jimnastik",
+     "aliases": [
+      "Artistik jimnastik"
+     ],
+     "pop": 2.38
+    }
+   ]
+  },
+  {
+   "id": "spor-voleybol",
+   "prompt": "Filenin Sultanları’nda (A Milli Kadın Voleybol Takımı) oynamış bir oyuncu söyle.",
+   "setType": "curated",
+   "pattern": "volleyball",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Eda Erdem",
+     "aliases": [
+      "Eda Erdem Dündar"
+     ],
+     "pop": 36.54
+    },
+    {
+     "text": "Ebrar Karakurt",
+     "aliases": [],
+     "pop": 14.84
+    },
+    {
+     "text": "Zehra Güneş",
+     "aliases": [],
+     "pop": 8.76
+    },
+    {
+     "text": "Melissa Vargas",
+     "aliases": [],
+     "pop": 6.02,
+     "note": "2021’de Türk vatandaşı oldu; 2023 Avrupa Şampiyonası ve Milletler Ligi şampiyonluklarında oynadı."
+    },
+    {
+     "text": "Naz Aydemir",
+     "aliases": [
+      "Naz Aydemir Akyol"
+     ],
+     "pop": 4.5
+    },
+    {
+     "text": "Gizem Örge",
+     "aliases": [],
+     "pop": 3.55
+    },
+    {
+     "text": "Neslihan Demir",
+     "aliases": [
+      "Neslihan Darnel"
+     ],
+     "pop": 2.91
+    },
+    {
+     "text": "Meliha İsmailoğlu",
+     "aliases": [
+      "Meliha Diken"
+     ],
+     "pop": 2.44
+    },
+    {
+     "text": "Hande Baladın",
+     "aliases": [],
+     "pop": 2.1
+    },
+    {
+     "text": "Cansu Özbay",
+     "aliases": [],
+     "pop": 1.83
+    },
+    {
+     "text": "Elif Şahin",
+     "aliases": [],
+     "pop": 1.61
+    },
+    {
+     "text": "Simge Aköz",
+     "aliases": [
+      "Simge Şebnem Aköz"
+     ],
+     "pop": 1.44
+    },
+    {
+     "text": "Saliha Şahin",
+     "aliases": [],
+     "pop": 1.3
+    },
+    {
+     "text": "Kübra Akman",
+     "aliases": [],
+     "pop": 1.18
+    },
+    {
+     "text": "Aslı Kalaç",
+     "aliases": [],
+     "pop": 1.08
+    },
+    {
+     "text": "İlkin Aydın",
+     "aliases": [],
+     "pop": 0.99
+    },
+    {
+     "text": "Derya Cebecioğlu",
+     "aliases": [],
+     "pop": 0.91
+    },
+    {
+     "text": "Seda Tokatlıoğlu",
+     "aliases": [],
+     "pop": 0.85
+    },
+    {
+     "text": "Bahar Toksoy",
+     "aliases": [],
+     "pop": 0.79
+    },
+    {
+     "text": "Gözde Kırdar",
+     "aliases": [],
+     "pop": 0.74
+    },
+    {
+     "text": "Özge Kırdar",
+     "aliases": [],
+     "pop": 0.69
+    },
+    {
+     "text": "Nilay Özdemir",
+     "aliases": [],
+     "pop": 0.65
+    },
+    {
+     "text": "Ayça Aykaç",
+     "aliases": [],
+     "pop": 0.62
+    },
+    {
+     "text": "Polen Uslupehlivan",
+     "aliases": [],
+     "pop": 0.58
+    },
+    {
+     "text": "Esra Gümüş",
+     "aliases": [],
+     "pop": 0.55
+    },
+    {
+     "text": "Nursevil Aydınlar",
+     "aliases": [],
+     "pop": 0.52
+    },
+    {
+     "text": "Yasemin Güveli",
+     "aliases": [],
+     "pop": 0.5
+    },
+    {
+     "text": "Gülden Kayalar",
+     "aliases": [],
+     "pop": 0.48
+    },
+    {
+     "text": "Neriman Özsoy",
+     "aliases": [],
+     "pop": 0.45
+    },
+    {
+     "text": "Tuğba Şenoğlu",
+     "aliases": [],
+     "pop": 0.43
+    }
+   ]
+  },
+  {
+   "id": "spor-hoca",
+   "prompt": "Bir Türk futbol teknik direktörü söyle.",
+   "setType": "curated",
+   "pattern": "coach",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Fatih Terim",
+     "aliases": [],
+     "pop": 35.6
+    },
+    {
+     "text": "Şenol Güneş",
+     "aliases": [],
+     "pop": 14.46
+    },
+    {
+     "text": "Mustafa Denizli",
+     "aliases": [],
+     "pop": 8.53
+    },
+    {
+     "text": "Abdullah Avcı",
+     "aliases": [],
+     "pop": 5.87
+    },
+    {
+     "text": "Okan Buruk",
+     "aliases": [],
+     "pop": 4.39
+    },
+    {
+     "text": "Ersun Yanal",
+     "aliases": [],
+     "pop": 3.46
+    },
+    {
+     "text": "Aykut Kocaman",
+     "aliases": [],
+     "pop": 2.83
+    },
+    {
+     "text": "Sergen Yalçın",
+     "aliases": [],
+     "pop": 2.38
+    },
+    {
+     "text": "Hamza Hamzaoğlu",
+     "aliases": [],
+     "pop": 2.04
+    },
+    {
+     "text": "Rıza Çalımbay",
+     "aliases": [],
+     "pop": 1.78
+    },
+    {
+     "text": "Ünal Karaman",
+     "aliases": [],
+     "pop": 1.57
+    },
+    {
+     "text": "Tolunay Kafkas",
+     "aliases": [],
+     "pop": 1.4
+    },
+    {
+     "text": "Samet Aybaba",
+     "aliases": [],
+     "pop": 1.26
+    },
+    {
+     "text": "Hikmet Karaman",
+     "aliases": [],
+     "pop": 1.15
+    },
+    {
+     "text": "Yılmaz Vural",
+     "aliases": [],
+     "pop": 1.05
+    },
+    {
+     "text": "Güvenç Kurtar",
+     "aliases": [],
+     "pop": 0.96
+    },
+    {
+     "text": "Bülent Korkmaz",
+     "aliases": [],
+     "pop": 0.89
+    },
+    {
+     "text": "Hakan Kutlu",
+     "aliases": [],
+     "pop": 0.83
+    },
+    {
+     "text": "Ertuğrul Sağlam",
+     "aliases": [],
+     "pop": 0.77
+    },
+    {
+     "text": "Mesut Bakkal",
+     "aliases": [],
+     "pop": 0.72
+    },
+    {
+     "text": "Mehmet Altıparmak",
+     "aliases": [],
+     "pop": 0.68
+    },
+    {
+     "text": "Tamer Tuna",
+     "aliases": [],
+     "pop": 0.64
+    },
+    {
+     "text": "Bülent Uygun",
+     "aliases": [],
+     "pop": 0.6
+    },
+    {
+     "text": "Ziya Doğan",
+     "aliases": [],
+     "pop": 0.57
+    },
+    {
+     "text": "Ömer Erdoğan",
+     "aliases": [],
+     "pop": 0.54
+    },
+    {
+     "text": "Fuat Çapa",
+     "aliases": [],
+     "pop": 0.51
+    },
+    {
+     "text": "Giray Bulak",
+     "aliases": [],
+     "pop": 0.49
+    },
+    {
+     "text": "Raşit Çetiner",
+     "aliases": [],
+     "pop": 0.46
+    },
+    {
+     "text": "Emre Belözoğlu",
+     "aliases": [],
+     "pop": 0.44
+    },
+    {
+     "text": "Volkan Demirel",
+     "aliases": [],
+     "pop": 0.42
+    },
+    {
+     "text": "Coşkun Özarı",
+     "aliases": [],
+     "pop": 0.41
+    },
+    {
+     "text": "Gündüz Kılıç",
+     "aliases": [],
+     "pop": 0.39,
+     "note": "“Baba Gündüz”; Galatasaray’ın efsane futbolcusu ve hocası."
+    },
+    {
+     "text": "Özkan Sümer",
+     "aliases": [],
+     "pop": 0.37
+    },
+    {
+     "text": "Tınaz Tırpan",
+     "aliases": [],
+     "pop": 0.36
+    },
+    {
+     "text": "Metin Türel",
+     "aliases": [],
+     "pop": 0.35
+    },
+    {
+     "text": "İsmail Kartal",
+     "aliases": [],
+     "pop": 0.33
+    },
+    {
+     "text": "Kenan Koçak",
+     "aliases": [],
+     "pop": 0.32
+    }
+   ]
+  },
+  {
+   "id": "spor-basket-kulup",
+   "prompt": "Türkiye Basketbol Ligi’nde oynamış bir kulüp söyle.",
+   "setType": "curated",
+   "pattern": "basketball-club",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Anadolu Efes",
+     "aliases": [
+      "Efes",
+      "Efes Pilsen"
+     ],
+     "pop": 36.7
+    },
+    {
+     "text": "Fenerbahçe",
+     "aliases": [
+      "Fenerbahçe Beko",
+      "Fenerbahçe Ülker"
+     ],
+     "pop": 14.9
+    },
+    {
+     "text": "Galatasaray",
+     "aliases": [],
+     "pop": 8.79
+    },
+    {
+     "text": "Beşiktaş",
+     "aliases": [],
+     "pop": 6.05
+    },
+    {
+     "text": "Darüşşafaka",
+     "aliases": [],
+     "pop": 4.52
+    },
+    {
+     "text": "Türk Telekom",
+     "aliases": [],
+     "pop": 3.57
+    },
+    {
+     "text": "Tofaş",
+     "aliases": [],
+     "pop": 2.92
+    },
+    {
+     "text": "Pınar Karşıyaka",
+     "aliases": [
+      "Karşıyaka"
+     ],
+     "pop": 2.45
+    },
+    {
+     "text": "Bahçeşehir Koleji",
+     "aliases": [],
+     "pop": 2.1
+    },
+    {
+     "text": "Büyükçekmece",
+     "aliases": [],
+     "pop": 1.83
+    },
+    {
+     "text": "Bursaspor",
+     "aliases": [],
+     "pop": 1.62
+    },
+    {
+     "text": "Gaziantep Basketbol",
+     "aliases": [
+      "Gaziantep"
+     ],
+     "pop": 1.45
+    },
+    {
+     "text": "Banvit",
+     "aliases": [
+      "Bandırma"
+     ],
+     "pop": 1.3
+    },
+    {
+     "text": "Ülkerspor",
+     "aliases": [
+      "Ülker"
+     ],
+     "pop": 1.18
+    },
+    {
+     "text": "Eczacıbaşı",
+     "aliases": [],
+     "pop": 1.08
+    },
+    {
+     "text": "Tuborg Pilsener",
+     "aliases": [
+      "Tuborg"
+     ],
+     "pop": 0.99
+    },
+    {
+     "text": "Oyak Renault",
+     "aliases": [],
+     "pop": 0.92
+    },
+    {
+     "text": "Trabzonspor",
+     "aliases": [],
+     "pop": 0.85
+    },
+    {
+     "text": "Erdemirspor",
+     "aliases": [],
+     "pop": 0.79
+    },
+    {
+     "text": "Aliağa Petkim",
+     "aliases": [
+      "Petkimspor"
+     ],
+     "pop": 0.74
+    },
+    {
+     "text": "Konyaspor",
+     "aliases": [],
+     "pop": 0.7
+    },
+    {
+     "text": "Merkezefendi",
+     "aliases": [
+      "Denizli Basket"
+     ],
+     "pop": 0.66
+    },
+    {
+     "text": "Yalovaspor",
+     "aliases": [
+      "Yalova"
+     ],
+     "pop": 0.62
+    },
+    {
+     "text": "Mersin Büyükşehir",
+     "aliases": [
+      "Mersin"
+     ],
+     "pop": 0.58
+    },
+    {
+     "text": "İTÜ",
+     "aliases": [],
+     "pop": 0.55
+    },
+    {
+     "text": "Muratpaşa",
+     "aliases": [],
+     "pop": 0.53
+    },
+    {
+     "text": "Manisa Büyükşehir",
+     "aliases": [
+      "Manisa"
+     ],
+     "pop": 0.5
+    },
+    {
+     "text": "Frutti Extra Bursaspor",
+     "aliases": [],
+     "pop": 0.48
+    },
+    {
+     "text": "Samsunspor",
+     "aliases": [],
+     "pop": 0.46
+    }
+   ]
+  },
+  {
+   "id": "spor-oyun",
+   "prompt": "Geleneksel bir Türk sporu ya da çocukluk sokak oyunu söyle.",
+   "setType": "curated",
+   "pattern": "games",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Yağlı güreş",
+     "aliases": [],
+     "pop": 36.24,
+     "note": "Kırkpınar, dünyanın kesintisiz düzenlenen en eski spor organizasyonlarından."
+    },
+    {
+     "text": "Saklambaç",
+     "aliases": [],
+     "pop": 14.72
+    },
+    {
+     "text": "Körebe",
+     "aliases": [],
+     "pop": 8.68
+    },
+    {
+     "text": "Yakan top",
+     "aliases": [],
+     "pop": 5.97
+    },
+    {
+     "text": "Seksek",
+     "aliases": [],
+     "pop": 4.47
+    },
+    {
+     "text": "İp atlama",
+     "aliases": [],
+     "pop": 3.52
+    },
+    {
+     "text": "Cirit",
+     "aliases": [],
+     "pop": 2.88
+    },
+    {
+     "text": "Okçuluk",
+     "aliases": [],
+     "pop": 2.42
+    },
+    {
+     "text": "Misket",
+     "aliases": [
+      "Bilye"
+     ],
+     "pop": 2.08
+    },
+    {
+     "text": "Çelik çomak",
+     "aliases": [],
+     "pop": 1.81
+    },
+    {
+     "text": "Birdirbir",
+     "aliases": [],
+     "pop": 1.6
+    },
+    {
+     "text": "Uzun eşek",
+     "aliases": [],
+     "pop": 1.43
+    },
+    {
+     "text": "Mendil kapmaca",
+     "aliases": [],
+     "pop": 1.29
+    },
+    {
+     "text": "Elim sende",
+     "aliases": [
+      "Ebelemece"
+     ],
+     "pop": 1.17
+    },
+    {
+     "text": "Kutu kutu pense",
+     "aliases": [],
+     "pop": 1.07
+    },
+    {
+     "text": "İstop",
+     "aliases": [],
+     "pop": 0.98
+    },
+    {
+     "text": "Beştaş",
+     "aliases": [],
+     "pop": 0.91
+    },
+    {
+     "text": "Dokuz taş",
+     "aliases": [],
+     "pop": 0.84
+    },
+    {
+     "text": "Topaç",
+     "aliases": [],
+     "pop": 0.78
+    },
+    {
+     "text": "Uçurtma",
+     "aliases": [],
+     "pop": 0.73
+    },
+    {
+     "text": "Deve güreşi",
+     "aliases": [],
+     "pop": 0.69
+    },
+    {
+     "text": "Aşık atma",
+     "aliases": [
+      "Aşık"
+     ],
+     "pop": 0.65
+    },
+    {
+     "text": "Aba güreşi",
+     "aliases": [],
+     "pop": 0.61
+    },
+    {
+     "text": "Karakucak güreşi",
+     "aliases": [],
+     "pop": 0.58
+    },
+    {
+     "text": "Boğa güreşi",
+     "aliases": [],
+     "pop": 0.55
+    },
+    {
+     "text": "Tavla",
+     "aliases": [],
+     "pop": 0.52
+    },
+    {
+     "text": "Okey",
+     "aliases": [],
+     "pop": 0.49
+    },
+    {
+     "text": "Dama",
+     "aliases": [],
+     "pop": 0.47
+    },
+    {
+     "text": "Mangala",
+     "aliases": [],
+     "pop": 0.45,
+     "note": "Orta Asya’dan gelen, taşlarla oynanan strateji oyunu."
+    },
+    {
+     "text": "Yerden yüksek",
+     "aliases": [],
+     "pop": 0.43
+    },
+    {
+     "text": "Halat çekme",
+     "aliases": [],
+     "pop": 0.41
+    },
+    {
+     "text": "Çuval yarışı",
+     "aliases": [],
+     "pop": 0.4
+    }
+   ]
+  },
+  {
+   "id": "spor-tesis",
+   "prompt": "Türkiye’de bir futbol stadyumu söyle.",
+   "setType": "curated",
+   "pattern": "stadium",
+   "popSource": "estimate",
+   "suffixes": [
+    "stadyumu",
+    "stadı"
+   ],
+   "answers": [
+    {
+     "text": "Şükrü Saracoğlu",
+     "aliases": [
+      "Ülker Stadyumu",
+      "Kadıköy"
+     ],
+     "pop": 36.7
+    },
+    {
+     "text": "Ali Sami Yen",
+     "aliases": [
+      "Rams Park",
+      "Türk Telekom Arena",
+      "Nef Stadyumu"
+     ],
+     "pop": 14.9
+    },
+    {
+     "text": "Vodafone Park",
+     "aliases": [
+      "İnönü",
+      "Tüpraş Stadyumu",
+      "Beşiktaş Stadyumu"
+     ],
+     "pop": 8.79
+    },
+    {
+     "text": "Atatürk Olimpiyat",
+     "aliases": [],
+     "pop": 6.05
+    },
+    {
+     "text": "Papara Park",
+     "aliases": [
+      "Şenol Güneş",
+      "Medical Park",
+      "Avni Aker"
+     ],
+     "pop": 4.52
+    },
+    {
+     "text": "Timsah Arena",
+     "aliases": [
+      "Bursa Büyükşehir"
+     ],
+     "pop": 3.57
+    },
+    {
+     "text": "Fatih Terim",
+     "aliases": [],
+     "pop": 2.92
+    },
+    {
+     "text": "Gürsel Aksel",
+     "aliases": [],
+     "pop": 2.45
+    },
+    {
+     "text": "Alsancak",
+     "aliases": [],
+     "pop": 2.1
+    },
+    {
+     "text": "Eryaman",
+     "aliases": [],
+     "pop": 1.83
+    },
+    {
+     "text": "19 Mayıs",
+     "aliases": [],
+     "pop": 1.62
+    },
+    {
+     "text": "Konya Büyükşehir",
+     "aliases": [
+      "Konya Metropolitan"
+     ],
+     "pop": 1.45
+    },
+    {
+     "text": "Kadir Has",
+     "aliases": [],
+     "pop": 1.3
+    },
+    {
+     "text": "Yeni 4 Eylül",
+     "aliases": [
+      "4 Eylül"
+     ],
+     "pop": 1.18
+    },
+    {
+     "text": "Antalya Stadyumu",
+     "aliases": [
+      "Corendon Airlines Park"
+     ],
+     "pop": 1.08
+    },
+    {
+     "text": "Kalyon",
+     "aliases": [
+      "Gaziantep Stadyumu"
+     ],
+     "pop": 0.99
+    },
+    {
+     "text": "Samsun 19 Mayıs",
+     "aliases": [
+      "Yeni 19 Mayıs"
+     ],
+     "pop": 0.92
+    },
+    {
+     "text": "Çaykur Didi",
+     "aliases": [],
+     "pop": 0.85
+    },
+    {
+     "text": "Recep Tayyip Erdoğan Stadyumu",
+     "aliases": [],
+     "pop": 0.79
+    },
+    {
+     "text": "Kocaeli Stadyumu",
+     "aliases": [],
+     "pop": 0.74
+    },
+    {
+     "text": "Yeni Adana",
+     "aliases": [],
+     "pop": 0.7
+    },
+    {
+     "text": "Mersin Stadyumu",
+     "aliases": [],
+     "pop": 0.66
+    },
+    {
+     "text": "Hatay Stadyumu",
+     "aliases": [],
+     "pop": 0.62
+    },
+    {
+     "text": "Çotanak",
+     "aliases": [],
+     "pop": 0.58
+    },
+    {
+     "text": "Eskişehir Yeni Atatürk",
+     "aliases": [],
+     "pop": 0.55
+    },
+    {
+     "text": "Denizli Atatürk",
+     "aliases": [],
+     "pop": 0.53
+    },
+    {
+     "text": "Malatya Stadyumu",
+     "aliases": [],
+     "pop": 0.5
+    },
+    {
+     "text": "Bahçeşehir Okulları Stadyumu",
+     "aliases": [],
+     "pop": 0.48
+    },
+    {
+     "text": "Atatürk Stadyumu",
+     "aliases": [],
+     "pop": 0.46
+    }
+   ]
+  }
+ ]
+}

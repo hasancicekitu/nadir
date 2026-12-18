@@ -1,0 +1,2224 @@
+{
+ "category": "tarih",
+ "questions": [
+  {
+   "id": "tarih-padisah",
+   "prompt": "Bir Osmanlı padişahı söyle.",
+   "setType": "closed",
+   "pattern": "sultan",
+   "popSource": "estimate",
+   "info": "36 padişah. Aynı adı taşıyanlar için sırasını yaz: II. Mehmed, IV. Murad…",
+   "ignoreWords": [
+    "sultan",
+    "han"
+   ],
+   "ordinals": true,
+   "hints": {
+    "Mehmed": "Hangi Mehmed? Sırasıyla yaz: ör. II. Mehmed",
+    "Mehmet": "Hangi Mehmed? Sırasıyla yaz: ör. II. Mehmed",
+    "Murad": "Hangi Murad? Sırasıyla yaz: ör. II. Murad",
+    "Murat": "Hangi Murad? Sırasıyla yaz: ör. II. Murad",
+    "Selim": "Hangi Selim? Sırasıyla yaz: ör. II. Selim",
+    "Mustafa": "Hangi Mustafa? Sırasıyla yaz: ör. II. Mustafa",
+    "Ahmed": "Hangi Ahmed? Sırasıyla yaz: ör. II. Ahmed",
+    "Ahmet": "Hangi Ahmed? Sırasıyla yaz: ör. II. Ahmed",
+    "Mahmud": "Hangi Mahmud? Sırasıyla yaz: ör. II. Mahmud",
+    "Mahmut": "Hangi Mahmud? Sırasıyla yaz: ör. II. Mahmud",
+    "Bayezid": "Hangi Bayezid? Sırasıyla yaz: ör. II. Bayezid",
+    "Bayezit": "Hangi Bayezid? Sırasıyla yaz: ör. II. Bayezid",
+    "Beyazıt": "Hangi Bayezid? Sırasıyla yaz: ör. II. Bayezid",
+    "Süleyman": "Hangi Süleyman? Sırasıyla yaz: ör. II. Süleyman",
+    "Abdülhamid": "Hangi Abdülhamid? Sırasıyla yaz: ör. II. Abdülhamid",
+    "Abdülhamit": "Hangi Abdülhamid? Sırasıyla yaz: ör. II. Abdülhamid"
+   },
+   "answers": [
+    {
+     "text": "II. Mehmed",
+     "aliases": [
+      "Fatih",
+      "Fatih Mehmed",
+      "II. Mehmet",
+      "Fatih Mehmet"
+     ],
+     "pop": 23.12
+    },
+    {
+     "text": "I. Süleyman",
+     "aliases": [
+      "Kanuni",
+      "Kanuni Süleyman",
+      "Muhteşem Süleyman",
+      "Muhteşem Süleyman Süleyman"
+     ],
+     "pop": 19.65
+    },
+    {
+     "text": "I. Selim",
+     "aliases": [
+      "Yavuz",
+      "Yavuz Selim"
+     ],
+     "pop": 10.4
+    },
+    {
+     "text": "Osman",
+     "aliases": [
+      "I. Osman",
+      "Osman Gazi",
+      "Osman Gazi Osman",
+      "Osman Bey",
+      "Osman Bey Osman"
+     ],
+     "pop": 9.24
+    },
+    {
+     "text": "II. Abdülhamid",
+     "aliases": [
+      "Ulu Hakan",
+      "Ulu Hakan Abdülhamid",
+      "II. Abdülhamit",
+      "Ulu Hakan Abdülhamit",
+      "II. Abdulhamid",
+      "Ulu Hakan Abdulhamid"
+     ],
+     "pop": 8.09
+    },
+    {
+     "text": "Orhan",
+     "aliases": [
+      "Orhan Gazi",
+      "Orhan Gazi Orhan",
+      "Orhan Bey",
+      "Orhan Bey Orhan"
+     ],
+     "pop": 2.94,
+     "note": "Bursa’yı başkent yaptı; ilk Osmanlı akçesini bastırdı."
+    },
+    {
+     "text": "I. Bayezid",
+     "aliases": [
+      "Yıldırım",
+      "Yıldırım Bayezid",
+      "I. Bayezit",
+      "Yıldırım Bayezit",
+      "I. Beyazıt",
+      "Yıldırım Beyazıt",
+      "I. Beyazit",
+      "Yıldırım Beyazit",
+      "I. Bayazıt",
+      "Yıldırım Bayazıt"
+     ],
+     "pop": 2.46
+    },
+    {
+     "text": "I. Murad",
+     "aliases": [
+      "Hüdavendigar",
+      "Hüdavendigar Murad",
+      "I. Murat",
+      "Hüdavendigar Murat"
+     ],
+     "pop": 2.11
+    },
+    {
+     "text": "IV. Murad",
+     "aliases": [
+      "Bağdat Fatihi",
+      "Bağdat Fatihi Murad",
+      "IV. Murat",
+      "Bağdat Fatihi Murat"
+     ],
+     "pop": 1.84,
+     "note": "Bağdat’ı geri alan, tütün ve kahve yasaklarıyla bilinen padişah."
+    },
+    {
+     "text": "VI. Mehmed",
+     "aliases": [
+      "Vahdeddin",
+      "Vahdettin",
+      "Mehmed Vahdeddin",
+      "Mehmet Vahdettin",
+      "VI. Mehmet"
+     ],
+     "pop": 1.63
+    },
+    {
+     "text": "II. Osman",
+     "aliases": [
+      "Genç Osman",
+      "Genç Osman Osman"
+     ],
+     "pop": 1.46
+    },
+    {
+     "text": "II. Murad",
+     "aliases": [
+      "II. Murat"
+     ],
+     "pop": 1.32
+    },
+    {
+     "text": "II. Mahmud",
+     "aliases": [
+      "II. Mahmut"
+     ],
+     "pop": 1.21
+    },
+    {
+     "text": "III. Selim",
+     "aliases": [],
+     "pop": 1.11
+    },
+    {
+     "text": "Abdülmecid",
+     "aliases": [
+      "I. Abdülmecid",
+      "Abdülmecit",
+      "Abdulmecid"
+     ],
+     "pop": 1.02
+    },
+    {
+     "text": "Abdülaziz",
+     "aliases": [
+      "Abdulaziz"
+     ],
+     "pop": 0.95
+    },
+    {
+     "text": "I. Ahmed",
+     "aliases": [
+      "I. Ahmet"
+     ],
+     "pop": 0.88
+    },
+    {
+     "text": "IV. Mehmed",
+     "aliases": [
+      "Avcı",
+      "Avcı Mehmed",
+      "IV. Mehmet",
+      "Avcı Mehmet"
+     ],
+     "pop": 0.83
+    },
+    {
+     "text": "V. Mehmed",
+     "aliases": [
+      "Mehmed Reşad",
+      "Mehmet Reşat",
+      "Reşad",
+      "Reşat",
+      "V. Mehmet"
+     ],
+     "pop": 0.78
+    },
+    {
+     "text": "İbrahim",
+     "aliases": [
+      "I. İbrahim",
+      "Deli İbrahim",
+      "Deli İbrahim İbrahim"
+     ],
+     "pop": 0.73
+    },
+    {
+     "text": "II. Bayezid",
+     "aliases": [
+      "II. Bayezit",
+      "II. Beyazıt",
+      "II. Beyazit",
+      "II. Bayazıt"
+     ],
+     "pop": 0.69
+    },
+    {
+     "text": "I. Mehmed",
+     "aliases": [
+      "Çelebi Mehmed",
+      "Çelebi Mehmed Mehmed",
+      "Mehmed Çelebi",
+      "Mehmed Çelebi Mehmed",
+      "I. Mehmet",
+      "Çelebi Mehmed Mehmet",
+      "Mehmed Çelebi Mehmet"
+     ],
+     "pop": 0.66
+    },
+    {
+     "text": "III. Murad",
+     "aliases": [
+      "III. Murat"
+     ],
+     "pop": 0.62
+    },
+    {
+     "text": "II. Selim",
+     "aliases": [
+      "Sarı Selim",
+      "Sarı Selim Selim"
+     ],
+     "pop": 0.59
+    },
+    {
+     "text": "III. Ahmed",
+     "aliases": [
+      "III. Ahmet"
+     ],
+     "pop": 0.57
+    },
+    {
+     "text": "V. Murad",
+     "aliases": [
+      "V. Murat"
+     ],
+     "pop": 0.54,
+     "note": "Sadece 93 gün tahtta kaldı."
+    },
+    {
+     "text": "III. Mehmed",
+     "aliases": [
+      "III. Mehmet"
+     ],
+     "pop": 0.52
+    },
+    {
+     "text": "I. Mustafa",
+     "aliases": [],
+     "pop": 0.5
+    },
+    {
+     "text": "I. Mahmud",
+     "aliases": [
+      "I. Mahmut"
+     ],
+     "pop": 0.48
+    },
+    {
+     "text": "II. Mustafa",
+     "aliases": [],
+     "pop": 0.46
+    },
+    {
+     "text": "III. Mustafa",
+     "aliases": [],
+     "pop": 0.44
+    },
+    {
+     "text": "IV. Mustafa",
+     "aliases": [],
+     "pop": 0.42
+    },
+    {
+     "text": "II. Süleyman",
+     "aliases": [],
+     "pop": 0.41,
+     "note": "Kanuni’den yaklaşık 120 yıl sonra tahta çıktı."
+    },
+    {
+     "text": "II. Ahmed",
+     "aliases": [
+      "II. Ahmet"
+     ],
+     "pop": 0.4
+    },
+    {
+     "text": "III. Osman",
+     "aliases": [],
+     "pop": 0.38
+    },
+    {
+     "text": "I. Abdülhamid",
+     "aliases": [
+      "I. Abdülhamit",
+      "I. Abdulhamid"
+     ],
+     "pop": 0.37
+    }
+   ]
+  },
+  {
+   "id": "tarih-cumhurbaskani",
+   "prompt": "Türkiye Cumhuriyeti’nin cumhurbaşkanlarından birini söyle.",
+   "setType": "closed",
+   "pattern": "president",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Mustafa Kemal Atatürk",
+     "aliases": [
+      "Atatürk",
+      "Mustafa Kemal"
+     ],
+     "pop": 39.84
+    },
+    {
+     "text": "İsmet İnönü",
+     "aliases": [
+      "İnönü"
+     ],
+     "pop": 17.92
+    },
+    {
+     "text": "Recep Tayyip Erdoğan",
+     "aliases": [
+      "Erdoğan"
+     ],
+     "pop": 15.93
+    },
+    {
+     "text": "Turgut Özal",
+     "aliases": [
+      "Özal"
+     ],
+     "pop": 6.13
+    },
+    {
+     "text": "Süleyman Demirel",
+     "aliases": [
+      "Demirel"
+     ],
+     "pop": 4.53
+    },
+    {
+     "text": "Abdullah Gül",
+     "aliases": [
+      "Gül"
+     ],
+     "pop": 3.54
+    },
+    {
+     "text": "Ahmet Necdet Sezer",
+     "aliases": [
+      "Sezer",
+      "Necdet Sezer"
+     ],
+     "pop": 2.88
+    },
+    {
+     "text": "Kenan Evren",
+     "aliases": [
+      "Evren"
+     ],
+     "pop": 2.4
+    },
+    {
+     "text": "Celal Bayar",
+     "aliases": [
+      "Bayar"
+     ],
+     "pop": 2.05
+    },
+    {
+     "text": "Cemal Gürsel",
+     "aliases": [
+      "Gürsel"
+     ],
+     "pop": 1.77
+    },
+    {
+     "text": "Cevdet Sunay",
+     "aliases": [
+      "Sunay"
+     ],
+     "pop": 1.56
+    },
+    {
+     "text": "Fahri Korutürk",
+     "aliases": [
+      "Korutürk"
+     ],
+     "pop": 1.39
+    }
+   ]
+  },
+  {
+   "id": "tarih-basbakan",
+   "prompt": "1923–2018 arasında görev yapmış bir başbakan söyle.",
+   "setType": "closed",
+   "pattern": "pm",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Adnan Menderes",
+     "aliases": [
+      "Menderes"
+     ],
+     "pop": 37.05
+    },
+    {
+     "text": "Bülent Ecevit",
+     "aliases": [
+      "Ecevit"
+     ],
+     "pop": 15.04
+    },
+    {
+     "text": "Süleyman Demirel",
+     "aliases": [
+      "Demirel"
+     ],
+     "pop": 8.88
+    },
+    {
+     "text": "Turgut Özal",
+     "aliases": [
+      "Özal"
+     ],
+     "pop": 6.11
+    },
+    {
+     "text": "İsmet İnönü",
+     "aliases": [
+      "İnönü"
+     ],
+     "pop": 4.57
+    },
+    {
+     "text": "Tansu Çiller",
+     "aliases": [
+      "Çiller"
+     ],
+     "pop": 3.6,
+     "note": "Türkiye’nin ilk kadın başbakanı."
+    },
+    {
+     "text": "Recep Tayyip Erdoğan",
+     "aliases": [
+      "Erdoğan"
+     ],
+     "pop": 2.95
+    },
+    {
+     "text": "Necmettin Erbakan",
+     "aliases": [
+      "Erbakan"
+     ],
+     "pop": 2.48
+    },
+    {
+     "text": "Mesut Yılmaz",
+     "aliases": [],
+     "pop": 2.12
+    },
+    {
+     "text": "Binali Yıldırım",
+     "aliases": [],
+     "pop": 1.85
+    },
+    {
+     "text": "Ahmet Davutoğlu",
+     "aliases": [
+      "Davutoğlu"
+     ],
+     "pop": 1.64
+    },
+    {
+     "text": "Abdullah Gül",
+     "aliases": [],
+     "pop": 1.46
+    },
+    {
+     "text": "Celal Bayar",
+     "aliases": [
+      "Bayar"
+     ],
+     "pop": 1.32
+    },
+    {
+     "text": "Yıldırım Akbulut",
+     "aliases": [
+      "Akbulut"
+     ],
+     "pop": 1.19
+    },
+    {
+     "text": "Fethi Okyar",
+     "aliases": [
+      "Ali Fethi Okyar"
+     ],
+     "pop": 1.09
+    },
+    {
+     "text": "Refik Saydam",
+     "aliases": [
+      "Saydam"
+     ],
+     "pop": 1
+    },
+    {
+     "text": "Şükrü Saracoğlu",
+     "aliases": [
+      "Saracoğlu"
+     ],
+     "pop": 0.93
+    },
+    {
+     "text": "Cemal Gürsel",
+     "aliases": [],
+     "pop": 0.86
+    },
+    {
+     "text": "Nihat Erim",
+     "aliases": [],
+     "pop": 0.8
+    },
+    {
+     "text": "Recep Peker",
+     "aliases": [],
+     "pop": 0.75
+    },
+    {
+     "text": "Hasan Saka",
+     "aliases": [],
+     "pop": 0.7
+    },
+    {
+     "text": "Şemsettin Günaltay",
+     "aliases": [
+      "Günaltay"
+     ],
+     "pop": 0.66
+    },
+    {
+     "text": "Suat Hayri Ürgüplü",
+     "aliases": [
+      "Ürgüplü"
+     ],
+     "pop": 0.62
+    },
+    {
+     "text": "Ferit Melen",
+     "aliases": [],
+     "pop": 0.59
+    },
+    {
+     "text": "Naim Talu",
+     "aliases": [],
+     "pop": 0.56
+    },
+    {
+     "text": "Sadi Irmak",
+     "aliases": [],
+     "pop": 0.53,
+     "note": "Güvenoyu alamayan bir hükümeti kurdu."
+    },
+    {
+     "text": "Bülend Ulusu",
+     "aliases": [
+      "Bülent Ulusu"
+     ],
+     "pop": 0.51
+    }
+   ]
+  },
+  {
+   "id": "tarih-devrim",
+   "prompt": "Atatürk döneminde yapılan bir devrim ya da yenilik söyle.",
+   "setType": "curated",
+   "pattern": "reform",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Harf devrimi",
+     "aliases": [
+      "Harf inkılabı",
+      "Yeni Türk alfabesi",
+      "Latin alfabesi",
+      "Alfabe"
+     ],
+     "pop": 37.05
+    },
+    {
+     "text": "Cumhuriyetin ilanı",
+     "aliases": [
+      "Cumhuriyet"
+     ],
+     "pop": 15.04
+    },
+    {
+     "text": "Soyadı kanunu",
+     "aliases": [
+      "Soyadı"
+     ],
+     "pop": 8.88
+    },
+    {
+     "text": "Kadınlara seçme ve seçilme hakkı",
+     "aliases": [
+      "Kadınlara seçme hakkı",
+      "Kadın hakları"
+     ],
+     "pop": 6.11
+    },
+    {
+     "text": "Saltanatın kaldırılması",
+     "aliases": [
+      "Saltanat"
+     ],
+     "pop": 4.57
+    },
+    {
+     "text": "Hilafetin kaldırılması",
+     "aliases": [
+      "Halifelik",
+      "Hilafet"
+     ],
+     "pop": 3.6
+    },
+    {
+     "text": "Şapka kanunu",
+     "aliases": [
+      "Şapka"
+     ],
+     "pop": 2.95
+    },
+    {
+     "text": "Medeni kanun",
+     "aliases": [],
+     "pop": 2.48
+    },
+    {
+     "text": "Tevhid-i Tedrisat",
+     "aliases": [
+      "Öğretim birliği"
+     ],
+     "pop": 2.12
+    },
+    {
+     "text": "Laiklik",
+     "aliases": [],
+     "pop": 1.85
+    },
+    {
+     "text": "Tekke ve zaviyelerin kapatılması",
+     "aliases": [
+      "Tekke ve zaviyeler"
+     ],
+     "pop": 1.64
+    },
+    {
+     "text": "Ölçü birimleri",
+     "aliases": [
+      "Metrik sistem"
+     ],
+     "pop": 1.46
+    },
+    {
+     "text": "Miladi takvim",
+     "aliases": [
+      "Takvim"
+     ],
+     "pop": 1.32
+    },
+    {
+     "text": "Uluslararası saat",
+     "aliases": [
+      "Saat"
+     ],
+     "pop": 1.19
+    },
+    {
+     "text": "Hafta tatili",
+     "aliases": [
+      "Pazar tatili"
+     ],
+     "pop": 1.09
+    },
+    {
+     "text": "Kılık kıyafet kanunu",
+     "aliases": [
+      "Kılık kıyafet"
+     ],
+     "pop": 1
+    },
+    {
+     "text": "Millet mektepleri",
+     "aliases": [],
+     "pop": 0.93
+    },
+    {
+     "text": "Lakap ve unvanların kaldırılması",
+     "aliases": [],
+     "pop": 0.86
+    },
+    {
+     "text": "Türk Tarih Kurumu",
+     "aliases": [],
+     "pop": 0.8
+    },
+    {
+     "text": "Türk Dil Kurumu",
+     "aliases": [],
+     "pop": 0.75
+    },
+    {
+     "text": "Üniversite reformu",
+     "aliases": [
+      "1933 üniversite reformu"
+     ],
+     "pop": 0.7
+    },
+    {
+     "text": "Aşar vergisinin kaldırılması",
+     "aliases": [
+      "Aşar"
+     ],
+     "pop": 0.66
+    },
+    {
+     "text": "Kabotaj kanunu",
+     "aliases": [
+      "Kabotaj"
+     ],
+     "pop": 0.62
+    },
+    {
+     "text": "Teşvik-i Sanayi Kanunu",
+     "aliases": [],
+     "pop": 0.59
+    },
+    {
+     "text": "Halkevleri",
+     "aliases": [],
+     "pop": 0.56
+    },
+    {
+     "text": "Köy enstitüleri",
+     "aliases": [],
+     "pop": 0.53,
+     "note": "1940’ta, Atatürk’ün ölümünden sonra kuruldu; ama onun eğitim çizgisinin devamı sayılır."
+    },
+    {
+     "text": "Merkez Bankası",
+     "aliases": [],
+     "pop": 0.51
+    }
+   ]
+  },
+  {
+   "id": "tarih-kurtulus",
+   "prompt": "Kurtuluş Savaşı’nda öne çıkan bir isim söyle.",
+   "setType": "curated",
+   "pattern": "war-figure",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Mustafa Kemal",
+     "aliases": [
+      "Atatürk",
+      "Mustafa Kemal Atatürk"
+     ],
+     "pop": 36.87
+    },
+    {
+     "text": "İsmet İnönü",
+     "aliases": [
+      "İsmet Paşa"
+     ],
+     "pop": 14.97
+    },
+    {
+     "text": "Kazım Karabekir",
+     "aliases": [],
+     "pop": 8.84
+    },
+    {
+     "text": "Fevzi Çakmak",
+     "aliases": [],
+     "pop": 6.08
+    },
+    {
+     "text": "Nene Hatun",
+     "aliases": [],
+     "pop": 4.55
+    },
+    {
+     "text": "Halide Edib",
+     "aliases": [
+      "Halide Edib Adıvar"
+     ],
+     "pop": 3.59
+    },
+    {
+     "text": "Kara Fatma",
+     "aliases": [],
+     "pop": 2.93
+    },
+    {
+     "text": "Sütçü İmam",
+     "aliases": [],
+     "pop": 2.47
+    },
+    {
+     "text": "Şahin Bey",
+     "aliases": [],
+     "pop": 2.11
+    },
+    {
+     "text": "Ali Fuat Cebesoy",
+     "aliases": [],
+     "pop": 1.84
+    },
+    {
+     "text": "Rauf Orbay",
+     "aliases": [],
+     "pop": 1.63
+    },
+    {
+     "text": "Fahrettin Altay",
+     "aliases": [],
+     "pop": 1.45
+    },
+    {
+     "text": "Refet Bele",
+     "aliases": [],
+     "pop": 1.31
+    },
+    {
+     "text": "Hasan Tahsin",
+     "aliases": [],
+     "pop": 1.19
+    },
+    {
+     "text": "Yörük Ali Efe",
+     "aliases": [],
+     "pop": 1.09
+    },
+    {
+     "text": "Şerife Bacı",
+     "aliases": [],
+     "pop": 1
+    },
+    {
+     "text": "Kazım Özalp",
+     "aliases": [],
+     "pop": 0.92
+    },
+    {
+     "text": "Demirci Mehmet Efe",
+     "aliases": [],
+     "pop": 0.86
+    },
+    {
+     "text": "Topal Osman",
+     "aliases": [],
+     "pop": 0.8
+    },
+    {
+     "text": "Cafer Tayyar Eğilmez",
+     "aliases": [],
+     "pop": 0.75
+    },
+    {
+     "text": "Nurettin Paşa",
+     "aliases": [],
+     "pop": 0.7
+    },
+    {
+     "text": "Ali Çetinkaya",
+     "aliases": [
+      "Kel Ali"
+     ],
+     "pop": 0.66
+    },
+    {
+     "text": "Çerkez Ethem",
+     "aliases": [],
+     "pop": 0.62
+    },
+    {
+     "text": "Mürsel Bakü",
+     "aliases": [],
+     "pop": 0.59
+    },
+    {
+     "text": "Selahattin Adil",
+     "aliases": [],
+     "pop": 0.56
+    },
+    {
+     "text": "Mehmet Akif Ersoy",
+     "aliases": [],
+     "pop": 0.53
+    },
+    {
+     "text": "Gördesli Makbule",
+     "aliases": [],
+     "pop": 0.5
+    },
+    {
+     "text": "Tayyar Rahmiye",
+     "aliases": [],
+     "pop": 0.48
+    }
+   ]
+  },
+  {
+   "id": "tarih-devlet",
+   "prompt": "Tarihte kurulmuş bir Türk devleti ya da beyliği söyle.",
+   "setType": "curated",
+   "pattern": "state",
+   "popSource": "estimate",
+   "suffixes": [
+    "devleti",
+    "imparatorluğu",
+    "beyliği",
+    "hanlığı",
+    "kağanlığı"
+   ],
+   "answers": [
+    {
+     "text": "Osmanlı",
+     "aliases": [
+      "Osmanlı İmparatorluğu"
+     ],
+     "pop": 34.99
+    },
+    {
+     "text": "Selçuklu",
+     "aliases": [
+      "Büyük Selçuklu"
+     ],
+     "pop": 14.21
+    },
+    {
+     "text": "Göktürk",
+     "aliases": [
+      "Göktürkler",
+      "Göktürk Kağanlığı"
+     ],
+     "pop": 8.39
+    },
+    {
+     "text": "Hun",
+     "aliases": [
+      "Büyük Hun",
+      "Hunlar"
+     ],
+     "pop": 5.77
+    },
+    {
+     "text": "Uygur",
+     "aliases": [
+      "Uygurlar"
+     ],
+     "pop": 4.31
+    },
+    {
+     "text": "Anadolu Selçuklu",
+     "aliases": [
+      "Türkiye Selçuklu"
+     ],
+     "pop": 3.4
+    },
+    {
+     "text": "Karahanlı",
+     "aliases": [
+      "Karahanlılar"
+     ],
+     "pop": 2.78
+    },
+    {
+     "text": "Gazneli",
+     "aliases": [
+      "Gazneliler"
+     ],
+     "pop": 2.34
+    },
+    {
+     "text": "Timur",
+     "aliases": [
+      "Timurlular",
+      "Timur İmparatorluğu"
+     ],
+     "pop": 2.01
+    },
+    {
+     "text": "Babür",
+     "aliases": [
+      "Babür İmparatorluğu"
+     ],
+     "pop": 1.75
+    },
+    {
+     "text": "Altın Orda",
+     "aliases": [],
+     "pop": 1.54
+    },
+    {
+     "text": "Harzemşah",
+     "aliases": [
+      "Harzemşahlar"
+     ],
+     "pop": 1.38
+    },
+    {
+     "text": "Avar",
+     "aliases": [
+      "Avarlar"
+     ],
+     "pop": 1.24
+    },
+    {
+     "text": "Hazar",
+     "aliases": [
+      "Hazarlar"
+     ],
+     "pop": 1.13
+    },
+    {
+     "text": "Akkoyunlu",
+     "aliases": [
+      "Akkoyunlular"
+     ],
+     "pop": 1.03
+    },
+    {
+     "text": "Karakoyunlu",
+     "aliases": [
+      "Karakoyunlular"
+     ],
+     "pop": 0.95
+    },
+    {
+     "text": "Memlük",
+     "aliases": [
+      "Memlükler"
+     ],
+     "pop": 0.88
+    },
+    {
+     "text": "Karamanoğulları",
+     "aliases": [
+      "Karamanoğlu"
+     ],
+     "pop": 0.81
+    },
+    {
+     "text": "Germiyanoğulları",
+     "aliases": [
+      "Germiyan"
+     ],
+     "pop": 0.76
+    },
+    {
+     "text": "Danişmendliler",
+     "aliases": [
+      "Danişmend"
+     ],
+     "pop": 0.71
+    },
+    {
+     "text": "Saltuklu",
+     "aliases": [
+      "Saltuklular"
+     ],
+     "pop": 0.66
+    },
+    {
+     "text": "Artuklu",
+     "aliases": [
+      "Artuklular"
+     ],
+     "pop": 0.62
+    },
+    {
+     "text": "Mengücekli",
+     "aliases": [
+      "Mengücekliler"
+     ],
+     "pop": 0.59
+    },
+    {
+     "text": "Candaroğulları",
+     "aliases": [
+      "Candaroğlu"
+     ],
+     "pop": 0.56
+    },
+    {
+     "text": "Kırım Hanlığı",
+     "aliases": [
+      "Kırım"
+     ],
+     "pop": 0.53
+    },
+    {
+     "text": "Kazan Hanlığı",
+     "aliases": [
+      "Kazan"
+     ],
+     "pop": 0.5
+    },
+    {
+     "text": "Tolunoğulları",
+     "aliases": [],
+     "pop": 0.48
+    },
+    {
+     "text": "İhşidiler",
+     "aliases": [],
+     "pop": 0.46
+    },
+    {
+     "text": "Akhun",
+     "aliases": [
+      "Akhunlar",
+      "Eftalit"
+     ],
+     "pop": 0.43
+    },
+    {
+     "text": "Avrupa Hun",
+     "aliases": [],
+     "pop": 0.42
+    },
+    {
+     "text": "Kıpçak",
+     "aliases": [
+      "Kıpçaklar"
+     ],
+     "pop": 0.4
+    },
+    {
+     "text": "İtil Bulgar",
+     "aliases": [
+      "Bulgarlar"
+     ],
+     "pop": 0.38
+    },
+    {
+     "text": "Saruhanoğulları",
+     "aliases": [
+      "Saruhan"
+     ],
+     "pop": 0.37
+    },
+    {
+     "text": "Aydınoğulları",
+     "aliases": [
+      "Aydınoğlu"
+     ],
+     "pop": 0.35
+    },
+    {
+     "text": "Menteşeoğulları",
+     "aliases": [
+      "Menteşe"
+     ],
+     "pop": 0.34
+    },
+    {
+     "text": "Karesioğulları",
+     "aliases": [
+      "Karesi"
+     ],
+     "pop": 0.33
+    },
+    {
+     "text": "Türkiye Cumhuriyeti",
+     "aliases": [
+      "Türkiye"
+     ],
+     "pop": 0.32
+    },
+    {
+     "text": "Kuzey Kıbrıs Türk Cumhuriyeti",
+     "aliases": [
+      "KKTC"
+     ],
+     "pop": 0.3
+    },
+    {
+     "text": "Azerbaycan",
+     "aliases": [],
+     "pop": 0.29
+    },
+    {
+     "text": "Kazakistan",
+     "aliases": [],
+     "pop": 0.28
+    },
+    {
+     "text": "Özbekistan",
+     "aliases": [],
+     "pop": 0.28
+    },
+    {
+     "text": "Kırgızistan",
+     "aliases": [],
+     "pop": 0.27
+    },
+    {
+     "text": "Türkmenistan",
+     "aliases": [],
+     "pop": 0.26
+    }
+   ]
+  },
+  {
+   "id": "tarih-osmanli-kisi",
+   "prompt": "Padişah olmayan ünlü bir Osmanlı söyle.",
+   "setType": "curated",
+   "pattern": "ottoman-figure",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Mimar Sinan",
+     "aliases": [
+      "Sinan"
+     ],
+     "pop": 35.49
+    },
+    {
+     "text": "Piri Reis",
+     "aliases": [],
+     "pop": 14.41
+    },
+    {
+     "text": "Barbaros Hayreddin Paşa",
+     "aliases": [
+      "Barbaros"
+     ],
+     "pop": 8.51
+    },
+    {
+     "text": "Evliya Çelebi",
+     "aliases": [],
+     "pop": 5.85
+    },
+    {
+     "text": "Hürrem Sultan",
+     "aliases": [
+      "Hürrem"
+     ],
+     "pop": 4.38
+    },
+    {
+     "text": "Kösem Sultan",
+     "aliases": [
+      "Kösem"
+     ],
+     "pop": 3.45
+    },
+    {
+     "text": "Pargalı İbrahim Paşa",
+     "aliases": [
+      "Pargalı İbrahim",
+      "Pargalı"
+     ],
+     "pop": 2.82
+    },
+    {
+     "text": "Sokullu Mehmed Paşa",
+     "aliases": [
+      "Sokullu"
+     ],
+     "pop": 2.37
+    },
+    {
+     "text": "Katip Çelebi",
+     "aliases": [],
+     "pop": 2.04
+    },
+    {
+     "text": "Hezarfen Ahmed Çelebi",
+     "aliases": [
+      "Hezarfen"
+     ],
+     "pop": 1.77
+    },
+    {
+     "text": "Lagari Hasan Çelebi",
+     "aliases": [
+      "Lagari"
+     ],
+     "pop": 1.57
+    },
+    {
+     "text": "Matrakçı Nasuh",
+     "aliases": [
+      "Matrakçı"
+     ],
+     "pop": 1.4
+    },
+    {
+     "text": "Turgut Reis",
+     "aliases": [],
+     "pop": 1.26
+    },
+    {
+     "text": "Mihrimah Sultan",
+     "aliases": [
+      "Mihrimah"
+     ],
+     "pop": 1.14
+    },
+    {
+     "text": "Fuzuli",
+     "aliases": [],
+     "pop": 1.05
+    },
+    {
+     "text": "Baki",
+     "aliases": [],
+     "pop": 0.96
+    },
+    {
+     "text": "Nedim",
+     "aliases": [],
+     "pop": 0.89
+    },
+    {
+     "text": "Itri",
+     "aliases": [],
+     "pop": 0.82
+    },
+    {
+     "text": "Dede Efendi",
+     "aliases": [],
+     "pop": 0.77
+    },
+    {
+     "text": "Akşemseddin",
+     "aliases": [],
+     "pop": 0.72
+    },
+    {
+     "text": "Ali Kuşçu",
+     "aliases": [],
+     "pop": 0.67
+    },
+    {
+     "text": "Cem Sultan",
+     "aliases": [],
+     "pop": 0.63
+    },
+    {
+     "text": "Oruç Reis",
+     "aliases": [],
+     "pop": 0.6
+    },
+    {
+     "text": "Kemal Reis",
+     "aliases": [],
+     "pop": 0.57
+    },
+    {
+     "text": "Seydi Ali Reis",
+     "aliases": [],
+     "pop": 0.54
+    },
+    {
+     "text": "Merzifonlu Kara Mustafa Paşa",
+     "aliases": [
+      "Kara Mustafa Paşa"
+     ],
+     "pop": 0.51
+    },
+    {
+     "text": "Köprülü Mehmed Paşa",
+     "aliases": [
+      "Köprülü"
+     ],
+     "pop": 0.48
+    },
+    {
+     "text": "Nevşehirli Damat İbrahim Paşa",
+     "aliases": [],
+     "pop": 0.46
+    },
+    {
+     "text": "İbrahim Müteferrika",
+     "aliases": [],
+     "pop": 0.44
+    },
+    {
+     "text": "Takiyüddin",
+     "aliases": [],
+     "pop": 0.42
+    },
+    {
+     "text": "Midhat Paşa",
+     "aliases": [
+      "Mithat Paşa"
+     ],
+     "pop": 0.4
+    },
+    {
+     "text": "Namık Kemal",
+     "aliases": [],
+     "pop": 0.39
+    },
+    {
+     "text": "Şeyh Edebali",
+     "aliases": [],
+     "pop": 0.37
+    },
+    {
+     "text": "Molla Fenari",
+     "aliases": [],
+     "pop": 0.36
+    },
+    {
+     "text": "Hatice Turhan Sultan",
+     "aliases": [
+      "Turhan Sultan"
+     ],
+     "pop": 0.34
+    },
+    {
+     "text": "Nurbanu Sultan",
+     "aliases": [],
+     "pop": 0.33
+    },
+    {
+     "text": "Tiryaki Hasan Paşa",
+     "aliases": [],
+     "pop": 0.32
+    },
+    {
+     "text": "Hadım Süleyman Paşa",
+     "aliases": [],
+     "pop": 0.31
+    }
+   ]
+  },
+  {
+   "id": "tarih-savas",
+   "prompt": "Türk tarihinde bir savaş ya da muharebe söyle.",
+   "setType": "curated",
+   "pattern": "battle",
+   "popSource": "estimate",
+   "suffixes": [
+    "savaşı",
+    "muharebesi",
+    "meydan muharebesi",
+    "zaferi",
+    "kuşatması",
+    "harekâtı",
+    "harekatı"
+   ],
+   "answers": [
+    {
+     "text": "Çanakkale",
+     "aliases": [
+      "Çanakkale Savaşı"
+     ],
+     "pop": 35.49
+    },
+    {
+     "text": "Malazgirt",
+     "aliases": [],
+     "pop": 14.41
+    },
+    {
+     "text": "Sakarya",
+     "aliases": [],
+     "pop": 8.51
+    },
+    {
+     "text": "Dumlupınar",
+     "aliases": [
+      "Başkomutan",
+      "Büyük Taarruz"
+     ],
+     "pop": 5.85
+    },
+    {
+     "text": "İnönü",
+     "aliases": [
+      "Birinci İnönü",
+      "İkinci İnönü"
+     ],
+     "pop": 4.38
+    },
+    {
+     "text": "Mohaç",
+     "aliases": [],
+     "pop": 3.45
+    },
+    {
+     "text": "Kosova",
+     "aliases": [],
+     "pop": 2.82
+    },
+    {
+     "text": "Çaldıran",
+     "aliases": [],
+     "pop": 2.37
+    },
+    {
+     "text": "Mercidabık",
+     "aliases": [],
+     "pop": 2.04
+    },
+    {
+     "text": "Ridaniye",
+     "aliases": [],
+     "pop": 1.77
+    },
+    {
+     "text": "Preveze",
+     "aliases": [],
+     "pop": 1.57
+    },
+    {
+     "text": "Niğbolu",
+     "aliases": [],
+     "pop": 1.4
+    },
+    {
+     "text": "Varna",
+     "aliases": [],
+     "pop": 1.26
+    },
+    {
+     "text": "Ankara Savaşı",
+     "aliases": [
+      "Ankara"
+     ],
+     "pop": 1.14
+    },
+    {
+     "text": "Otlukbeli",
+     "aliases": [],
+     "pop": 1.05
+    },
+    {
+     "text": "Kösedağ",
+     "aliases": [],
+     "pop": 0.96
+    },
+    {
+     "text": "Miryokefalon",
+     "aliases": [],
+     "pop": 0.89
+    },
+    {
+     "text": "Dandanakan",
+     "aliases": [],
+     "pop": 0.82
+    },
+    {
+     "text": "Talas",
+     "aliases": [],
+     "pop": 0.77
+    },
+    {
+     "text": "Haçova",
+     "aliases": [],
+     "pop": 0.72
+    },
+    {
+     "text": "Viyana",
+     "aliases": [
+      "Viyana Kuşatması"
+     ],
+     "pop": 0.67
+    },
+    {
+     "text": "İstanbul’un Fethi",
+     "aliases": [
+      "İstanbul"
+     ],
+     "pop": 0.63
+    },
+    {
+     "text": "Kut’ül Amare",
+     "aliases": [
+      "Kutülamare"
+     ],
+     "pop": 0.6
+    },
+    {
+     "text": "Sarıkamış",
+     "aliases": [],
+     "pop": 0.57
+    },
+    {
+     "text": "Plevne",
+     "aliases": [],
+     "pop": 0.54
+    },
+    {
+     "text": "Navarin",
+     "aliases": [],
+     "pop": 0.51
+    },
+    {
+     "text": "İnebahtı",
+     "aliases": [],
+     "pop": 0.48
+    },
+    {
+     "text": "Belgrad",
+     "aliases": [],
+     "pop": 0.46
+    },
+    {
+     "text": "Zenta",
+     "aliases": [],
+     "pop": 0.44
+    },
+    {
+     "text": "Prut",
+     "aliases": [],
+     "pop": 0.42
+    },
+    {
+     "text": "Koyunhisar",
+     "aliases": [
+      "Bafeus"
+     ],
+     "pop": 0.4
+    },
+    {
+     "text": "Pelekanon",
+     "aliases": [],
+     "pop": 0.39
+    },
+    {
+     "text": "Kıbrıs Barış Harekâtı",
+     "aliases": [
+      "Kıbrıs"
+     ],
+     "pop": 0.37
+    },
+    {
+     "text": "Kore Savaşı",
+     "aliases": [
+      "Kore"
+     ],
+     "pop": 0.36
+    },
+    {
+     "text": "Sırpsındığı",
+     "aliases": [],
+     "pop": 0.34
+    },
+    {
+     "text": "Rodos",
+     "aliases": [],
+     "pop": 0.33
+    },
+    {
+     "text": "Girit",
+     "aliases": [
+      "Kandiye"
+     ],
+     "pop": 0.32
+    },
+    {
+     "text": "Kahramanmaraş Savunması",
+     "aliases": [
+      "Maraş Savunması"
+     ],
+     "pop": 0.31
+    }
+   ]
+  },
+  {
+   "id": "tarih-antlasma",
+   "prompt": "Osmanlı ya da Türkiye’nin imzaladığı bir antlaşma söyle.",
+   "setType": "curated",
+   "pattern": "treaty",
+   "popSource": "estimate",
+   "suffixes": [
+    "antlaşması",
+    "anlaşması",
+    "barışı",
+    "mütarekesi",
+    "ateşkesi",
+    "sözleşmesi",
+    "paktı"
+   ],
+   "answers": [
+    {
+     "text": "Lozan",
+     "aliases": [],
+     "pop": 35.84
+    },
+    {
+     "text": "Sevr",
+     "aliases": [],
+     "pop": 14.55
+    },
+    {
+     "text": "Mondros",
+     "aliases": [
+      "Mudros"
+     ],
+     "pop": 8.59
+    },
+    {
+     "text": "Mudanya",
+     "aliases": [],
+     "pop": 5.91
+    },
+    {
+     "text": "Karlofça",
+     "aliases": [],
+     "pop": 4.42
+    },
+    {
+     "text": "Küçük Kaynarca",
+     "aliases": [],
+     "pop": 3.49
+    },
+    {
+     "text": "Pasarofça",
+     "aliases": [],
+     "pop": 2.85
+    },
+    {
+     "text": "Zitvatorok",
+     "aliases": [],
+     "pop": 2.4
+    },
+    {
+     "text": "Kasr-ı Şirin",
+     "aliases": [],
+     "pop": 2.06
+    },
+    {
+     "text": "Ayastefanos",
+     "aliases": [],
+     "pop": 1.79
+    },
+    {
+     "text": "Berlin",
+     "aliases": [],
+     "pop": 1.58
+    },
+    {
+     "text": "Paris",
+     "aliases": [],
+     "pop": 1.41
+    },
+    {
+     "text": "Edirne",
+     "aliases": [],
+     "pop": 1.27
+    },
+    {
+     "text": "Bükreş",
+     "aliases": [],
+     "pop": 1.16
+    },
+    {
+     "text": "Yaş",
+     "aliases": [],
+     "pop": 1.06
+    },
+    {
+     "text": "Prut",
+     "aliases": [],
+     "pop": 0.97
+    },
+    {
+     "text": "Belgrad",
+     "aliases": [],
+     "pop": 0.9
+    },
+    {
+     "text": "Hünkâr İskelesi",
+     "aliases": [],
+     "pop": 0.83
+    },
+    {
+     "text": "Balta Limanı",
+     "aliases": [],
+     "pop": 0.77
+    },
+    {
+     "text": "Londra",
+     "aliases": [],
+     "pop": 0.72
+    },
+    {
+     "text": "Amasya",
+     "aliases": [],
+     "pop": 0.68
+    },
+    {
+     "text": "İstanbul",
+     "aliases": [],
+     "pop": 0.64
+    },
+    {
+     "text": "Gümrü",
+     "aliases": [],
+     "pop": 0.6
+    },
+    {
+     "text": "Moskova",
+     "aliases": [],
+     "pop": 0.57
+    },
+    {
+     "text": "Kars",
+     "aliases": [],
+     "pop": 0.54
+    },
+    {
+     "text": "Ankara",
+     "aliases": [],
+     "pop": 0.51
+    },
+    {
+     "text": "Montrö",
+     "aliases": [],
+     "pop": 0.49
+    },
+    {
+     "text": "Sadabat Paktı",
+     "aliases": [
+      "Sadabat"
+     ],
+     "pop": 0.47
+    },
+    {
+     "text": "Balkan Antantı",
+     "aliases": [],
+     "pop": 0.45
+    },
+    {
+     "text": "Uşi",
+     "aliases": [
+      "Ouchy"
+     ],
+     "pop": 0.43
+    },
+    {
+     "text": "Bahçesaray",
+     "aliases": [],
+     "pop": 0.41
+    },
+    {
+     "text": "Akkerman",
+     "aliases": [],
+     "pop": 0.39
+    },
+    {
+     "text": "Kütahya",
+     "aliases": [],
+     "pop": 0.38
+    },
+    {
+     "text": "Erzurum",
+     "aliases": [],
+     "pop": 0.36
+    },
+    {
+     "text": "Cenevre",
+     "aliases": [],
+     "pop": 0.35
+    }
+   ]
+  },
+  {
+   "id": "tarih-kadin",
+   "prompt": "Türk tarihinde iz bırakmış bir kadın söyle.",
+   "setType": "curated",
+   "pattern": "women",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Sabiha Gökçen",
+     "aliases": [],
+     "pop": 36.39
+    },
+    {
+     "text": "Halide Edib Adıvar",
+     "aliases": [
+      "Halide Edib"
+     ],
+     "pop": 14.77
+    },
+    {
+     "text": "Nene Hatun",
+     "aliases": [],
+     "pop": 8.72
+    },
+    {
+     "text": "Hürrem Sultan",
+     "aliases": [
+      "Hürrem"
+     ],
+     "pop": 6
+    },
+    {
+     "text": "Kara Fatma",
+     "aliases": [],
+     "pop": 4.49
+    },
+    {
+     "text": "Latife Hanım",
+     "aliases": [
+      "Latife Uşaklıgil"
+     ],
+     "pop": 3.54
+    },
+    {
+     "text": "Afet İnan",
+     "aliases": [],
+     "pop": 2.89
+    },
+    {
+     "text": "Kösem Sultan",
+     "aliases": [
+      "Kösem"
+     ],
+     "pop": 2.43
+    },
+    {
+     "text": "Türkan Saylan",
+     "aliases": [],
+     "pop": 2.09
+    },
+    {
+     "text": "Fatma Aliye",
+     "aliases": [],
+     "pop": 1.82
+    },
+    {
+     "text": "Tomris Hatun",
+     "aliases": [
+      "Tomris"
+     ],
+     "pop": 1.61
+    },
+    {
+     "text": "Safiye Ali",
+     "aliases": [],
+     "pop": 1.43
+    },
+    {
+     "text": "Afife Jale",
+     "aliases": [],
+     "pop": 1.29
+    },
+    {
+     "text": "Müfide İlhan",
+     "aliases": [],
+     "pop": 1.17
+    },
+    {
+     "text": "Nezihe Muhiddin",
+     "aliases": [],
+     "pop": 1.07
+    },
+    {
+     "text": "Sabiha Sertel",
+     "aliases": [],
+     "pop": 0.99
+    },
+    {
+     "text": "Şerife Bacı",
+     "aliases": [],
+     "pop": 0.91
+    },
+    {
+     "text": "Süreyya Ağaoğlu",
+     "aliases": [],
+     "pop": 0.84
+    },
+    {
+     "text": "Bedia Muvahhit",
+     "aliases": [],
+     "pop": 0.79
+    },
+    {
+     "text": "Mihrimah Sultan",
+     "aliases": [
+      "Mihrimah"
+     ],
+     "pop": 0.74
+    },
+    {
+     "text": "Hatice Turhan Sultan",
+     "aliases": [
+      "Turhan Sultan"
+     ],
+     "pop": 0.69
+    },
+    {
+     "text": "Halet Çambel",
+     "aliases": [],
+     "pop": 0.65
+    },
+    {
+     "text": "Leman Bozkurt Altınçekiç",
+     "aliases": [
+      "Leman Altınçekiç"
+     ],
+     "pop": 0.61
+    },
+    {
+     "text": "Aliye Berger",
+     "aliases": [],
+     "pop": 0.58
+    },
+    {
+     "text": "Fahrelnissa Zeid",
+     "aliases": [],
+     "pop": 0.55
+    },
+    {
+     "text": "Nakşidil Sultan",
+     "aliases": [
+      "Nakşidil"
+     ],
+     "pop": 0.52
+    },
+    {
+     "text": "Remziye Hisar",
+     "aliases": [],
+     "pop": 0.5
+    },
+    {
+     "text": "Tayyar Rahmiye",
+     "aliases": [],
+     "pop": 0.47
+    },
+    {
+     "text": "Gördesli Makbule",
+     "aliases": [
+      "Makbule Hanım"
+     ],
+     "pop": 0.45
+    },
+    {
+     "text": "Mihri Hatun",
+     "aliases": [],
+     "pop": 0.43
+    },
+    {
+     "text": "Zeynep Hatun",
+     "aliases": [],
+     "pop": 0.41
+    }
+   ]
+  },
+  {
+   "id": "tarih-selcuklu",
+   "prompt": "Bir Selçuklu hükümdarı söyle (Büyük ya da Anadolu Selçuklu).",
+   "setType": "closed",
+   "pattern": "seljuk",
+   "popSource": "estimate",
+   "info": "Aynı adı taşıyanlar (I., II. Kılıç Arslan…) tek cevap sayılır.",
+   "ignoreWords": [
+    "sultan",
+    "bey",
+    "şah"
+   ],
+   "ordinals": true,
+   "answers": [
+    {
+     "text": "Alparslan",
+     "aliases": [
+      "Alp Arslan"
+     ],
+     "pop": 41.02,
+     "note": "1071’de Malazgirt’te Bizans’ı yendi."
+    },
+    {
+     "text": "Tuğrul Bey",
+     "aliases": [
+      "Tuğrul"
+     ],
+     "pop": 16.66
+    },
+    {
+     "text": "Melikşah",
+     "aliases": [],
+     "pop": 9.83
+    },
+    {
+     "text": "Alaeddin Keykubad",
+     "aliases": [
+      "Keykubad",
+      "I. Alaeddin Keykubad",
+      "Keykubat"
+     ],
+     "pop": 6.76
+    },
+    {
+     "text": "Kılıç Arslan",
+     "aliases": [
+      "I. Kılıç Arslan",
+      "II. Kılıç Arslan",
+      "Kılıçarslan"
+     ],
+     "pop": 5.06
+    },
+    {
+     "text": "Kutalmışoğlu Süleyman",
+     "aliases": [
+      "Süleyman Şah",
+      "Kutalmışoğlu Süleyman Şah"
+     ],
+     "pop": 3.99
+    },
+    {
+     "text": "Çağrı Bey",
+     "aliases": [
+      "Çağrı"
+     ],
+     "pop": 3.26
+    },
+    {
+     "text": "Sencer",
+     "aliases": [
+      "Ahmed Sencer",
+      "Sultan Sencer"
+     ],
+     "pop": 2.74
+    },
+    {
+     "text": "Berkyaruk",
+     "aliases": [],
+     "pop": 2.35,
+     "note": "Melikşah’ın oğlu; saltanatı iç savaşlarla geçti."
+    },
+    {
+     "text": "Gıyaseddin Keyhüsrev",
+     "aliases": [
+      "Keyhüsrev"
+     ],
+     "pop": 2.05
+    },
+    {
+     "text": "İzzeddin Keykavus",
+     "aliases": [
+      "Keykavus"
+     ],
+     "pop": 1.81
+    },
+    {
+     "text": "Mesud",
+     "aliases": [
+      "I. Mesud"
+     ],
+     "pop": 1.62
+    },
+    {
+     "text": "Muhammed Tapar",
+     "aliases": [
+      "Tapar"
+     ],
+     "pop": 1.46
+    },
+    {
+     "text": "Mahmud",
+     "aliases": [
+      "I. Mahmud"
+     ],
+     "pop": 1.32
+    }
+   ]
+  }
+ ]
+}

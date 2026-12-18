@@ -1,0 +1,2225 @@
+{
+ "category": "doga",
+ "questions": [
+  {
+   "id": "doga-nehir",
+   "prompt": "Türkiye’de bir nehir ya da ırmak söyle.",
+   "setType": "curated",
+   "pattern": "river",
+   "popSource": "estimate",
+   "suffixes": [
+    "nehri",
+    "ırmağı",
+    "çayı",
+    "suyu"
+   ],
+   "answers": [
+    {
+     "text": "Kızılırmak",
+     "aliases": [],
+     "pop": 35.28,
+     "note": "Tamamı Türkiye sınırları içinde kalan en uzun nehir."
+    },
+    {
+     "text": "Fırat",
+     "aliases": [],
+     "pop": 14.33
+    },
+    {
+     "text": "Dicle",
+     "aliases": [],
+     "pop": 8.45
+    },
+    {
+     "text": "Sakarya",
+     "aliases": [],
+     "pop": 5.82
+    },
+    {
+     "text": "Yeşilırmak",
+     "aliases": [],
+     "pop": 4.35
+    },
+    {
+     "text": "Seyhan",
+     "aliases": [],
+     "pop": 3.43
+    },
+    {
+     "text": "Ceyhan",
+     "aliases": [],
+     "pop": 2.81
+    },
+    {
+     "text": "Meriç",
+     "aliases": [],
+     "pop": 2.36
+    },
+    {
+     "text": "Büyük Menderes",
+     "aliases": [],
+     "pop": 2.02
+    },
+    {
+     "text": "Gediz",
+     "aliases": [],
+     "pop": 1.76
+    },
+    {
+     "text": "Küçük Menderes",
+     "aliases": [],
+     "pop": 1.56
+    },
+    {
+     "text": "Aras",
+     "aliases": [],
+     "pop": 1.39
+    },
+    {
+     "text": "Çoruh",
+     "aliases": [],
+     "pop": 1.25
+    },
+    {
+     "text": "Asi",
+     "aliases": [],
+     "pop": 1.14
+    },
+    {
+     "text": "Göksu",
+     "aliases": [],
+     "pop": 1.04
+    },
+    {
+     "text": "Dalaman Çayı",
+     "aliases": [],
+     "pop": 0.95
+    },
+    {
+     "text": "Manavgat Çayı",
+     "aliases": [
+      "Manavgat"
+     ],
+     "pop": 0.88
+    },
+    {
+     "text": "Köprüçay",
+     "aliases": [],
+     "pop": 0.82
+    },
+    {
+     "text": "Kelkit",
+     "aliases": [],
+     "pop": 0.76
+    },
+    {
+     "text": "Murat",
+     "aliases": [],
+     "pop": 0.71
+    },
+    {
+     "text": "Zap",
+     "aliases": [],
+     "pop": 0.67
+    },
+    {
+     "text": "Susurluk",
+     "aliases": [],
+     "pop": 0.63
+    },
+    {
+     "text": "Bakırçay",
+     "aliases": [],
+     "pop": 0.59
+    },
+    {
+     "text": "Filyos",
+     "aliases": [],
+     "pop": 0.56
+    },
+    {
+     "text": "Ergene",
+     "aliases": [],
+     "pop": 0.53
+    },
+    {
+     "text": "Porsuk",
+     "aliases": [],
+     "pop": 0.51
+    },
+    {
+     "text": "Simav",
+     "aliases": [],
+     "pop": 0.48
+    },
+    {
+     "text": "Gökırmak",
+     "aliases": [],
+     "pop": 0.46
+    },
+    {
+     "text": "Delice",
+     "aliases": [],
+     "pop": 0.44
+    },
+    {
+     "text": "Tunca",
+     "aliases": [],
+     "pop": 0.42
+    },
+    {
+     "text": "Botan",
+     "aliases": [],
+     "pop": 0.4
+    },
+    {
+     "text": "Bartın Çayı",
+     "aliases": [],
+     "pop": 0.38
+    },
+    {
+     "text": "Eşen Çayı",
+     "aliases": [],
+     "pop": 0.37
+    },
+    {
+     "text": "Aksu",
+     "aliases": [],
+     "pop": 0.36
+    },
+    {
+     "text": "Harşit",
+     "aliases": [],
+     "pop": 0.34
+    },
+    {
+     "text": "Kura",
+     "aliases": [],
+     "pop": 0.33
+    },
+    {
+     "text": "Melet",
+     "aliases": [],
+     "pop": 0.32
+    },
+    {
+     "text": "Karasu",
+     "aliases": [],
+     "pop": 0.31
+    },
+    {
+     "text": "Biga Çayı",
+     "aliases": [],
+     "pop": 0.3
+    },
+    {
+     "text": "Hurman Çayı",
+     "aliases": [
+      "Hurman"
+     ],
+     "pop": 0.29
+    }
+   ]
+  },
+  {
+   "id": "doga-gol",
+   "prompt": "Türkiye’de bir göl söyle.",
+   "setType": "curated",
+   "pattern": "lake",
+   "popSource": "estimate",
+   "suffixes": [
+    "gölü"
+   ],
+   "answers": [
+    {
+     "text": "Van Gölü",
+     "aliases": [],
+     "pop": 35.6,
+     "note": "Türkiye’nin en büyük gölü; sodalı suyuyla ünlü."
+    },
+    {
+     "text": "Tuz Gölü",
+     "aliases": [],
+     "pop": 14.46
+    },
+    {
+     "text": "Salda Gölü",
+     "aliases": [],
+     "pop": 8.53,
+     "note": "Beyaz kumsalı nedeniyle “Türkiye’nin Maldivleri” denir."
+    },
+    {
+     "text": "Eğirdir Gölü",
+     "aliases": [
+      "Eğridir Gölü"
+     ],
+     "pop": 5.87
+    },
+    {
+     "text": "Beyşehir Gölü",
+     "aliases": [],
+     "pop": 4.39
+    },
+    {
+     "text": "Abant Gölü",
+     "aliases": [],
+     "pop": 3.46
+    },
+    {
+     "text": "Sapanca Gölü",
+     "aliases": [],
+     "pop": 2.83
+    },
+    {
+     "text": "İznik Gölü",
+     "aliases": [],
+     "pop": 2.38
+    },
+    {
+     "text": "Uzungöl",
+     "aliases": [],
+     "pop": 2.04
+    },
+    {
+     "text": "Burdur Gölü",
+     "aliases": [],
+     "pop": 1.78
+    },
+    {
+     "text": "Uluabat Gölü",
+     "aliases": [
+      "Apolyont Gölü"
+     ],
+     "pop": 1.57
+    },
+    {
+     "text": "Manyas Gölü",
+     "aliases": [
+      "Kuş Gölü"
+     ],
+     "pop": 1.4
+    },
+    {
+     "text": "Bafa Gölü",
+     "aliases": [],
+     "pop": 1.26
+    },
+    {
+     "text": "Köyceğiz Gölü",
+     "aliases": [],
+     "pop": 1.15
+    },
+    {
+     "text": "Akşehir Gölü",
+     "aliases": [],
+     "pop": 1.05
+    },
+    {
+     "text": "Acıgöl",
+     "aliases": [],
+     "pop": 0.96
+    },
+    {
+     "text": "Hazar Gölü",
+     "aliases": [],
+     "pop": 0.89
+    },
+    {
+     "text": "Çıldır Gölü",
+     "aliases": [],
+     "pop": 0.83
+    },
+    {
+     "text": "Erçek Gölü",
+     "aliases": [],
+     "pop": 0.77
+    },
+    {
+     "text": "Nazik Gölü",
+     "aliases": [],
+     "pop": 0.72
+    },
+    {
+     "text": "Yedigöller",
+     "aliases": [],
+     "pop": 0.68
+    },
+    {
+     "text": "Gölcük",
+     "aliases": [],
+     "pop": 0.64
+    },
+    {
+     "text": "Sünnet Gölü",
+     "aliases": [],
+     "pop": 0.6
+    },
+    {
+     "text": "Eber Gölü",
+     "aliases": [],
+     "pop": 0.57
+    },
+    {
+     "text": "Karagöl",
+     "aliases": [],
+     "pop": 0.54
+    },
+    {
+     "text": "Işıklı Gölü",
+     "aliases": [],
+     "pop": 0.51
+    },
+    {
+     "text": "Kovada Gölü",
+     "aliases": [],
+     "pop": 0.49
+    },
+    {
+     "text": "Seyfe Gölü",
+     "aliases": [],
+     "pop": 0.46
+    },
+    {
+     "text": "Mogan Gölü",
+     "aliases": [],
+     "pop": 0.44
+    },
+    {
+     "text": "Eymir Gölü",
+     "aliases": [],
+     "pop": 0.42
+    },
+    {
+     "text": "Terkos Gölü",
+     "aliases": [],
+     "pop": 0.41
+    },
+    {
+     "text": "Büyükçekmece Gölü",
+     "aliases": [],
+     "pop": 0.39
+    },
+    {
+     "text": "Küçükçekmece Gölü",
+     "aliases": [],
+     "pop": 0.37
+    },
+    {
+     "text": "Ladik Gölü",
+     "aliases": [],
+     "pop": 0.36
+    },
+    {
+     "text": "Marmara Gölü",
+     "aliases": [],
+     "pop": 0.35
+    },
+    {
+     "text": "Balık Gölü",
+     "aliases": [],
+     "pop": 0.33
+    },
+    {
+     "text": "Aygır Gölü",
+     "aliases": [],
+     "pop": 0.32
+    }
+   ]
+  },
+  {
+   "id": "doga-dag",
+   "prompt": "Türkiye’de bir dağ söyle.",
+   "setType": "curated",
+   "pattern": "mountain",
+   "popSource": "estimate",
+   "suffixes": [
+    "dağı",
+    "dağları",
+    "dağ"
+   ],
+   "answers": [
+    {
+     "text": "Ağrı Dağı",
+     "aliases": [
+      "Ararat"
+     ],
+     "pop": 35.28,
+     "note": "5.137 m ile Türkiye’nin en yüksek dağı."
+    },
+    {
+     "text": "Erciyes",
+     "aliases": [],
+     "pop": 14.33
+    },
+    {
+     "text": "Uludağ",
+     "aliases": [],
+     "pop": 8.45
+    },
+    {
+     "text": "Palandöken",
+     "aliases": [],
+     "pop": 5.82
+    },
+    {
+     "text": "Nemrut Dağı",
+     "aliases": [],
+     "pop": 4.35
+    },
+    {
+     "text": "Kaçkar Dağları",
+     "aliases": [
+      "Kaçkar"
+     ],
+     "pop": 3.43
+    },
+    {
+     "text": "Süphan",
+     "aliases": [],
+     "pop": 2.81
+    },
+    {
+     "text": "Ilgaz",
+     "aliases": [],
+     "pop": 2.36
+    },
+    {
+     "text": "Kaz Dağları",
+     "aliases": [
+      "Kazdağı",
+      "İda"
+     ],
+     "pop": 2.02
+    },
+    {
+     "text": "Toros Dağları",
+     "aliases": [
+      "Toroslar"
+     ],
+     "pop": 1.76
+    },
+    {
+     "text": "Hasan Dağı",
+     "aliases": [],
+     "pop": 1.56
+    },
+    {
+     "text": "Munzur",
+     "aliases": [],
+     "pop": 1.39
+    },
+    {
+     "text": "Cudi",
+     "aliases": [],
+     "pop": 1.25
+    },
+    {
+     "text": "Aladağlar",
+     "aliases": [],
+     "pop": 1.14
+    },
+    {
+     "text": "Bolkar",
+     "aliases": [],
+     "pop": 1.04
+    },
+    {
+     "text": "Tahtalı",
+     "aliases": [],
+     "pop": 0.95
+    },
+    {
+     "text": "Babadağ",
+     "aliases": [],
+     "pop": 0.88
+    },
+    {
+     "text": "Spil",
+     "aliases": [],
+     "pop": 0.82
+    },
+    {
+     "text": "Köroğlu Dağları",
+     "aliases": [],
+     "pop": 0.76
+    },
+    {
+     "text": "Bozdağ",
+     "aliases": [],
+     "pop": 0.71
+    },
+    {
+     "text": "Honaz",
+     "aliases": [],
+     "pop": 0.67
+    },
+    {
+     "text": "Murat Dağı",
+     "aliases": [],
+     "pop": 0.63
+    },
+    {
+     "text": "Karacadağ",
+     "aliases": [],
+     "pop": 0.59
+    },
+    {
+     "text": "Zigana",
+     "aliases": [],
+     "pop": 0.56
+    },
+    {
+     "text": "Istranca",
+     "aliases": [
+      "Yıldız Dağları"
+     ],
+     "pop": 0.53
+    },
+    {
+     "text": "Sandıras",
+     "aliases": [],
+     "pop": 0.51
+    },
+    {
+     "text": "Akdağ",
+     "aliases": [],
+     "pop": 0.48
+    },
+    {
+     "text": "Dedegöl",
+     "aliases": [],
+     "pop": 0.46
+    },
+    {
+     "text": "Davraz",
+     "aliases": [],
+     "pop": 0.44
+    },
+    {
+     "text": "Ilgar",
+     "aliases": [],
+     "pop": 0.42
+    },
+    {
+     "text": "Mercan",
+     "aliases": [],
+     "pop": 0.4
+    },
+    {
+     "text": "Cilo",
+     "aliases": [],
+     "pop": 0.38
+    },
+    {
+     "text": "Sat Dağları",
+     "aliases": [],
+     "pop": 0.37
+    },
+    {
+     "text": "Kop Dağı",
+     "aliases": [],
+     "pop": 0.36
+    },
+    {
+     "text": "Allahuekber Dağları",
+     "aliases": [],
+     "pop": 0.34
+    },
+    {
+     "text": "Çiçekbaba",
+     "aliases": [],
+     "pop": 0.33
+    },
+    {
+     "text": "Uludoruk",
+     "aliases": [],
+     "pop": 0.32,
+     "note": "Cilo Dağları’nda; Türkiye’nin ikinci en yüksek zirvesi."
+    },
+    {
+     "text": "Esence",
+     "aliases": [],
+     "pop": 0.31
+    },
+    {
+     "text": "Binboğa",
+     "aliases": [],
+     "pop": 0.3
+    },
+    {
+     "text": "Sultan Dağları",
+     "aliases": [],
+     "pop": 0.29
+    }
+   ]
+  },
+  {
+   "id": "doga-ada",
+   "prompt": "Türkiye’ye ait bir ada söyle.",
+   "setType": "curated",
+   "pattern": "island",
+   "popSource": "estimate",
+   "suffixes": [
+    "adası"
+   ],
+   "answers": [
+    {
+     "text": "Büyükada",
+     "aliases": [],
+     "pop": 36.87
+    },
+    {
+     "text": "Heybeliada",
+     "aliases": [],
+     "pop": 14.97
+    },
+    {
+     "text": "Bozcaada",
+     "aliases": [],
+     "pop": 8.84
+    },
+    {
+     "text": "Gökçeada",
+     "aliases": [
+      "İmroz"
+     ],
+     "pop": 6.08
+    },
+    {
+     "text": "Burgazada",
+     "aliases": [],
+     "pop": 4.55
+    },
+    {
+     "text": "Kınalıada",
+     "aliases": [],
+     "pop": 3.59
+    },
+    {
+     "text": "Marmara Adası",
+     "aliases": [],
+     "pop": 2.93
+    },
+    {
+     "text": "Avşa",
+     "aliases": [],
+     "pop": 2.47
+    },
+    {
+     "text": "Cunda",
+     "aliases": [
+      "Alibey Adası"
+     ],
+     "pop": 2.11
+    },
+    {
+     "text": "Kekova",
+     "aliases": [],
+     "pop": 1.84
+    },
+    {
+     "text": "Akdamar",
+     "aliases": [
+      "Ahtamar"
+     ],
+     "pop": 1.63
+    },
+    {
+     "text": "Sedir Adası",
+     "aliases": [
+      "Kleopatra Adası"
+     ],
+     "pop": 1.45
+    },
+    {
+     "text": "Giresun Adası",
+     "aliases": [],
+     "pop": 1.31
+    },
+    {
+     "text": "Tavşan Adası",
+     "aliases": [],
+     "pop": 1.19
+    },
+    {
+     "text": "Gemiler Adası",
+     "aliases": [],
+     "pop": 1.09
+    },
+    {
+     "text": "Uzunada",
+     "aliases": [],
+     "pop": 1
+    },
+    {
+     "text": "Paşalimanı",
+     "aliases": [],
+     "pop": 0.92
+    },
+    {
+     "text": "İmralı",
+     "aliases": [],
+     "pop": 0.86
+    },
+    {
+     "text": "Sivriada",
+     "aliases": [],
+     "pop": 0.8
+    },
+    {
+     "text": "Yassıada",
+     "aliases": [
+      "Yassı Ada"
+     ],
+     "pop": 0.75
+    },
+    {
+     "text": "Karaada",
+     "aliases": [],
+     "pop": 0.7
+    },
+    {
+     "text": "Ekinlik",
+     "aliases": [],
+     "pop": 0.66
+    },
+    {
+     "text": "Hayırsızada",
+     "aliases": [],
+     "pop": 0.62
+    },
+    {
+     "text": "Kaşık Adası",
+     "aliases": [],
+     "pop": 0.59
+    },
+    {
+     "text": "Sedef Adası",
+     "aliases": [],
+     "pop": 0.56
+    },
+    {
+     "text": "Kızıl Ada",
+     "aliases": [],
+     "pop": 0.53
+    },
+    {
+     "text": "Salih Adası",
+     "aliases": [],
+     "pop": 0.5
+    },
+    {
+     "text": "Kurşunlu Adası",
+     "aliases": [],
+     "pop": 0.48
+    }
+   ]
+  },
+  {
+   "id": "doga-park",
+   "prompt": "Türkiye’de bir milli park söyle.",
+   "setType": "curated",
+   "pattern": "park",
+   "popSource": "estimate",
+   "suffixes": [
+    "milli parkı"
+   ],
+   "answers": [
+    {
+     "text": "Göreme",
+     "aliases": [],
+     "pop": 36.1
+    },
+    {
+     "text": "Uludağ",
+     "aliases": [],
+     "pop": 14.66
+    },
+    {
+     "text": "Kaçkar Dağları",
+     "aliases": [],
+     "pop": 8.65
+    },
+    {
+     "text": "Köprülü Kanyon",
+     "aliases": [],
+     "pop": 5.95
+    },
+    {
+     "text": "Yedigöller",
+     "aliases": [],
+     "pop": 4.45
+    },
+    {
+     "text": "Dilek Yarımadası",
+     "aliases": [
+      "Dilek Yarımadası-Büyük Menderes Deltası"
+     ],
+     "pop": 3.51
+    },
+    {
+     "text": "Nemrut Dağı",
+     "aliases": [],
+     "pop": 2.87
+    },
+    {
+     "text": "Olimpos-Beydağları",
+     "aliases": [
+      "Beydağları"
+     ],
+     "pop": 2.41
+    },
+    {
+     "text": "Ağrı Dağı",
+     "aliases": [],
+     "pop": 2.07
+    },
+    {
+     "text": "Munzur Vadisi",
+     "aliases": [],
+     "pop": 1.8
+    },
+    {
+     "text": "Yozgat Çamlığı",
+     "aliases": [],
+     "pop": 1.59,
+     "note": "1958’de ilan edilen ilk milli park."
+    },
+    {
+     "text": "Kuşcenneti",
+     "aliases": [
+      "Kuş Cenneti"
+     ],
+     "pop": 1.42
+    },
+    {
+     "text": "Spil Dağı",
+     "aliases": [],
+     "pop": 1.28
+    },
+    {
+     "text": "Altındere Vadisi",
+     "aliases": [],
+     "pop": 1.16
+    },
+    {
+     "text": "Soğuksu",
+     "aliases": [],
+     "pop": 1.06
+    },
+    {
+     "text": "Kazdağı",
+     "aliases": [],
+     "pop": 0.98
+    },
+    {
+     "text": "Ilgaz Dağı",
+     "aliases": [],
+     "pop": 0.9
+    },
+    {
+     "text": "Küre Dağları",
+     "aliases": [],
+     "pop": 0.84
+    },
+    {
+     "text": "Saklıkent",
+     "aliases": [],
+     "pop": 0.78
+    },
+    {
+     "text": "Aladağlar",
+     "aliases": [],
+     "pop": 0.73
+    },
+    {
+     "text": "Sarıkamış-Allahuekber Dağları",
+     "aliases": [],
+     "pop": 0.68
+    },
+    {
+     "text": "Beyşehir Gölü",
+     "aliases": [],
+     "pop": 0.64
+    },
+    {
+     "text": "Kovada Gölü",
+     "aliases": [],
+     "pop": 0.61
+    },
+    {
+     "text": "Karatepe-Aslantaş",
+     "aliases": [],
+     "pop": 0.57
+    },
+    {
+     "text": "Boğazköy-Alacahöyük",
+     "aliases": [
+      "Hattuşa",
+      "Boğazköy"
+     ],
+     "pop": 0.54
+    },
+    {
+     "text": "Termessos",
+     "aliases": [
+      "Güllük Dağı-Termessos"
+     ],
+     "pop": 0.52
+    },
+    {
+     "text": "Marmaris",
+     "aliases": [],
+     "pop": 0.49
+    },
+    {
+     "text": "Başkomutan",
+     "aliases": [],
+     "pop": 0.47
+    },
+    {
+     "text": "Sakarya Meydan Muharebesi",
+     "aliases": [],
+     "pop": 0.45
+    },
+    {
+     "text": "Kızıldağ",
+     "aliases": [],
+     "pop": 0.43
+    },
+    {
+     "text": "Hakkari Cilo ve Sat Dağları",
+     "aliases": [
+      "Cilo-Sat"
+     ],
+     "pop": 0.41
+    },
+    {
+     "text": "Sultan Sazlığı",
+     "aliases": [],
+     "pop": 0.39
+    },
+    {
+     "text": "Nene Hatun Tarihi Milli Parkı",
+     "aliases": [
+      "Nene Hatun"
+     ],
+     "pop": 0.38
+    }
+   ]
+  },
+  {
+   "id": "doga-hayvan",
+   "prompt": "Türkiye’de doğada yaşayan yabani bir hayvan söyle.",
+   "setType": "curated",
+   "pattern": "animal",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Kurt",
+     "aliases": [],
+     "pop": 35.09
+    },
+    {
+     "text": "Ayı",
+     "aliases": [
+      "Bozayı"
+     ],
+     "pop": 14.25
+    },
+    {
+     "text": "Tilki",
+     "aliases": [],
+     "pop": 8.41
+    },
+    {
+     "text": "Yaban domuzu",
+     "aliases": [
+      "Domuz"
+     ],
+     "pop": 5.78
+    },
+    {
+     "text": "Çakal",
+     "aliases": [],
+     "pop": 4.33
+    },
+    {
+     "text": "Geyik",
+     "aliases": [
+      "Kızıl geyik",
+      "Alageyik"
+     ],
+     "pop": 3.41
+    },
+    {
+     "text": "Tavşan",
+     "aliases": [],
+     "pop": 2.79
+    },
+    {
+     "text": "Sincap",
+     "aliases": [],
+     "pop": 2.35
+    },
+    {
+     "text": "Kirpi",
+     "aliases": [],
+     "pop": 2.01
+    },
+    {
+     "text": "Karaca",
+     "aliases": [],
+     "pop": 1.75
+    },
+    {
+     "text": "Dağ keçisi",
+     "aliases": [
+      "Yaban keçisi"
+     ],
+     "pop": 1.55
+    },
+    {
+     "text": "Vaşak",
+     "aliases": [],
+     "pop": 1.38
+    },
+    {
+     "text": "Sırtlan",
+     "aliases": [
+      "Çizgili sırtlan"
+     ],
+     "pop": 1.25
+    },
+    {
+     "text": "Anadolu parsı",
+     "aliases": [
+      "Pars"
+     ],
+     "pop": 1.13
+    },
+    {
+     "text": "Porsuk",
+     "aliases": [],
+     "pop": 1.03
+    },
+    {
+     "text": "Sansar",
+     "aliases": [],
+     "pop": 0.95
+    },
+    {
+     "text": "Su samuru",
+     "aliases": [],
+     "pop": 0.88
+    },
+    {
+     "text": "Yarasa",
+     "aliases": [],
+     "pop": 0.81
+    },
+    {
+     "text": "Caretta caretta",
+     "aliases": [
+      "Deniz kaplumbağası",
+      "Caretta"
+     ],
+     "pop": 0.76
+    },
+    {
+     "text": "Akdeniz foku",
+     "aliases": [
+      "Fok"
+     ],
+     "pop": 0.71
+    },
+    {
+     "text": "Kelaynak",
+     "aliases": [],
+     "pop": 0.67,
+     "note": "Dünyada nesli en çok tehlikede olan kuşlardan; Birecik’te koruma altında."
+    },
+    {
+     "text": "Flamingo",
+     "aliases": [],
+     "pop": 0.63
+    },
+    {
+     "text": "Leylek",
+     "aliases": [],
+     "pop": 0.59
+    },
+    {
+     "text": "Kartal",
+     "aliases": [],
+     "pop": 0.56
+    },
+    {
+     "text": "Şahin",
+     "aliases": [],
+     "pop": 0.53
+    },
+    {
+     "text": "Baykuş",
+     "aliases": [],
+     "pop": 0.5
+    },
+    {
+     "text": "Yılan",
+     "aliases": [],
+     "pop": 0.48
+    },
+    {
+     "text": "Engerek",
+     "aliases": [],
+     "pop": 0.46
+    },
+    {
+     "text": "Bukalemun",
+     "aliases": [],
+     "pop": 0.44
+    },
+    {
+     "text": "Kertenkele",
+     "aliases": [],
+     "pop": 0.42
+    },
+    {
+     "text": "Gelincik",
+     "aliases": [],
+     "pop": 0.4
+    },
+    {
+     "text": "Yunus",
+     "aliases": [],
+     "pop": 0.38
+    },
+    {
+     "text": "Sakallı akbaba",
+     "aliases": [
+      "Akbaba"
+     ],
+     "pop": 0.37
+    },
+    {
+     "text": "Turna",
+     "aliases": [],
+     "pop": 0.35
+    },
+    {
+     "text": "Pelikan",
+     "aliases": [],
+     "pop": 0.34
+    },
+    {
+     "text": "Ceylan",
+     "aliases": [
+      "Anadolu ceylanı"
+     ],
+     "pop": 0.33
+    },
+    {
+     "text": "Yaban kedisi",
+     "aliases": [],
+     "pop": 0.32
+    },
+    {
+     "text": "Köstebek",
+     "aliases": [],
+     "pop": 0.31
+    },
+    {
+     "text": "Kaplumbağa",
+     "aliases": [],
+     "pop": 0.29
+    },
+    {
+     "text": "Kunduz",
+     "aliases": [],
+     "pop": 0.29
+    },
+    {
+     "text": "Kızıl şahin",
+     "aliases": [],
+     "pop": 0.28
+    },
+    {
+     "text": "Dağ gelinciği",
+     "aliases": [],
+     "pop": 0.27
+    }
+   ]
+  },
+  {
+   "id": "doga-meyve",
+   "prompt": "Türkiye’de yetişen bir meyve söyle.",
+   "setType": "curated",
+   "pattern": "produce",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Elma",
+     "aliases": [],
+     "pop": 35.18
+    },
+    {
+     "text": "Kiraz",
+     "aliases": [],
+     "pop": 14.29
+    },
+    {
+     "text": "Kayısı",
+     "aliases": [],
+     "pop": 8.43,
+     "note": "Dünyadaki kuru kayısının büyük kısmı Malatya’dan."
+    },
+    {
+     "text": "Üzüm",
+     "aliases": [],
+     "pop": 5.8
+    },
+    {
+     "text": "İncir",
+     "aliases": [],
+     "pop": 4.34
+    },
+    {
+     "text": "Portakal",
+     "aliases": [],
+     "pop": 3.42
+    },
+    {
+     "text": "Karpuz",
+     "aliases": [],
+     "pop": 2.8
+    },
+    {
+     "text": "Çilek",
+     "aliases": [],
+     "pop": 2.35
+    },
+    {
+     "text": "Nar",
+     "aliases": [],
+     "pop": 2.02
+    },
+    {
+     "text": "Armut",
+     "aliases": [],
+     "pop": 1.76
+    },
+    {
+     "text": "Şeftali",
+     "aliases": [],
+     "pop": 1.55
+    },
+    {
+     "text": "Kavun",
+     "aliases": [],
+     "pop": 1.39
+    },
+    {
+     "text": "Muz",
+     "aliases": [],
+     "pop": 1.25
+    },
+    {
+     "text": "Mandalina",
+     "aliases": [],
+     "pop": 1.13
+    },
+    {
+     "text": "Vişne",
+     "aliases": [],
+     "pop": 1.04
+    },
+    {
+     "text": "Erik",
+     "aliases": [],
+     "pop": 0.95
+    },
+    {
+     "text": "Ayva",
+     "aliases": [],
+     "pop": 0.88
+    },
+    {
+     "text": "Limon",
+     "aliases": [],
+     "pop": 0.82
+    },
+    {
+     "text": "Dut",
+     "aliases": [],
+     "pop": 0.76
+    },
+    {
+     "text": "Fındık",
+     "aliases": [],
+     "pop": 0.71,
+     "note": "Dünya fındık üretiminin yarısından fazlası Türkiye’de."
+    },
+    {
+     "text": "Zeytin",
+     "aliases": [],
+     "pop": 0.67
+    },
+    {
+     "text": "Greyfurt",
+     "aliases": [],
+     "pop": 0.63
+    },
+    {
+     "text": "Kivi",
+     "aliases": [],
+     "pop": 0.59
+    },
+    {
+     "text": "Trabzon hurması",
+     "aliases": [
+      "Cennet hurması"
+     ],
+     "pop": 0.56
+    },
+    {
+     "text": "Böğürtlen",
+     "aliases": [],
+     "pop": 0.53
+    },
+    {
+     "text": "Ahududu",
+     "aliases": [
+      "Frambuaz"
+     ],
+     "pop": 0.5
+    },
+    {
+     "text": "Yaban mersini",
+     "aliases": [],
+     "pop": 0.48
+    },
+    {
+     "text": "Kızılcık",
+     "aliases": [],
+     "pop": 0.46
+    },
+    {
+     "text": "Muşmula",
+     "aliases": [],
+     "pop": 0.44
+    },
+    {
+     "text": "Yenidünya",
+     "aliases": [
+      "Malta eriği"
+     ],
+     "pop": 0.42
+    },
+    {
+     "text": "Nektarin",
+     "aliases": [],
+     "pop": 0.4
+    },
+    {
+     "text": "Avokado",
+     "aliases": [],
+     "pop": 0.38
+    },
+    {
+     "text": "Alıç",
+     "aliases": [],
+     "pop": 0.37
+    },
+    {
+     "text": "İğde",
+     "aliases": [],
+     "pop": 0.35
+    },
+    {
+     "text": "Kuşburnu",
+     "aliases": [],
+     "pop": 0.34
+    },
+    {
+     "text": "Karadut",
+     "aliases": [],
+     "pop": 0.33
+    },
+    {
+     "text": "Ceviz",
+     "aliases": [],
+     "pop": 0.32
+    },
+    {
+     "text": "Kestane",
+     "aliases": [],
+     "pop": 0.31
+    },
+    {
+     "text": "Ananas",
+     "aliases": [],
+     "pop": 0.3
+    },
+    {
+     "text": "Ejder meyvesi",
+     "aliases": [],
+     "pop": 0.29
+    },
+    {
+     "text": "Mango",
+     "aliases": [],
+     "pop": 0.28
+    }
+   ]
+  },
+  {
+   "id": "doga-agac",
+   "prompt": "Türkiye’de yetişen bir ağaç türü söyle.",
+   "setType": "curated",
+   "pattern": "tree",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Çam",
+     "aliases": [],
+     "pop": 35.39
+    },
+    {
+     "text": "Meşe",
+     "aliases": [],
+     "pop": 14.37
+    },
+    {
+     "text": "Çınar",
+     "aliases": [],
+     "pop": 8.48
+    },
+    {
+     "text": "Kavak",
+     "aliases": [],
+     "pop": 5.83
+    },
+    {
+     "text": "Söğüt",
+     "aliases": [],
+     "pop": 4.36
+    },
+    {
+     "text": "Ladin",
+     "aliases": [],
+     "pop": 3.44
+    },
+    {
+     "text": "Göknar",
+     "aliases": [],
+     "pop": 2.82
+    },
+    {
+     "text": "Kayın",
+     "aliases": [],
+     "pop": 2.37
+    },
+    {
+     "text": "Ceviz",
+     "aliases": [],
+     "pop": 2.03
+    },
+    {
+     "text": "Sedir",
+     "aliases": [],
+     "pop": 1.77
+    },
+    {
+     "text": "Ihlamur",
+     "aliases": [],
+     "pop": 1.56
+    },
+    {
+     "text": "Zeytin",
+     "aliases": [],
+     "pop": 1.39
+    },
+    {
+     "text": "Kestane",
+     "aliases": [],
+     "pop": 1.26
+    },
+    {
+     "text": "Ardıç",
+     "aliases": [],
+     "pop": 1.14
+    },
+    {
+     "text": "Servi",
+     "aliases": [
+      "Selvi"
+     ],
+     "pop": 1.04
+    },
+    {
+     "text": "Akasya",
+     "aliases": [],
+     "pop": 0.96
+    },
+    {
+     "text": "Okaliptüs",
+     "aliases": [],
+     "pop": 0.88
+    },
+    {
+     "text": "Kızılçam",
+     "aliases": [],
+     "pop": 0.82
+    },
+    {
+     "text": "Karaçam",
+     "aliases": [],
+     "pop": 0.77
+    },
+    {
+     "text": "Gürgen",
+     "aliases": [],
+     "pop": 0.72
+    },
+    {
+     "text": "Dişbudak",
+     "aliases": [],
+     "pop": 0.67
+    },
+    {
+     "text": "Akçaağaç",
+     "aliases": [
+      "Akçağaç"
+     ],
+     "pop": 0.63
+    },
+    {
+     "text": "Karaağaç",
+     "aliases": [],
+     "pop": 0.6
+    },
+    {
+     "text": "Huş",
+     "aliases": [],
+     "pop": 0.56
+    },
+    {
+     "text": "Kızılağaç",
+     "aliases": [],
+     "pop": 0.53
+    },
+    {
+     "text": "Sığla",
+     "aliases": [
+      "Günlük ağacı"
+     ],
+     "pop": 0.51,
+     "note": "Muğla’ya özgü; dünyada çok az yerde doğal yayılışı var."
+    },
+    {
+     "text": "Defne",
+     "aliases": [],
+     "pop": 0.48
+    },
+    {
+     "text": "Erguvan",
+     "aliases": [],
+     "pop": 0.46
+    },
+    {
+     "text": "Manolya",
+     "aliases": [],
+     "pop": 0.44
+    },
+    {
+     "text": "Badem",
+     "aliases": [],
+     "pop": 0.42
+    },
+    {
+     "text": "Fıstık çamı",
+     "aliases": [],
+     "pop": 0.4
+    },
+    {
+     "text": "Keçiboynuzu",
+     "aliases": [
+      "Harnup"
+     ],
+     "pop": 0.39
+    },
+    {
+     "text": "Porsuk",
+     "aliases": [],
+     "pop": 0.37
+    },
+    {
+     "text": "Kocayemiş",
+     "aliases": [],
+     "pop": 0.36
+    },
+    {
+     "text": "Palmiye",
+     "aliases": [
+      "Datça hurması"
+     ],
+     "pop": 0.34
+    },
+    {
+     "text": "Dut ağacı",
+     "aliases": [],
+     "pop": 0.33
+    },
+    {
+     "text": "Ahlat",
+     "aliases": [],
+     "pop": 0.32
+    },
+    {
+     "text": "Melengiç",
+     "aliases": [
+      "Menengiç"
+     ],
+     "pop": 0.31
+    },
+    {
+     "text": "Çitlembik",
+     "aliases": [],
+     "pop": 0.3
+    }
+   ]
+  },
+  {
+   "id": "doga-kanyon",
+   "prompt": "Türkiye’de ünlü bir kanyon ya da mağara söyle.",
+   "setType": "curated",
+   "pattern": "cave",
+   "popSource": "estimate",
+   "suffixes": [
+    "kanyonu",
+    "mağarası"
+   ],
+   "answers": [
+    {
+     "text": "Saklıkent Kanyonu",
+     "aliases": [],
+     "pop": 36.7
+    },
+    {
+     "text": "Köprülü Kanyon",
+     "aliases": [],
+     "pop": 14.9
+    },
+    {
+     "text": "Damlataş Mağarası",
+     "aliases": [],
+     "pop": 8.79
+    },
+    {
+     "text": "Ihlara Vadisi",
+     "aliases": [],
+     "pop": 6.05
+    },
+    {
+     "text": "Karain Mağarası",
+     "aliases": [],
+     "pop": 4.52
+    },
+    {
+     "text": "Valla Kanyonu",
+     "aliases": [],
+     "pop": 3.57
+    },
+    {
+     "text": "Cennet ve Cehennem Obrukları",
+     "aliases": [
+      "Cennet Cehennem"
+     ],
+     "pop": 2.92
+    },
+    {
+     "text": "Dim Mağarası",
+     "aliases": [],
+     "pop": 2.45
+    },
+    {
+     "text": "Ballıca Mağarası",
+     "aliases": [],
+     "pop": 2.1
+    },
+    {
+     "text": "Horma Kanyonu",
+     "aliases": [],
+     "pop": 1.83
+    },
+    {
+     "text": "Tazı Kanyonu",
+     "aliases": [],
+     "pop": 1.62
+    },
+    {
+     "text": "Ulubey Kanyonu",
+     "aliases": [],
+     "pop": 1.45
+    },
+    {
+     "text": "Karanlık Kanyon",
+     "aliases": [],
+     "pop": 1.3
+    },
+    {
+     "text": "Göynük Kanyonu",
+     "aliases": [],
+     "pop": 1.18
+    },
+    {
+     "text": "İnsuyu Mağarası",
+     "aliases": [],
+     "pop": 1.08
+    },
+    {
+     "text": "Zeytintaşı Mağarası",
+     "aliases": [],
+     "pop": 0.99
+    },
+    {
+     "text": "Gilindire Mağarası",
+     "aliases": [
+      "Aynalıgöl"
+     ],
+     "pop": 0.92
+    },
+    {
+     "text": "Karaca Mağarası",
+     "aliases": [],
+     "pop": 0.85
+    },
+    {
+     "text": "Pınargözü Mağarası",
+     "aliases": [],
+     "pop": 0.79
+    },
+    {
+     "text": "Tilkiler Çukuru",
+     "aliases": [],
+     "pop": 0.74
+    },
+    {
+     "text": "Yarımburgaz Mağarası",
+     "aliases": [],
+     "pop": 0.7
+    },
+    {
+     "text": "Çal Mağarası",
+     "aliases": [],
+     "pop": 0.66
+    },
+    {
+     "text": "Mencilis Mağarası",
+     "aliases": [],
+     "pop": 0.62
+    },
+    {
+     "text": "Sofular Mağarası",
+     "aliases": [],
+     "pop": 0.58
+    },
+    {
+     "text": "Altınbeşik Mağarası",
+     "aliases": [],
+     "pop": 0.55
+    },
+    {
+     "text": "Kaklık Mağarası",
+     "aliases": [],
+     "pop": 0.53
+    },
+    {
+     "text": "Zindan Mağarası",
+     "aliases": [],
+     "pop": 0.5
+    },
+    {
+     "text": "Oylat Mağarası",
+     "aliases": [],
+     "pop": 0.48
+    },
+    {
+     "text": "Nimara Mağarası",
+     "aliases": [],
+     "pop": 0.46
+    }
+   ]
+  },
+  {
+   "id": "doga-cicek",
+   "prompt": "Bir çiçek adı söyle.",
+   "setType": "curated",
+   "pattern": "flower",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Gül",
+     "aliases": [],
+     "pop": 35.28
+    },
+    {
+     "text": "Lale",
+     "aliases": [],
+     "pop": 14.33
+    },
+    {
+     "text": "Papatya",
+     "aliases": [],
+     "pop": 8.45
+    },
+    {
+     "text": "Menekşe",
+     "aliases": [],
+     "pop": 5.82
+    },
+    {
+     "text": "Karanfil",
+     "aliases": [],
+     "pop": 4.35
+    },
+    {
+     "text": "Orkide",
+     "aliases": [],
+     "pop": 3.43
+    },
+    {
+     "text": "Zambak",
+     "aliases": [],
+     "pop": 2.81
+    },
+    {
+     "text": "Sümbül",
+     "aliases": [],
+     "pop": 2.36
+    },
+    {
+     "text": "Nergis",
+     "aliases": [],
+     "pop": 2.02
+    },
+    {
+     "text": "Gelincik",
+     "aliases": [],
+     "pop": 1.76
+    },
+    {
+     "text": "Ayçiçeği",
+     "aliases": [],
+     "pop": 1.56
+    },
+    {
+     "text": "Lavanta",
+     "aliases": [],
+     "pop": 1.39
+    },
+    {
+     "text": "Kardelen",
+     "aliases": [],
+     "pop": 1.25
+    },
+    {
+     "text": "Çiğdem",
+     "aliases": [],
+     "pop": 1.14
+    },
+    {
+     "text": "Sardunya",
+     "aliases": [],
+     "pop": 1.04
+    },
+    {
+     "text": "Begonvil",
+     "aliases": [],
+     "pop": 0.95
+    },
+    {
+     "text": "Ortanca",
+     "aliases": [],
+     "pop": 0.88
+    },
+    {
+     "text": "Şakayık",
+     "aliases": [],
+     "pop": 0.82
+    },
+    {
+     "text": "Yasemin",
+     "aliases": [],
+     "pop": 0.76
+    },
+    {
+     "text": "Hanımeli",
+     "aliases": [],
+     "pop": 0.71
+    },
+    {
+     "text": "Manolya",
+     "aliases": [],
+     "pop": 0.67
+    },
+    {
+     "text": "Nilüfer",
+     "aliases": [],
+     "pop": 0.63
+    },
+    {
+     "text": "Kasımpatı",
+     "aliases": [],
+     "pop": 0.59
+    },
+    {
+     "text": "Mor salkım",
+     "aliases": [],
+     "pop": 0.56
+    },
+    {
+     "text": "Süsen",
+     "aliases": [],
+     "pop": 0.53
+    },
+    {
+     "text": "Glayöl",
+     "aliases": [],
+     "pop": 0.51
+    },
+    {
+     "text": "Frezya",
+     "aliases": [],
+     "pop": 0.48
+    },
+    {
+     "text": "Gerbera",
+     "aliases": [],
+     "pop": 0.46
+    },
+    {
+     "text": "Sarmaşık",
+     "aliases": [],
+     "pop": 0.44
+    },
+    {
+     "text": "Akşam sefası",
+     "aliases": [],
+     "pop": 0.42
+    },
+    {
+     "text": "Küpe çiçeği",
+     "aliases": [],
+     "pop": 0.4
+    },
+    {
+     "text": "Petunya",
+     "aliases": [],
+     "pop": 0.38
+    },
+    {
+     "text": "Aslanağzı",
+     "aliases": [],
+     "pop": 0.37
+    },
+    {
+     "text": "Ters lale",
+     "aliases": [],
+     "pop": 0.36,
+     "note": "Hakkari ve Doğu Anadolu’ya özgü; “ağlayan gelin” de denir."
+    },
+    {
+     "text": "Kına çiçeği",
+     "aliases": [],
+     "pop": 0.34
+    },
+    {
+     "text": "Begonya",
+     "aliases": [],
+     "pop": 0.33
+    },
+    {
+     "text": "Cam güzeli",
+     "aliases": [],
+     "pop": 0.32
+    },
+    {
+     "text": "Kaktüs çiçeği",
+     "aliases": [
+      "Kaktüs"
+     ],
+     "pop": 0.31
+    },
+    {
+     "text": "Fulya",
+     "aliases": [],
+     "pop": 0.3
+    },
+    {
+     "text": "Leylak",
+     "aliases": [],
+     "pop": 0.29
+    }
+   ]
+  },
+  {
+   "id": "doga-selale",
+   "prompt": "Türkiye’de ünlü bir şelale söyle.",
+   "setType": "curated",
+   "pattern": "waterfall",
+   "popSource": "estimate",
+   "suffixes": [
+    "şelalesi"
+   ],
+   "answers": [
+    {
+     "text": "Düden Şelalesi",
+     "aliases": [],
+     "pop": 36.87
+    },
+    {
+     "text": "Manavgat Şelalesi",
+     "aliases": [],
+     "pop": 14.97
+    },
+    {
+     "text": "Kurşunlu Şelalesi",
+     "aliases": [],
+     "pop": 8.84
+    },
+    {
+     "text": "Tortum Şelalesi",
+     "aliases": [],
+     "pop": 6.08
+    },
+    {
+     "text": "Muradiye Şelalesi",
+     "aliases": [],
+     "pop": 4.55
+    },
+    {
+     "text": "Gürlevik Şelalesi",
+     "aliases": [],
+     "pop": 3.59
+    },
+    {
+     "text": "Erfelek Şelaleleri",
+     "aliases": [
+      "Erfelek"
+     ],
+     "pop": 2.93
+    },
+    {
+     "text": "Sudüşen Şelalesi",
+     "aliases": [],
+     "pop": 2.47
+    },
+    {
+     "text": "Uçansu Şelalesi",
+     "aliases": [],
+     "pop": 2.11
+    },
+    {
+     "text": "Maşukiye Şelalesi",
+     "aliases": [],
+     "pop": 1.84
+    },
+    {
+     "text": "Güney Şelalesi",
+     "aliases": [],
+     "pop": 1.63
+    },
+    {
+     "text": "Kapuzbaşı Şelaleleri",
+     "aliases": [
+      "Kapuzbaşı"
+     ],
+     "pop": 1.45
+    },
+    {
+     "text": "Harbiye Şelalesi",
+     "aliases": [],
+     "pop": 1.31
+    },
+    {
+     "text": "Tarsus Şelalesi",
+     "aliases": [],
+     "pop": 1.19
+    },
+    {
+     "text": "Ilıca Şelalesi",
+     "aliases": [],
+     "pop": 1.09
+    },
+    {
+     "text": "Kuzalan Şelalesi",
+     "aliases": [],
+     "pop": 1
+    },
+    {
+     "text": "Ayder Şelalesi",
+     "aliases": [
+      "Gelin Tülü"
+     ],
+     "pop": 0.92
+    },
+    {
+     "text": "Horma Şelalesi",
+     "aliases": [],
+     "pop": 0.86
+    },
+    {
+     "text": "Çağlayan Şelalesi",
+     "aliases": [],
+     "pop": 0.8
+    },
+    {
+     "text": "Yerköprü Şelalesi",
+     "aliases": [],
+     "pop": 0.75
+    },
+    {
+     "text": "Hüdüklü Şelalesi",
+     "aliases": [],
+     "pop": 0.7
+    },
+    {
+     "text": "Ballıkaya Şelalesi",
+     "aliases": [],
+     "pop": 0.66
+    },
+    {
+     "text": "Palovit Şelalesi",
+     "aliases": [],
+     "pop": 0.62
+    },
+    {
+     "text": "Sızır Şelalesi",
+     "aliases": [],
+     "pop": 0.59
+    },
+    {
+     "text": "Mencilis Şelalesi",
+     "aliases": [],
+     "pop": 0.56
+    },
+    {
+     "text": "Kaskatı Şelalesi",
+     "aliases": [],
+     "pop": 0.53
+    },
+    {
+     "text": "Karpuzkaldıran Şelalesi",
+     "aliases": [],
+     "pop": 0.5
+    },
+    {
+     "text": "Gökgöl Şelalesi",
+     "aliases": [],
+     "pop": 0.48
+    }
+   ]
+  }
+ ]
+}

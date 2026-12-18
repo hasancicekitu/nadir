@@ -1,0 +1,2521 @@
+{
+ "category": "gundelik",
+ "questions": [
+  {
+   "id": "gun-giyim",
+   "prompt": "Bir Türk giyim markası söyle.",
+   "setType": "curated",
+   "pattern": "fashion",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "LC Waikiki",
+     "aliases": [
+      "LCW"
+     ],
+     "pop": 35.72
+    },
+    {
+     "text": "Koton",
+     "aliases": [],
+     "pop": 14.5
+    },
+    {
+     "text": "DeFacto",
+     "aliases": [],
+     "pop": 8.56
+    },
+    {
+     "text": "Mavi",
+     "aliases": [
+      "Mavi Jeans"
+     ],
+     "pop": 5.89
+    },
+    {
+     "text": "Colin’s",
+     "aliases": [
+      "Colins"
+     ],
+     "pop": 4.4
+    },
+    {
+     "text": "Vakko",
+     "aliases": [],
+     "pop": 3.47
+    },
+    {
+     "text": "Beymen",
+     "aliases": [],
+     "pop": 2.84
+    },
+    {
+     "text": "İpekyol",
+     "aliases": [],
+     "pop": 2.39
+    },
+    {
+     "text": "Network",
+     "aliases": [],
+     "pop": 2.05
+    },
+    {
+     "text": "Kiğılı",
+     "aliases": [],
+     "pop": 1.79
+    },
+    {
+     "text": "Damat",
+     "aliases": [],
+     "pop": 1.58
+    },
+    {
+     "text": "Ramsey",
+     "aliases": [],
+     "pop": 1.41
+    },
+    {
+     "text": "Avva",
+     "aliases": [],
+     "pop": 1.27
+    },
+    {
+     "text": "Altınyıldız",
+     "aliases": [],
+     "pop": 1.15
+    },
+    {
+     "text": "Penti",
+     "aliases": [],
+     "pop": 1.05
+    },
+    {
+     "text": "Suwen",
+     "aliases": [],
+     "pop": 0.97
+    },
+    {
+     "text": "Loft",
+     "aliases": [],
+     "pop": 0.89
+    },
+    {
+     "text": "Machka",
+     "aliases": [],
+     "pop": 0.83
+    },
+    {
+     "text": "Twist",
+     "aliases": [],
+     "pop": 0.77
+    },
+    {
+     "text": "Mudo",
+     "aliases": [],
+     "pop": 0.72
+    },
+    {
+     "text": "Derimod",
+     "aliases": [],
+     "pop": 0.68
+    },
+    {
+     "text": "Desa",
+     "aliases": [],
+     "pop": 0.64
+    },
+    {
+     "text": "Hotiç",
+     "aliases": [],
+     "pop": 0.6
+    },
+    {
+     "text": "Kinetix",
+     "aliases": [],
+     "pop": 0.57
+    },
+    {
+     "text": "Jakamen",
+     "aliases": [],
+     "pop": 0.54
+    },
+    {
+     "text": "Sarar",
+     "aliases": [],
+     "pop": 0.51
+    },
+    {
+     "text": "Hatemoğlu",
+     "aliases": [],
+     "pop": 0.49
+    },
+    {
+     "text": "Yargıcı",
+     "aliases": [],
+     "pop": 0.46
+    },
+    {
+     "text": "Roman",
+     "aliases": [],
+     "pop": 0.44
+    },
+    {
+     "text": "Adl",
+     "aliases": [],
+     "pop": 0.42
+    },
+    {
+     "text": "Oxxo",
+     "aliases": [],
+     "pop": 0.41
+    },
+    {
+     "text": "Faik Sönmez",
+     "aliases": [],
+     "pop": 0.39
+    },
+    {
+     "text": "Tudors",
+     "aliases": [],
+     "pop": 0.37
+    },
+    {
+     "text": "Dagi",
+     "aliases": [],
+     "pop": 0.36
+    },
+    {
+     "text": "Kip",
+     "aliases": [],
+     "pop": 0.35
+    },
+    {
+     "text": "Lufian",
+     "aliases": [],
+     "pop": 0.33
+    }
+   ]
+  },
+  {
+   "id": "gun-gida",
+   "prompt": "Bir Türk gıda ya da içecek markası söyle.",
+   "setType": "curated",
+   "pattern": "food-brand",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Ülker",
+     "aliases": [],
+     "pop": 34.91
+    },
+    {
+     "text": "Eti",
+     "aliases": [],
+     "pop": 14.17
+    },
+    {
+     "text": "Torku",
+     "aliases": [],
+     "pop": 8.36
+    },
+    {
+     "text": "Pınar",
+     "aliases": [],
+     "pop": 5.75
+    },
+    {
+     "text": "Sütaş",
+     "aliases": [],
+     "pop": 4.3
+    },
+    {
+     "text": "Tadım",
+     "aliases": [],
+     "pop": 3.39
+    },
+    {
+     "text": "Tat",
+     "aliases": [],
+     "pop": 2.78
+    },
+    {
+     "text": "Tamek",
+     "aliases": [],
+     "pop": 2.33
+    },
+    {
+     "text": "Uludağ",
+     "aliases": [
+      "Uludağ Gazoz"
+     ],
+     "pop": 2
+    },
+    {
+     "text": "Kızılay",
+     "aliases": [],
+     "pop": 1.74
+    },
+    {
+     "text": "Beypazarı",
+     "aliases": [],
+     "pop": 1.54
+    },
+    {
+     "text": "Erikli",
+     "aliases": [],
+     "pop": 1.38
+    },
+    {
+     "text": "Hayat Su",
+     "aliases": [],
+     "pop": 1.24
+    },
+    {
+     "text": "Yudum",
+     "aliases": [],
+     "pop": 1.12
+    },
+    {
+     "text": "Komili",
+     "aliases": [],
+     "pop": 1.03
+    },
+    {
+     "text": "Filiz",
+     "aliases": [],
+     "pop": 0.94
+    },
+    {
+     "text": "Nuh’un Ankara Makarnası",
+     "aliases": [
+      "Nuh’un Ankara"
+     ],
+     "pop": 0.87
+    },
+    {
+     "text": "Doğadan",
+     "aliases": [],
+     "pop": 0.81
+    },
+    {
+     "text": "Çaykur",
+     "aliases": [],
+     "pop": 0.75
+    },
+    {
+     "text": "Dimes",
+     "aliases": [],
+     "pop": 0.71
+    },
+    {
+     "text": "Çamlıca",
+     "aliases": [],
+     "pop": 0.66
+    },
+    {
+     "text": "Koska",
+     "aliases": [],
+     "pop": 0.62
+    },
+    {
+     "text": "Hafız Mustafa",
+     "aliases": [],
+     "pop": 0.59
+    },
+    {
+     "text": "Hacı Bekir",
+     "aliases": [],
+     "pop": 0.56
+    },
+    {
+     "text": "Eker",
+     "aliases": [],
+     "pop": 0.53
+    },
+    {
+     "text": "İçim",
+     "aliases": [],
+     "pop": 0.5
+    },
+    {
+     "text": "Sek",
+     "aliases": [],
+     "pop": 0.48
+    },
+    {
+     "text": "Tukaş",
+     "aliases": [],
+     "pop": 0.45
+    },
+    {
+     "text": "Kent",
+     "aliases": [
+      "Kent Şekerleme"
+     ],
+     "pop": 0.43
+    },
+    {
+     "text": "Şölen",
+     "aliases": [],
+     "pop": 0.41
+    },
+    {
+     "text": "Banvit",
+     "aliases": [],
+     "pop": 0.4
+    },
+    {
+     "text": "Şenpiliç",
+     "aliases": [],
+     "pop": 0.38
+    },
+    {
+     "text": "Keskinoğlu",
+     "aliases": [],
+     "pop": 0.37
+    },
+    {
+     "text": "Namet",
+     "aliases": [],
+     "pop": 0.35
+    },
+    {
+     "text": "Apikoğlu",
+     "aliases": [],
+     "pop": 0.34
+    },
+    {
+     "text": "Fiskobirlik",
+     "aliases": [],
+     "pop": 0.33
+    },
+    {
+     "text": "Tariş",
+     "aliases": [],
+     "pop": 0.31
+    },
+    {
+     "text": "Marmarabirlik",
+     "aliases": [],
+     "pop": 0.3
+    },
+    {
+     "text": "Dardanel",
+     "aliases": [],
+     "pop": 0.29
+    },
+    {
+     "text": "Superfresh",
+     "aliases": [],
+     "pop": 0.28
+    },
+    {
+     "text": "Bizim Mutfak",
+     "aliases": [],
+     "pop": 0.27
+    },
+    {
+     "text": "Kemal Kükrer",
+     "aliases": [],
+     "pop": 0.27
+    },
+    {
+     "text": "Elvan",
+     "aliases": [],
+     "pop": 0.26
+    },
+    {
+     "text": "Pastavilla",
+     "aliases": [],
+     "pop": 0.25
+    }
+   ]
+  },
+  {
+   "id": "gun-banka",
+   "prompt": "Türkiye’de faaliyet göstermiş (bugün ya da geçmişte) bir banka söyle.",
+   "setType": "curated",
+   "pattern": "bank",
+   "popSource": "estimate",
+   "suffixes": [
+    "bankası",
+    "bank"
+   ],
+   "answers": [
+    {
+     "text": "Ziraat Bankası",
+     "aliases": [
+      "Ziraat"
+     ],
+     "pop": 35.28
+    },
+    {
+     "text": "İş Bankası",
+     "aliases": [
+      "Türkiye İş Bankası"
+     ],
+     "pop": 14.33
+    },
+    {
+     "text": "Garanti",
+     "aliases": [
+      "Garanti BBVA"
+     ],
+     "pop": 8.45
+    },
+    {
+     "text": "Akbank",
+     "aliases": [],
+     "pop": 5.82
+    },
+    {
+     "text": "Yapı Kredi",
+     "aliases": [],
+     "pop": 4.35
+    },
+    {
+     "text": "Halkbank",
+     "aliases": [
+      "Halk Bankası"
+     ],
+     "pop": 3.43
+    },
+    {
+     "text": "Vakıfbank",
+     "aliases": [
+      "Vakıflar Bankası"
+     ],
+     "pop": 2.81
+    },
+    {
+     "text": "QNB",
+     "aliases": [
+      "QNB Finansbank",
+      "Finansbank"
+     ],
+     "pop": 2.36
+    },
+    {
+     "text": "Denizbank",
+     "aliases": [],
+     "pop": 2.02
+    },
+    {
+     "text": "TEB",
+     "aliases": [
+      "Türk Ekonomi Bankası"
+     ],
+     "pop": 1.76
+    },
+    {
+     "text": "ING",
+     "aliases": [],
+     "pop": 1.56
+    },
+    {
+     "text": "HSBC",
+     "aliases": [],
+     "pop": 1.39
+    },
+    {
+     "text": "Şekerbank",
+     "aliases": [],
+     "pop": 1.25
+    },
+    {
+     "text": "Odeabank",
+     "aliases": [],
+     "pop": 1.14
+    },
+    {
+     "text": "Fibabanka",
+     "aliases": [],
+     "pop": 1.04
+    },
+    {
+     "text": "Anadolubank",
+     "aliases": [],
+     "pop": 0.95
+    },
+    {
+     "text": "Alternatif Bank",
+     "aliases": [],
+     "pop": 0.88
+    },
+    {
+     "text": "Burgan Bank",
+     "aliases": [],
+     "pop": 0.82
+    },
+    {
+     "text": "ICBC Turkey",
+     "aliases": [],
+     "pop": 0.76
+    },
+    {
+     "text": "Kuveyt Türk",
+     "aliases": [],
+     "pop": 0.71
+    },
+    {
+     "text": "Albaraka",
+     "aliases": [
+      "Albaraka Türk"
+     ],
+     "pop": 0.67
+    },
+    {
+     "text": "Türkiye Finans",
+     "aliases": [],
+     "pop": 0.63
+    },
+    {
+     "text": "Vakıf Katılım",
+     "aliases": [],
+     "pop": 0.59
+    },
+    {
+     "text": "Ziraat Katılım",
+     "aliases": [],
+     "pop": 0.56
+    },
+    {
+     "text": "Emlak Katılım",
+     "aliases": [],
+     "pop": 0.53
+    },
+    {
+     "text": "Enpara",
+     "aliases": [],
+     "pop": 0.51
+    },
+    {
+     "text": "Citibank",
+     "aliases": [],
+     "pop": 0.48
+    },
+    {
+     "text": "Aktif Bank",
+     "aliases": [],
+     "pop": 0.46
+    },
+    {
+     "text": "Eximbank",
+     "aliases": [
+      "Türk Eximbank"
+     ],
+     "pop": 0.44
+    },
+    {
+     "text": "İller Bankası",
+     "aliases": [],
+     "pop": 0.42
+    },
+    {
+     "text": "Merkez Bankası",
+     "aliases": [
+      "TCMB"
+     ],
+     "pop": 0.4
+    },
+    {
+     "text": "Pamukbank",
+     "aliases": [],
+     "pop": 0.38
+    },
+    {
+     "text": "İmar Bankası",
+     "aliases": [],
+     "pop": 0.37
+    },
+    {
+     "text": "Demirbank",
+     "aliases": [],
+     "pop": 0.36
+    },
+    {
+     "text": "Osmanlı Bankası",
+     "aliases": [],
+     "pop": 0.34,
+     "note": "1856’da kuruldu; bir dönem Osmanlı’nın merkez bankası işlevini gördü."
+    },
+    {
+     "text": "Emlak Bankası",
+     "aliases": [],
+     "pop": 0.33
+    },
+    {
+     "text": "Egebank",
+     "aliases": [],
+     "pop": 0.32
+    },
+    {
+     "text": "Sümerbank",
+     "aliases": [],
+     "pop": 0.31
+    },
+    {
+     "text": "Etibank",
+     "aliases": [],
+     "pop": 0.3
+    },
+    {
+     "text": "Tekstilbank",
+     "aliases": [],
+     "pop": 0.29
+    }
+   ]
+  },
+  {
+   "id": "gun-kanal",
+   "prompt": "Bir Türk televizyon kanalı söyle.",
+   "setType": "curated",
+   "pattern": "tv",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "TRT 1",
+     "aliases": [
+      "TRT"
+     ],
+     "pop": 28.32
+    },
+    {
+     "text": "ATV",
+     "aliases": [],
+     "pop": 12.76
+    },
+    {
+     "text": "Kanal D",
+     "aliases": [],
+     "pop": 8
+    },
+    {
+     "text": "Show TV",
+     "aliases": [
+      "Show"
+     ],
+     "pop": 5.75
+    },
+    {
+     "text": "Star TV",
+     "aliases": [
+      "Star"
+     ],
+     "pop": 4.45
+    },
+    {
+     "text": "Fox",
+     "aliases": [
+      "Now",
+      "Now TV"
+     ],
+     "pop": 3.6
+    },
+    {
+     "text": "TV8",
+     "aliases": [],
+     "pop": 3.02
+    },
+    {
+     "text": "Kanal 7",
+     "aliases": [],
+     "pop": 2.59
+    },
+    {
+     "text": "Beyaz TV",
+     "aliases": [],
+     "pop": 2.26
+    },
+    {
+     "text": "TRT Haber",
+     "aliases": [],
+     "pop": 2
+    },
+    {
+     "text": "TRT Spor",
+     "aliases": [],
+     "pop": 1.79
+    },
+    {
+     "text": "TRT Çocuk",
+     "aliases": [],
+     "pop": 1.62
+    },
+    {
+     "text": "CNN Türk",
+     "aliases": [],
+     "pop": 1.48
+    },
+    {
+     "text": "NTV",
+     "aliases": [],
+     "pop": 1.36
+    },
+    {
+     "text": "Habertürk",
+     "aliases": [],
+     "pop": 1.25
+    },
+    {
+     "text": "Halk TV",
+     "aliases": [],
+     "pop": 1.16
+    },
+    {
+     "text": "Sözcü TV",
+     "aliases": [],
+     "pop": 1.08
+    },
+    {
+     "text": "Tele1",
+     "aliases": [],
+     "pop": 1.02
+    },
+    {
+     "text": "TGRT Haber",
+     "aliases": [],
+     "pop": 0.95
+    },
+    {
+     "text": "A Haber",
+     "aliases": [],
+     "pop": 0.9
+    },
+    {
+     "text": "Ülke TV",
+     "aliases": [],
+     "pop": 0.85
+    },
+    {
+     "text": "24 TV",
+     "aliases": [],
+     "pop": 0.8
+    },
+    {
+     "text": "360",
+     "aliases": [],
+     "pop": 0.76
+    },
+    {
+     "text": "Ekol TV",
+     "aliases": [],
+     "pop": 0.73
+    },
+    {
+     "text": "Flash TV",
+     "aliases": [],
+     "pop": 0.69
+    },
+    {
+     "text": "Kanal 6",
+     "aliases": [],
+     "pop": 0.66
+    },
+    {
+     "text": "Cine5",
+     "aliases": [],
+     "pop": 0.63
+    },
+    {
+     "text": "interStar",
+     "aliases": [],
+     "pop": 0.61
+    },
+    {
+     "text": "TV8,5",
+     "aliases": [
+      "TV 8.5"
+     ],
+     "pop": 0.58
+    },
+    {
+     "text": "Teve2",
+     "aliases": [],
+     "pop": 0.56
+    },
+    {
+     "text": "DMAX",
+     "aliases": [],
+     "pop": 0.54
+    },
+    {
+     "text": "TLC",
+     "aliases": [],
+     "pop": 0.52
+    },
+    {
+     "text": "Kral TV",
+     "aliases": [],
+     "pop": 0.5
+    },
+    {
+     "text": "Power TV",
+     "aliases": [],
+     "pop": 0.49
+    },
+    {
+     "text": "Number One",
+     "aliases": [],
+     "pop": 0.47
+    },
+    {
+     "text": "A Spor",
+     "aliases": [],
+     "pop": 0.45
+    },
+    {
+     "text": "beIN Sports",
+     "aliases": [],
+     "pop": 0.44
+    },
+    {
+     "text": "Bloomberg HT",
+     "aliases": [],
+     "pop": 0.43
+    },
+    {
+     "text": "TRT Belgesel",
+     "aliases": [],
+     "pop": 0.41
+    },
+    {
+     "text": "TRT Müzik",
+     "aliases": [],
+     "pop": 0.4
+    },
+    {
+     "text": "TRT Avaz",
+     "aliases": [],
+     "pop": 0.39
+    },
+    {
+     "text": "TRT World",
+     "aliases": [],
+     "pop": 0.38
+    },
+    {
+     "text": "Minika",
+     "aliases": [
+      "Minika Çocuk"
+     ],
+     "pop": 0.37
+    },
+    {
+     "text": "TRT 2",
+     "aliases": [],
+     "pop": 0.36
+    },
+    {
+     "text": "TRT 3",
+     "aliases": [],
+     "pop": 0.35
+    },
+    {
+     "text": "Kanal B",
+     "aliases": [],
+     "pop": 0.34
+    },
+    {
+     "text": "Euro D",
+     "aliases": [],
+     "pop": 0.33
+    },
+    {
+     "text": "Show Max",
+     "aliases": [],
+     "pop": 0.33
+    }
+   ]
+  },
+  {
+   "id": "gun-gazete",
+   "prompt": "Bir Türk gazetesi söyle (bugün ya da geçmişte).",
+   "setType": "curated",
+   "pattern": "newspaper",
+   "popSource": "estimate",
+   "suffixes": [
+    "gazetesi"
+   ],
+   "answers": [
+    {
+     "text": "Hürriyet",
+     "aliases": [],
+     "pop": 34.99
+    },
+    {
+     "text": "Sabah",
+     "aliases": [],
+     "pop": 14.21
+    },
+    {
+     "text": "Milliyet",
+     "aliases": [],
+     "pop": 8.39
+    },
+    {
+     "text": "Sözcü",
+     "aliases": [],
+     "pop": 5.77
+    },
+    {
+     "text": "Cumhuriyet",
+     "aliases": [],
+     "pop": 4.31
+    },
+    {
+     "text": "Posta",
+     "aliases": [],
+     "pop": 3.4
+    },
+    {
+     "text": "Fanatik",
+     "aliases": [],
+     "pop": 2.78
+    },
+    {
+     "text": "Türkiye",
+     "aliases": [],
+     "pop": 2.34
+    },
+    {
+     "text": "Yeni Şafak",
+     "aliases": [],
+     "pop": 2.01
+    },
+    {
+     "text": "Akşam",
+     "aliases": [],
+     "pop": 1.75
+    },
+    {
+     "text": "Star",
+     "aliases": [],
+     "pop": 1.54
+    },
+    {
+     "text": "Takvim",
+     "aliases": [],
+     "pop": 1.38
+    },
+    {
+     "text": "Habertürk",
+     "aliases": [],
+     "pop": 1.24
+    },
+    {
+     "text": "Vatan",
+     "aliases": [],
+     "pop": 1.13
+    },
+    {
+     "text": "Karar",
+     "aliases": [],
+     "pop": 1.03
+    },
+    {
+     "text": "BirGün",
+     "aliases": [],
+     "pop": 0.95
+    },
+    {
+     "text": "Evrensel",
+     "aliases": [],
+     "pop": 0.88
+    },
+    {
+     "text": "Yeniçağ",
+     "aliases": [],
+     "pop": 0.81
+    },
+    {
+     "text": "Dünya",
+     "aliases": [],
+     "pop": 0.76
+    },
+    {
+     "text": "Fotomaç",
+     "aliases": [],
+     "pop": 0.71
+    },
+    {
+     "text": "Milli Gazete",
+     "aliases": [],
+     "pop": 0.66
+    },
+    {
+     "text": "Yeni Asır",
+     "aliases": [],
+     "pop": 0.62
+    },
+    {
+     "text": "Tercüman",
+     "aliases": [],
+     "pop": 0.59
+    },
+    {
+     "text": "Zaman",
+     "aliases": [],
+     "pop": 0.56
+    },
+    {
+     "text": "Radikal",
+     "aliases": [],
+     "pop": 0.53
+    },
+    {
+     "text": "Taraf",
+     "aliases": [],
+     "pop": 0.5
+    },
+    {
+     "text": "Güneş",
+     "aliases": [],
+     "pop": 0.48
+    },
+    {
+     "text": "Bugün",
+     "aliases": [],
+     "pop": 0.46
+    },
+    {
+     "text": "Günaydın",
+     "aliases": [],
+     "pop": 0.43
+    },
+    {
+     "text": "Tan",
+     "aliases": [],
+     "pop": 0.42
+    },
+    {
+     "text": "Yeni Akit",
+     "aliases": [
+      "Akit",
+      "Vakit"
+     ],
+     "pop": 0.4
+    },
+    {
+     "text": "Aydınlık",
+     "aliases": [],
+     "pop": 0.38
+    },
+    {
+     "text": "Korkusuz",
+     "aliases": [],
+     "pop": 0.37
+    },
+    {
+     "text": "Diriliş Postası",
+     "aliases": [],
+     "pop": 0.35
+    },
+    {
+     "text": "Türkgün",
+     "aliases": [],
+     "pop": 0.34
+    },
+    {
+     "text": "Yeni Asya",
+     "aliases": [],
+     "pop": 0.33
+    },
+    {
+     "text": "Agos",
+     "aliases": [],
+     "pop": 0.32
+    },
+    {
+     "text": "Ulus",
+     "aliases": [],
+     "pop": 0.3
+    },
+    {
+     "text": "Son Posta",
+     "aliases": [],
+     "pop": 0.29
+    },
+    {
+     "text": "Tasvir-i Efkâr",
+     "aliases": [
+      "Tasvir-i Efkar"
+     ],
+     "pop": 0.28
+    },
+    {
+     "text": "Takvim-i Vekayi",
+     "aliases": [],
+     "pop": 0.28,
+     "note": "1831’de çıkan ilk Türkçe gazete; resmi gazete niteliğindeydi."
+    },
+    {
+     "text": "Tercüman-ı Ahval",
+     "aliases": [],
+     "pop": 0.27,
+     "note": "1860; ilk özel Türk gazetesi."
+    },
+    {
+     "text": "Ceride-i Havadis",
+     "aliases": [],
+     "pop": 0.26
+    }
+   ]
+  },
+  {
+   "id": "gun-bayram",
+   "prompt": "Türkiye’de bir resmi tatil ya da bayram söyle.",
+   "setType": "closed",
+   "pattern": "holiday",
+   "popSource": "estimate",
+   "suffixes": [
+    "bayramı"
+   ],
+   "answers": [
+    {
+     "text": "Ramazan Bayramı",
+     "aliases": [
+      "Şeker Bayramı",
+      "Ramazan"
+     ],
+     "pop": 21.05
+    },
+    {
+     "text": "Kurban Bayramı",
+     "aliases": [
+      "Kurban"
+     ],
+     "pop": 18.94
+    },
+    {
+     "text": "Cumhuriyet Bayramı",
+     "aliases": [
+      "29 Ekim",
+      "Cumhuriyet"
+     ],
+     "pop": 14.73
+    },
+    {
+     "text": "Ulusal Egemenlik ve Çocuk Bayramı",
+     "aliases": [
+      "23 Nisan",
+      "Çocuk Bayramı"
+     ],
+     "pop": 12.63
+    },
+    {
+     "text": "Atatürk’ü Anma, Gençlik ve Spor Bayramı",
+     "aliases": [
+      "19 Mayıs",
+      "Gençlik ve Spor Bayramı"
+     ],
+     "pop": 9.47
+    },
+    {
+     "text": "Zafer Bayramı",
+     "aliases": [
+      "30 Ağustos",
+      "Zafer"
+     ],
+     "pop": 8.42
+    },
+    {
+     "text": "Yılbaşı",
+     "aliases": [
+      "1 Ocak"
+     ],
+     "pop": 7.36
+    },
+    {
+     "text": "Emek ve Dayanışma Günü",
+     "aliases": [
+      "1 Mayıs",
+      "İşçi Bayramı"
+     ],
+     "pop": 4.21
+    },
+    {
+     "text": "Demokrasi ve Milli Birlik Günü",
+     "aliases": [
+      "15 Temmuz"
+     ],
+     "pop": 2.1
+    },
+    {
+     "text": "Arife",
+     "aliases": [
+      "Arife günü"
+     ],
+     "pop": 1.05,
+     "note": "Bayramlardan önceki gün; resmi olarak yarım gün tatil."
+    }
+   ]
+  },
+  {
+   "id": "gun-otomobil",
+   "prompt": "Türkiye’de üretilmiş bir otomobil modeli söyle (bugün ya da geçmişte).",
+   "setType": "curated",
+   "pattern": "car",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Togg",
+     "aliases": [
+      "Togg T10X",
+      "T10X"
+     ],
+     "pop": 35.6
+    },
+    {
+     "text": "Tofaş Şahin",
+     "aliases": [
+      "Şahin"
+     ],
+     "pop": 14.46
+    },
+    {
+     "text": "Anadol",
+     "aliases": [],
+     "pop": 8.53,
+     "note": "1966’dan itibaren Otosan’ın ürettiği, fiberglas gövdeli ilk seri üretim yerli otomobil."
+    },
+    {
+     "text": "Devrim",
+     "aliases": [],
+     "pop": 5.87,
+     "note": "1961’de Eskişehir’de 129 günde yapılan ilk yerli otomobil."
+    },
+    {
+     "text": "Tofaş Doğan",
+     "aliases": [
+      "Doğan"
+     ],
+     "pop": 4.39
+    },
+    {
+     "text": "Tofaş Kartal",
+     "aliases": [
+      "Kartal"
+     ],
+     "pop": 3.46
+    },
+    {
+     "text": "Murat 124",
+     "aliases": [
+      "Murat"
+     ],
+     "pop": 2.83
+    },
+    {
+     "text": "Murat 131",
+     "aliases": [],
+     "pop": 2.38
+    },
+    {
+     "text": "Renault 12",
+     "aliases": [
+      "Toros",
+      "Renault Toros"
+     ],
+     "pop": 2.04
+    },
+    {
+     "text": "Fiat Egea",
+     "aliases": [
+      "Egea"
+     ],
+     "pop": 1.78
+    },
+    {
+     "text": "Renault Clio",
+     "aliases": [
+      "Clio"
+     ],
+     "pop": 1.57
+    },
+    {
+     "text": "Fiat Tempra",
+     "aliases": [
+      "Tempra"
+     ],
+     "pop": 1.4
+    },
+    {
+     "text": "Fiat Tipo",
+     "aliases": [
+      "Tipo"
+     ],
+     "pop": 1.26
+    },
+    {
+     "text": "Renault 9",
+     "aliases": [
+      "Broadway",
+      "Renault Broadway"
+     ],
+     "pop": 1.15
+    },
+    {
+     "text": "Renault 11",
+     "aliases": [
+      "Flash"
+     ],
+     "pop": 1.05
+    },
+    {
+     "text": "Renault 19",
+     "aliases": [
+      "Europa"
+     ],
+     "pop": 0.96
+    },
+    {
+     "text": "Fiat Uno",
+     "aliases": [
+      "Uno"
+     ],
+     "pop": 0.89
+    },
+    {
+     "text": "Fiat Palio",
+     "aliases": [
+      "Palio"
+     ],
+     "pop": 0.83
+    },
+    {
+     "text": "Fiat Albea",
+     "aliases": [
+      "Albea"
+     ],
+     "pop": 0.77
+    },
+    {
+     "text": "Fiat Linea",
+     "aliases": [
+      "Linea"
+     ],
+     "pop": 0.72
+    },
+    {
+     "text": "Fiat Doblo",
+     "aliases": [
+      "Doblo"
+     ],
+     "pop": 0.68
+    },
+    {
+     "text": "Fiat Serçe",
+     "aliases": [
+      "Serçe"
+     ],
+     "pop": 0.64
+    },
+    {
+     "text": "Renault Mégane",
+     "aliases": [
+      "Megane"
+     ],
+     "pop": 0.6
+    },
+    {
+     "text": "Renault Fluence",
+     "aliases": [
+      "Fluence"
+     ],
+     "pop": 0.57
+    },
+    {
+     "text": "Renault Symbol",
+     "aliases": [
+      "Symbol"
+     ],
+     "pop": 0.54
+    },
+    {
+     "text": "Toyota Corolla",
+     "aliases": [
+      "Corolla"
+     ],
+     "pop": 0.51
+    },
+    {
+     "text": "Toyota C-HR",
+     "aliases": [
+      "C-HR"
+     ],
+     "pop": 0.49
+    },
+    {
+     "text": "Toyota Auris",
+     "aliases": [
+      "Auris"
+     ],
+     "pop": 0.46
+    },
+    {
+     "text": "Hyundai i20",
+     "aliases": [
+      "i20"
+     ],
+     "pop": 0.44
+    },
+    {
+     "text": "Hyundai i10",
+     "aliases": [
+      "i10"
+     ],
+     "pop": 0.42
+    },
+    {
+     "text": "Hyundai Accent",
+     "aliases": [
+      "Accent"
+     ],
+     "pop": 0.41
+    },
+    {
+     "text": "Honda Civic",
+     "aliases": [
+      "Civic"
+     ],
+     "pop": 0.39
+    },
+    {
+     "text": "Ford Transit",
+     "aliases": [
+      "Transit"
+     ],
+     "pop": 0.37
+    },
+    {
+     "text": "Ford Courier",
+     "aliases": [
+      "Courier"
+     ],
+     "pop": 0.36
+    },
+    {
+     "text": "Ford Connect",
+     "aliases": [
+      "Connect"
+     ],
+     "pop": 0.35
+    },
+    {
+     "text": "Tofaş Fiat 131",
+     "aliases": [],
+     "pop": 0.33
+    },
+    {
+     "text": "Ford Taunus",
+     "aliases": [
+      "Taunus"
+     ],
+     "pop": 0.32
+    }
+   ]
+  },
+  {
+   "id": "gun-elsanati",
+   "prompt": "Geleneksel bir Türk el sanatı söyle.",
+   "setType": "curated",
+   "pattern": "craft",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Ebru",
+     "aliases": [],
+     "pop": 35.84
+    },
+    {
+     "text": "Hat",
+     "aliases": [
+      "Hat sanatı",
+      "Hüsn-i hat"
+     ],
+     "pop": 14.55
+    },
+    {
+     "text": "Çini",
+     "aliases": [],
+     "pop": 8.59
+    },
+    {
+     "text": "Halı dokuma",
+     "aliases": [
+      "Halı",
+      "Halıcılık"
+     ],
+     "pop": 5.91
+    },
+    {
+     "text": "Kilim",
+     "aliases": [],
+     "pop": 4.42
+    },
+    {
+     "text": "Minyatür",
+     "aliases": [],
+     "pop": 3.49
+    },
+    {
+     "text": "Tezhip",
+     "aliases": [],
+     "pop": 2.85
+    },
+    {
+     "text": "Seramik",
+     "aliases": [
+      "Çömlekçilik"
+     ],
+     "pop": 2.4
+    },
+    {
+     "text": "Bakırcılık",
+     "aliases": [
+      "Bakır işçiliği"
+     ],
+     "pop": 2.06
+    },
+    {
+     "text": "Telkari",
+     "aliases": [],
+     "pop": 1.79
+    },
+    {
+     "text": "Oya",
+     "aliases": [
+      "İğne oyası"
+     ],
+     "pop": 1.58
+    },
+    {
+     "text": "Ahşap oymacılığı",
+     "aliases": [],
+     "pop": 1.41
+    },
+    {
+     "text": "Sedef kakma",
+     "aliases": [
+      "Sedefkârlık"
+     ],
+     "pop": 1.27
+    },
+    {
+     "text": "Lüle taşı",
+     "aliases": [],
+     "pop": 1.16
+    },
+    {
+     "text": "Nazar boncuğu",
+     "aliases": [
+      "Cam boncuk"
+     ],
+     "pop": 1.06
+    },
+    {
+     "text": "Keçe",
+     "aliases": [
+      "Keçecilik"
+     ],
+     "pop": 0.97
+    },
+    {
+     "text": "Yazmacılık",
+     "aliases": [
+      "Tokat yazması"
+     ],
+     "pop": 0.9
+    },
+    {
+     "text": "Bıçakçılık",
+     "aliases": [],
+     "pop": 0.83
+    },
+    {
+     "text": "Sepetçilik",
+     "aliases": [
+      "Sepet örme"
+     ],
+     "pop": 0.77
+    },
+    {
+     "text": "Kaşıkçılık",
+     "aliases": [],
+     "pop": 0.72
+    },
+    {
+     "text": "Ciltçilik",
+     "aliases": [
+      "Cilt"
+     ],
+     "pop": 0.68
+    },
+    {
+     "text": "Kalemişi",
+     "aliases": [],
+     "pop": 0.64
+    },
+    {
+     "text": "Kündekari",
+     "aliases": [],
+     "pop": 0.6
+    },
+    {
+     "text": "Taş oymacılığı",
+     "aliases": [],
+     "pop": 0.57
+    },
+    {
+     "text": "Oltu taşı",
+     "aliases": [],
+     "pop": 0.54
+    },
+    {
+     "text": "Dokumacılık",
+     "aliases": [],
+     "pop": 0.51
+    },
+    {
+     "text": "Hasır örme",
+     "aliases": [],
+     "pop": 0.49
+    },
+    {
+     "text": "Cam üfleme",
+     "aliases": [
+      "Camcılık"
+     ],
+     "pop": 0.47
+    },
+    {
+     "text": "Gölge oyunu",
+     "aliases": [
+      "Karagöz"
+     ],
+     "pop": 0.45
+    },
+    {
+     "text": "Kehribar işçiliği",
+     "aliases": [],
+     "pop": 0.43
+    },
+    {
+     "text": "Gümüş işlemeciliği",
+     "aliases": [],
+     "pop": 0.41
+    },
+    {
+     "text": "Mozaik",
+     "aliases": [],
+     "pop": 0.39
+    },
+    {
+     "text": "Abani",
+     "aliases": [],
+     "pop": 0.38
+    },
+    {
+     "text": "Kazaziye",
+     "aliases": [],
+     "pop": 0.36,
+     "note": "Bayburt ve çevresinde ince tellerle yapılan, UNESCO listesine giren el sanatı."
+    },
+    {
+     "text": "Kemik işçiliği",
+     "aliases": [],
+     "pop": 0.35
+    }
+   ]
+  },
+  {
+   "id": "gun-market",
+   "prompt": "Türkiye’de bir market zinciri söyle (bugün ya da geçmişte).",
+   "setType": "curated",
+   "pattern": "retail",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "BİM",
+     "aliases": [
+      "Bim"
+     ],
+     "pop": 36.24
+    },
+    {
+     "text": "A101",
+     "aliases": [],
+     "pop": 14.72
+    },
+    {
+     "text": "Migros",
+     "aliases": [],
+     "pop": 8.68
+    },
+    {
+     "text": "ŞOK",
+     "aliases": [
+      "Şok"
+     ],
+     "pop": 5.97
+    },
+    {
+     "text": "CarrefourSA",
+     "aliases": [
+      "Carrefour"
+     ],
+     "pop": 4.47
+    },
+    {
+     "text": "Metro",
+     "aliases": [
+      "Metro Market"
+     ],
+     "pop": 3.52
+    },
+    {
+     "text": "File",
+     "aliases": [],
+     "pop": 2.88
+    },
+    {
+     "text": "Macrocenter",
+     "aliases": [],
+     "pop": 2.42
+    },
+    {
+     "text": "Happy Center",
+     "aliases": [],
+     "pop": 2.08
+    },
+    {
+     "text": "Hakmar",
+     "aliases": [],
+     "pop": 1.81
+    },
+    {
+     "text": "Bizim Toptan",
+     "aliases": [],
+     "pop": 1.6
+    },
+    {
+     "text": "Tarım Kredi",
+     "aliases": [
+      "Tarım Kredi Kooperatif Marketleri"
+     ],
+     "pop": 1.43
+    },
+    {
+     "text": "Onur Market",
+     "aliases": [],
+     "pop": 1.29
+    },
+    {
+     "text": "Yunus Market",
+     "aliases": [],
+     "pop": 1.17
+    },
+    {
+     "text": "Mopaş",
+     "aliases": [],
+     "pop": 1.07
+    },
+    {
+     "text": "Özdilek",
+     "aliases": [],
+     "pop": 0.98
+    },
+    {
+     "text": "Kiler",
+     "aliases": [],
+     "pop": 0.91
+    },
+    {
+     "text": "Real",
+     "aliases": [],
+     "pop": 0.84
+    },
+    {
+     "text": "Tansaş",
+     "aliases": [],
+     "pop": 0.78
+    },
+    {
+     "text": "Gima",
+     "aliases": [],
+     "pop": 0.73
+    },
+    {
+     "text": "Kipa",
+     "aliases": [],
+     "pop": 0.69
+    },
+    {
+     "text": "Altunbilekler",
+     "aliases": [],
+     "pop": 0.65
+    },
+    {
+     "text": "Seç Market",
+     "aliases": [],
+     "pop": 0.61
+    },
+    {
+     "text": "Pehlivanoğlu",
+     "aliases": [],
+     "pop": 0.58
+    },
+    {
+     "text": "Uyum Market",
+     "aliases": [],
+     "pop": 0.55
+    },
+    {
+     "text": "Getir",
+     "aliases": [],
+     "pop": 0.52
+    },
+    {
+     "text": "Show Market",
+     "aliases": [],
+     "pop": 0.49
+    },
+    {
+     "text": "Makromarket",
+     "aliases": [],
+     "pop": 0.47
+    },
+    {
+     "text": "Afra Market",
+     "aliases": [],
+     "pop": 0.45
+    },
+    {
+     "text": "Çağdaş Market",
+     "aliases": [],
+     "pop": 0.43
+    },
+    {
+     "text": "Ekomini",
+     "aliases": [],
+     "pop": 0.41
+    },
+    {
+     "text": "Bizim Market",
+     "aliases": [],
+     "pop": 0.4
+    }
+   ]
+  },
+  {
+   "id": "gun-gelenek",
+   "prompt": "Türkiye’de yaşayan bir gelenek ya da âdet söyle.",
+   "setType": "curated",
+   "pattern": "tradition",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Kına gecesi",
+     "aliases": [],
+     "pop": 36.1
+    },
+    {
+     "text": "Bayramlaşma",
+     "aliases": [
+      "El öpme",
+      "Bayramda el öpme"
+     ],
+     "pop": 14.66
+    },
+    {
+     "text": "Kız isteme",
+     "aliases": [],
+     "pop": 8.65
+    },
+    {
+     "text": "Nişan",
+     "aliases": [],
+     "pop": 5.95
+    },
+    {
+     "text": "Sünnet düğünü",
+     "aliases": [
+      "Sünnet"
+     ],
+     "pop": 4.45
+    },
+    {
+     "text": "Hıdrellez",
+     "aliases": [],
+     "pop": 3.51
+    },
+    {
+     "text": "Nazar boncuğu",
+     "aliases": [
+      "Nazar"
+     ],
+     "pop": 2.87
+    },
+    {
+     "text": "Kahve falı",
+     "aliases": [
+      "Fal"
+     ],
+     "pop": 2.41
+    },
+    {
+     "text": "Asker uğurlama",
+     "aliases": [],
+     "pop": 2.07
+    },
+    {
+     "text": "Bayram harçlığı",
+     "aliases": [],
+     "pop": 1.8
+    },
+    {
+     "text": "Çeyiz",
+     "aliases": [
+      "Çeyiz hazırlama"
+     ],
+     "pop": 1.59
+    },
+    {
+     "text": "Damat kahvesi",
+     "aliases": [
+      "Tuzlu kahve"
+     ],
+     "pop": 1.42
+    },
+    {
+     "text": "Söz",
+     "aliases": [
+      "Söz kesme"
+     ],
+     "pop": 1.28
+    },
+    {
+     "text": "Mevlit",
+     "aliases": [],
+     "pop": 1.16
+    },
+    {
+     "text": "Aşure dağıtma",
+     "aliases": [
+      "Aşure günü"
+     ],
+     "pop": 1.06
+    },
+    {
+     "text": "Arkasından su dökme",
+     "aliases": [
+      "Su dökme"
+     ],
+     "pop": 0.98
+    },
+    {
+     "text": "Kurşun dökme",
+     "aliases": [],
+     "pop": 0.9
+    },
+    {
+     "text": "Diş buğdayı",
+     "aliases": [
+      "Diş hediği"
+     ],
+     "pop": 0.84
+    },
+    {
+     "text": "Lohusa şerbeti",
+     "aliases": [],
+     "pop": 0.78
+    },
+    {
+     "text": "Kırkı çıkarma",
+     "aliases": [],
+     "pop": 0.73
+    },
+    {
+     "text": "Gelin hamamı",
+     "aliases": [],
+     "pop": 0.68
+    },
+    {
+     "text": "Nevruz",
+     "aliases": [],
+     "pop": 0.64
+    },
+    {
+     "text": "Ramazan davulcusu",
+     "aliases": [
+      "Davulcu"
+     ],
+     "pop": 0.61
+    },
+    {
+     "text": "Yağmur duası",
+     "aliases": [],
+     "pop": 0.57
+    },
+    {
+     "text": "Dilek ağacı",
+     "aliases": [
+      "Çaput bağlama"
+     ],
+     "pop": 0.54
+    },
+    {
+     "text": "Komşuya tabak dolu dönme",
+     "aliases": [
+      "Tabağı boş göndermemek"
+     ],
+     "pop": 0.52
+    },
+    {
+     "text": "Yeni eve tuz ekmek",
+     "aliases": [],
+     "pop": 0.49
+    },
+    {
+     "text": "Halay",
+     "aliases": [],
+     "pop": 0.47
+    },
+    {
+     "text": "Fitre",
+     "aliases": [],
+     "pop": 0.45
+    },
+    {
+     "text": "İftar",
+     "aliases": [],
+     "pop": 0.43
+    },
+    {
+     "text": "Sahur",
+     "aliases": [],
+     "pop": 0.41
+    },
+    {
+     "text": "Bohça",
+     "aliases": [],
+     "pop": 0.39
+    },
+    {
+     "text": "Cenaze helvası",
+     "aliases": [
+      "Ölü helvası"
+     ],
+     "pop": 0.38
+    }
+   ]
+  },
+  {
+   "id": "gun-universite",
+   "prompt": "Türkiye’de bir üniversite söyle.",
+   "setType": "curated",
+   "pattern": "university",
+   "popSource": "estimate",
+   "suffixes": [
+    "üniversitesi"
+   ],
+   "answers": [
+    {
+     "text": "Boğaziçi",
+     "aliases": [],
+     "pop": 34.82
+    },
+    {
+     "text": "ODTÜ",
+     "aliases": [
+      "Orta Doğu Teknik"
+     ],
+     "pop": 14.14
+    },
+    {
+     "text": "İTÜ",
+     "aliases": [
+      "İstanbul Teknik"
+     ],
+     "pop": 8.34
+    },
+    {
+     "text": "İstanbul Üniversitesi",
+     "aliases": [
+      "İstanbul"
+     ],
+     "pop": 5.74,
+     "note": "Kökeni 1453’e, Fatih’in kurduğu medreselere dayandırılır."
+    },
+    {
+     "text": "Ankara Üniversitesi",
+     "aliases": [
+      "Ankara"
+     ],
+     "pop": 4.29
+    },
+    {
+     "text": "Hacettepe",
+     "aliases": [],
+     "pop": 3.39
+    },
+    {
+     "text": "Bilkent",
+     "aliases": [],
+     "pop": 2.77
+    },
+    {
+     "text": "Koç",
+     "aliases": [],
+     "pop": 2.33
+    },
+    {
+     "text": "Sabancı",
+     "aliases": [],
+     "pop": 2
+    },
+    {
+     "text": "Ege",
+     "aliases": [],
+     "pop": 1.74
+    },
+    {
+     "text": "Dokuz Eylül",
+     "aliases": [
+      "DEÜ"
+     ],
+     "pop": 1.54
+    },
+    {
+     "text": "Marmara",
+     "aliases": [],
+     "pop": 1.37
+    },
+    {
+     "text": "Yıldız Teknik",
+     "aliases": [
+      "YTÜ"
+     ],
+     "pop": 1.24
+    },
+    {
+     "text": "Gazi",
+     "aliases": [],
+     "pop": 1.12
+    },
+    {
+     "text": "Anadolu",
+     "aliases": [],
+     "pop": 1.03
+    },
+    {
+     "text": "Çukurova",
+     "aliases": [],
+     "pop": 0.94
+    },
+    {
+     "text": "Atatürk Üniversitesi",
+     "aliases": [
+      "Atatürk"
+     ],
+     "pop": 0.87
+    },
+    {
+     "text": "Karadeniz Teknik",
+     "aliases": [
+      "KTÜ"
+     ],
+     "pop": 0.81
+    },
+    {
+     "text": "Uludağ",
+     "aliases": [
+      "Bursa Uludağ"
+     ],
+     "pop": 0.75
+    },
+    {
+     "text": "Selçuk",
+     "aliases": [],
+     "pop": 0.7
+    },
+    {
+     "text": "Akdeniz",
+     "aliases": [],
+     "pop": 0.66
+    },
+    {
+     "text": "Erciyes",
+     "aliases": [],
+     "pop": 0.62
+    },
+    {
+     "text": "Galatasaray Üniversitesi",
+     "aliases": [
+      "Galatasaray"
+     ],
+     "pop": 0.59
+    },
+    {
+     "text": "Mimar Sinan",
+     "aliases": [
+      "Mimar Sinan Güzel Sanatlar"
+     ],
+     "pop": 0.55
+    },
+    {
+     "text": "Bahçeşehir",
+     "aliases": [],
+     "pop": 0.53
+    },
+    {
+     "text": "Yeditepe",
+     "aliases": [],
+     "pop": 0.5
+    },
+    {
+     "text": "Özyeğin",
+     "aliases": [],
+     "pop": 0.47
+    },
+    {
+     "text": "Kadir Has",
+     "aliases": [],
+     "pop": 0.45
+    },
+    {
+     "text": "Bilgi",
+     "aliases": [
+      "İstanbul Bilgi"
+     ],
+     "pop": 0.43
+    },
+    {
+     "text": "Başkent",
+     "aliases": [],
+     "pop": 0.41
+    },
+    {
+     "text": "TOBB ETÜ",
+     "aliases": [
+      "TOBB"
+     ],
+     "pop": 0.4
+    },
+    {
+     "text": "Atılım",
+     "aliases": [],
+     "pop": 0.38
+    },
+    {
+     "text": "Çankaya",
+     "aliases": [],
+     "pop": 0.36
+    },
+    {
+     "text": "Ondokuz Mayıs",
+     "aliases": [],
+     "pop": 0.35
+    },
+    {
+     "text": "Pamukkale",
+     "aliases": [],
+     "pop": 0.34
+    },
+    {
+     "text": "Eskişehir Osmangazi",
+     "aliases": [],
+     "pop": 0.33
+    },
+    {
+     "text": "Sakarya",
+     "aliases": [],
+     "pop": 0.31
+    },
+    {
+     "text": "Kocaeli",
+     "aliases": [],
+     "pop": 0.3
+    },
+    {
+     "text": "Trakya",
+     "aliases": [],
+     "pop": 0.29
+    },
+    {
+     "text": "Fırat",
+     "aliases": [],
+     "pop": 0.28
+    },
+    {
+     "text": "İnönü",
+     "aliases": [],
+     "pop": 0.27
+    },
+    {
+     "text": "Dicle",
+     "aliases": [],
+     "pop": 0.27
+    },
+    {
+     "text": "Harran",
+     "aliases": [],
+     "pop": 0.26
+    },
+    {
+     "text": "Medipol",
+     "aliases": [],
+     "pop": 0.25
+    },
+    {
+     "text": "Bezmialem",
+     "aliases": [],
+     "pop": 0.24
+    }
+   ]
+  },
+  {
+   "id": "gun-bilim",
+   "prompt": "Türk bilim insanı ya da mucit söyle (her dönemden).",
+   "setType": "curated",
+   "pattern": "scientist",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Aziz Sancar",
+     "aliases": [],
+     "pop": 37.44,
+     "note": "2015 Nobel Kimya Ödülü, DNA onarımı çalışmaları."
+    },
+    {
+     "text": "Uğur Şahin",
+     "aliases": [],
+     "pop": 15.2
+    },
+    {
+     "text": "Özlem Türeci",
+     "aliases": [],
+     "pop": 8.97
+    },
+    {
+     "text": "Cahit Arf",
+     "aliases": [],
+     "pop": 6.17,
+     "note": "Arf değişmezi ile tanınır; 10 TL banknotunda yer aldı."
+    },
+    {
+     "text": "Gazi Yaşargil",
+     "aliases": [
+      "Mahmut Gazi Yaşargil"
+     ],
+     "pop": 4.62
+    },
+    {
+     "text": "Canan Dağdeviren",
+     "aliases": [],
+     "pop": 3.64
+    },
+    {
+     "text": "Hulusi Behçet",
+     "aliases": [],
+     "pop": 2.98
+    },
+    {
+     "text": "Oktay Sinanoğlu",
+     "aliases": [],
+     "pop": 2.5
+    },
+    {
+     "text": "Feza Gürsey",
+     "aliases": [],
+     "pop": 2.15
+    },
+    {
+     "text": "Ali Kuşçu",
+     "aliases": [],
+     "pop": 1.87
+    },
+    {
+     "text": "Takiyüddin",
+     "aliases": [],
+     "pop": 1.65
+    },
+    {
+     "text": "Uluğ Bey",
+     "aliases": [],
+     "pop": 1.48
+    },
+    {
+     "text": "El-Cezeri",
+     "aliases": [
+      "Cezeri"
+     ],
+     "pop": 1.33
+    },
+    {
+     "text": "Hezarfen Ahmed Çelebi",
+     "aliases": [
+      "Hezarfen"
+     ],
+     "pop": 1.21
+    },
+    {
+     "text": "Lagari Hasan Çelebi",
+     "aliases": [],
+     "pop": 1.1
+    },
+    {
+     "text": "Mehmet Öz",
+     "aliases": [],
+     "pop": 1.01
+    },
+    {
+     "text": "Erdal Arıkan",
+     "aliases": [],
+     "pop": 0.94
+    },
+    {
+     "text": "Gökhan Hotamışlıgil",
+     "aliases": [],
+     "pop": 0.87
+    },
+    {
+     "text": "Afet İnan",
+     "aliases": [],
+     "pop": 0.81
+    },
+    {
+     "text": "Mustafa İnan",
+     "aliases": [],
+     "pop": 0.76
+    },
+    {
+     "text": "Behram Kurşunoğlu",
+     "aliases": [],
+     "pop": 0.71
+    },
+    {
+     "text": "Ali Erdemir",
+     "aliases": [],
+     "pop": 0.67
+    },
+    {
+     "text": "Selçuk Bayraktar",
+     "aliases": [],
+     "pop": 0.63
+    },
+    {
+     "text": "Piri Reis",
+     "aliases": [],
+     "pop": 0.6
+    },
+    {
+     "text": "Katip Çelebi",
+     "aliases": [],
+     "pop": 0.57
+    }
+   ]
+  }
+ ]
+}
