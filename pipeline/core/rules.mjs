@@ -6,11 +6,11 @@
 //     "onFail": "reject", "onMissing": "review", "label": "…" }
 //
 // Rules: isa (any / none over a list), equals (value / values), min, max,
-//        before (date, "today" allowed), present.
+//        before (date, "today" allowed), present, pattern (regex on a text, e.g. names.display).
 // Optional "when": { path, includes | equals | absent: true } (the rule applies only then).
 
 const EFFECTS = new Set(['reject', 'review', 'note', 'ignore']);
-export const RULE_TYPES = new Set(['isa', 'equals', 'min', 'max', 'before', 'present']);
+export const RULE_TYPES = new Set(['isa', 'equals', 'min', 'max', 'before', 'present', 'pattern']);
 
 export function get(view, path) {
   let v = view;
@@ -28,6 +28,7 @@ export function checkRule(r) {
   if (r.onFail && !EFFECTS.has(r.onFail)) throw new Error(`rule ${r.id}: bad onFail ${r.onFail}`);
   if (r.onMissing && !EFFECTS.has(r.onMissing)) throw new Error(`rule ${r.id}: bad onMissing ${r.onMissing}`);
   if (r.rule !== 'isa' && !r.path) throw new Error(`rule ${r.id}: path required`);
+  if (r.rule === 'pattern') new RegExp(r.pattern, r.flags ?? 'iu'); // throws on a bad pattern
 }
 
 function condition(when, view) {
@@ -59,6 +60,11 @@ function test(r, v, { today }) {
       return String(v) <= limit ? { ok: true } : { ok: false, detail: `${v} > ${limit}` };
     }
     case 'present': return { ok: true };
+    case 'pattern': {
+      const re = new RegExp(r.pattern, r.flags ?? 'iu');
+      // Turkish casing: "İ" lower-cases to "i" only under the tr locale
+      return re.test(String(v)) || re.test(String(v).toLocaleLowerCase('tr-TR')) ? { ok: true } : { ok: false, detail: `“${v}” !~ /${r.pattern}/` };
+    }
     default: throw new Error(`unknown rule ${r.rule}`);
   }
 }

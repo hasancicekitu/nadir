@@ -1,0 +1,80 @@
+{
+  "id": "doga-ada",
+  "bankQuestionId": "doga-ada",
+  "batch": "expansion-v1",
+  "prompt": "Türkiye’ye ait bir ada söyle.",
+  "category": "doga",
+  "origin": "tr",
+  "setType": "curated",
+  "pattern": "island",
+  "profile": "place",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-island",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "requireArticle": "trwiki",
+      "match": [
+        {
+          "p": "P31",
+          "via": {
+            "p": "P279*",
+            "v": "Q23442"
+          }
+        },
+        {
+          "p": "P17",
+          "v": "Q43"
+        }
+      ]
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": [
+    {
+      "id": "is-island",
+      "rule": "isa",
+      "any": [
+        "island"
+      ],
+      "onFail": "reject",
+      "onMissing": "review",
+      "label": "Ada"
+    },
+    {
+      "id": "natural-island",
+      "rule": "isa",
+      "none": [
+        "airport",
+        "peninsula",
+        "cape",
+        "settlement"
+      ],
+      "onFail": "review",
+      "onMissing": "ignore",
+      "label": "Havalimanı, yarımada, burun ya da yerleşim değil"
+    },
+    {
+      "id": "landform-name",
+      "rule": "pattern",
+      "path": "names.display",
+      "pattern": "^(?!.*(düzlüğü|ovası|yarımadası|burnu|havalimanı|,)).*$",
+      "onFail": "review",
+      "onMissing": "review",
+      "label": "Adı ova, yarımada, burun ya da havalimanı adı değil"
+    }
+  ]
+}

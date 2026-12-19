@@ -26,7 +26,26 @@ export function depthFor(pct, tiers = TIERS) {
  * order is exactly "lower % is rarer"); the experimental provider gives `rarity` (metres)
  * because its model-scored answers have a tier and no percentage.
  */
-export const rarityKey = (stat) => stat.rarity ?? -stat.pct;
+export const rarityKey = (stat) => stat.rarity ?? (stat.pct != null ? -stat.pct : stat.orderKey);
+
+/**
+ * Stats for an answer that has a tier estimate and no percentage (an answer added after the
+ * editorial values were frozen). Depth is the middle of the tier's band. `orderKey` only places
+ * the answer among percentage-ranked answers for ordering (on the same scale as -pct, at the
+ * tier's geometric centre); it is never shown and is not a player share.
+ */
+export function tierEstimateStat(answer, tiers = TIERS) {
+  const t = tiers.find((x) => x.id === answer.estimate.tier);
+  const hi = Number.isFinite(t.max) ? t.max : 60;
+  const lo = t.min > 0 ? t.min : 0.05;
+  return {
+    pct: null, source: 'tier-estimate', sampleSize: null, tierId: t.id,
+    depth: Math.round((t.depthFrom + t.depthTo) / 2), orderKey: -Math.sqrt(hi * lo),
+  };
+}
+
+/** True when an answer is scored by a tier estimate rather than an editorial percentage. */
+export const hasTierEstimate = (a) => a.pop == null && !!a.estimate?.tier;
 
 export function rankFor(avgPoints, ranks = RANKS) {
   let r = ranks[0];

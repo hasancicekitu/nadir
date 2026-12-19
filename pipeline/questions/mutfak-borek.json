@@ -1,0 +1,59 @@
+{
+  "id": "mutfak-borek",
+  "bankQuestionId": "mutfak-borek",
+  "batch": "expansion-v1",
+  "prompt": "Bir börek çeşidi söyle.",
+  "category": "mutfak",
+  "origin": "tr",
+  "setType": "curated",
+  "pattern": "borek",
+  "profile": "dish",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-borek-inst",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "requireArticle": "trwiki",
+      "match": [
+        {
+          "p": "P31",
+          "via": {
+            "p": "P279*",
+            "v": "Q8196212"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wd-borek-sub",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "requireArticle": "trwiki",
+      "match": [
+        {
+          "p": "P279",
+          "via": {
+            "p": "P279*",
+            "v": "Q8196212"
+          }
+        }
+      ]
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": []
+}

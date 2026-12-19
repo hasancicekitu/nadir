@@ -6,9 +6,14 @@
 //   get(question, answerIndex) -> { pct, source: 'estimate'|'players', sampleSize: number|null }
 //   source(question)           -> 'estimate'|'players'
 
+import { tierEstimateStat, hasTierEstimate } from '../core/scoring.js';
+
 export class EstimateProvider {
   get(question, answerIndex) {
-    return { pct: question.answers[answerIndex].pop, source: 'estimate', sampleSize: null };
+    const a = question.answers[answerIndex];
+    // answers added after the editorial values were frozen carry a tier estimate, no percentage
+    if (hasTierEstimate(a)) return tierEstimateStat(a);
+    return { pct: a.pop, source: 'estimate', sampleSize: null };
   }
   source() {
     return 'estimate';

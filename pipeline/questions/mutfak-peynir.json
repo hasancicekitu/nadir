@@ -1,0 +1,67 @@
+{
+  "id": "mutfak-peynir",
+  "bankQuestionId": "mutfak-peynir",
+  "batch": "expansion-v1",
+  "prompt": "Türkiye’de yapılan bir peynir çeşidi söyle.",
+  "category": "mutfak",
+  "origin": "tr",
+  "setType": "curated",
+  "pattern": "cheese",
+  "profile": "dish",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-cheese-inst",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "requireArticle": "trwiki",
+      "match": [
+        {
+          "p": "P31",
+          "via": {
+            "p": "P279*",
+            "v": "Q10943"
+          }
+        },
+        {
+          "p": "P495",
+          "v": "Q43"
+        }
+      ]
+    },
+    {
+      "id": "wd-cheese-sub",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "requireArticle": "trwiki",
+      "match": [
+        {
+          "p": "P279",
+          "via": {
+            "p": "P279*",
+            "v": "Q10943"
+          }
+        },
+        {
+          "p": "P495",
+          "v": "Q43"
+        }
+      ]
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": []
+}

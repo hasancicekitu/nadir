@@ -1,0 +1,61 @@
+{
+  "id": "yer-cami",
+  "bankQuestionId": "yer-cami",
+  "batch": "expansion-v1",
+  "prompt": "İstanbul’da ünlü bir cami söyle.",
+  "category": "yerler",
+  "origin": "tr",
+  "setType": "curated",
+  "pattern": "landmark",
+  "profile": "place",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-istanbul-mosque",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "requireArticle": "trwiki",
+      "match": [
+        {
+          "p": "P31",
+          "via": {
+            "p": "P279*",
+            "v": "Q32815"
+          }
+        },
+        {
+          "p": "P131",
+          "via": {
+            "p": "P131*",
+            "v": "Q406"
+          }
+        }
+      ]
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": [
+    {
+      "id": "is-mosque",
+      "rule": "isa",
+      "any": [
+        "mosque"
+      ],
+      "onFail": "reject",
+      "onMissing": "review",
+      "label": "Cami"
+    }
+  ]
+}

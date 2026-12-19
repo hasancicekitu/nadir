@@ -1,0 +1,58 @@
+{
+  "id": "doga-park",
+  "bankQuestionId": "doga-park",
+  "batch": "expansion-v1",
+  "prompt": "Türkiye’de bir milli park söyle.",
+  "category": "doga",
+  "origin": "tr",
+  "setType": "curated",
+  "pattern": "park",
+  "profile": "place",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-national-park",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "requireArticle": "trwiki",
+      "match": [
+        {
+          "p": "P31",
+          "via": {
+            "p": "P279*",
+            "v": "Q46169"
+          }
+        },
+        {
+          "p": "P17",
+          "v": "Q43"
+        }
+      ]
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": [
+    {
+      "id": "is-park",
+      "rule": "isa",
+      "any": [
+        "nationalPark"
+      ],
+      "onFail": "reject",
+      "onMissing": "review",
+      "label": "Millî park"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "sin-yesilcam",
+  "bankQuestionId": "sin-yesilcam",
+  "batch": "expansion-v1",
+  "prompt": "Bir Yeşilçam oyuncusu söyle.",
+  "category": "sinema",
+  "origin": "tr",
+  "setType": "curated",
+  "pattern": "actor",
+  "profile": "person",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-film-actor",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "requireArticle": "trwiki",
+      "match": [
+        {
+          "p": "P27",
+          "v": "Q43"
+        },
+        {
+          "p": "P106",
+          "values": [
+            "Q10800557",
+            "Q33999"
+          ]
+        }
+      ],
+      "minSitelinks": 3
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": [
+    {
+      "id": "born-from-1895",
+      "rule": "min",
+      "path": "facts.born",
+      "min": 1895,
+      "onFail": "reject",
+      "onMissing": "review",
+      "label": "1895 ve sonrası doğumlu"
+    },
+    {
+      "id": "born-until-1955",
+      "rule": "max",
+      "path": "facts.born",
+      "max": 1955,
+      "onFail": "reject",
+      "onMissing": "review",
+      "label": "1955 ve öncesi doğumlu"
+    },
+    {
+      "id": "mainly-known-otherwise",
+      "rule": "isa",
+      "path": "facts.occupations",
+      "none": [
+        "Q937857",
+        "Q82955"
+      ],
+      "onFail": "review",
+      "onMissing": "ignore",
+      "label": "Başka bir alanla tanınıyor olabilir (şarkıcı, futbolcu, yönetmen, siyasetçi)"
+    },
+    {
+      "id": "yesilcam-generation",
+      "rule": "max",
+      "path": "facts.born",
+      "max": 1945,
+      "onFail": "review",
+      "onMissing": "review",
+      "label": "Yeşilçam kuşağı (1945 ve öncesi doğumlu; sonrası incelemede)"
+    }
+  ]
+}

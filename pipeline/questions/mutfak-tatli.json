@@ -1,0 +1,67 @@
+{
+  "id": "mutfak-tatli",
+  "bankQuestionId": "mutfak-tatli",
+  "batch": "expansion-v1",
+  "prompt": "Bir Türk tatlısı söyle.",
+  "category": "mutfak",
+  "origin": "tr",
+  "setType": "curated",
+  "pattern": "dessert",
+  "profile": "dish",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-dessert-inst",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "requireArticle": "trwiki",
+      "match": [
+        {
+          "p": "P31",
+          "via": {
+            "p": "P279*",
+            "v": "Q182940"
+          }
+        },
+        {
+          "p": "P495",
+          "v": "Q43"
+        }
+      ]
+    },
+    {
+      "id": "wd-dessert-sub",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "requireArticle": "trwiki",
+      "match": [
+        {
+          "p": "P279",
+          "via": {
+            "p": "P279*",
+            "v": "Q182940"
+          }
+        },
+        {
+          "p": "P495",
+          "v": "Q43"
+        }
+      ]
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": []
+}

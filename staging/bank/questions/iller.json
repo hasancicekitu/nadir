@@ -1,0 +1,1359 @@
+{
+ "category": "iller",
+ "questions": [
+  {
+   "id": "il-herhangi",
+   "prompt": "Türkiye’nin 81 ilinden birini söyle.",
+   "setType": "closed",
+   "pattern": "any-province",
+   "popSource": "estimate",
+   "suffixes": [
+    "ili"
+   ],
+   "answers": [
+    {
+     "text": "İstanbul",
+     "aliases": [],
+     "pop": 23.08
+    },
+    {
+     "text": "Ankara",
+     "aliases": [],
+     "pop": 16.16
+    },
+    {
+     "text": "İzmir",
+     "aliases": [],
+     "pop": 12.69
+    },
+    {
+     "text": "Bursa",
+     "aliases": [],
+     "pop": 6.92
+    },
+    {
+     "text": "Antalya",
+     "aliases": [],
+     "pop": 6.46
+    },
+    {
+     "text": "Trabzon",
+     "aliases": [],
+     "pop": 4.15
+    },
+    {
+     "text": "Adana",
+     "aliases": [],
+     "pop": 3.69
+    },
+    {
+     "text": "Konya",
+     "aliases": [],
+     "pop": 3.46,
+     "note": "Yüzölçümü en büyük il."
+    },
+    {
+     "text": "Eskişehir",
+     "aliases": [],
+     "pop": 1.48
+    },
+    {
+     "text": "Samsun",
+     "aliases": [],
+     "pop": 1.29
+    },
+    {
+     "text": "Gaziantep",
+     "aliases": [
+      "Antep"
+     ],
+     "pop": 1.15
+    },
+    {
+     "text": "Kayseri",
+     "aliases": [],
+     "pop": 1.03
+    },
+    {
+     "text": "Mersin",
+     "aliases": [
+      "İçel"
+     ],
+     "pop": 0.93
+    },
+    {
+     "text": "Diyarbakır",
+     "aliases": [],
+     "pop": 0.85
+    },
+    {
+     "text": "Erzurum",
+     "aliases": [],
+     "pop": 0.78
+    },
+    {
+     "text": "Rize",
+     "aliases": [],
+     "pop": 0.72
+    },
+    {
+     "text": "Muğla",
+     "aliases": [],
+     "pop": 0.66
+    },
+    {
+     "text": "Denizli",
+     "aliases": [],
+     "pop": 0.62
+    },
+    {
+     "text": "Hatay",
+     "aliases": [],
+     "pop": 0.58
+    },
+    {
+     "text": "Sakarya",
+     "aliases": [],
+     "pop": 0.54
+    },
+    {
+     "text": "Kocaeli",
+     "aliases": [
+      "İzmit"
+     ],
+     "pop": 0.51
+    },
+    {
+     "text": "Van",
+     "aliases": [],
+     "pop": 0.48
+    },
+    {
+     "text": "Malatya",
+     "aliases": [],
+     "pop": 0.45
+    },
+    {
+     "text": "Sivas",
+     "aliases": [],
+     "pop": 0.43
+    },
+    {
+     "text": "Edirne",
+     "aliases": [],
+     "pop": 0.41
+    },
+    {
+     "text": "Çanakkale",
+     "aliases": [],
+     "pop": 0.39
+    },
+    {
+     "text": "Balıkesir",
+     "aliases": [],
+     "pop": 0.37
+    },
+    {
+     "text": "Manisa",
+     "aliases": [],
+     "pop": 0.35
+    },
+    {
+     "text": "Aydın",
+     "aliases": [],
+     "pop": 0.34
+    },
+    {
+     "text": "Tekirdağ",
+     "aliases": [],
+     "pop": 0.32
+    },
+    {
+     "text": "Şanlıurfa",
+     "aliases": [
+      "Urfa"
+     ],
+     "pop": 0.31
+    },
+    {
+     "text": "Kahramanmaraş",
+     "aliases": [
+      "Maraş",
+      "K. Maraş"
+     ],
+     "pop": 0.3
+    },
+    {
+     "text": "Ordu",
+     "aliases": [],
+     "pop": 0.29
+    },
+    {
+     "text": "Giresun",
+     "aliases": [],
+     "pop": 0.28
+    },
+    {
+     "text": "Zonguldak",
+     "aliases": [],
+     "pop": 0.27
+    },
+    {
+     "text": "Bolu",
+     "aliases": [],
+     "pop": 0.26
+    },
+    {
+     "text": "Afyonkarahisar",
+     "aliases": [
+      "Afyon"
+     ],
+     "pop": 0.25
+    },
+    {
+     "text": "Isparta",
+     "aliases": [],
+     "pop": 0.24
+    },
+    {
+     "text": "Kütahya",
+     "aliases": [],
+     "pop": 0.23
+    },
+    {
+     "text": "Elazığ",
+     "aliases": [],
+     "pop": 0.22
+    },
+    {
+     "text": "Mardin",
+     "aliases": [],
+     "pop": 0.22
+    },
+    {
+     "text": "Kastamonu",
+     "aliases": [],
+     "pop": 0.21
+    },
+    {
+     "text": "Sinop",
+     "aliases": [],
+     "pop": 0.2
+    },
+    {
+     "text": "Yalova",
+     "aliases": [],
+     "pop": 0.2
+    },
+    {
+     "text": "Artvin",
+     "aliases": [],
+     "pop": 0.19
+    },
+    {
+     "text": "Nevşehir",
+     "aliases": [],
+     "pop": 0.19
+    },
+    {
+     "text": "Amasya",
+     "aliases": [],
+     "pop": 0.18
+    },
+    {
+     "text": "Tokat",
+     "aliases": [],
+     "pop": 0.18
+    },
+    {
+     "text": "Çorum",
+     "aliases": [],
+     "pop": 0.17
+    },
+    {
+     "text": "Kars",
+     "aliases": [],
+     "pop": 0.17
+    },
+    {
+     "text": "Ağrı",
+     "aliases": [],
+     "pop": 0.16
+    },
+    {
+     "text": "Uşak",
+     "aliases": [],
+     "pop": 0.16
+    },
+    {
+     "text": "Düzce",
+     "aliases": [],
+     "pop": 0.16
+    },
+    {
+     "text": "Karabük",
+     "aliases": [],
+     "pop": 0.15
+    },
+    {
+     "text": "Bartın",
+     "aliases": [],
+     "pop": 0.15
+    },
+    {
+     "text": "Aksaray",
+     "aliases": [],
+     "pop": 0.15
+    },
+    {
+     "text": "Niğde",
+     "aliases": [],
+     "pop": 0.14
+    },
+    {
+     "text": "Karaman",
+     "aliases": [],
+     "pop": 0.14
+    },
+    {
+     "text": "Kırşehir",
+     "aliases": [],
+     "pop": 0.14
+    },
+    {
+     "text": "Kırıkkale",
+     "aliases": [],
+     "pop": 0.13
+    },
+    {
+     "text": "Yozgat",
+     "aliases": [],
+     "pop": 0.13
+    },
+    {
+     "text": "Çankırı",
+     "aliases": [],
+     "pop": 0.13
+    },
+    {
+     "text": "Bilecik",
+     "aliases": [],
+     "pop": 0.13
+    },
+    {
+     "text": "Burdur",
+     "aliases": [],
+     "pop": 0.12
+    },
+    {
+     "text": "Osmaniye",
+     "aliases": [],
+     "pop": 0.12
+    },
+    {
+     "text": "Kırklareli",
+     "aliases": [],
+     "pop": 0.12
+    },
+    {
+     "text": "Batman",
+     "aliases": [],
+     "pop": 0.12
+    },
+    {
+     "text": "Siirt",
+     "aliases": [],
+     "pop": 0.11
+    },
+    {
+     "text": "Bitlis",
+     "aliases": [],
+     "pop": 0.11
+    },
+    {
+     "text": "Muş",
+     "aliases": [],
+     "pop": 0.11
+    },
+    {
+     "text": "Bingöl",
+     "aliases": [],
+     "pop": 0.11
+    },
+    {
+     "text": "Tunceli",
+     "aliases": [
+      "Dersim"
+     ],
+     "pop": 0.11
+    },
+    {
+     "text": "Erzincan",
+     "aliases": [],
+     "pop": 0.1
+    },
+    {
+     "text": "Gümüşhane",
+     "aliases": [],
+     "pop": 0.1
+    },
+    {
+     "text": "Bayburt",
+     "aliases": [],
+     "pop": 0.1,
+     "note": "Türkiye’nin en az nüfuslu ili."
+    },
+    {
+     "text": "Ardahan",
+     "aliases": [],
+     "pop": 0.1
+    },
+    {
+     "text": "Iğdır",
+     "aliases": [],
+     "pop": 0.1
+    },
+    {
+     "text": "Hakkari",
+     "aliases": [
+      "Hakkâri"
+     ],
+     "pop": 0.09,
+     "note": "Türkiye’nin en dağlık illerinden biri."
+    },
+    {
+     "text": "Şırnak",
+     "aliases": [],
+     "pop": 0.09
+    },
+    {
+     "text": "Adıyaman",
+     "aliases": [],
+     "pop": 0.09
+    },
+    {
+     "text": "Kilis",
+     "aliases": [],
+     "pop": 0.09,
+     "note": "Türkiye’nin yüzölçümü en küçük illerinden biri."
+    }
+   ]
+  },
+  {
+   "id": "il-karadeniz",
+   "prompt": "Karadeniz Bölgesi’nde yer alan bir il söyle.",
+   "setType": "closed",
+   "pattern": "region",
+   "popSource": "estimate",
+   "suffixes": [
+    "ili"
+   ],
+   "answers": [
+    {
+     "text": "Trabzon",
+     "aliases": [],
+     "pop": 39.32
+    },
+    {
+     "text": "Rize",
+     "aliases": [],
+     "pop": 15.97
+    },
+    {
+     "text": "Samsun",
+     "aliases": [],
+     "pop": 9.42
+    },
+    {
+     "text": "Ordu",
+     "aliases": [],
+     "pop": 6.48
+    },
+    {
+     "text": "Giresun",
+     "aliases": [],
+     "pop": 4.85
+    },
+    {
+     "text": "Artvin",
+     "aliases": [],
+     "pop": 3.82
+    },
+    {
+     "text": "Zonguldak",
+     "aliases": [],
+     "pop": 3.13
+    },
+    {
+     "text": "Sinop",
+     "aliases": [],
+     "pop": 2.63
+    },
+    {
+     "text": "Kastamonu",
+     "aliases": [],
+     "pop": 2.26
+    },
+    {
+     "text": "Bolu",
+     "aliases": [],
+     "pop": 1.97
+    },
+    {
+     "text": "Düzce",
+     "aliases": [],
+     "pop": 1.74
+    },
+    {
+     "text": "Tokat",
+     "aliases": [],
+     "pop": 1.55
+    },
+    {
+     "text": "Amasya",
+     "aliases": [],
+     "pop": 1.4
+    },
+    {
+     "text": "Çorum",
+     "aliases": [],
+     "pop": 1.27,
+     "note": "Karadeniz Bölgesi’nde ama denize kıyısı yok."
+    },
+    {
+     "text": "Karabük",
+     "aliases": [],
+     "pop": 1.16
+    },
+    {
+     "text": "Bartın",
+     "aliases": [],
+     "pop": 1.06
+    },
+    {
+     "text": "Gümüşhane",
+     "aliases": [],
+     "pop": 0.98
+    },
+    {
+     "text": "Bayburt",
+     "aliases": [],
+     "pop": 0.91,
+     "note": "Karadeniz Bölgesi’nde ama denize kıyısı yok."
+    }
+   ]
+  },
+  {
+   "id": "il-ege",
+   "prompt": "Ege Bölgesi’nde yer alan bir il söyle.",
+   "setType": "closed",
+   "pattern": "region",
+   "popSource": "estimate",
+   "suffixes": [
+    "ili"
+   ],
+   "answers": [
+    {
+     "text": "İzmir",
+     "aliases": [],
+     "pop": 47.42
+    },
+    {
+     "text": "Muğla",
+     "aliases": [],
+     "pop": 18.6
+    },
+    {
+     "text": "Aydın",
+     "aliases": [],
+     "pop": 10.76
+    },
+    {
+     "text": "Denizli",
+     "aliases": [],
+     "pop": 7.29
+    },
+    {
+     "text": "Manisa",
+     "aliases": [],
+     "pop": 5.39
+    },
+    {
+     "text": "Afyonkarahisar",
+     "aliases": [
+      "Afyon"
+     ],
+     "pop": 4.22
+    },
+    {
+     "text": "Kütahya",
+     "aliases": [],
+     "pop": 3.42
+    },
+    {
+     "text": "Uşak",
+     "aliases": [],
+     "pop": 2.86
+    }
+   ]
+  },
+  {
+   "id": "il-dogu",
+   "prompt": "Doğu Anadolu Bölgesi’nde yer alan bir il söyle.",
+   "setType": "closed",
+   "pattern": "region",
+   "popSource": "estimate",
+   "suffixes": [
+    "ili"
+   ],
+   "answers": [
+    {
+     "text": "Erzurum",
+     "aliases": [],
+     "pop": 41.02
+    },
+    {
+     "text": "Van",
+     "aliases": [],
+     "pop": 16.66
+    },
+    {
+     "text": "Kars",
+     "aliases": [],
+     "pop": 9.83
+    },
+    {
+     "text": "Malatya",
+     "aliases": [],
+     "pop": 6.76
+    },
+    {
+     "text": "Ağrı",
+     "aliases": [],
+     "pop": 5.06
+    },
+    {
+     "text": "Elazığ",
+     "aliases": [],
+     "pop": 3.99
+    },
+    {
+     "text": "Erzincan",
+     "aliases": [],
+     "pop": 3.26
+    },
+    {
+     "text": "Bitlis",
+     "aliases": [],
+     "pop": 2.74
+    },
+    {
+     "text": "Muş",
+     "aliases": [],
+     "pop": 2.35
+    },
+    {
+     "text": "Tunceli",
+     "aliases": [
+      "Dersim"
+     ],
+     "pop": 2.05
+    },
+    {
+     "text": "Bingöl",
+     "aliases": [],
+     "pop": 1.81
+    },
+    {
+     "text": "Hakkari",
+     "aliases": [
+      "Hakkâri"
+     ],
+     "pop": 1.62
+    },
+    {
+     "text": "Ardahan",
+     "aliases": [],
+     "pop": 1.46
+    },
+    {
+     "text": "Iğdır",
+     "aliases": [],
+     "pop": 1.32
+    }
+   ]
+  },
+  {
+   "id": "il-icanadolu",
+   "prompt": "İç Anadolu Bölgesi’nde yer alan bir il söyle.",
+   "setType": "closed",
+   "pattern": "region",
+   "popSource": "estimate",
+   "suffixes": [
+    "ili"
+   ],
+   "answers": [
+    {
+     "text": "Ankara",
+     "aliases": [],
+     "pop": 41.57
+    },
+    {
+     "text": "Konya",
+     "aliases": [],
+     "pop": 16.88
+    },
+    {
+     "text": "Kayseri",
+     "aliases": [],
+     "pop": 9.96
+    },
+    {
+     "text": "Eskişehir",
+     "aliases": [],
+     "pop": 6.85
+    },
+    {
+     "text": "Sivas",
+     "aliases": [],
+     "pop": 5.13
+    },
+    {
+     "text": "Nevşehir",
+     "aliases": [],
+     "pop": 4.04
+    },
+    {
+     "text": "Yozgat",
+     "aliases": [],
+     "pop": 3.31
+    },
+    {
+     "text": "Aksaray",
+     "aliases": [],
+     "pop": 2.78
+    },
+    {
+     "text": "Niğde",
+     "aliases": [],
+     "pop": 2.38
+    },
+    {
+     "text": "Kırşehir",
+     "aliases": [],
+     "pop": 2.08
+    },
+    {
+     "text": "Kırıkkale",
+     "aliases": [],
+     "pop": 1.84
+    },
+    {
+     "text": "Karaman",
+     "aliases": [],
+     "pop": 1.64
+    },
+    {
+     "text": "Çankırı",
+     "aliases": [],
+     "pop": 1.48
+    }
+   ]
+  },
+  {
+   "id": "il-sinir",
+   "prompt": "Başka bir ülkeyle kara sınırı olan bir il söyle.",
+   "setType": "closed",
+   "pattern": "border",
+   "popSource": "estimate",
+   "suffixes": [
+    "ili"
+   ],
+   "answers": [
+    {
+     "text": "Edirne",
+     "aliases": [],
+     "pop": 40.53,
+     "note": "Hem Yunanistan hem Bulgaristan ile sınır komşusu."
+    },
+    {
+     "text": "Hatay",
+     "aliases": [],
+     "pop": 16.46
+    },
+    {
+     "text": "Kars",
+     "aliases": [],
+     "pop": 9.71
+    },
+    {
+     "text": "Artvin",
+     "aliases": [],
+     "pop": 6.68
+    },
+    {
+     "text": "Van",
+     "aliases": [],
+     "pop": 5
+    },
+    {
+     "text": "Ağrı",
+     "aliases": [],
+     "pop": 3.94
+    },
+    {
+     "text": "Şanlıurfa",
+     "aliases": [
+      "Urfa"
+     ],
+     "pop": 3.22
+    },
+    {
+     "text": "Gaziantep",
+     "aliases": [
+      "Antep"
+     ],
+     "pop": 2.71
+    },
+    {
+     "text": "Kilis",
+     "aliases": [],
+     "pop": 2.32
+    },
+    {
+     "text": "Mardin",
+     "aliases": [],
+     "pop": 2.03
+    },
+    {
+     "text": "Hakkari",
+     "aliases": [
+      "Hakkâri"
+     ],
+     "pop": 1.79
+    },
+    {
+     "text": "Şırnak",
+     "aliases": [],
+     "pop": 1.6
+    },
+    {
+     "text": "Iğdır",
+     "aliases": [],
+     "pop": 1.44,
+     "note": "Üç ülkeyle sınırı var: Ermenistan, Azerbaycan (Nahçıvan) ve İran."
+    },
+    {
+     "text": "Kırklareli",
+     "aliases": [],
+     "pop": 1.31
+    },
+    {
+     "text": "Ardahan",
+     "aliases": [],
+     "pop": 1.19
+    }
+   ]
+  },
+  {
+   "id": "il-plaka",
+   "prompt": "Plaka kodu 01 ile 20 arasında olan bir il söyle.",
+   "setType": "closed",
+   "pattern": "plate",
+   "popSource": "estimate",
+   "info": "01 Adana’dan 20 Denizli’ye.",
+   "suffixes": [
+    "ili"
+   ],
+   "answers": [
+    {
+     "text": "Ankara",
+     "aliases": [],
+     "pop": 26.85,
+     "note": "Plaka kodu 06."
+    },
+    {
+     "text": "Adana",
+     "aliases": [],
+     "pop": 24.16,
+     "note": "Plaka kodu 01."
+    },
+    {
+     "text": "Antalya",
+     "aliases": [],
+     "pop": 16.11
+    },
+    {
+     "text": "Bursa",
+     "aliases": [],
+     "pop": 12.08
+    },
+    {
+     "text": "Aydın",
+     "aliases": [],
+     "pop": 3.31
+    },
+    {
+     "text": "Denizli",
+     "aliases": [],
+     "pop": 2.61,
+     "note": "Plaka kodu 20."
+    },
+    {
+     "text": "Balıkesir",
+     "aliases": [],
+     "pop": 2.13
+    },
+    {
+     "text": "Afyonkarahisar",
+     "aliases": [
+      "Afyon"
+     ],
+     "pop": 1.79
+    },
+    {
+     "text": "Çanakkale",
+     "aliases": [],
+     "pop": 1.54
+    },
+    {
+     "text": "Bolu",
+     "aliases": [],
+     "pop": 1.34
+    },
+    {
+     "text": "Adıyaman",
+     "aliases": [],
+     "pop": 1.18
+    },
+    {
+     "text": "Ağrı",
+     "aliases": [],
+     "pop": 1.06
+    },
+    {
+     "text": "Amasya",
+     "aliases": [],
+     "pop": 0.95
+    },
+    {
+     "text": "Artvin",
+     "aliases": [],
+     "pop": 0.86
+    },
+    {
+     "text": "Bilecik",
+     "aliases": [],
+     "pop": 0.79
+    },
+    {
+     "text": "Bingöl",
+     "aliases": [],
+     "pop": 0.73
+    },
+    {
+     "text": "Bitlis",
+     "aliases": [],
+     "pop": 0.67
+    },
+    {
+     "text": "Burdur",
+     "aliases": [],
+     "pop": 0.62
+    },
+    {
+     "text": "Çankırı",
+     "aliases": [],
+     "pop": 0.58
+    },
+    {
+     "text": "Çorum",
+     "aliases": [],
+     "pop": 0.54
+    }
+   ]
+  },
+  {
+   "id": "il-k",
+   "prompt": "Adı K harfiyle başlayan bir il söyle.",
+   "setType": "closed",
+   "pattern": "letter",
+   "popSource": "estimate",
+   "suffixes": [
+    "ili"
+   ],
+   "answers": [
+    {
+     "text": "Konya",
+     "aliases": [],
+     "pop": 41.57
+    },
+    {
+     "text": "Kayseri",
+     "aliases": [],
+     "pop": 16.88
+    },
+    {
+     "text": "Kocaeli",
+     "aliases": [
+      "İzmit"
+     ],
+     "pop": 9.96
+    },
+    {
+     "text": "Kars",
+     "aliases": [],
+     "pop": 6.85
+    },
+    {
+     "text": "Kastamonu",
+     "aliases": [],
+     "pop": 5.13
+    },
+    {
+     "text": "Kütahya",
+     "aliases": [],
+     "pop": 4.04
+    },
+    {
+     "text": "Kahramanmaraş",
+     "aliases": [
+      "Maraş",
+      "K. Maraş"
+     ],
+     "pop": 3.31
+    },
+    {
+     "text": "Karabük",
+     "aliases": [],
+     "pop": 2.78
+    },
+    {
+     "text": "Kırşehir",
+     "aliases": [],
+     "pop": 2.38
+    },
+    {
+     "text": "Kırklareli",
+     "aliases": [],
+     "pop": 2.08
+    },
+    {
+     "text": "Kırıkkale",
+     "aliases": [],
+     "pop": 1.84
+    },
+    {
+     "text": "Karaman",
+     "aliases": [],
+     "pop": 1.64
+    },
+    {
+     "text": "Kilis",
+     "aliases": [],
+     "pop": 1.48
+    }
+   ]
+  },
+  {
+   "id": "il-b",
+   "prompt": "Adı B harfiyle başlayan bir il söyle.",
+   "setType": "closed",
+   "pattern": "letter",
+   "popSource": "estimate",
+   "suffixes": [
+    "ili"
+   ],
+   "answers": [
+    {
+     "text": "Bursa",
+     "aliases": [],
+     "pop": 45.35
+    },
+    {
+     "text": "Balıkesir",
+     "aliases": [],
+     "pop": 17.79
+    },
+    {
+     "text": "Bolu",
+     "aliases": [],
+     "pop": 10.29
+    },
+    {
+     "text": "Batman",
+     "aliases": [],
+     "pop": 6.97
+    },
+    {
+     "text": "Bitlis",
+     "aliases": [],
+     "pop": 5.16
+    },
+    {
+     "text": "Bingöl",
+     "aliases": [],
+     "pop": 4.03
+    },
+    {
+     "text": "Burdur",
+     "aliases": [],
+     "pop": 3.27
+    },
+    {
+     "text": "Bartın",
+     "aliases": [],
+     "pop": 2.73
+    },
+    {
+     "text": "Bilecik",
+     "aliases": [],
+     "pop": 2.33
+    },
+    {
+     "text": "Bayburt",
+     "aliases": [],
+     "pop": 2.02
+    }
+   ]
+  },
+  {
+   "id": "il-buyuksehir",
+   "prompt": "Büyükşehir belediyesi olan 30 ilden birini söyle.",
+   "setType": "closed",
+   "pattern": "metropolitan",
+   "popSource": "estimate",
+   "suffixes": [
+    "ili"
+   ],
+   "answers": [
+    {
+     "text": "İstanbul",
+     "aliases": [],
+     "pop": 28.24
+    },
+    {
+     "text": "Ankara",
+     "aliases": [],
+     "pop": 22.59
+    },
+    {
+     "text": "İzmir",
+     "aliases": [],
+     "pop": 18.35
+    },
+    {
+     "text": "Bursa",
+     "aliases": [],
+     "pop": 4.65
+    },
+    {
+     "text": "Antalya",
+     "aliases": [],
+     "pop": 3.48
+    },
+    {
+     "text": "Adana",
+     "aliases": [],
+     "pop": 2.75
+    },
+    {
+     "text": "Konya",
+     "aliases": [],
+     "pop": 2.25
+    },
+    {
+     "text": "Gaziantep",
+     "aliases": [
+      "Antep"
+     ],
+     "pop": 1.89
+    },
+    {
+     "text": "Kayseri",
+     "aliases": [],
+     "pop": 1.62
+    },
+    {
+     "text": "Mersin",
+     "aliases": [
+      "İçel"
+     ],
+     "pop": 1.41
+    },
+    {
+     "text": "Eskişehir",
+     "aliases": [],
+     "pop": 1.25
+    },
+    {
+     "text": "Samsun",
+     "aliases": [],
+     "pop": 1.11
+    },
+    {
+     "text": "Kocaeli",
+     "aliases": [
+      "İzmit"
+     ],
+     "pop": 1
+    },
+    {
+     "text": "Diyarbakır",
+     "aliases": [],
+     "pop": 0.91
+    },
+    {
+     "text": "Trabzon",
+     "aliases": [],
+     "pop": 0.83
+    },
+    {
+     "text": "Sakarya",
+     "aliases": [],
+     "pop": 0.76
+    },
+    {
+     "text": "Denizli",
+     "aliases": [],
+     "pop": 0.71
+    },
+    {
+     "text": "Erzurum",
+     "aliases": [],
+     "pop": 0.65
+    },
+    {
+     "text": "Malatya",
+     "aliases": [],
+     "pop": 0.61
+    },
+    {
+     "text": "Manisa",
+     "aliases": [],
+     "pop": 0.57
+    },
+    {
+     "text": "Muğla",
+     "aliases": [],
+     "pop": 0.53
+    },
+    {
+     "text": "Aydın",
+     "aliases": [],
+     "pop": 0.5
+    },
+    {
+     "text": "Balıkesir",
+     "aliases": [],
+     "pop": 0.47
+    },
+    {
+     "text": "Hatay",
+     "aliases": [],
+     "pop": 0.45
+    },
+    {
+     "text": "Tekirdağ",
+     "aliases": [],
+     "pop": 0.43
+    },
+    {
+     "text": "Şanlıurfa",
+     "aliases": [
+      "Urfa"
+     ],
+     "pop": 0.4
+    },
+    {
+     "text": "Van",
+     "aliases": [],
+     "pop": 0.38
+    },
+    {
+     "text": "Kahramanmaraş",
+     "aliases": [
+      "Maraş",
+      "K. Maraş"
+     ],
+     "pop": 0.37
+    },
+    {
+     "text": "Ordu",
+     "aliases": [],
+     "pop": 0.35
+    },
+    {
+     "text": "Mardin",
+     "aliases": [],
+     "pop": 0.33
+    }
+   ]
+  },
+  {
+   "id": "il-kiyi",
+   "prompt": "Ege Denizi’ne ya da Akdeniz’e kıyısı olan bir il söyle.",
+   "setType": "closed",
+   "pattern": "coast",
+   "popSource": "estimate",
+   "suffixes": [
+    "ili"
+   ],
+   "answers": [
+    {
+     "text": "Antalya",
+     "aliases": [],
+     "pop": 36.19
+    },
+    {
+     "text": "İzmir",
+     "aliases": [],
+     "pop": 34.38
+    },
+    {
+     "text": "Muğla",
+     "aliases": [],
+     "pop": 8.21
+    },
+    {
+     "text": "Mersin",
+     "aliases": [
+      "İçel"
+     ],
+     "pop": 5.57
+    },
+    {
+     "text": "Aydın",
+     "aliases": [],
+     "pop": 4.12
+    },
+    {
+     "text": "Çanakkale",
+     "aliases": [],
+     "pop": 3.22
+    },
+    {
+     "text": "Balıkesir",
+     "aliases": [],
+     "pop": 2.61
+    },
+    {
+     "text": "Hatay",
+     "aliases": [],
+     "pop": 2.18
+    },
+    {
+     "text": "Adana",
+     "aliases": [],
+     "pop": 1.86
+    },
+    {
+     "text": "Edirne",
+     "aliases": [],
+     "pop": 1.61,
+     "note": "Enez ilçesiyle Ege Denizi’ne kıyısı var."
+    }
+   ]
+  }
+ ]
+}

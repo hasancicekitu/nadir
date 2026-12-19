@@ -58,12 +58,20 @@ async function runCmd(opts, P) {
   });
   const bank = await loadBank();
   const store = createStore(P.content);
-  const results = [], stagings = new Map();
+  const results = [], stagings = new Map(), failed = [];
   for (const id of ids) {
     const question = await loadQuestion(id);
     const profile = await loadProfile(question.profile);
     console.log(`${id}: ${question.prompt}`);
-    const result = await runQuestion({ question, profile, client, bank, store, today, baseDir: PIPELINE_DIR, log: (m) => console.log(m) });
+    let result;
+    try {
+      result = await runQuestion({ question, profile, client, bank, store, today, baseDir: PIPELINE_DIR, log: (m) => console.log(m) });
+    } catch (err) {
+      // one failing question (e.g. a query timeout) must not block the rest of a batch
+      console.log(`  FAILED: ${String(err.message).split('\n')[0].slice(0, 200)}`);
+      failed.push(id);
+      continue;
+    }
     const queue = buildQueue(result.records);
     await mkdir(P.review, { recursive: true });
     await writeQueueCsv(path.join(P.review, `${id}.review.csv`), queue);
@@ -74,6 +82,7 @@ async function runCmd(opts, P) {
   }
   await writeFile(path.join(P.out, 'summary.md'), summaryReport(results, stagings, { today }));
   console.log(`network ${client.stats.network}, cached ${client.stats.cached}, retries ${client.stats.retries}`);
+  if (failed.length) { console.log(`failed questions (${failed.length}): ${failed.join(' ')}`); process.exitCode = 1; }
 }
 
 async function writeOut(P, id, staging, queue, report) {

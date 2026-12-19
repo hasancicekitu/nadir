@@ -1,0 +1,4097 @@
+{
+ "category": "muzik",
+ "questions": [
+  {
+   "id": "muz-pop",
+   "prompt": "Bir Türk pop şarkıcısı söyle.",
+   "setType": "curated",
+   "pattern": "singer",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Tarkan",
+     "aliases": [],
+     "pop": 28.06
+    },
+    {
+     "text": "Sezen Aksu",
+     "aliases": [],
+     "pop": 12.64
+    },
+    {
+     "text": "Ajda Pekkan",
+     "aliases": [
+      "Ayşe Ajda Pekkan"
+     ],
+     "pop": 7.93
+    },
+    {
+     "text": "Hadise",
+     "aliases": [],
+     "pop": 5.69
+    },
+    {
+     "text": "Sertab Erener",
+     "aliases": [
+      "Sertap Erener"
+     ],
+     "pop": 4.4
+    },
+    {
+     "text": "Mustafa Sandal",
+     "aliases": [],
+     "pop": 3.57
+    },
+    {
+     "text": "Kenan Doğulu",
+     "aliases": [],
+     "pop": 2.99
+    },
+    {
+     "text": "Hande Yener",
+     "aliases": [],
+     "pop": 2.56
+    },
+    {
+     "text": "Gülşen",
+     "aliases": [
+      "Gülşen Bayraktar",
+      "Gülşen Çolakoğlu"
+     ],
+     "pop": 2.24
+    },
+    {
+     "text": "Demet Akalın",
+     "aliases": [],
+     "pop": 1.98
+    },
+    {
+     "text": "Murat Boz",
+     "aliases": [],
+     "pop": 1.78
+    },
+    {
+     "text": "Ebru Gündeş",
+     "aliases": [],
+     "pop": 1.61
+    },
+    {
+     "text": "Sıla",
+     "aliases": [
+      "Sıla Gencoğlu"
+     ],
+     "pop": 1.46
+    },
+    {
+     "text": "Serdar Ortaç",
+     "aliases": [],
+     "pop": 1.34
+    },
+    {
+     "text": "Yıldız Tilbe",
+     "aliases": [],
+     "pop": 1.24
+    },
+    {
+     "text": "Sibel Can",
+     "aliases": [],
+     "pop": 1.15
+    },
+    {
+     "text": "Kayahan",
+     "aliases": [
+      "Kayahan Açar"
+     ],
+     "pop": 1.07
+    },
+    {
+     "text": "Nilüfer",
+     "aliases": [
+      "Nilüfer Yumlu"
+     ],
+     "pop": 1.01
+    },
+    {
+     "text": "Candan Erçetin",
+     "aliases": [],
+     "pop": 0.94
+    },
+    {
+     "text": "Levent Yüksel",
+     "aliases": [],
+     "pop": 0.89
+    },
+    {
+     "text": "Edis",
+     "aliases": [
+      "Edis Görgülü"
+     ],
+     "pop": 0.84
+    },
+    {
+     "text": "Aleyna Tilki",
+     "aliases": [],
+     "pop": 0.8
+    },
+    {
+     "text": "Simge",
+     "aliases": [],
+     "pop": 0.76
+    },
+    {
+     "text": "Işın Karaca",
+     "aliases": [],
+     "pop": 0.72
+    },
+    {
+     "text": "Funda Arar",
+     "aliases": [],
+     "pop": 0.69
+    },
+    {
+     "text": "Bengü",
+     "aliases": [
+      "Bengü Erden"
+     ],
+     "pop": 0.66
+    },
+    {
+     "text": "Ebru Yaşar",
+     "aliases": [],
+     "pop": 0.63
+    },
+    {
+     "text": "Emre Aydın",
+     "aliases": [],
+     "pop": 0.6
+    },
+    {
+     "text": "Yalın",
+     "aliases": [],
+     "pop": 0.58
+    },
+    {
+     "text": "Göksel",
+     "aliases": [],
+     "pop": 0.56
+    },
+    {
+     "text": "Mabel Matiz",
+     "aliases": [],
+     "pop": 0.54
+    },
+    {
+     "text": "Zeynep Bastık",
+     "aliases": [],
+     "pop": 0.52
+    },
+    {
+     "text": "Ece Seçkin",
+     "aliases": [],
+     "pop": 0.5
+    },
+    {
+     "text": "Ozan Doğulu",
+     "aliases": [],
+     "pop": 0.48
+    },
+    {
+     "text": "Zerrin Özer",
+     "aliases": [],
+     "pop": 0.47
+    },
+    {
+     "text": "Nazan Öncel",
+     "aliases": [],
+     "pop": 0.45
+    },
+    {
+     "text": "Nil Karaibrahimgil",
+     "aliases": [
+      "Ferhan Nil Karaibrahimgil Erener"
+     ],
+     "pop": 0.44
+    },
+    {
+     "text": "Kıraç",
+     "aliases": [],
+     "pop": 0.42
+    },
+    {
+     "text": "Mirkelam",
+     "aliases": [
+      "Fergan Mirkelam"
+     ],
+     "pop": 0.41
+    },
+    {
+     "text": "Burak Kut",
+     "aliases": [],
+     "pop": 0.4
+    },
+    {
+     "text": "Yaşar",
+     "aliases": [
+      "Mehmet Yaşar Günaçgün",
+      "Yaşar Günaçgün"
+     ],
+     "pop": 0.39
+    },
+    {
+     "text": "Ferhat Göçer",
+     "aliases": [],
+     "pop": 0.38
+    },
+    {
+     "text": "Petek Dinçöz",
+     "aliases": [],
+     "pop": 0.37
+    },
+    {
+     "text": "Harun Kolçak",
+     "aliases": [],
+     "pop": 0.36
+    },
+    {
+     "text": "Gökhan Özoğuz",
+     "aliases": [],
+     "pop": 0.35
+    },
+    {
+     "text": "Ziynet Sali",
+     "aliases": [],
+     "pop": 0.34
+    },
+    {
+     "text": "Tan Taşçı",
+     "aliases": [],
+     "pop": 0.33
+    },
+    {
+     "text": "Melek Mosso",
+     "aliases": [],
+     "pop": 0.32
+    },
+    {
+     "text": "Kalben",
+     "aliases": [],
+     "pop": 0.31
+    },
+    {
+     "text": "Murat Dalkılıç",
+     "aliases": [
+      "Sırrı Murat Dalkılıç"
+     ],
+     "pop": 0.31
+    },
+    {
+     "text": "Merve Özbey",
+     "aliases": [],
+     "pop": 0.3
+    },
+    {
+     "text": "Ajlan Büyükburç",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Arzu Ece",
+     "aliases": [
+      "Arzu Otyam",
+      "Arzu Özkaraman"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Aslı Güngör",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Asuman Krause",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Asya",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Aşkın Nur Yengi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Ayla Dikmen",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Aylin Aslım",
+     "aliases": [
+      "Aylin Aslım ve Tayfası"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Aylin Coşkun",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Aylin Urgal",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Aylin Vatankoş",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Aynur Aydın",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Ayşe Hatun Önal",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Ayşegül Aldinç",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Ayten Alpman",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Baha",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Baha Boduroğlu",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Banu Kırbağ",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Barış Manço",
+     "aliases": [
+      "Mehmet Barış Manço"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Bendeniz",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Berkay",
+     "aliases": [
+      "Berkay Şahin"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Berksan",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Betül Demir",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Bora Öztoprak",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Brilliant Dadaşova",
+     "aliases": [
+      "Brilliant Dadashova"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Burak Aydos",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Burak Yeter",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Buray",
+     "aliases": [
+      "Buray Hoşsöz"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Burcu Güneş",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Ceylan Ece",
+     "aliases": [
+      "Gönül Ceylan Ece"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Ciguli",
+     "aliases": [
+      "Ahmed Ciguli"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Coşkun Demir",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Çağrı Göktepe",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Çelik",
+     "aliases": [
+      "Çelik Erişçi"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Çetin Alp",
+     "aliases": [
+      "Çetin Alp Küçükarslan"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Demet Sağıroğlu",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Deniz Arcak",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Deniz Seki",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Derya Uluğ",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Emel Müftüoğlu",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Emina Jahović",
+     "aliases": [
+      "Emina Jahović Sandal",
+      "Emina Türkcan"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Emir Can İğrek",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Emre Altuğ",
+     "aliases": [
+      "Niyazi Emre Altuğ"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Emre Özdemir",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Erdal Çelik",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Ergüder Yoldaş",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Erol Evgin",
+     "aliases": [
+      "Mehmet Erol Evgin"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Ertuğ Ergin",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Esin İris",
+     "aliases": [
+      "Esin İris Orhan"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Fatih Ürek",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Fecri Ebcioğlu",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Fettah Can",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Füsun Önal",
+     "aliases": [
+      "Nuriye Füsun Önal"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Gökhan Kırdar",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Gökhan Özen",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Gökhan Tepe",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Gökhan Türkmen",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Gülben Ergen",
+     "aliases": [
+      "Gülben Ergen Erdoğan"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Gülçin Ergül",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Gülden",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Güliz Ayla",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Hakan Peker",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Hazal",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Hozan Diyar",
+     "aliases": [
+      "Diyar Dersim"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Işıl German",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Işıl Yücesoy",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "İlyas Yalçıntaş",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "İrem Derici",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "İskender Paydaş",
+     "aliases": [
+      "Ali İskender Paydaş"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "İsmail YK",
+     "aliases": [
+      "İsmail Yurtseven"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "İzel",
+     "aliases": [
+      "İzel Çeliköz"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Jale",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Keremcem",
+     "aliases": [
+      "Keremcem Dürük"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Kerim Tekin",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Kibariye",
+     "aliases": [
+      "Bahriye Tokmak"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Mazhar Alanson",
+     "aliases": [
+      "Mahmut Mazhar Alanson"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Mehmet Erdem",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Melih Kibar",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Metin Şentürk",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Mine Çağlıyan",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Muhabbet",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Murat Başaran",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Mustafa Ceceli",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Neco",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Nez",
+     "aliases": [
+      "Nezihe Kalkan"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Nil Burak",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Nilgül",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Nilüfer Yanya",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Onno Tunç",
+     "aliases": [
+      "Onno Tunç Boyacıyan"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Orhan Murad",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Orhan Ölmez",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Ozan Çolakoğlu",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Öykü ve Berk",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Özkan Uğur",
+     "aliases": [
+      "Raif Özkan Uğur"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Pınar Aylin",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Rafet El Roman",
+     "aliases": [
+      "Rafet Yaşdut"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Reyhan Karaca",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Rober Hatemo",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Rojda",
+     "aliases": [
+      "Kadriye Aykoç"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Rüçhan Çamay",
+     "aliases": [
+      "Fatma Rüçhan Çamay"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Semiramis Pekkan",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Serpil Barlas",
+     "aliases": [
+      "Serpil Barlas Dikmen",
+      "Serpil Dikmen"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Seyyal Taner",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Sibel Bilgiç",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Sibel Egemen",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Sibel Tüzün",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Sinan Akçıl",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Soner Arıca",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Soner Sarıkabadayı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Suat Suna",
+     "aliases": [
+      "Sadettin Suat Suna"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Sura İskenderli",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Şebnem Ferah",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Şebnem Paker",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Tanju Okan",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Tuğba Ekinci",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Tuğba Özay",
+     "aliases": [
+      "Nihal Tuğba Özay"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Tuğba Özerk",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Tuğba Yurt",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Tuğçe San",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Tülay German",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Tülay Özer",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Uzay Heparı",
+     "aliases": [
+      "Rony Uzay Heparı"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Volga Tamöz",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Volkan Konak",
+     "aliases": [
+      "Kuzeyin Oğlu"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Yaşar Gaga",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Yeşim Salkım",
+     "aliases": [
+      "Yeşim Salkım Eratik"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Yıldız Kaplan",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Yonca Evcimik",
+     "aliases": [
+      "Fatma Yonca Evcimik"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Yusuf Güney",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Zeynep",
+     "aliases": [
+      "Zeynep Türkeş"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Zeynep Casalini",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Zeynep Dizdar",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muz-rock",
+   "prompt": "Bir Türk rock grubu ya da rock müzisyeni söyle.",
+   "setType": "curated",
+   "pattern": "rock",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Duman",
+     "aliases": [],
+     "pop": 35.09
+    },
+    {
+     "text": "Mor ve Ötesi",
+     "aliases": [],
+     "pop": 14.25
+    },
+    {
+     "text": "Barış Manço",
+     "aliases": [
+      "Mehmet Barış Manço"
+     ],
+     "pop": 8.41
+    },
+    {
+     "text": "Cem Karaca",
+     "aliases": [
+      "Muhtar Cem Karaca"
+     ],
+     "pop": 5.78
+    },
+    {
+     "text": "maNga",
+     "aliases": [
+      "Manga"
+     ],
+     "pop": 4.33
+    },
+    {
+     "text": "Teoman",
+     "aliases": [],
+     "pop": 3.41
+    },
+    {
+     "text": "Şebnem Ferah",
+     "aliases": [],
+     "pop": 2.79
+    },
+    {
+     "text": "Erkin Koray",
+     "aliases": [],
+     "pop": 2.35
+    },
+    {
+     "text": "Athena",
+     "aliases": [],
+     "pop": 2.01
+    },
+    {
+     "text": "Pentagram",
+     "aliases": [
+      "Mezarkabul"
+     ],
+     "pop": 1.75
+    },
+    {
+     "text": "MFÖ",
+     "aliases": [],
+     "pop": 1.55
+    },
+    {
+     "text": "Kurban",
+     "aliases": [],
+     "pop": 1.38
+    },
+    {
+     "text": "Gripin",
+     "aliases": [],
+     "pop": 1.25
+    },
+    {
+     "text": "Haluk Levent",
+     "aliases": [],
+     "pop": 1.13
+    },
+    {
+     "text": "Model",
+     "aliases": [],
+     "pop": 1.03
+    },
+    {
+     "text": "Pinhani",
+     "aliases": [],
+     "pop": 0.95
+    },
+    {
+     "text": "Yüksek Sadakat",
+     "aliases": [],
+     "pop": 0.88
+    },
+    {
+     "text": "Redd",
+     "aliases": [],
+     "pop": 0.81
+    },
+    {
+     "text": "Vega",
+     "aliases": [],
+     "pop": 0.76
+    },
+    {
+     "text": "Bulutsuz Bulutsuzluk Özlemi",
+     "aliases": [
+      "BBÖ"
+     ],
+     "pop": 0.71
+    },
+    {
+     "text": "Moğollar",
+     "aliases": [],
+     "pop": 0.67
+    },
+    {
+     "text": "3 Hürel",
+     "aliases": [
+      "Üç Hürel"
+     ],
+     "pop": 0.63
+    },
+    {
+     "text": "Kurtalan Ekspres",
+     "aliases": [],
+     "pop": 0.59
+    },
+    {
+     "text": "Feridun Düzağaç",
+     "aliases": [],
+     "pop": 0.56
+    },
+    {
+     "text": "Cem Adrian",
+     "aliases": [],
+     "pop": 0.53
+    },
+    {
+     "text": "Hayko Cepkin",
+     "aliases": [],
+     "pop": 0.5
+    },
+    {
+     "text": "Kargo",
+     "aliases": [],
+     "pop": 0.48
+    },
+    {
+     "text": "Mavi Sakal",
+     "aliases": [],
+     "pop": 0.46
+    },
+    {
+     "text": "Yaşar Kurt",
+     "aliases": [],
+     "pop": 0.44
+    },
+    {
+     "text": "Kesmeşeker",
+     "aliases": [],
+     "pop": 0.42
+    },
+    {
+     "text": "Zakkum",
+     "aliases": [],
+     "pop": 0.4
+    },
+    {
+     "text": "Dolu Kadehi Ters Tut",
+     "aliases": [],
+     "pop": 0.38
+    },
+    {
+     "text": "Adamlar",
+     "aliases": [],
+     "pop": 0.37
+    },
+    {
+     "text": "Can Gox",
+     "aliases": [],
+     "pop": 0.35
+    },
+    {
+     "text": "Seksendört",
+     "aliases": [],
+     "pop": 0.34
+    },
+    {
+     "text": "Son Feci Bisiklet",
+     "aliases": [],
+     "pop": 0.33
+    },
+    {
+     "text": "Replikas",
+     "aliases": [],
+     "pop": 0.32
+    },
+    {
+     "text": "Büyük Ev Ablukada",
+     "aliases": [],
+     "pop": 0.31
+    },
+    {
+     "text": "Fikri Karayel",
+     "aliases": [],
+     "pop": 0.29
+    },
+    {
+     "text": "Yavuz Çetin",
+     "aliases": [
+      "Yavuz Hilmi Çetin"
+     ],
+     "pop": 0.29
+    },
+    {
+     "text": "Aylin Aslım",
+     "aliases": [],
+     "pop": 0.28
+    },
+    {
+     "text": "Ogün Sanlısoy",
+     "aliases": [],
+     "pop": 0.27
+    },
+    {
+     "text": "21. Peron",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "6. Cadde",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Ahmet Ertegün",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Almora",
+     "aliases": [
+      "Almora - Soner Canözer Solo Projesi"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Altın Gün",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Aslı Gökyokuş",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Ayna",
+     "aliases": [
+      "Ayna Grubu"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Bağzıları",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Barış Akarsu",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Batuhan Mutlugil",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Bulutsuzluk Özlemi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Bülent Ortaçgil",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Cemil Özeren",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Çağrı Göktepe",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Dedublüman",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Demir Demirkan",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Edip Akbayram",
+     "aliases": [
+      "Ahmet Edip Akbayram"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Engin Yörükoğlu",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Erhan Güleryüz",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Ezginin Günlüğü",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Fatma Turgut",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Fikret Kızılok",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Gaye Su Akyol",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Gece Yolcuları",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Gökalp Baykal",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Grup Gündoğarken",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Grup Munzur",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Grup Yorum",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Güler",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "İkiye On Kala",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "İlhan İrem",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Kaan Tangöze",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Kalben",
+     "aliases": [
+      "Kalben Sağdıç",
+      "Kalben Sağdıç İncesaraç"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Kâzım Koyuncu",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Kerim Çaplı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Kıraç",
+     "aliases": [
+      "Ali Tufan Kıraç",
+      "Tufan Kıraç"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Klips ve Onlar",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Koray Candemir",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Kök",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Kulp",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Kumdan Kaleler",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Leyla The Band",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Malt",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Mesut Aytunca",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Murat Göğebakan",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Murat Kekilli",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Nejat Yavaşoğulları",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Nettlethrone",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Nev",
+     "aliases": [
+      "Nevzat Doğansoy"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Nilüfer Yanya",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Özlem Tekin",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Öztürk İlmaz",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Selda Bağcan",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Sena Şener",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "She Past Away",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Silüetler",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Sufle",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Tarkan Çakır",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "The Away Days",
+     "aliases": [
+      "Away Days"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Umut Kaya",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Volkan Konak",
+     "aliases": [
+      "Kuzeyin Oğlu"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Yasemin Mori",
+     "aliases": [
+      "Yasemin Savgı"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Yüzyüzeyken Konuşuruz",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muz-arabesk",
+   "prompt": "Bir arabesk ya da fantezi müzik sanatçısı söyle.",
+   "setType": "curated",
+   "pattern": "arabesk",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Müslüm Gürses",
+     "aliases": [],
+     "pop": 35.72
+    },
+    {
+     "text": "Orhan Gencebay",
+     "aliases": [],
+     "pop": 14.5
+    },
+    {
+     "text": "Ferdi Tayfur",
+     "aliases": [],
+     "pop": 8.56
+    },
+    {
+     "text": "İbrahim Tatlıses",
+     "aliases": [
+      "Tatlıses"
+     ],
+     "pop": 5.89
+    },
+    {
+     "text": "Bergen",
+     "aliases": [],
+     "pop": 4.4
+    },
+    {
+     "text": "Ümit Besen",
+     "aliases": [],
+     "pop": 3.47
+    },
+    {
+     "text": "Hakan Taşıyan",
+     "aliases": [],
+     "pop": 2.84
+    },
+    {
+     "text": "Azer Bülbül",
+     "aliases": [],
+     "pop": 2.39
+    },
+    {
+     "text": "Gökhan Güney",
+     "aliases": [],
+     "pop": 2.05
+    },
+    {
+     "text": "Küçük Emrah",
+     "aliases": [
+      "Emrah"
+     ],
+     "pop": 1.79
+    },
+    {
+     "text": "Cengiz Kurtoğlu",
+     "aliases": [],
+     "pop": 1.58
+    },
+    {
+     "text": "Kibariye",
+     "aliases": [],
+     "pop": 1.41
+    },
+    {
+     "text": "Güllü",
+     "aliases": [],
+     "pop": 1.27
+    },
+    {
+     "text": "Hakan Altun",
+     "aliases": [],
+     "pop": 1.15
+    },
+    {
+     "text": "Alişan",
+     "aliases": [],
+     "pop": 1.05
+    },
+    {
+     "text": "Mahsun Kırmızıgül",
+     "aliases": [],
+     "pop": 0.97
+    },
+    {
+     "text": "Özcan Deniz",
+     "aliases": [],
+     "pop": 0.89
+    },
+    {
+     "text": "Coşkun Sabah",
+     "aliases": [],
+     "pop": 0.83
+    },
+    {
+     "text": "Burhan Çaçan",
+     "aliases": [],
+     "pop": 0.77
+    },
+    {
+     "text": "Arif Susam",
+     "aliases": [],
+     "pop": 0.72
+    },
+    {
+     "text": "Muazzez Ersoy",
+     "aliases": [],
+     "pop": 0.68
+    },
+    {
+     "text": "Bülent Ersoy",
+     "aliases": [],
+     "pop": 0.64
+    },
+    {
+     "text": "Selahattin Alpay",
+     "aliases": [],
+     "pop": 0.6
+    },
+    {
+     "text": "Mustafa Keser",
+     "aliases": [],
+     "pop": 0.57
+    },
+    {
+     "text": "Hakkı Bulut",
+     "aliases": [],
+     "pop": 0.54
+    },
+    {
+     "text": "Zeki Müren",
+     "aliases": [],
+     "pop": 0.51
+    },
+    {
+     "text": "Ebru Gündeş",
+     "aliases": [],
+     "pop": 0.49
+    },
+    {
+     "text": "Ankaralı Turgut",
+     "aliases": [],
+     "pop": 0.46
+    },
+    {
+     "text": "Latif Doğan",
+     "aliases": [],
+     "pop": 0.44
+    },
+    {
+     "text": "Sibel Can",
+     "aliases": [],
+     "pop": 0.42
+    },
+    {
+     "text": "Volkan Konak",
+     "aliases": [],
+     "pop": 0.41
+    },
+    {
+     "text": "Gökhan Tepe",
+     "aliases": [],
+     "pop": 0.39
+    },
+    {
+     "text": "Hüseyin Altın",
+     "aliases": [],
+     "pop": 0.37
+    },
+    {
+     "text": "Kamuran Akkor",
+     "aliases": [],
+     "pop": 0.36
+    },
+    {
+     "text": "Yıldız Tilbe",
+     "aliases": [],
+     "pop": 0.35
+    },
+    {
+     "text": "Seda Sayan",
+     "aliases": [],
+     "pop": 0.33
+    }
+   ]
+  },
+  {
+   "id": "muz-calgi",
+   "prompt": "Geleneksel bir Türk çalgısı söyle.",
+   "setType": "curated",
+   "pattern": "instrument",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Bağlama",
+     "aliases": [
+      "Saz"
+     ],
+     "pop": 35.72
+    },
+    {
+     "text": "Ney",
+     "aliases": [],
+     "pop": 14.5
+    },
+    {
+     "text": "Davul",
+     "aliases": [],
+     "pop": 8.56
+    },
+    {
+     "text": "Zurna",
+     "aliases": [],
+     "pop": 5.89
+    },
+    {
+     "text": "Kemençe",
+     "aliases": [],
+     "pop": 4.4
+    },
+    {
+     "text": "Ud",
+     "aliases": [],
+     "pop": 3.47
+    },
+    {
+     "text": "Kanun",
+     "aliases": [],
+     "pop": 2.84
+    },
+    {
+     "text": "Darbuka",
+     "aliases": [
+      "Dümbelek"
+     ],
+     "pop": 2.39
+    },
+    {
+     "text": "Kaval",
+     "aliases": [],
+     "pop": 2.05
+    },
+    {
+     "text": "Tulum",
+     "aliases": [],
+     "pop": 1.79
+    },
+    {
+     "text": "Def",
+     "aliases": [
+      "Tef"
+     ],
+     "pop": 1.58
+    },
+    {
+     "text": "Mey",
+     "aliases": [],
+     "pop": 1.41
+    },
+    {
+     "text": "Cura",
+     "aliases": [],
+     "pop": 1.27
+    },
+    {
+     "text": "Tanbur",
+     "aliases": [],
+     "pop": 1.15
+    },
+    {
+     "text": "Kabak kemane",
+     "aliases": [],
+     "pop": 1.05
+    },
+    {
+     "text": "Bendir",
+     "aliases": [],
+     "pop": 0.97
+    },
+    {
+     "text": "Kudüm",
+     "aliases": [],
+     "pop": 0.89
+    },
+    {
+     "text": "Divan sazı",
+     "aliases": [],
+     "pop": 0.83
+    },
+    {
+     "text": "Rebap",
+     "aliases": [],
+     "pop": 0.77
+    },
+    {
+     "text": "Kös",
+     "aliases": [],
+     "pop": 0.72
+    },
+    {
+     "text": "Sipsi",
+     "aliases": [],
+     "pop": 0.68
+    },
+    {
+     "text": "Çığırtma",
+     "aliases": [],
+     "pop": 0.64
+    },
+    {
+     "text": "Dilli düdük",
+     "aliases": [],
+     "pop": 0.6
+    },
+    {
+     "text": "Çeng",
+     "aliases": [],
+     "pop": 0.57
+    },
+    {
+     "text": "Santur",
+     "aliases": [],
+     "pop": 0.54
+    },
+    {
+     "text": "Kopuz",
+     "aliases": [],
+     "pop": 0.51
+    },
+    {
+     "text": "Çalpara",
+     "aliases": [],
+     "pop": 0.49
+    },
+    {
+     "text": "Zilli maşa",
+     "aliases": [],
+     "pop": 0.46
+    },
+    {
+     "text": "Çöğür",
+     "aliases": [],
+     "pop": 0.44
+    },
+    {
+     "text": "Klarnet",
+     "aliases": [],
+     "pop": 0.42
+    },
+    {
+     "text": "Cümbüş",
+     "aliases": [],
+     "pop": 0.41,
+     "note": "1930’larda Zeynel Abidin Cümbüş’ün icat ettiği, ud ile banjo arası çalgı."
+    },
+    {
+     "text": "Kaşık",
+     "aliases": [
+      "Tahta kaşık"
+     ],
+     "pop": 0.39
+    },
+    {
+     "text": "Nakkare",
+     "aliases": [],
+     "pop": 0.37
+    },
+    {
+     "text": "Mıskal",
+     "aliases": [],
+     "pop": 0.36
+    },
+    {
+     "text": "Tar",
+     "aliases": [],
+     "pop": 0.35
+    },
+    {
+     "text": "Erbane",
+     "aliases": [],
+     "pop": 0.33
+    }
+   ]
+  },
+  {
+   "id": "muz-manco",
+   "prompt": "Barış Manço’nun bir şarkısını söyle.",
+   "setType": "curated",
+   "pattern": "discography",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Gülpembe",
+     "aliases": [],
+     "pop": 36.54
+    },
+    {
+     "text": "Dönence",
+     "aliases": [],
+     "pop": 14.84
+    },
+    {
+     "text": "Arkadaşım Eşek",
+     "aliases": [],
+     "pop": 8.76
+    },
+    {
+     "text": "Domates Biber Patlıcan",
+     "aliases": [],
+     "pop": 6.02
+    },
+    {
+     "text": "Sarı Çizmeli Mehmet Ağa",
+     "aliases": [],
+     "pop": 4.5
+    },
+    {
+     "text": "Kara Sevda",
+     "aliases": [],
+     "pop": 3.55
+    },
+    {
+     "text": "Gesi Bağları",
+     "aliases": [],
+     "pop": 2.91
+    },
+    {
+     "text": "Lambaya Püf De",
+     "aliases": [],
+     "pop": 2.44
+    },
+    {
+     "text": "Ali Yazar Veli Bozar",
+     "aliases": [],
+     "pop": 2.1
+    },
+    {
+     "text": "Nane Limon Kabuğu",
+     "aliases": [],
+     "pop": 1.83
+    },
+    {
+     "text": "Hal Hal",
+     "aliases": [],
+     "pop": 1.61
+    },
+    {
+     "text": "Unutamadım",
+     "aliases": [],
+     "pop": 1.44
+    },
+    {
+     "text": "Alla Beni Pulla Beni",
+     "aliases": [],
+     "pop": 1.3
+    },
+    {
+     "text": "Benden Sonra",
+     "aliases": [],
+     "pop": 1.18
+    },
+    {
+     "text": "Kol Düğmeleri",
+     "aliases": [],
+     "pop": 1.08
+    },
+    {
+     "text": "Dağlar Dağlar",
+     "aliases": [],
+     "pop": 0.99
+    },
+    {
+     "text": "Halil İbrahim Sofrası",
+     "aliases": [],
+     "pop": 0.91
+    },
+    {
+     "text": "Bal Böceği",
+     "aliases": [],
+     "pop": 0.85
+    },
+    {
+     "text": "Ahmet Bey’in Ceketi",
+     "aliases": [],
+     "pop": 0.79
+    },
+    {
+     "text": "Sakla Samanı Gelir Zamanı",
+     "aliases": [],
+     "pop": 0.74
+    },
+    {
+     "text": "Can Bedenden Çıkmayınca",
+     "aliases": [],
+     "pop": 0.69
+    },
+    {
+     "text": "Fil ile Karınca",
+     "aliases": [],
+     "pop": 0.65
+    },
+    {
+     "text": "Cacık",
+     "aliases": [],
+     "pop": 0.62
+    },
+    {
+     "text": "Hemşerim Memleket Nire",
+     "aliases": [],
+     "pop": 0.58
+    },
+    {
+     "text": "Anlıyorsun Değil mi",
+     "aliases": [],
+     "pop": 0.55
+    },
+    {
+     "text": "Ben Bilirim",
+     "aliases": [],
+     "pop": 0.52
+    },
+    {
+     "text": "Kalk Gidelim",
+     "aliases": [],
+     "pop": 0.5
+    },
+    {
+     "text": "Ölüm Allah’ın Emri",
+     "aliases": [],
+     "pop": 0.48
+    },
+    {
+     "text": "Süper Kahraman",
+     "aliases": [],
+     "pop": 0.45
+    },
+    {
+     "text": "Eğri Eğri Doğru Doğru",
+     "aliases": [],
+     "pop": 0.43
+    }
+   ]
+  },
+  {
+   "id": "muz-aksu",
+   "prompt": "Sezen Aksu’nun bir şarkısını söyle.",
+   "setType": "curated",
+   "pattern": "discography",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Firuze",
+     "aliases": [],
+     "pop": 36.54
+    },
+    {
+     "text": "Gidiyorum",
+     "aliases": [],
+     "pop": 14.84
+    },
+    {
+     "text": "Kaybolan Yıllar",
+     "aliases": [],
+     "pop": 8.76
+    },
+    {
+     "text": "Sen Ağlama",
+     "aliases": [],
+     "pop": 6.02
+    },
+    {
+     "text": "Hadi Bakalım",
+     "aliases": [],
+     "pop": 4.5
+    },
+    {
+     "text": "Ünzile",
+     "aliases": [],
+     "pop": 3.55
+    },
+    {
+     "text": "Gülümse",
+     "aliases": [],
+     "pop": 2.91
+    },
+    {
+     "text": "Tükeneceğiz",
+     "aliases": [],
+     "pop": 2.44
+    },
+    {
+     "text": "Kutlama",
+     "aliases": [],
+     "pop": 2.1
+    },
+    {
+     "text": "Git",
+     "aliases": [],
+     "pop": 1.83
+    },
+    {
+     "text": "Vazgeçtim",
+     "aliases": [],
+     "pop": 1.61
+    },
+    {
+     "text": "Masum Değiliz",
+     "aliases": [],
+     "pop": 1.44
+    },
+    {
+     "text": "Şarkı Söylemek Lazım",
+     "aliases": [],
+     "pop": 1.3
+    },
+    {
+     "text": "Seni Yerler",
+     "aliases": [],
+     "pop": 1.18
+    },
+    {
+     "text": "Biliyorsun",
+     "aliases": [],
+     "pop": 1.08
+    },
+    {
+     "text": "Onu Alma Beni Al",
+     "aliases": [],
+     "pop": 0.99
+    },
+    {
+     "text": "Haydi Gel Benimle Ol",
+     "aliases": [],
+     "pop": 0.91
+    },
+    {
+     "text": "Ah Felek Yordun Beni",
+     "aliases": [],
+     "pop": 0.85
+    },
+    {
+     "text": "Sorma",
+     "aliases": [],
+     "pop": 0.79
+    },
+    {
+     "text": "Yaz Yaz Yaz",
+     "aliases": [],
+     "pop": 0.74
+    },
+    {
+     "text": "Geri Dön",
+     "aliases": [],
+     "pop": 0.69
+    },
+    {
+     "text": "Rakkas",
+     "aliases": [],
+     "pop": 0.65
+    },
+    {
+     "text": "Minik Serçe",
+     "aliases": [],
+     "pop": 0.62
+    },
+    {
+     "text": "Bir Çocuk Sevdim",
+     "aliases": [],
+     "pop": 0.58
+    },
+    {
+     "text": "Aldatıldık",
+     "aliases": [],
+     "pop": 0.55
+    },
+    {
+     "text": "Belalım",
+     "aliases": [],
+     "pop": 0.52
+    },
+    {
+     "text": "Kalbim Ege’de Kaldı",
+     "aliases": [],
+     "pop": 0.5
+    },
+    {
+     "text": "Seni Kimler Aldı",
+     "aliases": [],
+     "pop": 0.48
+    },
+    {
+     "text": "Tutsak",
+     "aliases": [],
+     "pop": 0.45
+    },
+    {
+     "text": "Zalim",
+     "aliases": [],
+     "pop": 0.43
+    }
+   ]
+  },
+  {
+   "id": "muz-tarkan",
+   "prompt": "Tarkan’ın bir şarkısını söyle.",
+   "setType": "curated",
+   "pattern": "discography",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Şımarık",
+     "aliases": [],
+     "pop": 36.54,
+     "note": "Öpücük sesli nakaratıyla Avrupa listelerine girdi; Holly Valance “Kiss Kiss” adıyla yeniden yorumladı."
+    },
+    {
+     "text": "Kuzu Kuzu",
+     "aliases": [],
+     "pop": 14.84
+    },
+    {
+     "text": "Dudu",
+     "aliases": [],
+     "pop": 8.76
+    },
+    {
+     "text": "Şıkıdım",
+     "aliases": [],
+     "pop": 6.02
+    },
+    {
+     "text": "Hüp",
+     "aliases": [],
+     "pop": 4.5
+    },
+    {
+     "text": "Kış Güneşi",
+     "aliases": [],
+     "pop": 3.55
+    },
+    {
+     "text": "Ölürüm Sana",
+     "aliases": [],
+     "pop": 2.91
+    },
+    {
+     "text": "Bu Gece",
+     "aliases": [],
+     "pop": 2.44
+    },
+    {
+     "text": "Kıl Oldum",
+     "aliases": [],
+     "pop": 2.1
+    },
+    {
+     "text": "Unutmamalı",
+     "aliases": [],
+     "pop": 1.83
+    },
+    {
+     "text": "Dön Bebeğim",
+     "aliases": [],
+     "pop": 1.61
+    },
+    {
+     "text": "Sevdanın Son Vuruşu",
+     "aliases": [],
+     "pop": 1.44
+    },
+    {
+     "text": "Uyan",
+     "aliases": [],
+     "pop": 1.3
+    },
+    {
+     "text": "Acımayacak",
+     "aliases": [],
+     "pop": 1.18
+    },
+    {
+     "text": "Verme",
+     "aliases": [],
+     "pop": 1.08
+    },
+    {
+     "text": "Yolla",
+     "aliases": [],
+     "pop": 0.99
+    },
+    {
+     "text": "Geççek",
+     "aliases": [],
+     "pop": 0.91
+    },
+    {
+     "text": "Kedi Gibi",
+     "aliases": [],
+     "pop": 0.85
+    },
+    {
+     "text": "Kayıp",
+     "aliases": [],
+     "pop": 0.79
+    },
+    {
+     "text": "Bounce",
+     "aliases": [],
+     "pop": 0.74
+    },
+    {
+     "text": "Pare Pare",
+     "aliases": [],
+     "pop": 0.69
+    },
+    {
+     "text": "Gülümse Kaderine",
+     "aliases": [],
+     "pop": 0.65
+    },
+    {
+     "text": "Hop De",
+     "aliases": [],
+     "pop": 0.62
+    },
+    {
+     "text": "Beni Çok Sev",
+     "aliases": [],
+     "pop": 0.58
+    },
+    {
+     "text": "Vay Anam Vay",
+     "aliases": [],
+     "pop": 0.55
+    },
+    {
+     "text": "Adımı Kalbine Yaz",
+     "aliases": [],
+     "pop": 0.52
+    },
+    {
+     "text": "Öp",
+     "aliases": [],
+     "pop": 0.5
+    },
+    {
+     "text": "Dilli Düdük",
+     "aliases": [],
+     "pop": 0.48
+    },
+    {
+     "text": "Hepsi Senin mi",
+     "aliases": [],
+     "pop": 0.45
+    },
+    {
+     "text": "Kır Zincirlerini",
+     "aliases": [],
+     "pop": 0.43
+    }
+   ]
+  },
+  {
+   "id": "muz-turku",
+   "prompt": "Bir türkü adı söyle.",
+   "setType": "curated",
+   "pattern": "folk-song",
+   "popSource": "estimate",
+   "suffixes": [
+    "türküsü"
+   ],
+   "answers": [
+    {
+     "text": "Uzun İnce Bir Yoldayım",
+     "aliases": [],
+     "pop": 35.84
+    },
+    {
+     "text": "Çanakkale İçinde",
+     "aliases": [
+      "Çanakkale Türküsü"
+     ],
+     "pop": 14.55
+    },
+    {
+     "text": "Sarı Gelin",
+     "aliases": [],
+     "pop": 8.59
+    },
+    {
+     "text": "Kara Toprak",
+     "aliases": [],
+     "pop": 5.91
+    },
+    {
+     "text": "Yemen Türküsü",
+     "aliases": [
+      "Yemen"
+     ],
+     "pop": 4.42
+    },
+    {
+     "text": "Ormancı",
+     "aliases": [],
+     "pop": 3.49
+    },
+    {
+     "text": "Hey Onbeşli",
+     "aliases": [],
+     "pop": 2.85
+    },
+    {
+     "text": "Mihriban",
+     "aliases": [],
+     "pop": 2.4
+    },
+    {
+     "text": "Gesi Bağları",
+     "aliases": [],
+     "pop": 2.06
+    },
+    {
+     "text": "Kâtibim",
+     "aliases": [
+      "Üsküdar’a Gider İken"
+     ],
+     "pop": 1.79
+    },
+    {
+     "text": "Fadimem",
+     "aliases": [],
+     "pop": 1.58
+    },
+    {
+     "text": "Bir Of Çeksem",
+     "aliases": [],
+     "pop": 1.41
+    },
+    {
+     "text": "Ankara’nın Taşına Bak",
+     "aliases": [],
+     "pop": 1.27
+    },
+    {
+     "text": "Çökertme",
+     "aliases": [],
+     "pop": 1.16
+    },
+    {
+     "text": "Harmandalı",
+     "aliases": [],
+     "pop": 1.06
+    },
+    {
+     "text": "Divane Aşık Gibi",
+     "aliases": [],
+     "pop": 0.97
+    },
+    {
+     "text": "Ah Bir Ataş Ver",
+     "aliases": [],
+     "pop": 0.9
+    },
+    {
+     "text": "Bir Fırtına Tuttu Bizi",
+     "aliases": [],
+     "pop": 0.83
+    },
+    {
+     "text": "Uçun Kuşlar",
+     "aliases": [],
+     "pop": 0.77
+    },
+    {
+     "text": "Neredesin Sen",
+     "aliases": [],
+     "pop": 0.72
+    },
+    {
+     "text": "Ağlama Yar Ağlama",
+     "aliases": [],
+     "pop": 0.68
+    },
+    {
+     "text": "Ben Seni Sevdiğimi",
+     "aliases": [],
+     "pop": 0.64
+    },
+    {
+     "text": "Kara Üzüm Habbesi",
+     "aliases": [],
+     "pop": 0.6
+    },
+    {
+     "text": "Dersim Dört Dağ İçinde",
+     "aliases": [],
+     "pop": 0.57
+    },
+    {
+     "text": "Hekimoğlu",
+     "aliases": [],
+     "pop": 0.54
+    },
+    {
+     "text": "Hasta Düştüm",
+     "aliases": [],
+     "pop": 0.51
+    },
+    {
+     "text": "Çemberimde Gül Oya",
+     "aliases": [],
+     "pop": 0.49
+    },
+    {
+     "text": "Ah Mualla",
+     "aliases": [],
+     "pop": 0.47
+    },
+    {
+     "text": "Erik Dalı",
+     "aliases": [],
+     "pop": 0.45
+    },
+    {
+     "text": "Dere Geliyor Dere",
+     "aliases": [],
+     "pop": 0.43
+    },
+    {
+     "text": "Yeşil Ördek Gibi",
+     "aliases": [],
+     "pop": 0.41
+    },
+    {
+     "text": "Aman Avcı Vurma Beni",
+     "aliases": [],
+     "pop": 0.39
+    },
+    {
+     "text": "İzmir’in Kavakları",
+     "aliases": [],
+     "pop": 0.38
+    },
+    {
+     "text": "Zeytinyağlı Yiyemem",
+     "aliases": [],
+     "pop": 0.36
+    },
+    {
+     "text": "Sürmeli",
+     "aliases": [],
+     "pop": 0.35
+    }
+   ]
+  },
+  {
+   "id": "muz-sanat",
+   "prompt": "Türk sanat müziğinden bir sanatçı ya da besteci söyle.",
+   "setType": "curated",
+   "pattern": "classical",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Zeki Müren",
+     "aliases": [],
+     "pop": 36.39
+    },
+    {
+     "text": "Müzeyyen Senar",
+     "aliases": [],
+     "pop": 14.77
+    },
+    {
+     "text": "Bülent Ersoy",
+     "aliases": [],
+     "pop": 8.72
+    },
+    {
+     "text": "Emel Sayın",
+     "aliases": [],
+     "pop": 6
+    },
+    {
+     "text": "Safiye Ayla",
+     "aliases": [],
+     "pop": 4.49
+    },
+    {
+     "text": "Münir Nurettin Selçuk",
+     "aliases": [],
+     "pop": 3.54
+    },
+    {
+     "text": "Hamiyet Yüceses",
+     "aliases": [],
+     "pop": 2.89
+    },
+    {
+     "text": "Muazzez Abacı",
+     "aliases": [],
+     "pop": 2.43
+    },
+    {
+     "text": "Gönül Yazar",
+     "aliases": [],
+     "pop": 2.09
+    },
+    {
+     "text": "Behiye Aksoy",
+     "aliases": [],
+     "pop": 1.82
+    },
+    {
+     "text": "Zekai Tunca",
+     "aliases": [],
+     "pop": 1.61
+    },
+    {
+     "text": "Abdullah Yüce",
+     "aliases": [],
+     "pop": 1.43
+    },
+    {
+     "text": "Alaeddin Yavaşça",
+     "aliases": [],
+     "pop": 1.29
+    },
+    {
+     "text": "Ahmet Özhan",
+     "aliases": [],
+     "pop": 1.17
+    },
+    {
+     "text": "Kani Karaca",
+     "aliases": [],
+     "pop": 1.07
+    },
+    {
+     "text": "Hafız Burhan",
+     "aliases": [],
+     "pop": 0.99
+    },
+    {
+     "text": "Itri",
+     "aliases": [
+      "Buhurizade Mustafa Itri"
+     ],
+     "pop": 0.91
+    },
+    {
+     "text": "Dede Efendi",
+     "aliases": [
+      "Hammamizade İsmail Dede Efendi"
+     ],
+     "pop": 0.84
+    },
+    {
+     "text": "Hacı Arif Bey",
+     "aliases": [],
+     "pop": 0.79
+    },
+    {
+     "text": "Selahattin Pınar",
+     "aliases": [],
+     "pop": 0.74
+    },
+    {
+     "text": "Sadettin Kaynak",
+     "aliases": [],
+     "pop": 0.69
+    },
+    {
+     "text": "Yıldırım Gürses",
+     "aliases": [],
+     "pop": 0.65
+    },
+    {
+     "text": "Avni Anıl",
+     "aliases": [],
+     "pop": 0.61
+    },
+    {
+     "text": "Mediha Şen Sancakoğlu",
+     "aliases": [],
+     "pop": 0.58
+    },
+    {
+     "text": "Melihat Gülses",
+     "aliases": [],
+     "pop": 0.55
+    },
+    {
+     "text": "Nesrin Sipahi",
+     "aliases": [],
+     "pop": 0.52
+    },
+    {
+     "text": "Tanburi Cemil Bey",
+     "aliases": [],
+     "pop": 0.5
+    },
+    {
+     "text": "Necdet Yaşar",
+     "aliases": [],
+     "pop": 0.47
+    },
+    {
+     "text": "Niyazi Sayın",
+     "aliases": [],
+     "pop": 0.45
+    },
+    {
+     "text": "Kudsi Erguner",
+     "aliases": [],
+     "pop": 0.43
+    },
+    {
+     "text": "Bekir Sıtkı Sezgin",
+     "aliases": [],
+     "pop": 0.41
+    }
+   ]
+  },
+  {
+   "id": "muz-eurovision",
+   "prompt": "Eurovision’da Türkiye’yi temsil etmiş bir sanatçı ya da grup söyle.",
+   "setType": "closed",
+   "pattern": "eurovision",
+   "popSource": "estimate",
+   "info": "1975–2012 arası katılımlar.",
+   "answers": [
+    {
+     "text": "Sertab Erener",
+     "aliases": [],
+     "pop": 30.36,
+     "note": "“Everyway That I Can” ile 2003’te birinci oldu."
+    },
+    {
+     "text": "maNga",
+     "aliases": [
+      "Manga"
+     ],
+     "pop": 18.21
+    },
+    {
+     "text": "Hadise",
+     "aliases": [],
+     "pop": 16.69
+    },
+    {
+     "text": "Athena",
+     "aliases": [],
+     "pop": 5
+    },
+    {
+     "text": "Kenan Doğulu",
+     "aliases": [],
+     "pop": 3.74
+    },
+    {
+     "text": "Mor ve Ötesi",
+     "aliases": [],
+     "pop": 2.95
+    },
+    {
+     "text": "Şebnem Paker",
+     "aliases": [],
+     "pop": 2.41
+    },
+    {
+     "text": "Sibel Tüzün",
+     "aliases": [],
+     "pop": 2.03
+    },
+    {
+     "text": "Gülseren",
+     "aliases": [],
+     "pop": 1.74
+    },
+    {
+     "text": "Yüksek Sadakat",
+     "aliases": [],
+     "pop": 1.52
+    },
+    {
+     "text": "Can Bonomo",
+     "aliases": [],
+     "pop": 1.34
+    },
+    {
+     "text": "MFÖ",
+     "aliases": [
+      "Mazhar Fuat Özkan"
+     ],
+     "pop": 1.2
+    },
+    {
+     "text": "Ajda Pekkan",
+     "aliases": [],
+     "pop": 1.08
+    },
+    {
+     "text": "Kayahan",
+     "aliases": [],
+     "pop": 0.98
+    },
+    {
+     "text": "Nilüfer",
+     "aliases": [
+      "Nilüfer ve Nazar",
+      "Nazar"
+     ],
+     "pop": 0.89
+    },
+    {
+     "text": "Tüzmen",
+     "aliases": [],
+     "pop": 0.82
+    },
+    {
+     "text": "Semiha Yankı",
+     "aliases": [],
+     "pop": 0.76,
+     "note": "1975’te Türkiye’nin ilk Eurovision temsilcisi."
+    },
+    {
+     "text": "Neco",
+     "aliases": [],
+     "pop": 0.7
+    },
+    {
+     "text": "Çetin Alp",
+     "aliases": [],
+     "pop": 0.66
+    },
+    {
+     "text": "Seyyal Taner",
+     "aliases": [
+      "Seyyal Taner ve Lokomotif",
+      "Lokomotif"
+     ],
+     "pop": 0.61
+    },
+    {
+     "text": "Pınar Ayhan",
+     "aliases": [
+      "Pınar Ayhan ve SOS",
+      "SOS"
+     ],
+     "pop": 0.58
+    },
+    {
+     "text": "Sedat Yüce",
+     "aliases": [],
+     "pop": 0.54
+    },
+    {
+     "text": "Arzu Ece",
+     "aliases": [],
+     "pop": 0.51
+    },
+    {
+     "text": "Burak Aydos",
+     "aliases": [],
+     "pop": 0.48
+    },
+    {
+     "text": "Aylin Vatankoş",
+     "aliases": [],
+     "pop": 0.46
+    },
+    {
+     "text": "Tuba Önal",
+     "aliases": [
+      "Tuba Önal ve Grup Mistik"
+     ],
+     "pop": 0.43
+    },
+    {
+     "text": "Buket Bengisu",
+     "aliases": [
+      "Buket Bengisu ve Grup Safir",
+      "Grup Safir"
+     ],
+     "pop": 0.41
+    },
+    {
+     "text": "Klips ve Onlar",
+     "aliases": [],
+     "pop": 0.39
+    },
+    {
+     "text": "Pan",
+     "aliases": [],
+     "pop": 0.38
+    },
+    {
+     "text": "İzel",
+     "aliases": [],
+     "pop": 0.36
+    },
+    {
+     "text": "Modern Folk Üçlüsü",
+     "aliases": [],
+     "pop": 0.34
+    },
+    {
+     "text": "Ayşegül Aldinç",
+     "aliases": [],
+     "pop": 0.33
+    },
+    {
+     "text": "Beş Yıl Önce On Yıl Sonra",
+     "aliases": [],
+     "pop": 0.32
+    },
+    {
+     "text": "Grup Etnik",
+     "aliases": [],
+     "pop": 0.31
+    },
+    {
+     "text": "Grup Mistik",
+     "aliases": [],
+     "pop": 0.29
+    }
+   ]
+  },
+  {
+   "id": "muz-rap",
+   "prompt": "Bir Türk rap sanatçısı söyle.",
+   "setType": "curated",
+   "pattern": "rap",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Ceza",
+     "aliases": [],
+     "pop": 35.39
+    },
+    {
+     "text": "Sagopa Kajmer",
+     "aliases": [],
+     "pop": 14.37
+    },
+    {
+     "text": "Ezhel",
+     "aliases": [],
+     "pop": 8.48
+    },
+    {
+     "text": "Ben Fero",
+     "aliases": [],
+     "pop": 5.83
+    },
+    {
+     "text": "Şanışer",
+     "aliases": [],
+     "pop": 4.36
+    },
+    {
+     "text": "Norm Ender",
+     "aliases": [
+      "Ender Eroğlu"
+     ],
+     "pop": 3.44
+    },
+    {
+     "text": "Gazapizm",
+     "aliases": [],
+     "pop": 2.82
+    },
+    {
+     "text": "Uzi",
+     "aliases": [],
+     "pop": 2.37
+    },
+    {
+     "text": "Lvbel C5",
+     "aliases": [],
+     "pop": 2.03
+    },
+    {
+     "text": "Khontkar",
+     "aliases": [],
+     "pop": 1.77
+    },
+    {
+     "text": "Murda",
+     "aliases": [],
+     "pop": 1.56
+    },
+    {
+     "text": "Patron",
+     "aliases": [],
+     "pop": 1.39
+    },
+    {
+     "text": "Hidra",
+     "aliases": [],
+     "pop": 1.26
+    },
+    {
+     "text": "Allame",
+     "aliases": [],
+     "pop": 1.14
+    },
+    {
+     "text": "Joker",
+     "aliases": [],
+     "pop": 1.04
+    },
+    {
+     "text": "Fuat Ergin",
+     "aliases": [],
+     "pop": 0.96
+    },
+    {
+     "text": "Server Uraz",
+     "aliases": [],
+     "pop": 0.88
+    },
+    {
+     "text": "Kolera",
+     "aliases": [],
+     "pop": 0.82
+    },
+    {
+     "text": "Contra",
+     "aliases": [],
+     "pop": 0.77
+    },
+    {
+     "text": "Sansar Salvo",
+     "aliases": [],
+     "pop": 0.72
+    },
+    {
+     "text": "Dr. Fuchs",
+     "aliases": [],
+     "pop": 0.67
+    },
+    {
+     "text": "Tepki",
+     "aliases": [],
+     "pop": 0.63
+    },
+    {
+     "text": "Motive",
+     "aliases": [],
+     "pop": 0.6
+    },
+    {
+     "text": "Cakal",
+     "aliases": [],
+     "pop": 0.56
+    },
+    {
+     "text": "Reckol",
+     "aliases": [],
+     "pop": 0.53
+    },
+    {
+     "text": "Killa Hakan",
+     "aliases": [],
+     "pop": 0.51
+    },
+    {
+     "text": "Eypio",
+     "aliases": [],
+     "pop": 0.48
+    },
+    {
+     "text": "Aspova",
+     "aliases": [],
+     "pop": 0.46
+    },
+    {
+     "text": "Anıl Piyancı",
+     "aliases": [],
+     "pop": 0.44
+    },
+    {
+     "text": "Hayki",
+     "aliases": [],
+     "pop": 0.42
+    },
+    {
+     "text": "Defkhan",
+     "aliases": [],
+     "pop": 0.4
+    },
+    {
+     "text": "Massaka",
+     "aliases": [],
+     "pop": 0.39
+    },
+    {
+     "text": "Mode XL",
+     "aliases": [],
+     "pop": 0.37
+    },
+    {
+     "text": "Ati242",
+     "aliases": [],
+     "pop": 0.36
+    },
+    {
+     "text": "Batuflex",
+     "aliases": [],
+     "pop": 0.34
+    },
+    {
+     "text": "Heijan",
+     "aliases": [],
+     "pop": 0.33
+    },
+    {
+     "text": "Organize",
+     "aliases": [],
+     "pop": 0.32
+    },
+    {
+     "text": "Sefo",
+     "aliases": [],
+     "pop": 0.31
+    },
+    {
+     "text": "Blok3",
+     "aliases": [],
+     "pop": 0.3
+    },
+    {
+     "text": "Ayben",
+     "aliases": [
+      "Ayben Özçalkan Ülkü"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Ege Çubukçu",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "MaNga",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Mero",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Ogeday",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Pashanim",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Tankurt Manas",
+     "aliases": [
+      "Tankut Tan"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Yener Çevik",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-neighbours"
+     }
+    }
+   ]
+  }
+ ]
+}

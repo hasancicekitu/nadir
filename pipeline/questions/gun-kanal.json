@@ -1,0 +1,58 @@
+{
+  "id": "gun-kanal",
+  "bankQuestionId": "gun-kanal",
+  "batch": "expansion-v1",
+  "prompt": "Bir Türk televizyon kanalı söyle.",
+  "category": "gundelik",
+  "origin": "tr",
+  "setType": "curated",
+  "pattern": "tv",
+  "profile": "organization",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-tv-channel",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "requireArticle": "trwiki",
+      "match": [
+        {
+          "p": "P31",
+          "via": {
+            "p": "P279*",
+            "v": "Q2001305"
+          }
+        },
+        {
+          "p": "P17",
+          "v": "Q43"
+        }
+      ]
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": [
+    {
+      "id": "is-channel",
+      "rule": "isa",
+      "any": [
+        "tvChannel"
+      ],
+      "onFail": "reject",
+      "onMissing": "review",
+      "label": "Televizyon kanalı"
+    }
+  ]
+}

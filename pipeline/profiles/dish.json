@@ -1,0 +1,23 @@
+{
+  "id": "dish",
+  "description": "A food, dish, drink or ingredient. Question configs narrow it with isa rules on the kinds below.",
+  "kinds": {
+    "food": "Q2095", "dish": "Q746549", "dessert": "Q182940", "soup": "Q41415", "cheese": "Q10943", "drink": "Q40050",
+    "kebab": "Q179010", "borek": "Q8196212", "meze": "Q818674", "dolma": "Q339193", "bread": "Q7802", "pastry": "Q477248",
+    "list": "Q13406463", "disambiguation": "Q4167410", "human": "Q5", "brand": "Q431289", "business": "Q4830453"
+  },
+  "types": [{ "kind": "human", "type": "person" }],
+  "defaultType": "dish",
+  "edType": "dish",
+  "lookupRoots": ["Q2095", "Q40050"],
+  "facts": [
+    { "name": "originCountry", "p": "P495", "type": "item", "multi": true },
+    { "name": "cuisine", "p": "P2012", "type": "item", "multi": true },
+    { "name": "ingredients", "p": "P527", "type": "item", "multi": true }
+  ],
+  "closures": [],
+  "names": { "display": ["trwiki", "tr"], "aliases": ["tr-aliases"], "singleTokenAliases": "allow", "aliasChecks": { "fragments": true } },
+  "rules": [
+    { "id": "not-list", "rule": "isa", "none": ["list", "disambiguation", "human", "brand", "business"], "onFail": "reject", "onMissing": "ignore", "label": "Liste, anlam ayrımı, kişi ya da marka değil" }
+  ]
+}

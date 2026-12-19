@@ -53,6 +53,8 @@ export const RARITY = {
   mode: 'classic',
   dataset: './data/rarity/experimental.json',
   devSwitch: true,
+  /** Expanded bank under review; loaded only with ?dev&bank=staging on a local host. */
+  stagingBank: './staging/bank/',
   /**
    * Overrides of DEFAULT_POLICY in src/data/experimentalRarity.js (high: clamp2, medium: clamp1,
    * low/insufficient: editorial). Example: { high: 'model' } removes the high-confidence clamp.

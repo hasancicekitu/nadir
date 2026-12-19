@@ -1,0 +1,29 @@
+{
+  "id": "place",
+  "description": "A place or physical feature: natural features (lakes, mountains, islands, waterfalls, canyons, caves), protected areas, ancient sites, buildings and venues. Question configs narrow it with isa rules on the kinds below.",
+  "kinds": {
+    "lake": "Q23397", "reservoir": "Q131681", "mountain": "Q8502", "volcano": "Q8072", "island": "Q23442",
+    "waterfall": "Q34038", "canyon": "Q150784", "cave": "Q35509", "nationalPark": "Q46169", "protectedArea": "Q473972",
+    "ancientCity": "Q15661340", "archaeologicalSite": "Q839954", "mosque": "Q32815", "stadium": "Q483110",
+    "sportsVenue": "Q1076486", "airport": "Q1248784", "peninsula": "Q34763", "plain": "Q160091", "cape": "Q185113",
+    "settlement": "Q486972", "adminUnit": "Q56061",
+    "list": "Q13406463", "disambiguation": "Q4167410", "human": "Q5"
+  },
+  "types": [{ "kind": "human", "type": "person" }],
+  "defaultType": "place",
+  "edType": "place",
+  "lookupRoots": ["Q618123", "Q17334923", "Q41176"],
+  "facts": [
+    { "name": "country", "p": "P17", "type": "item", "multi": true },
+    { "name": "locatedIn", "p": "P131", "type": "item", "multi": true },
+    { "name": "inception", "p": "P571", "type": "year" },
+    { "name": "elevation", "p": "P2044", "type": "quantity", "agg": "max" },
+    { "name": "capacity", "p": "P1083", "type": "quantity", "agg": "max" },
+    { "name": "dissolved", "p": "P576", "type": "year" }
+  ],
+  "closures": [],
+  "names": { "display": ["trwiki", "tr", "enwiki", "en"], "aliases": ["tr-aliases"], "singleTokenAliases": "allow", "aliasChecks": { "fragments": true } },
+  "rules": [
+    { "id": "not-list", "rule": "isa", "none": ["list", "disambiguation", "human"], "onFail": "reject", "onMissing": "review", "label": "Liste, anlam ayrımı ya da kişi değil" }
+  ]
+}

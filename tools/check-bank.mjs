@@ -8,7 +8,7 @@ import { tierFor } from '../src/core/scoring.js';
 import { TIERS } from '../src/config.js';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const readJson = async (p) => JSON.parse(await readFile(path.join(root, 'data', p), 'utf8'));
+const DATA = path.join(root, 'data');
 
 export const RULES = {
   minQuestions: 100,
@@ -19,7 +19,9 @@ export const RULES = {
   targetClosedShare: 0.6, // a goal, reported as a warning
 };
 
-export async function loadBank() {
+/** dir: a bank directory in the data/ layout (default: the production bank). */
+export async function loadBank(dir = DATA) {
+  const readJson = async (p) => JSON.parse(await readFile(path.join(dir, p), 'utf8'));
   const manifest = await readJson('manifest.json');
   const questions = [];
   for (const c of manifest.categories) {
@@ -59,6 +61,12 @@ export function checkBank({ manifest, questions, gazetteer }) {
     if (q.answers.length < min) err(q, `${q.answers.length} answers, ${q.setType} sets need ≥ ${min}`);
     let sum = 0;
     for (const a of q.answers) {
+      // an answer carries either an editorial pop or (added later, anchored bank) a tier estimate
+      if (a.pop === null && a.estimate) {
+        if (!TIERS.some((t) => t.id === a.estimate.tier)) err(q, `answer "${a.text}" has a bad tier estimate ${a.estimate.tier}`);
+        else tierCount.set(a.estimate.tier, tierCount.get(a.estimate.tier) + 1);
+        continue;
+      }
       if (!(a.pop > 0)) err(q, `answer "${a.text}" has pop ${a.pop}`);
       sum += a.pop;
       tierCount.set(tierFor(a.pop).id, tierCount.get(tierFor(a.pop).id) + 1);
@@ -113,7 +121,8 @@ function median(xs) {
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
-  const res = checkBank(await loadBank());
+  const dirArg = process.argv.find((a) => a.startsWith('--dir='));
+  const res = checkBank(await loadBank(dirArg ? path.resolve(dirArg.slice(6)) : DATA));
   for (const l of res.info) console.log('·', l);
   for (const l of res.warnings) console.log('⚠', l);
   for (const l of res.errors) console.log('✗', l);

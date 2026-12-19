@@ -1,0 +1,58 @@
+{
+  "id": "gun-gazete",
+  "bankQuestionId": "gun-gazete",
+  "batch": "expansion-v1",
+  "prompt": "Bir Türk gazetesi söyle (bugün ya da geçmişte).",
+  "category": "gundelik",
+  "origin": "tr",
+  "setType": "curated",
+  "pattern": "newspaper",
+  "profile": "organization",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-newspaper",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "requireArticle": "trwiki",
+      "match": [
+        {
+          "p": "P31",
+          "via": {
+            "p": "P279*",
+            "v": "Q11032"
+          }
+        },
+        {
+          "p": "P17",
+          "v": "Q43"
+        }
+      ]
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": [
+    {
+      "id": "is-newspaper",
+      "rule": "isa",
+      "any": [
+        "newspaper"
+      ],
+      "onFail": "reject",
+      "onMissing": "review",
+      "label": "Gazete"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+ "version": "1-staging",
+ "popSource": "estimate",
+ "note": "Popülerlik değerleri editör tahminidir; gerçek oyuncu verisi değildir. Staging: yeni cevaplar yüzde taşımaz, kanıta dayalı kademe tahmini taşır.",
+ "categories": [
+  {
+   "id": "iller",
+   "name": "İller & Bölgeler",
+   "icon": "🗺️",
+   "file": "iller.json",
+   "count": 11
+  },
+  {
+   "id": "yerler",
+   "name": "Şehirler & Yerler",
+   "icon": "🏙️",
+   "file": "yerler.json",
+   "count": 11
+  },
+  {
+   "id": "doga",
+   "name": "Doğa",
+   "icon": "🌿",
+   "file": "doga.json",
+   "count": 11
+  },
+  {
+   "id": "mutfak",
+   "name": "Mutfak",
+   "icon": "🍲",
+   "file": "mutfak.json",
+   "count": 13
+  },
+  {
+   "id": "tarih",
+   "name": "Tarih",
+   "icon": "🏛️",
+   "file": "tarih.json",
+   "count": 11
+  },
+  {
+   "id": "edebiyat",
+   "name": "Edebiyat",
+   "icon": "📜",
+   "file": "edebiyat.json",
+   "count": 11
+  },
+  {
+   "id": "sinema",
+   "name": "Sinema & TV",
+   "icon": "🎬",
+   "file": "sinema.json",
+   "count": 10
+  },
+  {
+   "id": "muzik",
+   "name": "Müzik",
+   "icon": "🎵",
+   "file": "muzik.json",
+   "count": 11
+  },
+  {
+   "id": "spor",
+   "name": "Spor",
+   "icon": "⚽",
+   "file": "spor.json",
+   "count": 10
+  },
+  {
+   "id": "gundelik",
+   "name": "Gündelik Hayat & Kültür",
+   "icon": "☕",
+   "file": "gundelik.json",
+   "count": 12
+  }
+ ],
+ "staging": true
+}

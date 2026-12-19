@@ -1,0 +1,80 @@
+{
+  "id": "doga-dag",
+  "bankQuestionId": "doga-dag",
+  "batch": "expansion-v1",
+  "prompt": "Türkiye’de bir dağ söyle.",
+  "category": "doga",
+  "origin": "tr",
+  "setType": "curated",
+  "pattern": "mountain",
+  "profile": "place",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-mountain",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "requireArticle": "trwiki",
+      "match": [
+        {
+          "p": "P31",
+          "via": {
+            "p": "P279*",
+            "v": "Q8502"
+          }
+        },
+        {
+          "p": "P17",
+          "v": "Q43"
+        }
+      ]
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": [
+    {
+      "id": "is-mountain",
+      "rule": "isa",
+      "any": [
+        "mountain",
+        "volcano"
+      ],
+      "onFail": "reject",
+      "onMissing": "review",
+      "label": "Dağ"
+    },
+    {
+      "id": "not-plain",
+      "rule": "isa",
+      "none": [
+        "plain",
+        "cape",
+        "peninsula"
+      ],
+      "onFail": "review",
+      "onMissing": "ignore",
+      "label": "Ova, burun ya da yarımada değil"
+    },
+    {
+      "id": "landform-name",
+      "rule": "pattern",
+      "path": "names.display",
+      "pattern": "^(?!.*(düzlüğü|ovası|yarımadası|burnu|havalimanı|,)).*$",
+      "onFail": "review",
+      "onMissing": "review",
+      "label": "Adı ova, yarımada, burun ya da havalimanı adı değil"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "id": "sin-oyuncu",
+  "bankQuestionId": "sin-oyuncu",
+  "batch": "expansion-v1",
+  "prompt": "Günümüz Türk dizi ya da film oyuncusu söyle.",
+  "category": "sinema",
+  "origin": "tr",
+  "setType": "curated",
+  "pattern": "actor",
+  "profile": "person",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-actor",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "requireArticle": "trwiki",
+      "match": [
+        {
+          "p": "P27",
+          "v": "Q43"
+        },
+        {
+          "p": "P106",
+          "values": [
+            "Q33999",
+            "Q10800557",
+            "Q10798782",
+            "Q2405480",
+            "Q2259451"
+          ]
+        }
+      ],
+      "minSitelinks": 4
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": [
+    {
+      "id": "alive",
+      "rule": "max",
+      "path": "facts.died",
+      "max": 0,
+      "onFail": "reject",
+      "onMissing": "ignore",
+      "label": "Yaşıyor (ölüm tarihi yok)"
+    },
+    {
+      "id": "born-from-1950",
+      "rule": "min",
+      "path": "facts.born",
+      "min": 1950,
+      "onFail": "reject",
+      "onMissing": "review",
+      "label": "1950 ve sonrası doğumlu"
+    },
+    {
+      "id": "mainly-known-otherwise",
+      "rule": "isa",
+      "path": "facts.occupations",
+      "none": [
+        "Q177220",
+        "Q488205",
+        "Q937857",
+        "Q2526255",
+        "Q82955",
+        "Q2252262"
+      ],
+      "onFail": "review",
+      "onMissing": "ignore",
+      "label": "Başka bir alanla tanınıyor olabilir (şarkıcı, futbolcu, yönetmen, siyasetçi)"
+    }
+  ]
+}

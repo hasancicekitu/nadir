@@ -1,0 +1,67 @@
+{
+  "id": "mutfak-corba",
+  "bankQuestionId": "mutfak-corba",
+  "batch": "expansion-v1",
+  "prompt": "Bir çorba çeşidi söyle.",
+  "category": "mutfak",
+  "origin": "tr",
+  "setType": "curated",
+  "pattern": "soup",
+  "profile": "dish",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-soup-inst",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "requireArticle": "trwiki",
+      "match": [
+        {
+          "p": "P31",
+          "via": {
+            "p": "P279*",
+            "v": "Q41415"
+          }
+        },
+        {
+          "p": "P495",
+          "v": "Q43"
+        }
+      ]
+    },
+    {
+      "id": "wd-soup-sub",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "requireArticle": "trwiki",
+      "match": [
+        {
+          "p": "P279",
+          "via": {
+            "p": "P279*",
+            "v": "Q41415"
+          }
+        },
+        {
+          "p": "P495",
+          "v": "Q43"
+        }
+      ]
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": []
+}

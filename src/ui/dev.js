@@ -15,14 +15,14 @@ const REASON_TR = {
   insufficient: 'editör (kanıt yetersiz)',
   'link-ambiguous': 'editör (belirsiz varlık eşleşmesi)',
   'link-untyped': 'editör (türü doğrulanmamış eşleşme)',
-  'no-estimate': 'editör (veri setinde yok)',
+  'no-estimate': 'Klasik değer (deneysel veri setinde yok)',
   'answer-changed': 'editör (cevap metni değişmiş)',
 };
 
 /** Both scorings of one answer. experimental may be null (dataset not loaded). */
 export function compareAnswer(question, answerIndex, { classic, experimental }, tiers = TIERS) {
   const c = classic.get(question, answerIndex);
-  const ct = tierFor(c.pct, tiers);
+  const ct = c.tierId != null ? tiers.find((t) => t.id === c.tierId) : tierFor(c.pct, tiers);
   const out = { classic: { tier: ct, points: ct.points, pct: c.pct }, experimental: null };
   if (experimental) {
     const e = experimental.get(question, answerIndex);
@@ -42,7 +42,7 @@ export function devCompareHTML(round, providers, mode) {
   return `<aside class="dev-cmp panel" aria-label="Geliştirici karşılaştırması">
     <h3>Geliştirici · puanlama karşılaştırması</h3>
     <table>
-      ${row('Klasik', mode === 'classic', x.classic.tier, x.classic.points, `editör ${esc(formatPct(x.classic.pct))}`)}
+      ${row('Klasik', mode === 'classic', x.classic.tier, x.classic.points, x.classic.pct == null ? 'tahmini kademe (yeni cevap)' : `editör ${esc(formatPct(x.classic.pct))}`)}
       ${e ? row('Deneysel', mode === 'experimental', e.tier, e.points, `${esc(REASON_TR[e.reason] ?? e.reason)} · güven ${esc(confidenceLabel(e.confidence))}`) : '<tr><th>Deneysel</th><td colspan="3">veri seti yüklenmedi</td></tr>'}
     </table>
     ${e ? `<p>Fark: ${e.points - x.classic.points >= 0 ? '+' : ''}${e.points - x.classic.points} puan · ham model (politikasız): ${e.raw ? `${esc(e.raw.name)} (${e.raw.points})` : 'tahmin yok'}</p>` : ''}
@@ -66,8 +66,10 @@ export function devTotalsHTML(summary, providers, mode) {
   </aside>`;
 }
 
-export function devBadgeHTML(mode, datasetVersion) {
+export function devBadgeHTML(mode, datasetVersion, bank = 'production') {
   const other = mode === 'classic' ? 'experimental' : 'classic';
-  return `<span>Puanlama: <b>${mode === 'classic' ? 'Klasik' : 'Deneysel'}</b>${datasetVersion ? ` · ${esc(datasetVersion)}` : ''}</span>
-    <a href="?dev&amp;rarity=${other}">${other === 'classic' ? 'Klasiğe geç' : 'Deneysele geç'}</a>`;
+  const keep = bank === 'staging' ? '&amp;bank=staging' : '';
+  return `<span>Puanlama: <b>${mode === 'classic' ? 'Klasik' : 'Deneysel'}</b>${datasetVersion ? ` · ${esc(datasetVersion)}` : ''}${bank === 'staging' ? ' · <b>Banka: staging</b>' : ''}</span>
+    <a href="?dev&amp;rarity=${other}${keep}">${other === 'classic' ? 'Klasiğe geç' : 'Deneysele geç'}</a>
+    <a href="?dev&amp;rarity=${mode}${bank === 'staging' ? '' : '&amp;bank=staging'}">${bank === 'staging' ? 'Üretim bankası' : 'Staging bankası'}</a>`;
 }

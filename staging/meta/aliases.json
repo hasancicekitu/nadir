@@ -1,0 +1,1732 @@
+{
+ "yer-antik": [
+  {
+   "index": 4,
+   "text": "Side Antik Kenti",
+   "from": "tr-aliases",
+   "entityId": "wd:Q152405"
+  },
+  {
+   "index": 0,
+   "text": "Efes Antik Kenti",
+   "from": "tr-aliases",
+   "entityId": "wd:Q47611"
+  },
+  {
+   "index": 0,
+   "text": "Efes Antik Şehri",
+   "from": "tr-aliases",
+   "entityId": "wd:Q47611"
+  },
+  {
+   "index": 0,
+   "text": "Efes Harabeleri",
+   "from": "tr-aliases",
+   "entityId": "wd:Q47611"
+  },
+  {
+   "index": 43,
+   "text": "Ani Harabeleri",
+   "from": "tr-aliases",
+   "entityId": "wd:Q546010"
+  },
+  {
+   "index": 43,
+   "text": "Ani antik kenti",
+   "from": "tr-aliases",
+   "entityId": "wd:Q546010"
+  },
+  {
+   "index": 3,
+   "text": "Hierapolis Antik Kenti",
+   "from": "tr-aliases",
+   "entityId": "wd:Q7428276"
+  },
+  {
+   "index": 18,
+   "text": "Assos Antik Kenti",
+   "from": "tr-aliases",
+   "entityId": "wd:Q744631"
+  }
+ ],
+ "yer-cami": [
+  {
+   "index": 23,
+   "text": "Şemsi Ahmet Paşa Camii",
+   "from": "tr-aliases",
+   "entityId": "wd:Q1572431"
+  },
+  {
+   "index": 22,
+   "text": "Atik Valide Camii",
+   "from": "tr-aliases",
+   "entityId": "wd:Q2483550"
+  },
+  {
+   "index": 22,
+   "text": "Atik Valide Camii, Eski Valide Camii",
+   "from": "tr-aliases",
+   "entityId": "wd:Q2483550"
+  },
+  {
+   "index": 22,
+   "text": "Atik Valide Külliyesi",
+   "from": "tr-aliases",
+   "entityId": "wd:Q2483550"
+  },
+  {
+   "index": 22,
+   "text": "Eski Valide Cami",
+   "from": "tr-aliases",
+   "entityId": "wd:Q2483550"
+  },
+  {
+   "index": 22,
+   "text": "Eski Valide Camisi",
+   "from": "tr-aliases",
+   "entityId": "wd:Q2483550"
+  },
+  {
+   "index": 22,
+   "text": "Nurbanu Sultan Valide-i Atik Camii",
+   "from": "tr-aliases",
+   "entityId": "wd:Q2483550"
+  },
+  {
+   "index": 22,
+   "text": "Valide-i Atik Camii",
+   "from": "tr-aliases",
+   "entityId": "wd:Q2483550"
+  },
+  {
+   "index": 16,
+   "text": "I. Selim Külliyesi",
+   "from": "tr-aliases",
+   "entityId": "wd:Q2565329"
+  },
+  {
+   "index": 16,
+   "text": "Yavuz Sultan Selim Camii",
+   "from": "tr-aliases",
+   "entityId": "wd:Q2565329"
+  },
+  {
+   "index": 29,
+   "text": "Aksaray Valide Camii",
+   "from": "tr-aliases",
+   "entityId": "wd:Q2719785"
+  },
+  {
+   "index": 29,
+   "text": "Aksaray Valide Sultan Camii",
+   "from": "tr-aliases",
+   "entityId": "wd:Q2719785"
+  },
+  {
+   "index": 25,
+   "text": "Arap Camisi",
+   "from": "tr-aliases",
+   "entityId": "wd:Q642478"
+  },
+  {
+   "index": 14,
+   "text": "Kılıç Ali Paşa Cami",
+   "from": "tr-aliases",
+   "entityId": "wd:Q862848"
+  },
+  {
+   "index": 14,
+   "text": "Kılıç Ali Paşa Camisi",
+   "from": "tr-aliases",
+   "entityId": "wd:Q862848"
+  },
+  {
+   "index": 14,
+   "text": "Kılıç Ali Paşa Külliyesi",
+   "from": "tr-aliases",
+   "entityId": "wd:Q862848"
+  },
+  {
+   "index": 3,
+   "text": "Eyüp Sultan Cami",
+   "from": "tr-aliases",
+   "entityId": "wd:Q956677"
+  },
+  {
+   "index": 3,
+   "text": "Eyüp Sultan Camisi",
+   "from": "tr-aliases",
+   "entityId": "wd:Q956677"
+  }
+ ],
+ "doga-gol": [
+  {
+   "index": 3,
+   "text": "Hoyran Gölü",
+   "from": "tr-aliases",
+   "entityId": "wd:Q1334148"
+  },
+  {
+   "index": 30,
+   "text": "Terkos",
+   "from": "tr-aliases",
+   "entityId": "wd:Q4171154"
+  },
+  {
+   "index": 10,
+   "text": "Apollo gölü",
+   "from": "tr-aliases",
+   "entityId": "wd:Q4809067"
+  },
+  {
+   "index": 10,
+   "text": "Apollon gölü",
+   "from": "tr-aliases",
+   "entityId": "wd:Q4809067"
+  },
+  {
+   "index": 10,
+   "text": "Apollont Gölü",
+   "from": "tr-aliases",
+   "entityId": "wd:Q4809067"
+  },
+  {
+   "index": 10,
+   "text": "Apolont Gölü",
+   "from": "tr-aliases",
+   "entityId": "wd:Q4809067"
+  },
+  {
+   "index": 10,
+   "text": "Apolyon Gölü",
+   "from": "tr-aliases",
+   "entityId": "wd:Q4809067"
+  },
+  {
+   "index": 10,
+   "text": "Ulubat Gölü",
+   "from": "tr-aliases",
+   "entityId": "wd:Q4809067"
+  }
+ ],
+ "doga-dag": [
+  {
+   "index": 5,
+   "text": "Kaçkar Kavrun Dağları",
+   "from": "tr-aliases",
+   "entityId": "wd:Q1641126"
+  },
+  {
+   "index": 5,
+   "text": "Kaçkar Kavrun Dağı",
+   "from": "tr-aliases",
+   "entityId": "wd:Q1641126"
+  },
+  {
+   "index": 15,
+   "text": "Tahtalı Dağları",
+   "from": "tr-aliases",
+   "entityId": "wd:Q2388359"
+  }
+ ],
+ "doga-ada": [
+  {
+   "index": 17,
+   "text": "İmralı Adası",
+   "from": "tr-aliases",
+   "entityId": "wd:Q343902"
+  }
+ ],
+ "doga-park": [
+  {
+   "index": 21,
+   "text": "Beyşehir Gölü Milli Parkı",
+   "from": "tr-aliases",
+   "entityId": "wd:Q12808845"
+  },
+  {
+   "index": 32,
+   "text": "Nene Hatun Milli Park",
+   "from": "tr-aliases",
+   "entityId": "wd:Q20473521"
+  },
+  {
+   "index": 5,
+   "text": "Dilek Yarımadası Milli Parkı",
+   "from": "tr-aliases",
+   "entityId": "wd:Q20650897"
+  },
+  {
+   "index": 31,
+   "text": "Sultan Sazlığı milli park",
+   "from": "tr-aliases",
+   "entityId": "wd:Q2364904"
+  },
+  {
+   "index": 26,
+   "text": "Marmaris Milli Park",
+   "from": "tr-aliases",
+   "entityId": "wd:Q24915245"
+  },
+  {
+   "index": 26,
+   "text": "Marmaris Milli Parkı",
+   "from": "tr-aliases",
+   "entityId": "wd:Q24915245"
+  },
+  {
+   "index": 3,
+   "text": "Köprülü Kanyon Milli Park",
+   "from": "tr-aliases",
+   "entityId": "wd:Q6034089"
+  },
+  {
+   "index": 19,
+   "text": "Aladağlar Milli Park",
+   "from": "tr-aliases",
+   "entityId": "wd:Q6061095"
+  },
+  {
+   "index": 14,
+   "text": "Soğuksu Milli Park",
+   "from": "tr-aliases",
+   "entityId": "wd:Q6067842"
+  },
+  {
+   "index": 0,
+   "text": "Göreme Milli Parkı",
+   "from": "tr-aliases",
+   "entityId": "wd:Q620593"
+  },
+  {
+   "index": 0,
+   "text": "Göreme Tabiat Parkı",
+   "from": "tr-aliases",
+   "entityId": "wd:Q620593"
+  },
+  {
+   "index": 0,
+   "text": "Göreme Tarihi Milli Parkı",
+   "from": "tr-aliases",
+   "entityId": "wd:Q620593"
+  },
+  {
+   "index": 18,
+   "text": "Saklıkent Milli Park",
+   "from": "tr-aliases",
+   "entityId": "wd:Q79753"
+  }
+ ],
+ "doga-kanyon": [
+  {
+   "index": 11,
+   "text": "Ulubey Kanyonu Tabiat Parkı",
+   "from": "tr-aliases",
+   "entityId": "wd:Q12812366"
+  },
+  {
+   "index": 16,
+   "text": "Gilindere Mağarası",
+   "from": "tr-aliases",
+   "entityId": "wd:Q18125116"
+  },
+  {
+   "index": 1,
+   "text": "Köprülü Kanyon Milli Park",
+   "from": "tr-aliases",
+   "entityId": "wd:Q2090725"
+  },
+  {
+   "index": 7,
+   "text": "Gavurini Mağarası",
+   "from": "tr-aliases",
+   "entityId": "wd:Q769148"
+  }
+ ],
+ "doga-selale": [
+  {
+   "index": 11,
+   "text": "Kapuzbaşı Şelalesi",
+   "from": "tr-aliases",
+   "entityId": "wd:Q6070960"
+  }
+ ],
+ "mutfak-kebap": [
+  {
+   "index": 31,
+   "text": "Urfa tepsi kebabı",
+   "from": "tr-aliases",
+   "entityId": "wd:Q141434444"
+  },
+  {
+   "index": 22,
+   "text": "Ciğer kebap",
+   "from": "tr-aliases",
+   "entityId": "wd:Q20113734"
+  },
+  {
+   "index": 11,
+   "text": "Cağ Döner",
+   "from": "tr-aliases",
+   "entityId": "wd:Q5055611"
+  },
+  {
+   "index": 11,
+   "text": "Erzurum Cağ kebabı",
+   "from": "tr-aliases",
+   "entityId": "wd:Q5055611"
+  },
+  {
+   "index": 11,
+   "text": "Tortum Cağ kebabı",
+   "from": "tr-aliases",
+   "entityId": "wd:Q5055611"
+  },
+  {
+   "index": 6,
+   "text": "balcan kebabı",
+   "from": "tr-aliases",
+   "entityId": "wd:Q7145091"
+  },
+  {
+   "index": 6,
+   "text": "patlıcan kebap",
+   "from": "tr-aliases",
+   "entityId": "wd:Q7145091"
+  }
+ ],
+ "mutfak-tatli": [
+  {
+   "index": 13,
+   "text": "irmik helva",
+   "from": "tr-aliases",
+   "entityId": "wd:Q26212501"
+  },
+  {
+   "index": 36,
+   "text": "Naz böreği",
+   "from": "tr-aliases",
+   "entityId": "wd:Q28812188"
+  }
+ ],
+ "mutfak-corba": [
+  {
+   "index": 13,
+   "text": "Beyran çorbası",
+   "from": "tr-aliases",
+   "entityId": "wd:Q26806341"
+  },
+  {
+   "index": 12,
+   "text": "toyga çorbası",
+   "from": "tr-aliases",
+   "entityId": "wd:Q6013354"
+  },
+  {
+   "index": 22,
+   "text": "tutmaç aşı",
+   "from": "tr-aliases",
+   "entityId": "wd:Q6551020"
+  },
+  {
+   "index": 14,
+   "text": "Analı kızlı çorbası",
+   "from": "tr-aliases",
+   "entityId": "wd:Q99658926"
+  }
+ ],
+ "tarih-savas": [
+  {
+   "index": 10,
+   "text": "Preveze Deniz Zaferi",
+   "from": "tr-aliases",
+   "entityId": "wd:Q1054975"
+  },
+  {
+   "index": 10,
+   "text": "Preveze Zaferi",
+   "from": "tr-aliases",
+   "entityId": "wd:Q1054975"
+  },
+  {
+   "index": 10,
+   "text": "Preveze deniz savaşı",
+   "from": "tr-aliases",
+   "entityId": "wd:Q1054975"
+  },
+  {
+   "index": 30,
+   "text": "Koyunhisar Savaşı",
+   "from": "tr-aliases",
+   "entityId": "wd:Q1509619"
+  },
+  {
+   "index": 30,
+   "text": "Koyunhisar zaferi",
+   "from": "tr-aliases",
+   "entityId": "wd:Q1509619"
+  },
+  {
+   "index": 21,
+   "text": "Konstantinopolis'in Fethi",
+   "from": "tr-aliases",
+   "entityId": "wd:Q160077"
+  },
+  {
+   "index": 21,
+   "text": "Kostantiniyye'nin Fethi",
+   "from": "tr-aliases",
+   "entityId": "wd:Q160077"
+  },
+  {
+   "index": 26,
+   "text": "İnebahtı Deniz Savaşı",
+   "from": "tr-aliases",
+   "entityId": "wd:Q165425"
+  },
+  {
+   "index": 26,
+   "text": "İnebahtı Hezimeti",
+   "from": "tr-aliases",
+   "entityId": "wd:Q165425"
+  },
+  {
+   "index": 26,
+   "text": "İnebahtı Savaşı",
+   "from": "tr-aliases",
+   "entityId": "wd:Q165425"
+  },
+  {
+   "index": 14,
+   "text": "Otlukbeli Savaşı",
+   "from": "tr-aliases",
+   "entityId": "wd:Q2007212"
+  },
+  {
+   "index": 12,
+   "text": "Varna Savaşı",
+   "from": "tr-aliases",
+   "entityId": "wd:Q32832"
+  },
+  {
+   "index": 34,
+   "text": "Sırpsındığı Savaşı",
+   "from": "tr-aliases",
+   "entityId": "wd:Q4844238"
+  },
+  {
+   "index": 7,
+   "text": "Çaldıran Meydan Muharebesi",
+   "from": "tr-aliases",
+   "entityId": "wd:Q745110"
+  },
+  {
+   "index": 7,
+   "text": "Çaldıran Savaşı",
+   "from": "tr-aliases",
+   "entityId": "wd:Q745110"
+  }
+ ],
+ "tarih-antlasma": [
+  {
+   "index": 10,
+   "text": "Berlin Andlaşması",
+   "from": "tr-aliases",
+   "entityId": "wd:Q1048169"
+  },
+  {
+   "index": 10,
+   "text": "Berlin Kongresi",
+   "from": "tr-aliases",
+   "entityId": "wd:Q1048169"
+  },
+  {
+   "index": 30,
+   "text": "Bahçesaray Anlaşması",
+   "from": "tr-aliases",
+   "entityId": "wd:Q128388"
+  },
+  {
+   "index": 0,
+   "text": "Lozan Anlaşması",
+   "from": "tr-aliases",
+   "entityId": "wd:Q193258"
+  },
+  {
+   "index": 0,
+   "text": "Lozan Barış anlaşması",
+   "from": "tr-aliases",
+   "entityId": "wd:Q193258"
+  },
+  {
+   "index": 0,
+   "text": "Lozan Barış antlaşması",
+   "from": "tr-aliases",
+   "entityId": "wd:Q193258"
+  },
+  {
+   "index": 0,
+   "text": "Lozan Sulhü",
+   "from": "tr-aliases",
+   "entityId": "wd:Q193258"
+  },
+  {
+   "index": 0,
+   "text": "Lozan görüşmeleri",
+   "from": "tr-aliases",
+   "entityId": "wd:Q193258"
+  },
+  {
+   "index": 9,
+   "text": "Ayastefanos Andlaşması",
+   "from": "tr-aliases",
+   "entityId": "wd:Q194113"
+  },
+  {
+   "index": 9,
+   "text": "Ayastefanos Anlaşması",
+   "from": "tr-aliases",
+   "entityId": "wd:Q194113"
+  },
+  {
+   "index": 8,
+   "text": "Kasr-ı şirin anlaşması",
+   "from": "tr-aliases",
+   "entityId": "wd:Q2060524"
+  },
+  {
+   "index": 2,
+   "text": "Mondros Anlaşması",
+   "from": "tr-aliases",
+   "entityId": "wd:Q328499"
+  },
+  {
+   "index": 2,
+   "text": "Mondros Antlaşması",
+   "from": "tr-aliases",
+   "entityId": "wd:Q328499"
+  },
+  {
+   "index": 2,
+   "text": "Mondros Ateşkes Anlaşması",
+   "from": "tr-aliases",
+   "entityId": "wd:Q328499"
+  },
+  {
+   "index": 2,
+   "text": "Mondros Ateşkes Antlaşması",
+   "from": "tr-aliases",
+   "entityId": "wd:Q328499"
+  },
+  {
+   "index": 2,
+   "text": "Mondros Ateşkesi",
+   "from": "tr-aliases",
+   "entityId": "wd:Q328499"
+  },
+  {
+   "index": 2,
+   "text": "Mondros Bırakışması",
+   "from": "tr-aliases",
+   "entityId": "wd:Q328499"
+  },
+  {
+   "index": 2,
+   "text": "Mondros ateşkes anlaşması maddeleri",
+   "from": "tr-aliases",
+   "entityId": "wd:Q328499"
+  }
+ ],
+ "edb-sair": [
+  {
+   "index": 41,
+   "text": "Cahid Külebi",
+   "from": "tr-aliases",
+   "entityId": "wd:Q12809009"
+  },
+  {
+   "index": 29,
+   "text": "Ali Oktay Rifat",
+   "from": "tr-aliases",
+   "entityId": "wd:Q1388882"
+  },
+  {
+   "index": 32,
+   "text": "N. Cumalı",
+   "from": "tr-aliases",
+   "entityId": "wd:Q2706253"
+  },
+  {
+   "index": 12,
+   "text": "C. S. Tarancı",
+   "from": "tr-aliases",
+   "entityId": "wd:Q2933169"
+  },
+  {
+   "index": 12,
+   "text": "C. Sıtkı Tarancı",
+   "from": "tr-aliases",
+   "entityId": "wd:Q2933169"
+  },
+  {
+   "index": 12,
+   "text": "Hüseyin Cahit Tarancı",
+   "from": "tr-aliases",
+   "entityId": "wd:Q2933169"
+  },
+  {
+   "index": 33,
+   "text": "Ece Ayhan Çağlar",
+   "from": "tr-aliases",
+   "entityId": "wd:Q3564174"
+  },
+  {
+   "index": 7,
+   "text": "Kişi:Yunus Emre",
+   "from": "tr-aliases",
+   "entityId": "wd:Q378902"
+  },
+  {
+   "index": 50,
+   "text": "Galip Dede",
+   "from": "tr-aliases",
+   "entityId": "wd:Q389025"
+  },
+  {
+   "index": 6,
+   "text": "Ahmet Necip Fazıl Kısakürek",
+   "from": "tr-aliases",
+   "entityId": "wd:Q469840"
+  },
+  {
+   "index": 44,
+   "text": "A. Cahit Zarifoğlu",
+   "from": "tr-aliases",
+   "entityId": "wd:Q5017436"
+  },
+  {
+   "index": 44,
+   "text": "Abdurrahman Cahit Zarifoğlu",
+   "from": "tr-aliases",
+   "entityId": "wd:Q5017436"
+  },
+  {
+   "index": 20,
+   "text": "Hüsnü Dağlarca",
+   "from": "tr-aliases",
+   "entityId": "wd:Q546023"
+  },
+  {
+   "index": 17,
+   "text": "Ahmet Turgut Uyar",
+   "from": "tr-aliases",
+   "entityId": "wd:Q6085915"
+  },
+  {
+   "index": 28,
+   "text": "Cevdet Anday",
+   "from": "tr-aliases",
+   "entityId": "wd:Q965750"
+  },
+  {
+   "index": 28,
+   "text": "M.Cevdet Anday",
+   "from": "tr-aliases",
+   "entityId": "wd:Q965750"
+  },
+  {
+   "index": 40,
+   "text": "Mehmet Rıfat Ilgaz",
+   "from": "tr-aliases",
+   "entityId": "wd:Q982414"
+  }
+ ],
+ "edb-romanci": [
+  {
+   "index": 16,
+   "text": "Mehmet Nusret Nesin",
+   "from": "tr-aliases",
+   "entityId": "wd:Q327261"
+  },
+  {
+   "index": 16,
+   "text": "Vedia Nesin",
+   "from": "tr-aliases",
+   "entityId": "wd:Q327261"
+  },
+  {
+   "index": 41,
+   "text": "Mehmet Rıfat Ilgaz",
+   "from": "tr-aliases",
+   "entityId": "wd:Q982414"
+  },
+  {
+   "index": 1,
+   "text": "S. Ali",
+   "from": "tr-aliases",
+   "entityId": "wd:Q982838"
+  }
+ ],
+ "edb-roman": [
+  {
+   "index": 14,
+   "text": "9. Hariciye Koğuşu",
+   "from": "tr-aliases",
+   "entityId": "wd:Q6033724"
+  }
+ ],
+ "sin-yesilcam": [
+  {
+   "index": 10,
+   "text": "Suna Akın",
+   "from": "tr-aliases",
+   "entityId": "wd:Q468418"
+  },
+  {
+   "index": 29,
+   "text": "Aliye Dilligil Rona",
+   "from": "tr-aliases",
+   "entityId": "wd:Q4727547"
+  },
+  {
+   "index": 0,
+   "text": "Ali Kemal Sunal",
+   "from": "tr-aliases",
+   "entityId": "wd:Q735585"
+  },
+  {
+   "index": 12,
+   "text": "Mehmet Sadrettin Alışık",
+   "from": "tr-aliases",
+   "entityId": "wd:Q7398100"
+  }
+ ],
+ "sin-dizi": [
+  {
+   "index": 9,
+   "text": "Diriliş",
+   "from": "tr-aliases",
+   "entityId": "wd:Q18338011"
+  },
+  {
+   "index": 47,
+   "text": "Elif dizisi",
+   "from": "tr-aliases",
+   "entityId": "wd:Q19611103"
+  },
+  {
+   "index": 52,
+   "text": "Şahsiyet dizi",
+   "from": "tr-aliases",
+   "entityId": "wd:Q52152174"
+  },
+  {
+   "index": 52,
+   "text": "Şahsiyet dizisi",
+   "from": "tr-aliases",
+   "entityId": "wd:Q52152174"
+  },
+  {
+   "index": 27,
+   "text": "7 Numara",
+   "from": "tr-aliases",
+   "entityId": "wd:Q6100086"
+  },
+  {
+   "index": 3,
+   "text": "Ezel Dizisi",
+   "from": "tr-aliases",
+   "entityId": "wd:Q840657"
+  }
+ ],
+ "sin-yonetmen": [
+  {
+   "index": 16,
+   "text": "Ömer Celâl Kavur",
+   "from": "tr-aliases",
+   "entityId": "wd:Q3040561"
+  },
+  {
+   "index": 9,
+   "text": "Lütfi Ö. Akad",
+   "from": "tr-aliases",
+   "entityId": "wd:Q3176600"
+  },
+  {
+   "index": 9,
+   "text": "Lütfü Akad",
+   "from": "tr-aliases",
+   "entityId": "wd:Q3176600"
+  },
+  {
+   "index": 9,
+   "text": "Ö. Lütfi Akad",
+   "from": "tr-aliases",
+   "entityId": "wd:Q3176600"
+  },
+  {
+   "index": 9,
+   "text": "Ö. Lütfü Akad",
+   "from": "tr-aliases",
+   "entityId": "wd:Q3176600"
+  },
+  {
+   "index": 9,
+   "text": "Ömer Lütfü Akad",
+   "from": "tr-aliases",
+   "entityId": "wd:Q3176600"
+  },
+  {
+   "index": 17,
+   "text": "Şerif Adak Gören",
+   "from": "tr-aliases",
+   "entityId": "wd:Q388991"
+  },
+  {
+   "index": 24,
+   "text": "Ali Habib Özgentürk",
+   "from": "tr-aliases",
+   "entityId": "wd:Q4053721"
+  },
+  {
+   "index": 8,
+   "text": "Atıf Yılmaz Batıbeki",
+   "from": "tr-aliases",
+   "entityId": "wd:Q758354"
+  },
+  {
+   "index": 8,
+   "text": "Batıbeki, Atıf Yılmaz",
+   "from": "tr-aliases",
+   "entityId": "wd:Q758354"
+  },
+  {
+   "index": 10,
+   "text": "İsmail Metin Erksan",
+   "from": "tr-aliases",
+   "entityId": "wd:Q936089"
+  }
+ ],
+ "sin-film": [
+  {
+   "index": 20,
+   "text": "3 maymun",
+   "from": "tr-aliases",
+   "entityId": "wd:Q2352649"
+  },
+  {
+   "index": 54,
+   "text": "Kardeşim Benim 1",
+   "from": "en",
+   "entityId": "wd:Q23817412"
+  },
+  {
+   "index": 9,
+   "text": "Ayla: The Daughter of War",
+   "from": "en",
+   "entityId": "wd:Q31193403"
+  },
+  {
+   "index": 53,
+   "text": "Kv ırak",
+   "from": "tr-aliases",
+   "entityId": "wd:Q611152"
+  },
+  {
+   "index": 24,
+   "text": "Mr. Muhsin",
+   "from": "en",
+   "entityId": "wd:Q6929007"
+  },
+  {
+   "index": 31,
+   "text": "Yahsi Bati - The Ottoman Cowboys",
+   "from": "en",
+   "entityId": "wd:Q8046967"
+  }
+ ],
+ "sin-oyuncu": [
+  {
+   "index": 39,
+   "text": "Mert Demir",
+   "from": "tr-aliases",
+   "entityId": "wd:Q122445699"
+  },
+  {
+   "index": 39,
+   "text": "Ramazan Demir",
+   "from": "tr-aliases",
+   "entityId": "wd:Q122445699"
+  },
+  {
+   "index": 5,
+   "text": "Halit Ahmet Ergenç",
+   "from": "tr-aliases",
+   "entityId": "wd:Q1259496"
+  },
+  {
+   "index": 30,
+   "text": "Bergüzar Gökçe Korel",
+   "from": "tr-aliases",
+   "entityId": "wd:Q1271784"
+  },
+  {
+   "index": 30,
+   "text": "Bergüzar Korel Ergenç",
+   "from": "tr-aliases",
+   "entityId": "wd:Q1271784"
+  },
+  {
+   "index": 6,
+   "text": "Hatice Tuba Büyüküstün",
+   "from": "tr-aliases",
+   "entityId": "wd:Q253401"
+  },
+  {
+   "index": 14,
+   "text": "Leyla Hazal Kaya",
+   "from": "tr-aliases",
+   "entityId": "wd:Q270709"
+  },
+  {
+   "index": 14,
+   "text": "Leyla Hazal Kaya Atay",
+   "from": "tr-aliases",
+   "entityId": "wd:Q270709"
+  },
+  {
+   "index": 3,
+   "text": "Nihat Haluk Bilginer",
+   "from": "tr-aliases",
+   "entityId": "wd:Q470210"
+  },
+  {
+   "index": 18,
+   "text": "Meriem Sarah Uzerli",
+   "from": "tr-aliases",
+   "entityId": "wd:Q77039"
+  },
+  {
+   "index": 18,
+   "text": "Meryem Sarah Uzerli",
+   "from": "tr-aliases",
+   "entityId": "wd:Q77039"
+  },
+  {
+   "index": 24,
+   "text": "Fahriye Evcen Özçivit",
+   "from": "tr-aliases",
+   "entityId": "wd:Q77665"
+  }
+ ],
+ "muz-pop": [
+  {
+   "index": 49,
+   "text": "Sırrı Murat Dalkılıç",
+   "from": "tr-aliases",
+   "entityId": "wd:Q12842317"
+  },
+  {
+   "index": 16,
+   "text": "Kayahan Açar",
+   "from": "tr-aliases",
+   "entityId": "wd:Q1347777"
+  },
+  {
+   "index": 4,
+   "text": "Sertap Erener",
+   "from": "tr-aliases",
+   "entityId": "wd:Q193534"
+  },
+  {
+   "index": 20,
+   "text": "Edis Görgülü",
+   "from": "tr-aliases",
+   "entityId": "wd:Q19611078"
+  },
+  {
+   "index": 2,
+   "text": "Ayşe Ajda Pekkan",
+   "from": "tr-aliases",
+   "entityId": "wd:Q237378"
+  },
+  {
+   "index": 8,
+   "text": "Gülşen Bayraktar",
+   "from": "tr-aliases",
+   "entityId": "wd:Q288019"
+  },
+  {
+   "index": 8,
+   "text": "Gülşen Çolakoğlu",
+   "from": "tr-aliases",
+   "entityId": "wd:Q288019"
+  },
+  {
+   "index": 17,
+   "text": "Nilüfer Yumlu",
+   "from": "tr-aliases",
+   "entityId": "wd:Q437231"
+  },
+  {
+   "index": 25,
+   "text": "Bengü Erden",
+   "from": "tr-aliases",
+   "entityId": "wd:Q463541"
+  },
+  {
+   "index": 12,
+   "text": "Sıla Gencoğlu",
+   "from": "tr-aliases",
+   "entityId": "wd:Q463834"
+  },
+  {
+   "index": 36,
+   "text": "Ferhan Nil Karaibrahimgil Erener",
+   "from": "tr-aliases",
+   "entityId": "wd:Q469778"
+  },
+  {
+   "index": 38,
+   "text": "Fergan Mirkelam",
+   "from": "tr-aliases",
+   "entityId": "wd:Q6098865"
+  },
+  {
+   "index": 40,
+   "text": "Mehmet Yaşar Günaçgün",
+   "from": "tr-aliases",
+   "entityId": "wd:Q6099015"
+  },
+  {
+   "index": 40,
+   "text": "Yaşar Günaçgün",
+   "from": "tr-aliases",
+   "entityId": "wd:Q6099015"
+  }
+ ],
+ "muz-rock": [
+  {
+   "index": 3,
+   "text": "Muhtar Cem Karaca",
+   "from": "tr-aliases",
+   "entityId": "wd:Q1053260"
+  },
+  {
+   "index": 39,
+   "text": "Yavuz Hilmi Çetin",
+   "from": "tr-aliases",
+   "entityId": "wd:Q4022607"
+  },
+  {
+   "index": 2,
+   "text": "Mehmet Barış Manço",
+   "from": "tr-aliases",
+   "entityId": "wd:Q442656"
+  }
+ ],
+ "muz-rap": [
+  {
+   "index": 5,
+   "text": "Ender Eroğlu",
+   "from": "tr-aliases",
+   "entityId": "wd:Q21606972"
+  }
+ ],
+ "spor-hoca": [
+  {
+   "index": 5,
+   "text": "Kazım Ersun Yanal",
+   "from": "tr-aliases",
+   "entityId": "wd:Q1362422"
+  },
+  {
+   "index": 11,
+   "text": "Hakkı Tolunay Kafkas",
+   "from": "tr-aliases",
+   "entityId": "wd:Q1378780"
+  },
+  {
+   "index": 3,
+   "text": "Abdullah Mucib Avcı",
+   "from": "tr-aliases",
+   "entityId": "wd:Q26532"
+  }
+ ],
+ "spor-tesis": [
+  {
+   "index": 22,
+   "text": "Hatay Arena",
+   "from": "tr-aliases",
+   "entityId": "wd:Q107540426"
+  },
+  {
+   "index": 25,
+   "text": "Denizli Atatürk Stadı",
+   "from": "tr-aliases",
+   "entityId": "wd:Q1187869"
+  },
+  {
+   "index": 8,
+   "text": "Alsancak Stadyumu",
+   "from": "tr-aliases",
+   "entityId": "wd:Q1543487"
+  },
+  {
+   "index": 8,
+   "text": "Alsancak Stadı",
+   "from": "tr-aliases",
+   "entityId": "wd:Q1543487"
+  },
+  {
+   "index": 8,
+   "text": "Altay Alsancak Stadı",
+   "from": "tr-aliases",
+   "entityId": "wd:Q1543487"
+  },
+  {
+   "index": 8,
+   "text": "İzmir Alsancak Stadyumu",
+   "from": "tr-aliases",
+   "entityId": "wd:Q1543487"
+  },
+  {
+   "index": 8,
+   "text": "İzmir Alsancak Stadı",
+   "from": "tr-aliases",
+   "entityId": "wd:Q1543487"
+  },
+  {
+   "index": 15,
+   "text": "Kalyon Stadyumu",
+   "from": "tr-aliases",
+   "entityId": "wd:Q17512849"
+  },
+  {
+   "index": 3,
+   "text": "Olimpiyat Stadyumu",
+   "from": "tr-aliases",
+   "entityId": "wd:Q221122"
+  },
+  {
+   "index": 5,
+   "text": "Bursaspor Timsah Arena",
+   "from": "tr-aliases",
+   "entityId": "wd:Q4818017"
+  },
+  {
+   "index": 5,
+   "text": "Timsah Arena Stadı",
+   "from": "tr-aliases",
+   "entityId": "wd:Q4818017"
+  },
+  {
+   "index": 14,
+   "text": "Yeni Antalya Stadyumu",
+   "from": "tr-aliases",
+   "entityId": "wd:Q7005353"
+  },
+  {
+   "index": 11,
+   "text": "Konya Büyükşehir Stadyumu",
+   "from": "tr-aliases",
+   "entityId": "wd:Q7009690"
+  },
+  {
+   "index": 11,
+   "text": "Yeni Konya Stadyumu",
+   "from": "tr-aliases",
+   "entityId": "wd:Q7009690"
+  }
+ ],
+ "gun-banka": [
+  {
+   "index": 10,
+   "text": "ING Bank",
+   "from": "tr-aliases",
+   "entityId": "wd:Q12811293"
+  },
+  {
+   "index": 10,
+   "text": "ING Bank A.Ş.",
+   "from": "tr-aliases",
+   "entityId": "wd:Q12811293"
+  },
+  {
+   "index": 10,
+   "text": "ING Bank Türkiye",
+   "from": "tr-aliases",
+   "entityId": "wd:Q12811293"
+  },
+  {
+   "index": 10,
+   "text": "ING Türkiye",
+   "from": "tr-aliases",
+   "entityId": "wd:Q12811293"
+  },
+  {
+   "index": 7,
+   "text": "QNB Bank",
+   "from": "tr-aliases",
+   "entityId": "wd:Q1416237"
+  },
+  {
+   "index": 7,
+   "text": "QNB Türkiye",
+   "from": "tr-aliases",
+   "entityId": "wd:Q1416237"
+  },
+  {
+   "index": 11,
+   "text": "HSBC Bank A.Ş.",
+   "from": "tr-aliases",
+   "entityId": "wd:Q1565906"
+  },
+  {
+   "index": 27,
+   "text": "Aktif Yatırım Bankası",
+   "from": "tr-aliases",
+   "entityId": "wd:Q18712731"
+  },
+  {
+   "index": 25,
+   "text": "Enpara Bank",
+   "from": "tr-aliases",
+   "entityId": "wd:Q31189787"
+  },
+  {
+   "index": 25,
+   "text": "Enpara Bank A.Ş.",
+   "from": "tr-aliases",
+   "entityId": "wd:Q31189787"
+  },
+  {
+   "index": 25,
+   "text": "Enpara Bank Anonim Şirketi",
+   "from": "tr-aliases",
+   "entityId": "wd:Q31189787"
+  },
+  {
+   "index": 25,
+   "text": "Enpara.com",
+   "from": "tr-aliases",
+   "entityId": "wd:Q31189787"
+  },
+  {
+   "index": 2,
+   "text": "Garanti Bank",
+   "from": "tr-aliases",
+   "entityId": "wd:Q322962"
+  },
+  {
+   "index": 2,
+   "text": "Garanti Bankası",
+   "from": "tr-aliases",
+   "entityId": "wd:Q322962"
+  },
+  {
+   "index": 2,
+   "text": "Garanti Bankası T.A.Ş",
+   "from": "tr-aliases",
+   "entityId": "wd:Q322962"
+  },
+  {
+   "index": 2,
+   "text": "Garanti Mortgage",
+   "from": "tr-aliases",
+   "entityId": "wd:Q322962"
+  },
+  {
+   "index": 2,
+   "text": "T. Garanti Bankası A.Ş.",
+   "from": "tr-aliases",
+   "entityId": "wd:Q322962"
+  },
+  {
+   "index": 3,
+   "text": "Akbank T.A.Ş",
+   "from": "tr-aliases",
+   "entityId": "wd:Q416624"
+  },
+  {
+   "index": 30,
+   "text": "T.C. Merkez Bankası",
+   "from": "tr-aliases",
+   "entityId": "wd:Q580829"
+  },
+  {
+   "index": 30,
+   "text": "Türkiye Cumhuriyeti Merkez Bankası",
+   "from": "tr-aliases",
+   "entityId": "wd:Q580829"
+  },
+  {
+   "index": 30,
+   "text": "Türkiye Merkez Bankası",
+   "from": "tr-aliases",
+   "entityId": "wd:Q580829"
+  },
+  {
+   "index": 19,
+   "text": "Kuveyt Turk Katılım",
+   "from": "tr-aliases",
+   "entityId": "wd:Q6036058"
+  },
+  {
+   "index": 21,
+   "text": "Finans Katılım",
+   "from": "tr-aliases",
+   "entityId": "wd:Q6073140"
+  },
+  {
+   "index": 0,
+   "text": "T.C Ziraat Bankası",
+   "from": "tr-aliases",
+   "entityId": "wd:Q696003"
+  },
+  {
+   "index": 0,
+   "text": "T.C. Ziraat Bankası A.Ş.",
+   "from": "tr-aliases",
+   "entityId": "wd:Q696003"
+  },
+  {
+   "index": 0,
+   "text": "TC Ziraat Bank",
+   "from": "tr-aliases",
+   "entityId": "wd:Q696003"
+  },
+  {
+   "index": 0,
+   "text": "TC Zirat Bankası",
+   "from": "tr-aliases",
+   "entityId": "wd:Q696003"
+  },
+  {
+   "index": 0,
+   "text": "Türkiye Cumuriyeti Ziraat Bankası",
+   "from": "tr-aliases",
+   "entityId": "wd:Q696003"
+  },
+  {
+   "index": 0,
+   "text": "Ziraat Bank",
+   "from": "tr-aliases",
+   "entityId": "wd:Q696003"
+  },
+  {
+   "index": 0,
+   "text": "Ziraat Banka",
+   "from": "tr-aliases",
+   "entityId": "wd:Q696003"
+  },
+  {
+   "index": 0,
+   "text": "Zirat bankası",
+   "from": "tr-aliases",
+   "entityId": "wd:Q696003"
+  },
+  {
+   "index": 4,
+   "text": "Yapı ve Kredi Bankası",
+   "from": "tr-aliases",
+   "entityId": "wd:Q8049138"
+  },
+  {
+   "index": 1,
+   "text": "Türkiye İş Bankası A.Ş.",
+   "from": "tr-aliases",
+   "entityId": "wd:Q909613"
+  }
+ ],
+ "gun-kanal": [
+  {
+   "index": 13,
+   "text": "NTV Avrupa",
+   "from": "tr-aliases",
+   "entityId": "wd:Q1961596"
+  },
+  {
+   "index": 13,
+   "text": "NTV HD",
+   "from": "tr-aliases",
+   "entityId": "wd:Q1961596"
+  },
+  {
+   "index": 13,
+   "text": "NTV Radyo ve Televizyon Yayıncılığı A.Ş.",
+   "from": "tr-aliases",
+   "entityId": "wd:Q1961596"
+  },
+  {
+   "index": 13,
+   "text": "NTV Türkiye",
+   "from": "tr-aliases",
+   "entityId": "wd:Q1961596"
+  },
+  {
+   "index": 38,
+   "text": "TRT Turizm Belgesel",
+   "from": "tr-aliases",
+   "entityId": "wd:Q2406952"
+  },
+  {
+   "index": 20,
+   "text": "Ülke TV HD",
+   "from": "tr-aliases",
+   "entityId": "wd:Q6083885"
+  },
+  {
+   "index": 20,
+   "text": "Ülke Televizyonu",
+   "from": "tr-aliases",
+   "entityId": "wd:Q6083885"
+  },
+  {
+   "index": 30,
+   "text": "DMAX Türkiye",
+   "from": "tr-aliases",
+   "entityId": "wd:Q61073608"
+  }
+ ],
+ "gun-gazete": [
+  {
+   "index": 27,
+   "text": "Bugün Gazetesi",
+   "from": "tr-aliases",
+   "entityId": "wd:Q1002600"
+  },
+  {
+   "index": 5,
+   "text": "Posta gazetesi",
+   "from": "tr-aliases",
+   "entityId": "wd:Q1543309"
+  },
+  {
+   "index": 0,
+   "text": "Hürriyet Haber Ajansı",
+   "from": "tr-aliases",
+   "entityId": "wd:Q327147"
+  },
+  {
+   "index": 0,
+   "text": "Hürriyet e.yasam",
+   "from": "tr-aliases",
+   "entityId": "wd:Q327147"
+  },
+  {
+   "index": 0,
+   "text": "Hürriyet gazetesi",
+   "from": "tr-aliases",
+   "entityId": "wd:Q327147"
+  },
+  {
+   "index": 0,
+   "text": "hurriyet.com.tr",
+   "from": "tr-aliases",
+   "entityId": "wd:Q327147"
+  },
+  {
+   "index": 17,
+   "text": "Yeniçağ Gazetesi",
+   "from": "tr-aliases",
+   "entityId": "wd:Q3572167"
+  },
+  {
+   "index": 3,
+   "text": "Sözcü Gazetesi",
+   "from": "tr-aliases",
+   "entityId": "wd:Q4121023"
+  },
+  {
+   "index": 1,
+   "text": "Sabah gazetesi",
+   "from": "tr-aliases",
+   "entityId": "wd:Q574575"
+  },
+  {
+   "index": 13,
+   "text": "Gazete Vatan",
+   "from": "tr-aliases",
+   "entityId": "wd:Q763682"
+  },
+  {
+   "index": 13,
+   "text": "Vatan Gazetesi",
+   "from": "tr-aliases",
+   "entityId": "wd:Q763682"
+  },
+  {
+   "index": 15,
+   "text": "Birgün Gazetesi",
+   "from": "tr-aliases",
+   "entityId": "wd:Q864960"
+  }
+ ],
+ "gun-market": [
+  {
+   "index": 0,
+   "text": "Bim Birleşik Mağazalar A.Ş.",
+   "from": "tr-aliases",
+   "entityId": "wd:Q1022075"
+  },
+  {
+   "index": 20,
+   "text": "Tesco Kipa",
+   "from": "tr-aliases",
+   "entityId": "wd:Q218006"
+  }
+ ],
+ "gun-universite": [
+  {
+   "index": 12,
+   "text": "Yıldız Üniversitesi",
+   "from": "tr-aliases",
+   "entityId": "wd:Q1093258"
+  },
+  {
+   "index": 10,
+   "text": "9 Eylül Üniversitesi",
+   "from": "tr-aliases",
+   "entityId": "wd:Q1235258"
+  },
+  {
+   "index": 10,
+   "text": "İzmir Dokuz Eylül Üniversitesi",
+   "from": "tr-aliases",
+   "entityId": "wd:Q1235258"
+  },
+  {
+   "index": 22,
+   "text": "Galatasaray Eğitim Öğretim Kurumu",
+   "from": "tr-aliases",
+   "entityId": "wd:Q1491731"
+  },
+  {
+   "index": 22,
+   "text": "Galatasaray Üniversitesi Mezunlar Derneği",
+   "from": "tr-aliases",
+   "entityId": "wd:Q1491731"
+  },
+  {
+   "index": 13,
+   "text": "Gazi University",
+   "from": "tr-aliases",
+   "entityId": "wd:Q1496662"
+  },
+  {
+   "index": 13,
+   "text": "Gazi Üniversitesi Gazi Konser Salonu",
+   "from": "tr-aliases",
+   "entityId": "wd:Q1496662"
+  },
+  {
+   "index": 5,
+   "text": "T.C. Hacettepe Üniversitesi",
+   "from": "tr-aliases",
+   "entityId": "wd:Q1567050"
+  },
+  {
+   "index": 19,
+   "text": "Konya Selçuk Üniversitesi",
+   "from": "tr-aliases",
+   "entityId": "wd:Q1627814"
+  },
+  {
+   "index": 20,
+   "text": "Antalya Akdeniz Üniversitesi",
+   "from": "tr-aliases",
+   "entityId": "wd:Q169939"
+  },
+  {
+   "index": 3,
+   "text": "İstanbul Darülfünunu",
+   "from": "tr-aliases",
+   "entityId": "wd:Q192964"
+  },
+  {
+   "index": 23,
+   "text": "Mimar Sinan Üniversitesi",
+   "from": "tr-aliases",
+   "entityId": "wd:Q1936057"
+  },
+  {
+   "index": 23,
+   "text": "Mimar Sinan Üniversitesi Güzel Sanatlar Fakültesi",
+   "from": "tr-aliases",
+   "entityId": "wd:Q1936057"
+  },
+  {
+   "index": 32,
+   "text": "Çankaya University",
+   "from": "tr-aliases",
+   "entityId": "wd:Q272614"
+  },
+  {
+   "index": 32,
+   "text": "Çankaya Üniversitesi Balgat Kampüsü",
+   "from": "tr-aliases",
+   "entityId": "wd:Q272614"
+  },
+  {
+   "index": 32,
+   "text": "Çankaya Üniversitesi Turkuaz Kampüsü",
+   "from": "tr-aliases",
+   "entityId": "wd:Q272614"
+  },
+  {
+   "index": 32,
+   "text": "Çankaya Üniversitesi Yeni Kampüsü",
+   "from": "tr-aliases",
+   "entityId": "wd:Q272614"
+  },
+  {
+   "index": 18,
+   "text": "Uludağ Üniversitesi",
+   "from": "tr-aliases",
+   "entityId": "wd:Q3247377"
+  },
+  {
+   "index": 35,
+   "text": "Osmangazi universitesi",
+   "from": "tr-aliases",
+   "entityId": "wd:Q3306835"
+  },
+  {
+   "index": 17,
+   "text": "Trabzon Teknik Üniversitesi",
+   "from": "tr-aliases",
+   "entityId": "wd:Q4823749"
+  },
+  {
+   "index": 14,
+   "text": "Anadolu Üniversitesi Açık Öğretim Sistemi",
+   "from": "tr-aliases",
+   "entityId": "wd:Q483758"
+  },
+  {
+   "index": 14,
+   "text": "Eskişehir Anadolu Üniversitesi",
+   "from": "tr-aliases",
+   "entityId": "wd:Q483758"
+  },
+  {
+   "index": 44,
+   "text": "Bezmiâlem Üniversitesi",
+   "from": "tr-aliases",
+   "entityId": "wd:Q6082806"
+  },
+  {
+   "index": 6,
+   "text": "Bilkent University",
+   "from": "tr-aliases",
+   "entityId": "wd:Q861904"
+  },
+  {
+   "index": 6,
+   "text": "İhsan Doğramacı Bilkent Üniversitesi",
+   "from": "tr-aliases",
+   "entityId": "wd:Q861904"
+  }
+ ]
+}

@@ -95,7 +95,7 @@ export function createResultsScreen({ onAgain, onHome }) {
       $('res-deep').innerHTML = d
         ? `<h3>En derin cevabın</h3>${tierBadge(d.tier)}<p class="ans">${esc(d.answer.text)}</p>
            <p class="dq">${esc(d.question.prompt)}</p>
-           <p class="dq">${d.source === 'model' ? 'Tahmin' : 'Popülerlik'} ${statHTML(d)} · ${d.total} cevap arasında en nadir ${d.rarityRank}.</p>`
+           <p class="dq">${d.pct == null ? 'Tahmin' : 'Popülerlik'} ${statHTML(d)} · ${d.total} cevap arasında en nadir ${d.rarityRank}.</p>`
         : `<h3>En derin cevabın</h3><p class="dq">Bu dalışta doğru cevap yok. Bir dahakine en az bir cevap yakala.</p>`;
 
       // Tier bars (and timeouts).

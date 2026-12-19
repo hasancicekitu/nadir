@@ -26,7 +26,7 @@
 // the stats of existing ones, and nothing is computed from the rest of the pool.
 
 import { TIERS } from '../config.js';
-import { tierFor, depthFor } from '../core/scoring.js';
+import { tierFor, depthFor, tierEstimateStat, hasTierEstimate } from '../core/scoring.js';
 
 export const DATASET_FORMAT = 'nadir-rarity-runtime/1';
 
@@ -107,18 +107,32 @@ export class ExperimentalProvider {
   get(question, answerIndex) {
     const a = question.answers[answerIndex];
     const entry = this.dataset.questions[question.id]?.[answerIndex];
-    const editorial = tierFor(a.pop, this.tiers);
+    // an answer added later has a tier estimate instead of an editorial percentage
+    const tierOnly = hasTierEstimate(a) ? tierEstimateStat(a, this.tiers) : null;
+    const editorial = tierOnly ? this.tiers.find((t) => t.id === tierOnly.tierId) : tierFor(a.pop, this.tiers);
     const d = decide(entry, a.text, editorial.id, this.policy);
     // rawTier: the model's own estimate before any policy (null = no estimate), kept for comparison
     const model = { datasetVersion: this.version, use: d.use, reason: d.reason, confidence: entry ? CONFIDENCE[entry[2]] : null, rawTier: entry ? entry[1] : null };
     if (d.use === 'editorial') {
-      // the editorial estimate, labelled exactly as in Classic
+      // the editorial estimate (or the added answer's tier estimate), labelled exactly as in Classic
+      if (tierOnly) return { ...tierOnly, rarity: tierOnly.depth, model };
       return { pct: a.pop, source: 'estimate', sampleSize: null, rarity: depthFor(a.pop, this.tiers), model };
     }
     const tier = this.tiers.find((t) => t.id === d.tier);
     const depth = d.depth ?? bandMiddle(tier);
     return { pct: null, source: 'model', sampleSize: null, tierId: tier.id, depth, rarity: depth, model };
   }
+}
+
+/**
+ * Which answer bank the session loads. Production unless, on a local host with ?dev, the URL
+ * asks for the staging bank (?dev&bank=staging): an expanded bank under review, never served
+ * to players.
+ */
+export function resolveBank(rarityConfig, { search = '', hostname = '' } = {}) {
+  const { dev } = resolveRarityMode(rarityConfig, { search, hostname });
+  const staging = dev && new URLSearchParams(search).get('bank') === 'staging';
+  return staging ? { name: 'staging', baseUrl: rarityConfig.stagingBank ?? './staging/bank/' } : { name: 'production', baseUrl: './data/' };
 }
 
 /** Which scoring the session uses. Dev switch only with ?dev on a local host. */

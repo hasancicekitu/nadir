@@ -25,8 +25,11 @@ export const confidenceLabel = (c) => CONF_TR[c] ?? '—';
  * Everything else is pctHTML, unchanged.
  */
 export function statHTML(row, tiers = TIERS) {
-  if (row.source !== 'model') return pctHTML(row.pct, row.source, row.sampleSize);
+  if (row.source !== 'model' && row.source !== 'tier-estimate') return pctHTML(row.pct, row.source, row.sampleSize);
   const t = row.tier ?? tiers.find((x) => x.id === row.tierId); // a round carries its tier; a provider row its tierId
+  if (row.source === 'tier-estimate') {
+    return `<span class="pct model">${esc(t?.name ?? '—')}</span><span class="est model" title="Yeni eklenen cevap: kanıta dayalı kademe tahmini; oyuncu verisi değil">tahmini kademe</span>`;
+  }
   return `<span class="pct model">${esc(t?.name ?? '—')}</span><span class="est model" title="Deneysel tanınırlık modeli; oyuncu yüzdesi değil">deneysel model</span>`;
 }
 
@@ -102,7 +105,12 @@ export function feedbackHTML(round, { provider, tiers = TIERS, lives = null, mod
         <h2 class="tier-name">${esc(t.name)}</h2>
         <p class="pts">+${t.points} puan <small>${esc(metres(round.depth))} derinlik</small></p>
       </div>`;
-    why = round.source === 'model' ? `
+    why = round.source === 'tier-estimate' ? `
+      <dl class="steps">
+        <div><dt>Tahmin</dt><dd>${statHTML(round, tiers)}</dd></div>
+        <div><dt>Dayanak</dt><dd>yeni eklenen cevap · tanınırlık kanıtı → ${esc(t.name)}</dd></div>
+        <div><dt>Puan</dt><dd>${t.points}</dd></div>
+      </dl>` : round.source === 'model' ? `
       <dl class="steps">
         <div><dt>Tahmin</dt><dd>${statHTML(round, tiers)}</dd></div>
         <div><dt>Dayanak</dt><dd>tanınırlık modeli · güven ${esc(confidenceLabel(round.model?.confidence))} → ${esc(t.name)}</dd></div>

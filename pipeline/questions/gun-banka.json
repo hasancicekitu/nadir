@@ -1,0 +1,58 @@
+{
+  "id": "gun-banka",
+  "bankQuestionId": "gun-banka",
+  "batch": "expansion-v1",
+  "prompt": "Türkiye’de faaliyet göstermiş (bugün ya da geçmişte) bir banka söyle.",
+  "category": "gundelik",
+  "origin": "tr",
+  "setType": "curated",
+  "pattern": "bank",
+  "profile": "organization",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-bank",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "requireArticle": "trwiki",
+      "match": [
+        {
+          "p": "P31",
+          "via": {
+            "p": "P279*",
+            "v": "Q22687"
+          }
+        },
+        {
+          "p": "P17",
+          "v": "Q43"
+        }
+      ]
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": [
+    {
+      "id": "is-bank",
+      "rule": "isa",
+      "any": [
+        "bank"
+      ],
+      "onFail": "reject",
+      "onMissing": "review",
+      "label": "Banka"
+    }
+  ]
+}

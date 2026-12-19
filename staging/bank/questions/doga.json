@@ -1,0 +1,5301 @@
+{
+ "category": "doga",
+ "questions": [
+  {
+   "id": "doga-nehir",
+   "prompt": "Türkiye’de bir nehir ya da ırmak söyle.",
+   "setType": "curated",
+   "pattern": "river",
+   "popSource": "estimate",
+   "suffixes": [
+    "nehri",
+    "ırmağı",
+    "çayı",
+    "suyu"
+   ],
+   "answers": [
+    {
+     "text": "Kızılırmak",
+     "aliases": [],
+     "pop": 35.28,
+     "note": "Tamamı Türkiye sınırları içinde kalan en uzun nehir."
+    },
+    {
+     "text": "Fırat",
+     "aliases": [],
+     "pop": 14.33
+    },
+    {
+     "text": "Dicle",
+     "aliases": [],
+     "pop": 8.45
+    },
+    {
+     "text": "Sakarya",
+     "aliases": [],
+     "pop": 5.82
+    },
+    {
+     "text": "Yeşilırmak",
+     "aliases": [],
+     "pop": 4.35
+    },
+    {
+     "text": "Seyhan",
+     "aliases": [],
+     "pop": 3.43
+    },
+    {
+     "text": "Ceyhan",
+     "aliases": [],
+     "pop": 2.81
+    },
+    {
+     "text": "Meriç",
+     "aliases": [],
+     "pop": 2.36
+    },
+    {
+     "text": "Büyük Menderes",
+     "aliases": [],
+     "pop": 2.02
+    },
+    {
+     "text": "Gediz",
+     "aliases": [],
+     "pop": 1.76
+    },
+    {
+     "text": "Küçük Menderes",
+     "aliases": [],
+     "pop": 1.56
+    },
+    {
+     "text": "Aras",
+     "aliases": [],
+     "pop": 1.39
+    },
+    {
+     "text": "Çoruh",
+     "aliases": [],
+     "pop": 1.25
+    },
+    {
+     "text": "Asi",
+     "aliases": [],
+     "pop": 1.14
+    },
+    {
+     "text": "Göksu",
+     "aliases": [],
+     "pop": 1.04
+    },
+    {
+     "text": "Dalaman Çayı",
+     "aliases": [],
+     "pop": 0.95
+    },
+    {
+     "text": "Manavgat Çayı",
+     "aliases": [
+      "Manavgat"
+     ],
+     "pop": 0.88
+    },
+    {
+     "text": "Köprüçay",
+     "aliases": [],
+     "pop": 0.82
+    },
+    {
+     "text": "Kelkit",
+     "aliases": [],
+     "pop": 0.76
+    },
+    {
+     "text": "Murat",
+     "aliases": [],
+     "pop": 0.71
+    },
+    {
+     "text": "Zap",
+     "aliases": [],
+     "pop": 0.67
+    },
+    {
+     "text": "Susurluk",
+     "aliases": [],
+     "pop": 0.63
+    },
+    {
+     "text": "Bakırçay",
+     "aliases": [],
+     "pop": 0.59
+    },
+    {
+     "text": "Filyos",
+     "aliases": [],
+     "pop": 0.56
+    },
+    {
+     "text": "Ergene",
+     "aliases": [],
+     "pop": 0.53
+    },
+    {
+     "text": "Porsuk",
+     "aliases": [],
+     "pop": 0.51
+    },
+    {
+     "text": "Simav",
+     "aliases": [],
+     "pop": 0.48
+    },
+    {
+     "text": "Gökırmak",
+     "aliases": [],
+     "pop": 0.46
+    },
+    {
+     "text": "Delice",
+     "aliases": [],
+     "pop": 0.44
+    },
+    {
+     "text": "Tunca",
+     "aliases": [],
+     "pop": 0.42
+    },
+    {
+     "text": "Botan",
+     "aliases": [],
+     "pop": 0.4
+    },
+    {
+     "text": "Bartın Çayı",
+     "aliases": [],
+     "pop": 0.38
+    },
+    {
+     "text": "Eşen Çayı",
+     "aliases": [],
+     "pop": 0.37
+    },
+    {
+     "text": "Aksu",
+     "aliases": [],
+     "pop": 0.36
+    },
+    {
+     "text": "Harşit",
+     "aliases": [],
+     "pop": 0.34
+    },
+    {
+     "text": "Kura",
+     "aliases": [],
+     "pop": 0.33
+    },
+    {
+     "text": "Melet",
+     "aliases": [],
+     "pop": 0.32
+    },
+    {
+     "text": "Karasu",
+     "aliases": [],
+     "pop": 0.31
+    },
+    {
+     "text": "Biga Çayı",
+     "aliases": [],
+     "pop": 0.3
+    },
+    {
+     "text": "Hurman Çayı",
+     "aliases": [
+      "Hurman"
+     ],
+     "pop": 0.29
+    }
+   ]
+  },
+  {
+   "id": "doga-gol",
+   "prompt": "Türkiye’de bir göl söyle.",
+   "setType": "curated",
+   "pattern": "lake",
+   "popSource": "estimate",
+   "suffixes": [
+    "gölü"
+   ],
+   "answers": [
+    {
+     "text": "Van Gölü",
+     "aliases": [],
+     "pop": 35.6,
+     "note": "Türkiye’nin en büyük gölü; sodalı suyuyla ünlü."
+    },
+    {
+     "text": "Tuz Gölü",
+     "aliases": [],
+     "pop": 14.46
+    },
+    {
+     "text": "Salda Gölü",
+     "aliases": [],
+     "pop": 8.53,
+     "note": "Beyaz kumsalı nedeniyle “Türkiye’nin Maldivleri” denir."
+    },
+    {
+     "text": "Eğirdir Gölü",
+     "aliases": [
+      "Eğridir Gölü",
+      "Hoyran Gölü"
+     ],
+     "pop": 5.87
+    },
+    {
+     "text": "Beyşehir Gölü",
+     "aliases": [],
+     "pop": 4.39
+    },
+    {
+     "text": "Abant Gölü",
+     "aliases": [],
+     "pop": 3.46
+    },
+    {
+     "text": "Sapanca Gölü",
+     "aliases": [],
+     "pop": 2.83
+    },
+    {
+     "text": "İznik Gölü",
+     "aliases": [],
+     "pop": 2.38
+    },
+    {
+     "text": "Uzungöl",
+     "aliases": [],
+     "pop": 2.04
+    },
+    {
+     "text": "Burdur Gölü",
+     "aliases": [],
+     "pop": 1.78
+    },
+    {
+     "text": "Uluabat Gölü",
+     "aliases": [
+      "Apolyont Gölü",
+      "Apollo gölü",
+      "Apollon gölü",
+      "Apollont Gölü",
+      "Apolont Gölü",
+      "Apolyon Gölü",
+      "Ulubat Gölü"
+     ],
+     "pop": 1.57
+    },
+    {
+     "text": "Manyas Gölü",
+     "aliases": [
+      "Kuş Gölü"
+     ],
+     "pop": 1.4
+    },
+    {
+     "text": "Bafa Gölü",
+     "aliases": [],
+     "pop": 1.26
+    },
+    {
+     "text": "Köyceğiz Gölü",
+     "aliases": [],
+     "pop": 1.15
+    },
+    {
+     "text": "Akşehir Gölü",
+     "aliases": [],
+     "pop": 1.05
+    },
+    {
+     "text": "Acıgöl",
+     "aliases": [],
+     "pop": 0.96
+    },
+    {
+     "text": "Hazar Gölü",
+     "aliases": [],
+     "pop": 0.89
+    },
+    {
+     "text": "Çıldır Gölü",
+     "aliases": [],
+     "pop": 0.83
+    },
+    {
+     "text": "Erçek Gölü",
+     "aliases": [],
+     "pop": 0.77
+    },
+    {
+     "text": "Nazik Gölü",
+     "aliases": [],
+     "pop": 0.72
+    },
+    {
+     "text": "Yedigöller",
+     "aliases": [],
+     "pop": 0.68
+    },
+    {
+     "text": "Gölcük",
+     "aliases": [],
+     "pop": 0.64
+    },
+    {
+     "text": "Sünnet Gölü",
+     "aliases": [],
+     "pop": 0.6
+    },
+    {
+     "text": "Eber Gölü",
+     "aliases": [],
+     "pop": 0.57
+    },
+    {
+     "text": "Karagöl",
+     "aliases": [],
+     "pop": 0.54
+    },
+    {
+     "text": "Işıklı Gölü",
+     "aliases": [],
+     "pop": 0.51
+    },
+    {
+     "text": "Kovada Gölü",
+     "aliases": [],
+     "pop": 0.49
+    },
+    {
+     "text": "Seyfe Gölü",
+     "aliases": [],
+     "pop": 0.46
+    },
+    {
+     "text": "Mogan Gölü",
+     "aliases": [],
+     "pop": 0.44
+    },
+    {
+     "text": "Eymir Gölü",
+     "aliases": [],
+     "pop": 0.42
+    },
+    {
+     "text": "Terkos Gölü",
+     "aliases": [
+      "Terkos"
+     ],
+     "pop": 0.41
+    },
+    {
+     "text": "Büyükçekmece Gölü",
+     "aliases": [],
+     "pop": 0.39
+    },
+    {
+     "text": "Küçükçekmece Gölü",
+     "aliases": [],
+     "pop": 0.37
+    },
+    {
+     "text": "Ladik Gölü",
+     "aliases": [],
+     "pop": 0.36
+    },
+    {
+     "text": "Marmara Gölü",
+     "aliases": [],
+     "pop": 0.35
+    },
+    {
+     "text": "Balık Gölü",
+     "aliases": [],
+     "pop": 0.33
+    },
+    {
+     "text": "Aygır Gölü",
+     "aliases": [],
+     "pop": 0.32
+    },
+    {
+     "text": "Akdoğan Gölü",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Aktaş Gölü",
+     "aliases": [
+      "Hazapin Gölü"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Akyatan Gölü",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Akyayan Gölü",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Arpaçay Baraj Gölü",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Arslanköy Göleti",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Aşağıkaraören Göleti",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Atatürk Baraj Gölü",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Balıklıgöl",
+     "aliases": [
+      "Aynzeliha Gölü",
+      "Aynzeliha ve Halil-Ür Rahman Gölleri",
+      "Balıklıgöl ve Hz. İbrahim Makamı",
+      "Halil-ür Rahman Gölü"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Batmış Gölü",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Beymelek Lagünü",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Boraboy Gölü",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Çakalburnu Lagünü",
+     "aliases": [
+      "Çakalburnu Dalyanı"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Çamaltı Tuzlası",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Çubuklu Gölü",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Dalyan Gölü, Bursa",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Dalyan Gölü, Edirne",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Deniz Gölü",
+     "aliases": [
+      "Büyük Deniz Gölü",
+      "Peshevit"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Dipsiz Göl",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Düden Gölü",
+     "aliases": [
+      "Kulu Gölü"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Efteni Gölü",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Eğrigöl, Antalya",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Gerendal Gölü",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Girdev Gölü",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Gökpınar Gölü",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Gölhisar Gölü",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Haçlı Gölü",
+     "aliases": [
+      "Bulanık Gölü"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Kâmil Abduş Gölü",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Karagöl, Elmalı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Karakız Göleti",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Karamık Gölü",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Karataş Gölü",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Keban Baraj Gölü",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Kızılçan Gölü",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Kızören Gölü",
+     "aliases": [
+      "Kızören Obruk Gölü"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Kuyucuk Gölü",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Küçük Akgöl",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Lavaş Gölü",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Limni Gölü",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Menzelet Gölü",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Palas Tuzla Gölü",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Paradeniz",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Poyrazlar Gölü",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Putka Gölü",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Sarıkum Gölü",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Simenit Gölü",
+     "aliases": [
+      "Simenlik Gölü"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Sülüklü Göl",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Tahtalı Göleti",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Taşkısığı Gölü",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Tersakan Gölü",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Tortum Gölü",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Tödürge Gölü",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Uyuz Gölü",
+     "aliases": [
+      "Kömüşini Gölü"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Yarışlı Gölü",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Yeniçağa Gölü",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Yumurtalık Lagünü",
+     "aliases": [
+      "Yumurtalık Lagünü Millî Parkı"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Zinav Gölü",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    }
+   ]
+  },
+  {
+   "id": "doga-dag",
+   "prompt": "Türkiye’de bir dağ söyle.",
+   "setType": "curated",
+   "pattern": "mountain",
+   "popSource": "estimate",
+   "suffixes": [
+    "dağı",
+    "dağları",
+    "dağ"
+   ],
+   "answers": [
+    {
+     "text": "Ağrı Dağı",
+     "aliases": [
+      "Ararat"
+     ],
+     "pop": 35.28,
+     "note": "5.137 m ile Türkiye’nin en yüksek dağı."
+    },
+    {
+     "text": "Erciyes",
+     "aliases": [],
+     "pop": 14.33
+    },
+    {
+     "text": "Uludağ",
+     "aliases": [],
+     "pop": 8.45
+    },
+    {
+     "text": "Palandöken",
+     "aliases": [],
+     "pop": 5.82
+    },
+    {
+     "text": "Nemrut Dağı",
+     "aliases": [],
+     "pop": 4.35
+    },
+    {
+     "text": "Kaçkar Dağları",
+     "aliases": [
+      "Kaçkar",
+      "Kaçkar Kavrun Dağları",
+      "Kaçkar Kavrun Dağı"
+     ],
+     "pop": 3.43
+    },
+    {
+     "text": "Süphan",
+     "aliases": [],
+     "pop": 2.81
+    },
+    {
+     "text": "Ilgaz",
+     "aliases": [],
+     "pop": 2.36
+    },
+    {
+     "text": "Kaz Dağları",
+     "aliases": [
+      "Kazdağı",
+      "İda"
+     ],
+     "pop": 2.02
+    },
+    {
+     "text": "Toros Dağları",
+     "aliases": [
+      "Toroslar"
+     ],
+     "pop": 1.76
+    },
+    {
+     "text": "Hasan Dağı",
+     "aliases": [],
+     "pop": 1.56
+    },
+    {
+     "text": "Munzur",
+     "aliases": [],
+     "pop": 1.39
+    },
+    {
+     "text": "Cudi",
+     "aliases": [],
+     "pop": 1.25
+    },
+    {
+     "text": "Aladağlar",
+     "aliases": [],
+     "pop": 1.14
+    },
+    {
+     "text": "Bolkar",
+     "aliases": [],
+     "pop": 1.04
+    },
+    {
+     "text": "Tahtalı",
+     "aliases": [
+      "Tahtalı Dağları"
+     ],
+     "pop": 0.95
+    },
+    {
+     "text": "Babadağ",
+     "aliases": [],
+     "pop": 0.88
+    },
+    {
+     "text": "Spil",
+     "aliases": [],
+     "pop": 0.82
+    },
+    {
+     "text": "Köroğlu Dağları",
+     "aliases": [],
+     "pop": 0.76
+    },
+    {
+     "text": "Bozdağ",
+     "aliases": [],
+     "pop": 0.71
+    },
+    {
+     "text": "Honaz",
+     "aliases": [],
+     "pop": 0.67
+    },
+    {
+     "text": "Murat Dağı",
+     "aliases": [],
+     "pop": 0.63
+    },
+    {
+     "text": "Karacadağ",
+     "aliases": [],
+     "pop": 0.59
+    },
+    {
+     "text": "Zigana",
+     "aliases": [],
+     "pop": 0.56
+    },
+    {
+     "text": "Istranca",
+     "aliases": [
+      "Yıldız Dağları"
+     ],
+     "pop": 0.53
+    },
+    {
+     "text": "Sandıras",
+     "aliases": [],
+     "pop": 0.51
+    },
+    {
+     "text": "Akdağ",
+     "aliases": [],
+     "pop": 0.48
+    },
+    {
+     "text": "Dedegöl",
+     "aliases": [],
+     "pop": 0.46
+    },
+    {
+     "text": "Davraz",
+     "aliases": [],
+     "pop": 0.44
+    },
+    {
+     "text": "Ilgar",
+     "aliases": [],
+     "pop": 0.42
+    },
+    {
+     "text": "Mercan",
+     "aliases": [],
+     "pop": 0.4
+    },
+    {
+     "text": "Cilo",
+     "aliases": [],
+     "pop": 0.38
+    },
+    {
+     "text": "Sat Dağları",
+     "aliases": [],
+     "pop": 0.37
+    },
+    {
+     "text": "Kop Dağı",
+     "aliases": [],
+     "pop": 0.36
+    },
+    {
+     "text": "Allahuekber Dağları",
+     "aliases": [],
+     "pop": 0.34
+    },
+    {
+     "text": "Çiçekbaba",
+     "aliases": [],
+     "pop": 0.33
+    },
+    {
+     "text": "Uludoruk",
+     "aliases": [],
+     "pop": 0.32,
+     "note": "Cilo Dağları’nda; Türkiye’nin ikinci en yüksek zirvesi."
+    },
+    {
+     "text": "Esence",
+     "aliases": [],
+     "pop": 0.31
+    },
+    {
+     "text": "Binboğa",
+     "aliases": [],
+     "pop": 0.3
+    },
+    {
+     "text": "Sultan Dağları",
+     "aliases": [],
+     "pop": 0.29
+    },
+    {
+     "text": "Acıgöl-Nevşehir",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Adaçal Tepesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Akyarlar Yanardağı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Alaçam Dağları",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Alan Höyük",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Altıparmak Dağları",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Andok Dağı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Arnos Dağı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Artos Dağı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Aydos Tepesi",
+     "aliases": [
+      "Aydos Dağı"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Azıtepe",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Balkaya Dağı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Bilican Dağları",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Çakmak Dağı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Çavuş Dağı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Demirkazık Dağı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Dibek Dağı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Divlit Yanardağı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Düldül Dağı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Ekecik Dağı",
+     "aliases": [
+      "Ekecik Dağı, Aksaray"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Engizek Dağı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Erek Dağı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Eşeler Dağı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Gavur Dağları",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Hazarbaba",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Herekol Dağı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Hesarek Dağı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Heva Dağı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Hüseyingazi Dağı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Ilbıra Dağları",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Işık Dağı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Işıklar Dağı",
+     "aliases": [
+      "Ganos Dağı"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "İdris Dağı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "İskinit Kalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Kargapazarı Dağları",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Kayış Dağı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Keltepe",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Kızılkaya Dağı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Koramaz Dağı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Kula Tepeleri",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Kumalar Dağı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Lifos Dağı",
+     "aliases": [
+      "Barut Dağı"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Madra Dağları",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Madran Dağı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Madur Dağı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Mahya Dağı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Medetsiz Dağı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Melendiz Dağı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Mescit Dağı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Misis Dağları",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Muhsin Dağı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Nif Dağı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Nurhak Dağı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Omurga Dağı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Soğanlı Dağı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Susuz Dağlar",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Sülbüs Dağı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Şaphane Dağı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Tekeli Dağı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Tendürek Dağı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Tutak Dağı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Türkmen Dağı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Ulubaba Dağı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Verçenik Dağı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Yamanlar Dağı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Yellice Dağı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Yunt Dağları",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Zurbahan",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 6,
+      "basis": "recognition-neighbours"
+     }
+    }
+   ]
+  },
+  {
+   "id": "doga-ada",
+   "prompt": "Türkiye’ye ait bir ada söyle.",
+   "setType": "curated",
+   "pattern": "island",
+   "popSource": "estimate",
+   "suffixes": [
+    "adası"
+   ],
+   "answers": [
+    {
+     "text": "Büyükada",
+     "aliases": [],
+     "pop": 36.87
+    },
+    {
+     "text": "Heybeliada",
+     "aliases": [],
+     "pop": 14.97
+    },
+    {
+     "text": "Bozcaada",
+     "aliases": [],
+     "pop": 8.84
+    },
+    {
+     "text": "Gökçeada",
+     "aliases": [
+      "İmroz"
+     ],
+     "pop": 6.08
+    },
+    {
+     "text": "Burgazada",
+     "aliases": [],
+     "pop": 4.55
+    },
+    {
+     "text": "Kınalıada",
+     "aliases": [],
+     "pop": 3.59
+    },
+    {
+     "text": "Marmara Adası",
+     "aliases": [],
+     "pop": 2.93
+    },
+    {
+     "text": "Avşa",
+     "aliases": [],
+     "pop": 2.47
+    },
+    {
+     "text": "Cunda",
+     "aliases": [
+      "Alibey Adası"
+     ],
+     "pop": 2.11
+    },
+    {
+     "text": "Kekova",
+     "aliases": [],
+     "pop": 1.84
+    },
+    {
+     "text": "Akdamar",
+     "aliases": [
+      "Ahtamar"
+     ],
+     "pop": 1.63
+    },
+    {
+     "text": "Sedir Adası",
+     "aliases": [
+      "Kleopatra Adası"
+     ],
+     "pop": 1.45
+    },
+    {
+     "text": "Giresun Adası",
+     "aliases": [],
+     "pop": 1.31
+    },
+    {
+     "text": "Tavşan Adası",
+     "aliases": [],
+     "pop": 1.19
+    },
+    {
+     "text": "Gemiler Adası",
+     "aliases": [],
+     "pop": 1.09
+    },
+    {
+     "text": "Uzunada",
+     "aliases": [],
+     "pop": 1
+    },
+    {
+     "text": "Paşalimanı",
+     "aliases": [],
+     "pop": 0.92
+    },
+    {
+     "text": "İmralı",
+     "aliases": [
+      "İmralı Adası"
+     ],
+     "pop": 0.86
+    },
+    {
+     "text": "Sivriada",
+     "aliases": [],
+     "pop": 0.8
+    },
+    {
+     "text": "Yassıada",
+     "aliases": [
+      "Yassı Ada"
+     ],
+     "pop": 0.75
+    },
+    {
+     "text": "Karaada",
+     "aliases": [],
+     "pop": 0.7
+    },
+    {
+     "text": "Ekinlik",
+     "aliases": [],
+     "pop": 0.66
+    },
+    {
+     "text": "Hayırsızada",
+     "aliases": [],
+     "pop": 0.62
+    },
+    {
+     "text": "Kaşık Adası",
+     "aliases": [],
+     "pop": 0.59
+    },
+    {
+     "text": "Sedef Adası",
+     "aliases": [],
+     "pop": 0.56
+    },
+    {
+     "text": "Kızıl Ada",
+     "aliases": [],
+     "pop": 0.53
+    },
+    {
+     "text": "Salih Adası",
+     "aliases": [],
+     "pop": 0.5
+    },
+    {
+     "text": "Kurşunlu Adası",
+     "aliases": [],
+     "pop": 0.48
+    },
+    {
+     "text": "Akoğlu Adası",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Amazon Adası",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Aslı Adacığı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Bayrak Adası",
+     "aliases": [
+      "Abanoz Adası, Boğaz Adası"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Boğsak Adası",
+     "aliases": [
+      "Boğsak, Taşucu"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Çarpanak Adası",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Çıfıtkalesi Adası",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Dana Adası",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Görecek Adası",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Hekim Adası",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Hoynat Adası",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Kalem Adası",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Karantina Adası",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Kefken Adası",
+     "aliases": [
+      "Bitinya Adası",
+      "Tynias Adası"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Küçükkiremit Adası",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Küçüktavşan Adası",
+     "aliases": [
+      "Küçüktavşan Ada, Muğla",
+      "Küçüktavşan Adası, Muğla"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Maden Adası",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Mardaliç Adası",
+     "aliases": [
+      "Mardalıça Adası"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Metelik Adası",
+     "aliases": [
+      "Piti Kayalığı"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Orak Adası",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Panayır Adası",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Pırnarlı Ada",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Sıçan Adası",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Tersane Adası",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Toprak Adası",
+     "aliases": [
+      "Kapota",
+      "Vardalkapı"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Tüllüce Adası",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Yelkenli Ada",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Yılanlı Ada",
+     "aliases": [
+      "Yılanlı Ada Ören Yeri"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    }
+   ]
+  },
+  {
+   "id": "doga-park",
+   "prompt": "Türkiye’de bir milli park söyle.",
+   "setType": "curated",
+   "pattern": "park",
+   "popSource": "estimate",
+   "suffixes": [
+    "milli parkı"
+   ],
+   "answers": [
+    {
+     "text": "Göreme",
+     "aliases": [
+      "Göreme Milli Parkı",
+      "Göreme Tabiat Parkı",
+      "Göreme Tarihi Milli Parkı"
+     ],
+     "pop": 36.1
+    },
+    {
+     "text": "Uludağ",
+     "aliases": [],
+     "pop": 14.66
+    },
+    {
+     "text": "Kaçkar Dağları",
+     "aliases": [],
+     "pop": 8.65
+    },
+    {
+     "text": "Köprülü Kanyon",
+     "aliases": [
+      "Köprülü Kanyon Milli Park"
+     ],
+     "pop": 5.95
+    },
+    {
+     "text": "Yedigöller",
+     "aliases": [],
+     "pop": 4.45
+    },
+    {
+     "text": "Dilek Yarımadası",
+     "aliases": [
+      "Dilek Yarımadası-Büyük Menderes Deltası",
+      "Dilek Yarımadası Milli Parkı"
+     ],
+     "pop": 3.51
+    },
+    {
+     "text": "Nemrut Dağı",
+     "aliases": [],
+     "pop": 2.87
+    },
+    {
+     "text": "Olimpos-Beydağları",
+     "aliases": [
+      "Beydağları"
+     ],
+     "pop": 2.41
+    },
+    {
+     "text": "Ağrı Dağı",
+     "aliases": [],
+     "pop": 2.07
+    },
+    {
+     "text": "Munzur Vadisi",
+     "aliases": [],
+     "pop": 1.8
+    },
+    {
+     "text": "Yozgat Çamlığı",
+     "aliases": [],
+     "pop": 1.59,
+     "note": "1958’de ilan edilen ilk milli park."
+    },
+    {
+     "text": "Kuşcenneti",
+     "aliases": [
+      "Kuş Cenneti"
+     ],
+     "pop": 1.42
+    },
+    {
+     "text": "Spil Dağı",
+     "aliases": [],
+     "pop": 1.28
+    },
+    {
+     "text": "Altındere Vadisi",
+     "aliases": [],
+     "pop": 1.16
+    },
+    {
+     "text": "Soğuksu",
+     "aliases": [
+      "Soğuksu Milli Park"
+     ],
+     "pop": 1.06
+    },
+    {
+     "text": "Kazdağı",
+     "aliases": [],
+     "pop": 0.98
+    },
+    {
+     "text": "Ilgaz Dağı",
+     "aliases": [],
+     "pop": 0.9
+    },
+    {
+     "text": "Küre Dağları",
+     "aliases": [],
+     "pop": 0.84
+    },
+    {
+     "text": "Saklıkent",
+     "aliases": [
+      "Saklıkent Milli Park"
+     ],
+     "pop": 0.78
+    },
+    {
+     "text": "Aladağlar",
+     "aliases": [
+      "Aladağlar Milli Park"
+     ],
+     "pop": 0.73
+    },
+    {
+     "text": "Sarıkamış-Allahuekber Dağları",
+     "aliases": [],
+     "pop": 0.68
+    },
+    {
+     "text": "Beyşehir Gölü",
+     "aliases": [
+      "Beyşehir Gölü Milli Parkı"
+     ],
+     "pop": 0.64
+    },
+    {
+     "text": "Kovada Gölü",
+     "aliases": [],
+     "pop": 0.61
+    },
+    {
+     "text": "Karatepe-Aslantaş",
+     "aliases": [],
+     "pop": 0.57
+    },
+    {
+     "text": "Boğazköy-Alacahöyük",
+     "aliases": [
+      "Hattuşa",
+      "Boğazköy"
+     ],
+     "pop": 0.54
+    },
+    {
+     "text": "Termessos",
+     "aliases": [
+      "Güllük Dağı-Termessos"
+     ],
+     "pop": 0.52
+    },
+    {
+     "text": "Marmaris",
+     "aliases": [
+      "Marmaris Milli Park",
+      "Marmaris Milli Parkı"
+     ],
+     "pop": 0.49
+    },
+    {
+     "text": "Başkomutan",
+     "aliases": [],
+     "pop": 0.47
+    },
+    {
+     "text": "Sakarya Meydan Muharebesi",
+     "aliases": [],
+     "pop": 0.45
+    },
+    {
+     "text": "Kızıldağ",
+     "aliases": [],
+     "pop": 0.43
+    },
+    {
+     "text": "Hakkari Cilo ve Sat Dağları",
+     "aliases": [
+      "Cilo-Sat"
+     ],
+     "pop": 0.41
+    },
+    {
+     "text": "Sultan Sazlığı",
+     "aliases": [
+      "Sultan Sazlığı milli park"
+     ],
+     "pop": 0.39
+    },
+    {
+     "text": "Nene Hatun Tarihi Milli Parkı",
+     "aliases": [
+      "Nene Hatun",
+      "Nene Hatun Milli Park"
+     ],
+     "pop": 0.38
+    },
+    {
+     "text": "Abant Gölü Millî Parkı",
+     "aliases": [
+      "Abant Gölü Tabiat Parkı"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Ağrı Dağı Millî Parkı",
+     "aliases": [
+      "Ağrı Dağı Milli Park"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Akdağ Millî Parkı",
+     "aliases": [
+      "Akdağ Tabiat Parkı"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Altınbeşik Mağarası Millî Parkı",
+     "aliases": [
+      "Altınbeşik Mağarası Milli Park"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Altındere Vadisi Millî Parkı",
+     "aliases": [
+      "Altındere Milli Park"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Başkomutan Tarihî Millî Parkı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Boğazköy-Alacahöyük Millî Parkı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Botan Vadisi Millî Parkı",
+     "aliases": [
+      "Botan Vadisi"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Çanakkale Savaşları Gelibolu Tarihî Alanı",
+     "aliases": [
+      "Gelibolu Millî Parkı",
+      "Gelibolu Yarımadası Millî Parkı"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Derebucak Çamlık Mağaraları Millî Parkı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Fethiye-Kaş Deniz Millî Parkı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Gala Gölü Millî Parkı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Geben Vadisi Millî Parkı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Güllük Dağı Millî Parkı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Hakkâri Cilo ve Sat Dağları Millî Parkı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Hatila Vadisi Millî Parkı",
+     "aliases": [
+      "Hatila Vadisi Milli Park"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Ilgaz Dağı Millî Parkı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "İğneada Longoz Ormanları Millî Parkı",
+     "aliases": [
+      "İğneada Longoz Ormanlari"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "İstiklâl Yolu Tarihî Millî Parkı",
+     "aliases": [
+      "İstiklal Yolu"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Kaçkar Dağları Millî Parkı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Karagöl-Sahara Millî Parkı",
+     "aliases": [
+      "Karagol-Sahara"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Karatepe-Aslantaş Millî Parkı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Kızıldağ Millî Parkı",
+     "aliases": [
+      "Kızıldağ Milli Park"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Kop Dağı Müdafaası Tarihî Millî Parkı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Kovada Gölü Millî Parkı",
+     "aliases": [
+      "Kovada Gölü Milli Park"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Kuzey Ege Deniz Millî Parkı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Küre Dağları Millî Parkı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Malazgirt Meydan Muharebesi Tarihî Millî Parkı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Munzur Vadisi Millî Parkı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Nemrut Dağı Millî Parkı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Nemrut Kalderası",
+     "aliases": [
+      "Nemrut Kalderası Millî Parkı",
+      "Nemrut Kalderası Sulak Alanı",
+      "Nemrut Kalderası Tabiat Anıtı",
+      "Nemrut Krateri"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Sakarya Meydan Muharebesi Tarihî Millî Parkı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Sarıçalı Dağı Millî Parkı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Sarıkamış-Allahuekber Dağları Millî Parkı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Tek Tek Dağları Millî Parkı",
+     "aliases": [
+      "Tek Tek Dağ Milli Park",
+      "Tek Tek Dağları Milli Park"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Troya Tarihî Millî Parkı",
+     "aliases": [
+      "Troya Millî Parkı",
+      "Truva Millî Parkı",
+      "Truva Tarihî Millî Parkı"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Uludağ Millî Parkı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Yumurtalık Lagünü",
+     "aliases": [
+      "Yumurtalık Lagünü Millî Parkı"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    }
+   ]
+  },
+  {
+   "id": "doga-hayvan",
+   "prompt": "Türkiye’de doğada yaşayan yabani bir hayvan söyle.",
+   "setType": "curated",
+   "pattern": "animal",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Kurt",
+     "aliases": [],
+     "pop": 35.09
+    },
+    {
+     "text": "Ayı",
+     "aliases": [
+      "Bozayı"
+     ],
+     "pop": 14.25
+    },
+    {
+     "text": "Tilki",
+     "aliases": [],
+     "pop": 8.41
+    },
+    {
+     "text": "Yaban domuzu",
+     "aliases": [
+      "Domuz"
+     ],
+     "pop": 5.78
+    },
+    {
+     "text": "Çakal",
+     "aliases": [],
+     "pop": 4.33
+    },
+    {
+     "text": "Geyik",
+     "aliases": [
+      "Kızıl geyik",
+      "Alageyik"
+     ],
+     "pop": 3.41
+    },
+    {
+     "text": "Tavşan",
+     "aliases": [],
+     "pop": 2.79
+    },
+    {
+     "text": "Sincap",
+     "aliases": [],
+     "pop": 2.35
+    },
+    {
+     "text": "Kirpi",
+     "aliases": [],
+     "pop": 2.01
+    },
+    {
+     "text": "Karaca",
+     "aliases": [],
+     "pop": 1.75
+    },
+    {
+     "text": "Dağ keçisi",
+     "aliases": [
+      "Yaban keçisi"
+     ],
+     "pop": 1.55
+    },
+    {
+     "text": "Vaşak",
+     "aliases": [],
+     "pop": 1.38
+    },
+    {
+     "text": "Sırtlan",
+     "aliases": [
+      "Çizgili sırtlan"
+     ],
+     "pop": 1.25
+    },
+    {
+     "text": "Anadolu parsı",
+     "aliases": [
+      "Pars"
+     ],
+     "pop": 1.13
+    },
+    {
+     "text": "Porsuk",
+     "aliases": [],
+     "pop": 1.03
+    },
+    {
+     "text": "Sansar",
+     "aliases": [],
+     "pop": 0.95
+    },
+    {
+     "text": "Su samuru",
+     "aliases": [],
+     "pop": 0.88
+    },
+    {
+     "text": "Yarasa",
+     "aliases": [],
+     "pop": 0.81
+    },
+    {
+     "text": "Caretta caretta",
+     "aliases": [
+      "Deniz kaplumbağası",
+      "Caretta"
+     ],
+     "pop": 0.76
+    },
+    {
+     "text": "Akdeniz foku",
+     "aliases": [
+      "Fok"
+     ],
+     "pop": 0.71
+    },
+    {
+     "text": "Kelaynak",
+     "aliases": [],
+     "pop": 0.67,
+     "note": "Dünyada nesli en çok tehlikede olan kuşlardan; Birecik’te koruma altında."
+    },
+    {
+     "text": "Flamingo",
+     "aliases": [],
+     "pop": 0.63
+    },
+    {
+     "text": "Leylek",
+     "aliases": [],
+     "pop": 0.59
+    },
+    {
+     "text": "Kartal",
+     "aliases": [],
+     "pop": 0.56
+    },
+    {
+     "text": "Şahin",
+     "aliases": [],
+     "pop": 0.53
+    },
+    {
+     "text": "Baykuş",
+     "aliases": [],
+     "pop": 0.5
+    },
+    {
+     "text": "Yılan",
+     "aliases": [],
+     "pop": 0.48
+    },
+    {
+     "text": "Engerek",
+     "aliases": [],
+     "pop": 0.46
+    },
+    {
+     "text": "Bukalemun",
+     "aliases": [],
+     "pop": 0.44
+    },
+    {
+     "text": "Kertenkele",
+     "aliases": [],
+     "pop": 0.42
+    },
+    {
+     "text": "Gelincik",
+     "aliases": [],
+     "pop": 0.4
+    },
+    {
+     "text": "Yunus",
+     "aliases": [],
+     "pop": 0.38
+    },
+    {
+     "text": "Sakallı akbaba",
+     "aliases": [
+      "Akbaba"
+     ],
+     "pop": 0.37
+    },
+    {
+     "text": "Turna",
+     "aliases": [],
+     "pop": 0.35
+    },
+    {
+     "text": "Pelikan",
+     "aliases": [],
+     "pop": 0.34
+    },
+    {
+     "text": "Ceylan",
+     "aliases": [
+      "Anadolu ceylanı"
+     ],
+     "pop": 0.33
+    },
+    {
+     "text": "Yaban kedisi",
+     "aliases": [],
+     "pop": 0.32
+    },
+    {
+     "text": "Köstebek",
+     "aliases": [],
+     "pop": 0.31
+    },
+    {
+     "text": "Kaplumbağa",
+     "aliases": [],
+     "pop": 0.29
+    },
+    {
+     "text": "Kunduz",
+     "aliases": [],
+     "pop": 0.29
+    },
+    {
+     "text": "Kızıl şahin",
+     "aliases": [],
+     "pop": 0.28
+    },
+    {
+     "text": "Dağ gelinciği",
+     "aliases": [],
+     "pop": 0.27
+    }
+   ]
+  },
+  {
+   "id": "doga-meyve",
+   "prompt": "Türkiye’de yetişen bir meyve söyle.",
+   "setType": "curated",
+   "pattern": "produce",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Elma",
+     "aliases": [],
+     "pop": 35.18
+    },
+    {
+     "text": "Kiraz",
+     "aliases": [],
+     "pop": 14.29
+    },
+    {
+     "text": "Kayısı",
+     "aliases": [],
+     "pop": 8.43,
+     "note": "Dünyadaki kuru kayısının büyük kısmı Malatya’dan."
+    },
+    {
+     "text": "Üzüm",
+     "aliases": [],
+     "pop": 5.8
+    },
+    {
+     "text": "İncir",
+     "aliases": [],
+     "pop": 4.34
+    },
+    {
+     "text": "Portakal",
+     "aliases": [],
+     "pop": 3.42
+    },
+    {
+     "text": "Karpuz",
+     "aliases": [],
+     "pop": 2.8
+    },
+    {
+     "text": "Çilek",
+     "aliases": [],
+     "pop": 2.35
+    },
+    {
+     "text": "Nar",
+     "aliases": [],
+     "pop": 2.02
+    },
+    {
+     "text": "Armut",
+     "aliases": [],
+     "pop": 1.76
+    },
+    {
+     "text": "Şeftali",
+     "aliases": [],
+     "pop": 1.55
+    },
+    {
+     "text": "Kavun",
+     "aliases": [],
+     "pop": 1.39
+    },
+    {
+     "text": "Muz",
+     "aliases": [],
+     "pop": 1.25
+    },
+    {
+     "text": "Mandalina",
+     "aliases": [],
+     "pop": 1.13
+    },
+    {
+     "text": "Vişne",
+     "aliases": [],
+     "pop": 1.04
+    },
+    {
+     "text": "Erik",
+     "aliases": [],
+     "pop": 0.95
+    },
+    {
+     "text": "Ayva",
+     "aliases": [],
+     "pop": 0.88
+    },
+    {
+     "text": "Limon",
+     "aliases": [],
+     "pop": 0.82
+    },
+    {
+     "text": "Dut",
+     "aliases": [],
+     "pop": 0.76
+    },
+    {
+     "text": "Fındık",
+     "aliases": [],
+     "pop": 0.71,
+     "note": "Dünya fındık üretiminin yarısından fazlası Türkiye’de."
+    },
+    {
+     "text": "Zeytin",
+     "aliases": [],
+     "pop": 0.67
+    },
+    {
+     "text": "Greyfurt",
+     "aliases": [],
+     "pop": 0.63
+    },
+    {
+     "text": "Kivi",
+     "aliases": [],
+     "pop": 0.59
+    },
+    {
+     "text": "Trabzon hurması",
+     "aliases": [
+      "Cennet hurması"
+     ],
+     "pop": 0.56
+    },
+    {
+     "text": "Böğürtlen",
+     "aliases": [],
+     "pop": 0.53
+    },
+    {
+     "text": "Ahududu",
+     "aliases": [
+      "Frambuaz"
+     ],
+     "pop": 0.5
+    },
+    {
+     "text": "Yaban mersini",
+     "aliases": [],
+     "pop": 0.48
+    },
+    {
+     "text": "Kızılcık",
+     "aliases": [],
+     "pop": 0.46
+    },
+    {
+     "text": "Muşmula",
+     "aliases": [],
+     "pop": 0.44
+    },
+    {
+     "text": "Yenidünya",
+     "aliases": [
+      "Malta eriği"
+     ],
+     "pop": 0.42
+    },
+    {
+     "text": "Nektarin",
+     "aliases": [],
+     "pop": 0.4
+    },
+    {
+     "text": "Avokado",
+     "aliases": [],
+     "pop": 0.38
+    },
+    {
+     "text": "Alıç",
+     "aliases": [],
+     "pop": 0.37
+    },
+    {
+     "text": "İğde",
+     "aliases": [],
+     "pop": 0.35
+    },
+    {
+     "text": "Kuşburnu",
+     "aliases": [],
+     "pop": 0.34
+    },
+    {
+     "text": "Karadut",
+     "aliases": [],
+     "pop": 0.33
+    },
+    {
+     "text": "Ceviz",
+     "aliases": [],
+     "pop": 0.32
+    },
+    {
+     "text": "Kestane",
+     "aliases": [],
+     "pop": 0.31
+    },
+    {
+     "text": "Ananas",
+     "aliases": [],
+     "pop": 0.3
+    },
+    {
+     "text": "Ejder meyvesi",
+     "aliases": [],
+     "pop": 0.29
+    },
+    {
+     "text": "Mango",
+     "aliases": [],
+     "pop": 0.28
+    }
+   ]
+  },
+  {
+   "id": "doga-agac",
+   "prompt": "Türkiye’de yetişen bir ağaç türü söyle.",
+   "setType": "curated",
+   "pattern": "tree",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Çam",
+     "aliases": [],
+     "pop": 35.39
+    },
+    {
+     "text": "Meşe",
+     "aliases": [],
+     "pop": 14.37
+    },
+    {
+     "text": "Çınar",
+     "aliases": [],
+     "pop": 8.48
+    },
+    {
+     "text": "Kavak",
+     "aliases": [],
+     "pop": 5.83
+    },
+    {
+     "text": "Söğüt",
+     "aliases": [],
+     "pop": 4.36
+    },
+    {
+     "text": "Ladin",
+     "aliases": [],
+     "pop": 3.44
+    },
+    {
+     "text": "Göknar",
+     "aliases": [],
+     "pop": 2.82
+    },
+    {
+     "text": "Kayın",
+     "aliases": [],
+     "pop": 2.37
+    },
+    {
+     "text": "Ceviz",
+     "aliases": [],
+     "pop": 2.03
+    },
+    {
+     "text": "Sedir",
+     "aliases": [],
+     "pop": 1.77
+    },
+    {
+     "text": "Ihlamur",
+     "aliases": [],
+     "pop": 1.56
+    },
+    {
+     "text": "Zeytin",
+     "aliases": [],
+     "pop": 1.39
+    },
+    {
+     "text": "Kestane",
+     "aliases": [],
+     "pop": 1.26
+    },
+    {
+     "text": "Ardıç",
+     "aliases": [],
+     "pop": 1.14
+    },
+    {
+     "text": "Servi",
+     "aliases": [
+      "Selvi"
+     ],
+     "pop": 1.04
+    },
+    {
+     "text": "Akasya",
+     "aliases": [],
+     "pop": 0.96
+    },
+    {
+     "text": "Okaliptüs",
+     "aliases": [],
+     "pop": 0.88
+    },
+    {
+     "text": "Kızılçam",
+     "aliases": [],
+     "pop": 0.82
+    },
+    {
+     "text": "Karaçam",
+     "aliases": [],
+     "pop": 0.77
+    },
+    {
+     "text": "Gürgen",
+     "aliases": [],
+     "pop": 0.72
+    },
+    {
+     "text": "Dişbudak",
+     "aliases": [],
+     "pop": 0.67
+    },
+    {
+     "text": "Akçaağaç",
+     "aliases": [
+      "Akçağaç"
+     ],
+     "pop": 0.63
+    },
+    {
+     "text": "Karaağaç",
+     "aliases": [],
+     "pop": 0.6
+    },
+    {
+     "text": "Huş",
+     "aliases": [],
+     "pop": 0.56
+    },
+    {
+     "text": "Kızılağaç",
+     "aliases": [],
+     "pop": 0.53
+    },
+    {
+     "text": "Sığla",
+     "aliases": [
+      "Günlük ağacı"
+     ],
+     "pop": 0.51,
+     "note": "Muğla’ya özgü; dünyada çok az yerde doğal yayılışı var."
+    },
+    {
+     "text": "Defne",
+     "aliases": [],
+     "pop": 0.48
+    },
+    {
+     "text": "Erguvan",
+     "aliases": [],
+     "pop": 0.46
+    },
+    {
+     "text": "Manolya",
+     "aliases": [],
+     "pop": 0.44
+    },
+    {
+     "text": "Badem",
+     "aliases": [],
+     "pop": 0.42
+    },
+    {
+     "text": "Fıstık çamı",
+     "aliases": [],
+     "pop": 0.4
+    },
+    {
+     "text": "Keçiboynuzu",
+     "aliases": [
+      "Harnup"
+     ],
+     "pop": 0.39
+    },
+    {
+     "text": "Porsuk",
+     "aliases": [],
+     "pop": 0.37
+    },
+    {
+     "text": "Kocayemiş",
+     "aliases": [],
+     "pop": 0.36
+    },
+    {
+     "text": "Palmiye",
+     "aliases": [
+      "Datça hurması"
+     ],
+     "pop": 0.34
+    },
+    {
+     "text": "Dut ağacı",
+     "aliases": [],
+     "pop": 0.33
+    },
+    {
+     "text": "Ahlat",
+     "aliases": [],
+     "pop": 0.32
+    },
+    {
+     "text": "Melengiç",
+     "aliases": [
+      "Menengiç"
+     ],
+     "pop": 0.31
+    },
+    {
+     "text": "Çitlembik",
+     "aliases": [],
+     "pop": 0.3
+    }
+   ]
+  },
+  {
+   "id": "doga-kanyon",
+   "prompt": "Türkiye’de ünlü bir kanyon ya da mağara söyle.",
+   "setType": "curated",
+   "pattern": "cave",
+   "popSource": "estimate",
+   "suffixes": [
+    "kanyonu",
+    "mağarası"
+   ],
+   "answers": [
+    {
+     "text": "Saklıkent Kanyonu",
+     "aliases": [],
+     "pop": 36.7
+    },
+    {
+     "text": "Köprülü Kanyon",
+     "aliases": [
+      "Köprülü Kanyon Milli Park"
+     ],
+     "pop": 14.9
+    },
+    {
+     "text": "Damlataş Mağarası",
+     "aliases": [],
+     "pop": 8.79
+    },
+    {
+     "text": "Ihlara Vadisi",
+     "aliases": [],
+     "pop": 6.05
+    },
+    {
+     "text": "Karain Mağarası",
+     "aliases": [],
+     "pop": 4.52
+    },
+    {
+     "text": "Valla Kanyonu",
+     "aliases": [],
+     "pop": 3.57
+    },
+    {
+     "text": "Cennet ve Cehennem Obrukları",
+     "aliases": [
+      "Cennet Cehennem"
+     ],
+     "pop": 2.92
+    },
+    {
+     "text": "Dim Mağarası",
+     "aliases": [
+      "Gavurini Mağarası"
+     ],
+     "pop": 2.45
+    },
+    {
+     "text": "Ballıca Mağarası",
+     "aliases": [],
+     "pop": 2.1
+    },
+    {
+     "text": "Horma Kanyonu",
+     "aliases": [],
+     "pop": 1.83
+    },
+    {
+     "text": "Tazı Kanyonu",
+     "aliases": [],
+     "pop": 1.62
+    },
+    {
+     "text": "Ulubey Kanyonu",
+     "aliases": [
+      "Ulubey Kanyonu Tabiat Parkı"
+     ],
+     "pop": 1.45
+    },
+    {
+     "text": "Karanlık Kanyon",
+     "aliases": [],
+     "pop": 1.3
+    },
+    {
+     "text": "Göynük Kanyonu",
+     "aliases": [],
+     "pop": 1.18
+    },
+    {
+     "text": "İnsuyu Mağarası",
+     "aliases": [],
+     "pop": 1.08
+    },
+    {
+     "text": "Zeytintaşı Mağarası",
+     "aliases": [],
+     "pop": 0.99
+    },
+    {
+     "text": "Gilindire Mağarası",
+     "aliases": [
+      "Aynalıgöl",
+      "Gilindere Mağarası"
+     ],
+     "pop": 0.92
+    },
+    {
+     "text": "Karaca Mağarası",
+     "aliases": [],
+     "pop": 0.85
+    },
+    {
+     "text": "Pınargözü Mağarası",
+     "aliases": [],
+     "pop": 0.79
+    },
+    {
+     "text": "Tilkiler Çukuru",
+     "aliases": [],
+     "pop": 0.74
+    },
+    {
+     "text": "Yarımburgaz Mağarası",
+     "aliases": [],
+     "pop": 0.7
+    },
+    {
+     "text": "Çal Mağarası",
+     "aliases": [],
+     "pop": 0.66
+    },
+    {
+     "text": "Mencilis Mağarası",
+     "aliases": [],
+     "pop": 0.62
+    },
+    {
+     "text": "Sofular Mağarası",
+     "aliases": [],
+     "pop": 0.58
+    },
+    {
+     "text": "Altınbeşik Mağarası",
+     "aliases": [],
+     "pop": 0.55
+    },
+    {
+     "text": "Kaklık Mağarası",
+     "aliases": [],
+     "pop": 0.53
+    },
+    {
+     "text": "Zindan Mağarası",
+     "aliases": [],
+     "pop": 0.5
+    },
+    {
+     "text": "Oylat Mağarası",
+     "aliases": [],
+     "pop": 0.48
+    },
+    {
+     "text": "Nimara Mağarası",
+     "aliases": [],
+     "pop": 0.46
+    },
+    {
+     "text": "Arapapıştı Kanyonu",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Astım Mağarası",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Âşıklar Mağarası",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Ayazini metropolisi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Aynalı Mağara",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Ayvaini Mağarası",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Ballıkayalar",
+     "aliases": [
+      "Ballıkayalar Tabiat Parkı"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Belbaşı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Beldibi Mağarası",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Birkleyn Mağaraları",
+     "aliases": [
+      "Bırkleyn",
+      "İskender-i Birklin"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Cehennem Deresi Kanyonu Tabiat Parkı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Cehennemağzı Mağarası",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Cennet ve Cehennem Çökükleri",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Çayırköy Mağarası",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Çimeniçi Mağarası",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Çukurpınar Mağarası",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Derebucak Çamlık Mağaraları Millî Parkı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Direkli Mağarası",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Dupnisa Mağarası",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Fosforlu Mağara",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Gökçeler Kanyonu",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Gökgöl Mağarası",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Harosman Mağaraları",
+     "aliases": [
+      "Harosmani Mağaraları",
+      "Mağaro Mağaraları",
+      "Tzkarosmani Mağaraları"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Hasbahçe Mağarası",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Hassuni Mağaraları",
+     "aliases": [
+      "Hasuni Mağaraları"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "İnağzı Mağarası",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "İncirliin Mağarası",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "İnkaya Mağarası",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Kadıini Mağarası",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Kapıkaya Kanyonu",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Kayaaltı Mağarası",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Kayacı Vadisi",
+     "aliases": [
+      "Lamas Kanyonu"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Kızılelma Mağarası",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Kisecik Kanyonu",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Korsanlar Mağarası",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Maraspoli Mağarası",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Morca düdeni",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Peynirlikönü Mağarası",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Pileki Mağarası",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Sapadere Kanyonu",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Savangin",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Suluin Mağarası",
+     "aliases": [
+      "Gök Mağara",
+      "İncirli Mağarası"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Şahinkaya Kanyonu",
+     "aliases": [
+      "Şahinkaya Kanyonu Tabiat Parkı"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Taşkuyu Mağarası",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Tınaztepe Mağarası",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Tilkiler Mağarası",
+     "aliases": [
+      "Tilkiler Düdeni"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Tulumtaş Mağarası",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Yazılı Kanyon Tabiat Parkı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Yenesu Mağarası",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Zeus Mağarası, Aydın",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    }
+   ]
+  },
+  {
+   "id": "doga-cicek",
+   "prompt": "Bir çiçek adı söyle.",
+   "setType": "curated",
+   "pattern": "flower",
+   "popSource": "estimate",
+   "answers": [
+    {
+     "text": "Gül",
+     "aliases": [],
+     "pop": 35.28
+    },
+    {
+     "text": "Lale",
+     "aliases": [],
+     "pop": 14.33
+    },
+    {
+     "text": "Papatya",
+     "aliases": [],
+     "pop": 8.45
+    },
+    {
+     "text": "Menekşe",
+     "aliases": [],
+     "pop": 5.82
+    },
+    {
+     "text": "Karanfil",
+     "aliases": [],
+     "pop": 4.35
+    },
+    {
+     "text": "Orkide",
+     "aliases": [],
+     "pop": 3.43
+    },
+    {
+     "text": "Zambak",
+     "aliases": [],
+     "pop": 2.81
+    },
+    {
+     "text": "Sümbül",
+     "aliases": [],
+     "pop": 2.36
+    },
+    {
+     "text": "Nergis",
+     "aliases": [],
+     "pop": 2.02
+    },
+    {
+     "text": "Gelincik",
+     "aliases": [],
+     "pop": 1.76
+    },
+    {
+     "text": "Ayçiçeği",
+     "aliases": [],
+     "pop": 1.56
+    },
+    {
+     "text": "Lavanta",
+     "aliases": [],
+     "pop": 1.39
+    },
+    {
+     "text": "Kardelen",
+     "aliases": [],
+     "pop": 1.25
+    },
+    {
+     "text": "Çiğdem",
+     "aliases": [],
+     "pop": 1.14
+    },
+    {
+     "text": "Sardunya",
+     "aliases": [],
+     "pop": 1.04
+    },
+    {
+     "text": "Begonvil",
+     "aliases": [],
+     "pop": 0.95
+    },
+    {
+     "text": "Ortanca",
+     "aliases": [],
+     "pop": 0.88
+    },
+    {
+     "text": "Şakayık",
+     "aliases": [],
+     "pop": 0.82
+    },
+    {
+     "text": "Yasemin",
+     "aliases": [],
+     "pop": 0.76
+    },
+    {
+     "text": "Hanımeli",
+     "aliases": [],
+     "pop": 0.71
+    },
+    {
+     "text": "Manolya",
+     "aliases": [],
+     "pop": 0.67
+    },
+    {
+     "text": "Nilüfer",
+     "aliases": [],
+     "pop": 0.63
+    },
+    {
+     "text": "Kasımpatı",
+     "aliases": [],
+     "pop": 0.59
+    },
+    {
+     "text": "Mor salkım",
+     "aliases": [],
+     "pop": 0.56
+    },
+    {
+     "text": "Süsen",
+     "aliases": [],
+     "pop": 0.53
+    },
+    {
+     "text": "Glayöl",
+     "aliases": [],
+     "pop": 0.51
+    },
+    {
+     "text": "Frezya",
+     "aliases": [],
+     "pop": 0.48
+    },
+    {
+     "text": "Gerbera",
+     "aliases": [],
+     "pop": 0.46
+    },
+    {
+     "text": "Sarmaşık",
+     "aliases": [],
+     "pop": 0.44
+    },
+    {
+     "text": "Akşam sefası",
+     "aliases": [],
+     "pop": 0.42
+    },
+    {
+     "text": "Küpe çiçeği",
+     "aliases": [],
+     "pop": 0.4
+    },
+    {
+     "text": "Petunya",
+     "aliases": [],
+     "pop": 0.38
+    },
+    {
+     "text": "Aslanağzı",
+     "aliases": [],
+     "pop": 0.37
+    },
+    {
+     "text": "Ters lale",
+     "aliases": [],
+     "pop": 0.36,
+     "note": "Hakkari ve Doğu Anadolu’ya özgü; “ağlayan gelin” de denir."
+    },
+    {
+     "text": "Kına çiçeği",
+     "aliases": [],
+     "pop": 0.34
+    },
+    {
+     "text": "Begonya",
+     "aliases": [],
+     "pop": 0.33
+    },
+    {
+     "text": "Cam güzeli",
+     "aliases": [],
+     "pop": 0.32
+    },
+    {
+     "text": "Kaktüs çiçeği",
+     "aliases": [
+      "Kaktüs"
+     ],
+     "pop": 0.31
+    },
+    {
+     "text": "Fulya",
+     "aliases": [],
+     "pop": 0.3
+    },
+    {
+     "text": "Leylak",
+     "aliases": [],
+     "pop": 0.29
+    }
+   ]
+  },
+  {
+   "id": "doga-selale",
+   "prompt": "Türkiye’de ünlü bir şelale söyle.",
+   "setType": "curated",
+   "pattern": "waterfall",
+   "popSource": "estimate",
+   "suffixes": [
+    "şelalesi"
+   ],
+   "answers": [
+    {
+     "text": "Düden Şelalesi",
+     "aliases": [],
+     "pop": 36.87
+    },
+    {
+     "text": "Manavgat Şelalesi",
+     "aliases": [],
+     "pop": 14.97
+    },
+    {
+     "text": "Kurşunlu Şelalesi",
+     "aliases": [],
+     "pop": 8.84
+    },
+    {
+     "text": "Tortum Şelalesi",
+     "aliases": [],
+     "pop": 6.08
+    },
+    {
+     "text": "Muradiye Şelalesi",
+     "aliases": [],
+     "pop": 4.55
+    },
+    {
+     "text": "Gürlevik Şelalesi",
+     "aliases": [],
+     "pop": 3.59
+    },
+    {
+     "text": "Erfelek Şelaleleri",
+     "aliases": [
+      "Erfelek"
+     ],
+     "pop": 2.93
+    },
+    {
+     "text": "Sudüşen Şelalesi",
+     "aliases": [],
+     "pop": 2.47
+    },
+    {
+     "text": "Uçansu Şelalesi",
+     "aliases": [],
+     "pop": 2.11
+    },
+    {
+     "text": "Maşukiye Şelalesi",
+     "aliases": [],
+     "pop": 1.84
+    },
+    {
+     "text": "Güney Şelalesi",
+     "aliases": [],
+     "pop": 1.63
+    },
+    {
+     "text": "Kapuzbaşı Şelaleleri",
+     "aliases": [
+      "Kapuzbaşı",
+      "Kapuzbaşı Şelalesi"
+     ],
+     "pop": 1.45
+    },
+    {
+     "text": "Harbiye Şelalesi",
+     "aliases": [],
+     "pop": 1.31
+    },
+    {
+     "text": "Tarsus Şelalesi",
+     "aliases": [],
+     "pop": 1.19
+    },
+    {
+     "text": "Ilıca Şelalesi",
+     "aliases": [],
+     "pop": 1.09
+    },
+    {
+     "text": "Kuzalan Şelalesi",
+     "aliases": [],
+     "pop": 1
+    },
+    {
+     "text": "Ayder Şelalesi",
+     "aliases": [
+      "Gelin Tülü"
+     ],
+     "pop": 0.92
+    },
+    {
+     "text": "Horma Şelalesi",
+     "aliases": [],
+     "pop": 0.86
+    },
+    {
+     "text": "Çağlayan Şelalesi",
+     "aliases": [],
+     "pop": 0.8
+    },
+    {
+     "text": "Yerköprü Şelalesi",
+     "aliases": [],
+     "pop": 0.75
+    },
+    {
+     "text": "Hüdüklü Şelalesi",
+     "aliases": [],
+     "pop": 0.7
+    },
+    {
+     "text": "Ballıkaya Şelalesi",
+     "aliases": [],
+     "pop": 0.66
+    },
+    {
+     "text": "Palovit Şelalesi",
+     "aliases": [],
+     "pop": 0.62
+    },
+    {
+     "text": "Sızır Şelalesi",
+     "aliases": [],
+     "pop": 0.59
+    },
+    {
+     "text": "Mencilis Şelalesi",
+     "aliases": [],
+     "pop": 0.56
+    },
+    {
+     "text": "Kaskatı Şelalesi",
+     "aliases": [],
+     "pop": 0.53
+    },
+    {
+     "text": "Karpuzkaldıran Şelalesi",
+     "aliases": [],
+     "pop": 0.5
+    },
+    {
+     "text": "Gökgöl Şelalesi",
+     "aliases": [],
+     "pop": 0.48
+    },
+    {
+     "text": "Ağaran Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Ağlayansu Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Akırger Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Akyamaç Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Alişor Şelaleleri",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Askoroz Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Asmasu Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Bardnala Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Bebedes Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Beyazgöz Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Bulut Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Canikdere Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Ciro Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Çağlayandibi Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Çarkıruba Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Çatak Üçgöl Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Çatalkaya Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Çetekalevi Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Çır Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Çopuni Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Değirmendere Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Delikli Kaya Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Didğere Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Doğançay Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Durmuşlu Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Eğvane Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Eskitoğlu Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Faso Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Gülderen Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Günpınar Şelalesi",
+     "aliases": [
+      "Günpınar Şelalesi Tabiat Parkı"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Gürcüdüzü Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Gürdere Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Gürgendibi Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Gürleyik Çağlayanı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Güzeltepe Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Hacı Mehmet Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Hacılar Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Hacızeni Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Halgent Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Kabaceviz Şelaleri",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Karaali Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Karagözoğlu Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Karakaş Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Karap Şelaleleri",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Kastanbera Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Katarahte Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Keçiyatağı Donmuş Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Koçkabanı Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Koyuncular Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Kudavas Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Lakubar Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Maisur Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Manle Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Maral Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Maselevat Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Meles Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Mençuna Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Mıhlı Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Movri Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Mulona Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Ohtamış Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Os Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Pancana Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Paslakum Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Paşaca Şelalesi Tabiat Parkı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Paşaçukuru Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Peçamçoy Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Rüzgarlı Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Sağrı Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Salma Şelaleleri",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Samandere Şelalesi Tabiat Anıtı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Senavat Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Serindere Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Sırakayalar Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Suatan Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Suuçtu Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Şimadoz Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Şoltoğuri Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Tatlıca Şelaleleri",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Tomara Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Ulukaya Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Vandri Şelalesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-neighbours"
+     }
+    },
+    {
+     "text": "Yerköprü Çağlayanı",
+     "aliases": [
+      "Yerköprü Şelalesi Tabiat Parkı"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-neighbours"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+  "id": "edb-romanci",
+  "bankQuestionId": "edb-romanci",
+  "batch": "expansion-v1",
+  "prompt": "Bir Türk romancı söyle.",
+  "category": "edebiyat",
+  "origin": "tr",
+  "setType": "curated",
+  "pattern": "novelist",
+  "profile": "person",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-novelist",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "requireArticle": "trwiki",
+      "match": [
+        {
+          "p": "P106",
+          "v": "Q6625963"
+        },
+        {
+          "p": "P1412",
+          "v": "Q256"
+        },
+        {
+          "p": "P27",
+          "values": [
+            "Q43",
+            "Q12560"
+          ]
+        }
+      ]
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": [
+    {
+      "id": "not-foreign-national",
+      "rule": "isa",
+      "path": "facts.citizenship",
+      "none": [
+        "Q79",
+        "Q858",
+        "Q796",
+        "Q822",
+        "Q794",
+        "Q851",
+        "Q41",
+        "Q227"
+      ],
+      "onFail": "review",
+      "onMissing": "ignore",
+      "label": "Başka bir devletin yazarı değil"
+    },
+    {
+      "id": "mainly-known-otherwise",
+      "rule": "isa",
+      "path": "facts.occupations",
+      "none": [
+        "Q82955",
+        "Q116",
+        "Q189290",
+        "Q177220",
+        "Q33999",
+        "Q937857"
+      ],
+      "onFail": "review",
+      "onMissing": "ignore",
+      "label": "Başka bir alanla tanınıyor olabilir (şarkıcı, futbolcu, yönetmen, siyasetçi)"
+    }
+  ]
+}

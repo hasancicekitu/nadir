@@ -1,0 +1,47 @@
+{
+  "id": "muz-pop",
+  "bankQuestionId": "muz-pop",
+  "batch": "expansion-v1",
+  "prompt": "Bir Türk pop şarkıcısı söyle.",
+  "category": "muzik",
+  "origin": "tr",
+  "setType": "curated",
+  "pattern": "singer",
+  "profile": "musical-artist",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-pop",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "requireArticle": "trwiki",
+      "match": [
+        {
+          "p": "P27",
+          "v": "Q43"
+        },
+        {
+          "p": "P136",
+          "via": {
+            "p": "P279*",
+            "v": "Q37073"
+          }
+        }
+      ]
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": []
+}

@@ -1,0 +1,48 @@
+{
+  "id": "sin-film",
+  "bankQuestionId": "sin-film",
+  "batch": "expansion-v1",
+  "prompt": "Bir Türk filmi söyle.",
+  "category": "sinema",
+  "origin": "tr",
+  "setType": "curated",
+  "pattern": "film-title",
+  "profile": "film",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-tr-film",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "requireArticle": "trwiki",
+      "match": [
+        {
+          "p": "P31",
+          "via": {
+            "p": "P279*",
+            "v": "Q11424"
+          }
+        },
+        {
+          "p": "P495",
+          "v": "Q43"
+        }
+      ],
+      "minSitelinks": 4
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": []
+}

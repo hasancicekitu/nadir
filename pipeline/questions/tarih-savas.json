@@ -1,0 +1,64 @@
+{
+  "id": "tarih-savas",
+  "bankQuestionId": "tarih-savas",
+  "batch": "expansion-v1",
+  "prompt": "Türk tarihinde bir savaş ya da muharebe söyle.",
+  "category": "tarih",
+  "origin": "tr",
+  "setType": "curated",
+  "pattern": "battle",
+  "profile": "event",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-battle",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "requireArticle": "trwiki",
+      "match": [
+        {
+          "p": "P31",
+          "via": {
+            "p": "P279*",
+            "v": "Q178561"
+          }
+        },
+        {
+          "p": "P710",
+          "values": [
+            "Q12560",
+            "Q43"
+          ]
+        }
+      ],
+      "minSitelinks": 4
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": [
+    {
+      "id": "is-battle",
+      "rule": "isa",
+      "any": [
+        "battle",
+        "siege",
+        "war"
+      ],
+      "onFail": "reject",
+      "onMissing": "review",
+      "label": "Savaş ya da muharebe"
+    }
+  ]
+}

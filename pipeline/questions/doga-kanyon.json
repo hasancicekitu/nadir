@@ -1,0 +1,79 @@
+{
+  "id": "doga-kanyon",
+  "bankQuestionId": "doga-kanyon",
+  "batch": "expansion-v1",
+  "prompt": "Türkiye’de ünlü bir kanyon ya da mağara söyle.",
+  "category": "doga",
+  "origin": "tr",
+  "setType": "curated",
+  "pattern": "cave",
+  "profile": "place",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-canyon",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "requireArticle": "trwiki",
+      "match": [
+        {
+          "p": "P31",
+          "via": {
+            "p": "P279*",
+            "v": "Q150784"
+          }
+        },
+        {
+          "p": "P17",
+          "v": "Q43"
+        }
+      ]
+    },
+    {
+      "id": "wd-cave",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "requireArticle": "trwiki",
+      "match": [
+        {
+          "p": "P31",
+          "via": {
+            "p": "P279*",
+            "v": "Q35509"
+          }
+        },
+        {
+          "p": "P17",
+          "v": "Q43"
+        }
+      ]
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": [
+    {
+      "id": "is-canyon-cave",
+      "rule": "isa",
+      "any": [
+        "canyon",
+        "cave"
+      ],
+      "onFail": "reject",
+      "onMissing": "review",
+      "label": "Kanyon ya da mağara"
+    }
+  ]
+}

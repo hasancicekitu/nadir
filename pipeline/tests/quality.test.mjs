@@ -183,3 +183,24 @@ test('alias checks never touch bank aliases of existing answers', () => {
   assert.deepEqual(r.bank.aliases, ['Cemal Kara']);
   assert.deepEqual(r.proposed.aliasesHeld.map((a) => a.check), ['unrelated-name']);
 });
+
+test('pattern rule: a name that does not fit the question waits for review; a bad regex fails at config time', async () => {
+  const { checkRule } = await import('../core/rules.mjs');
+  const rule = { id: 'university-name', rule: 'pattern', path: 'names.display', pattern: '(üniversite|enstitü)', onFail: 'review', onMissing: 'review' };
+  const run = (display) => evaluateRules([rule], { names: { display } }, { today: '2026-12-19' })[0];
+  assert.equal(run('Hacettepe Üniversitesi').outcome, 'pass');
+  assert.equal(run('İZMİR YÜKSEK TEKNOLOJİ ENSTİTÜSÜ').outcome, 'pass'); // case-insensitive, Unicode
+  const f = run('Sanâyi-i Nefîse Mektebi');
+  assert.equal(f.outcome, 'fail');
+  assert.equal(f.effect, 'review');
+  assert.equal(run(null).effect, 'review');
+  assert.throws(() => checkRule({ ...rule, pattern: '(' }));
+});
+
+test('discovery filters: sitelink floor and required Wikipedia article are part of the query', () => {
+  const src = { id: 's', adapter: 'wikidata', role: 'verify', match: [{ p: 'P31', v: 'Q5' }], minSitelinks: 4, requireArticle: 'trwiki' };
+  const q = discoveryQuery(src);
+  assert.match(q, /wikibase:sitelinks \?sitelinks/);
+  assert.match(q, /FILTER\(\?sitelinks >= 4\)/);
+  assert.match(q, /schema:isPartOf <https:\/\/tr\.wikipedia\.org\/>/);
+});

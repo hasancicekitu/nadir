@@ -1,0 +1,82 @@
+{
+  "id": "gun-universite",
+  "bankQuestionId": "gun-universite",
+  "batch": "expansion-v1",
+  "prompt": "Türkiye’de bir üniversite söyle.",
+  "category": "gundelik",
+  "origin": "tr",
+  "setType": "curated",
+  "pattern": "university",
+  "profile": "organization",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-university",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "requireArticle": "trwiki",
+      "match": [
+        {
+          "p": "P31",
+          "via": {
+            "p": "P279*",
+            "v": "Q3918"
+          }
+        },
+        {
+          "p": "P17",
+          "v": "Q43"
+        }
+      ]
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": [
+    {
+      "id": "is-university",
+      "rule": "isa",
+      "any": [
+        "university",
+        "higherEducation"
+      ],
+      "onFail": "reject",
+      "onMissing": "review",
+      "label": "Üniversite"
+    },
+    {
+      "id": "university-name",
+      "rule": "pattern",
+      "path": "names.display",
+      "pattern": "(üniversite|enstitü|university)",
+      "onFail": "review",
+      "onMissing": "review",
+      "label": "Adında üniversite ya da enstitü geçiyor"
+    },
+    {
+      "id": "whole-university",
+      "rule": "isa",
+      "none": [
+        "faculty",
+        "academicDepartment",
+        "conservatory",
+        "vocationalSchool",
+        "militaryAcademy"
+      ],
+      "onFail": "review",
+      "onMissing": "ignore",
+      "label": "Fakülte, meslek yüksekokulu ya da askerî okul değil"
+    }
+  ]
+}

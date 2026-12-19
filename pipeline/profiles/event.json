@@ -1,0 +1,22 @@
+{
+  "id": "event",
+  "description": "A historical event or agreement: battles, sieges, wars, treaties.",
+  "kinds": { "battle": "Q178561", "siege": "Q188055", "war": "Q198", "treaty": "Q131569", "peaceTreaty": "Q625298",
+    "list": "Q13406463", "disambiguation": "Q4167410", "human": "Q5" },
+  "types": [{ "kind": "human", "type": "person" }],
+  "defaultType": "event",
+  "edType": "event",
+  "lookupRoots": ["Q1190554", "Q131569"],
+  "facts": [
+    { "name": "date", "p": "P585", "type": "year" },
+    { "name": "start", "p": "P580", "type": "year" },
+    { "name": "participants", "p": "P710", "type": "item", "multi": true },
+    { "name": "signatories", "p": "P1891", "type": "item", "multi": true },
+    { "name": "partOf", "p": "P361", "type": "item", "multi": true }
+  ],
+  "closures": [],
+  "names": { "display": ["trwiki", "tr", "enwiki", "en"], "aliases": ["tr-aliases"], "singleTokenAliases": "allow", "aliasChecks": { "fragments": true } },
+  "rules": [
+    { "id": "not-list", "rule": "isa", "none": ["list", "disambiguation", "human"], "onFail": "reject", "onMissing": "review", "label": "Liste, anlam ayrımı ya da kişi değil" }
+  ]
+}

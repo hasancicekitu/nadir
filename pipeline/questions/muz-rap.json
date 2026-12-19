@@ -1,0 +1,67 @@
+{
+  "id": "muz-rap",
+  "bankQuestionId": "muz-rap",
+  "batch": "expansion-v1",
+  "prompt": "Bir Türk rap sanatçısı söyle.",
+  "category": "muzik",
+  "origin": "tr",
+  "setType": "curated",
+  "pattern": "rap",
+  "profile": "musical-artist",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-rap-person",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "requireArticle": "trwiki",
+      "match": [
+        {
+          "p": "P27",
+          "v": "Q43"
+        },
+        {
+          "p": "P136",
+          "via": {
+            "p": "P279*",
+            "v": "Q11401"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wd-rap-group",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "requireArticle": "trwiki",
+      "match": [
+        {
+          "p": "P495",
+          "v": "Q43"
+        },
+        {
+          "p": "P136",
+          "via": {
+            "p": "P279*",
+            "v": "Q11401"
+          }
+        }
+      ]
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": []
+}

@@ -1,0 +1,62 @@
+{
+  "id": "edb-roman",
+  "bankQuestionId": "edb-roman",
+  "batch": "expansion-v1",
+  "prompt": "Türk edebiyatından bir roman adı söyle.",
+  "category": "edebiyat",
+  "origin": "tr",
+  "setType": "curated",
+  "pattern": "novel-title",
+  "profile": "work",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-tr-novel",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "requireArticle": "trwiki",
+      "match": [
+        {
+          "p": "P31",
+          "v": "Q7725634"
+        },
+        {
+          "p": "P136",
+          "via": {
+            "p": "P279*",
+            "v": "Q8261"
+          }
+        },
+        {
+          "p": "P407",
+          "v": "Q256"
+        }
+      ]
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": [
+    {
+      "id": "is-literary",
+      "rule": "isa",
+      "any": [
+        "literaryWork"
+      ],
+      "onFail": "reject",
+      "onMissing": "review",
+      "label": "Edebi eser"
+    }
+  ]
+}

@@ -1,0 +1,1142 @@
+{
+ "format": "nadir-staging-summary/1",
+ "builtFrom": {
+  "production": 1,
+  "k": 7,
+  "minRefs": 5,
+  "modelVersion": "0.2.0-exp.3"
+ },
+ "answers": {
+  "before": 3653,
+  "after": 7595
+ },
+ "candidates": {
+  "validatedByPipeline": 5035,
+  "uncertainInPipeline": 759,
+  "rejectedByPipeline": 1462,
+  "added": 3942,
+  "pending": 1971,
+  "pendingByReason": {
+   "pipeline-uncertain": 759,
+   "insufficient-evidence": 564,
+   "known-for-other-category": 20,
+   "alias-known-entity-collision": 60,
+   "matcher-conflict": 324,
+   "known-entity-collision": 185,
+   "alias-matcher-conflict": 59
+  }
+ },
+ "aliases": {
+  "addedToExisting": 278,
+  "conflicts": 59
+ },
+ "tiers": {
+  "existing": {
+   "1": 117,
+   "2": 124,
+   "3": 218,
+   "4": 534,
+   "5": 1700,
+   "6": 960
+  },
+  "added": {
+   "1": 0,
+   "2": 0,
+   "3": 1,
+   "4": 57,
+   "5": 2165,
+   "6": 1719
+  },
+  "addedRange": {
+   "below-references": 754,
+   "within-references": 3167,
+   "above-references": 21
+  }
+ },
+ "preserved": {
+  "answers": 3653,
+  "changed": []
+ },
+ "matcherQC": {
+  "rounds": [
+   {
+    "round": 1,
+    "regressions": 492,
+    "collisions": 549,
+    "sameEntity": 170,
+    "droppedNewAliases": 131,
+    "removedAnswers": 509,
+    "removedAliases": 59,
+    "samples": [
+     {
+      "questionId": "il-herhangi",
+      "input": "ankraa",
+      "kind": "typo",
+      "before": "Ankara",
+      "after": "ambiguous"
+     },
+     {
+      "questionId": "il-herhangi",
+      "input": "adaana",
+      "kind": "typo",
+      "before": "Adana",
+      "after": "ambiguous"
+     },
+     {
+      "questionId": "il-herhangi",
+      "input": "samusn",
+      "kind": "typo",
+      "before": "Samsun",
+      "after": "ambiguous"
+     },
+     {
+      "questionId": "il-herhangi",
+      "input": "denizl",
+      "kind": "typo",
+      "before": "Denizli",
+      "after": "ambiguous"
+     },
+     {
+      "questionId": "il-herhangi",
+      "input": "sakrya",
+      "kind": "typo",
+      "before": "Sakarya",
+      "after": "ambiguous"
+     },
+     {
+      "questionId": "il-herhangi",
+      "input": "afyyon",
+      "kind": "typo",
+      "before": "Afyonkarahisar",
+      "after": "ambiguous"
+     },
+     {
+      "questionId": "il-herhangi",
+      "input": "ıspart",
+      "kind": "typo",
+      "before": "Isparta",
+      "after": "ambiguous"
+     },
+     {
+      "questionId": "il-herhangi",
+      "input": "elaızğ",
+      "kind": "typo",
+      "before": "Elazığ",
+      "after": "ambiguous"
+     },
+     {
+      "questionId": "il-karadeniz",
+      "input": "samusn",
+      "kind": "typo",
+      "before": "Samsun",
+      "after": "ambiguous"
+     },
+     {
+      "questionId": "il-ege",
+      "input": "denizl",
+      "kind": "typo",
+      "before": "Denizli",
+      "after": "ambiguous"
+     },
+     {
+      "questionId": "il-ege",
+      "input": "afyyon",
+      "kind": "typo",
+      "before": "Afyonkarahisar",
+      "after": "ambiguous"
+     },
+     {
+      "questionId": "il-dogu",
+      "input": "elaızğ",
+      "kind": "typo",
+      "before": "Elazığ",
+      "after": "ambiguous"
+     },
+     {
+      "questionId": "il-dogu",
+      "input": "tuneli",
+      "kind": "typo",
+      "before": "Tunceli",
+      "after": "ambiguous"
+     },
+     {
+      "questionId": "il-icanadolu",
+      "input": "ankraa",
+      "kind": "typo",
+      "before": "Ankara",
+      "after": "ambiguous"
+     },
+     {
+      "questionId": "il-sinir",
+      "input": "maridn",
+      "kind": "typo",
+      "before": "Mardin",
+      "after": "ambiguous"
+     }
+    ]
+   },
+   {
+    "round": 2,
+    "regressions": 0,
+    "collisions": 9,
+    "sameEntity": 150,
+    "droppedNewAliases": 9,
+    "removedAnswers": 0,
+    "removedAliases": 0,
+    "samples": []
+   },
+   {
+    "round": 3,
+    "regressions": 0,
+    "collisions": 0,
+    "sameEntity": 150,
+    "droppedNewAliases": 0,
+    "removedAnswers": 0,
+    "removedAliases": 0,
+    "samples": []
+   }
+  ],
+  "probes": 25799,
+  "newAcceptances": {
+   "exactOnNew": 142,
+   "fuzzyOnNew": 0,
+   "onExisting": 0,
+   "samples": [
+    {
+     "questionId": "mutfak-tatli",
+     "input": "Bici bici",
+     "before": "known-elsewhere",
+     "after": "exact Bici bici"
+    },
+    {
+     "questionId": "mutfak-tatli",
+     "input": "Hoşaf",
+     "before": "known-elsewhere",
+     "after": "exact Hoşaf"
+    },
+    {
+     "questionId": "edb-sair",
+     "input": "Orhan Kemal",
+     "before": "known-elsewhere",
+     "after": "exact Orhan Kemal"
+    },
+    {
+     "questionId": "edb-sair",
+     "input": "Aziz Nesin",
+     "before": "known-elsewhere",
+     "after": "exact Aziz Nesin"
+    },
+    {
+     "questionId": "edb-sair",
+     "input": "Necati",
+     "before": "known-elsewhere",
+     "after": "folded Necâtî"
+    },
+    {
+     "questionId": "edb-sair",
+     "input": "Neşati",
+     "before": "known-elsewhere",
+     "after": "folded Neşâtî"
+    },
+    {
+     "questionId": "edb-sair",
+     "input": "Enderunlu Vasıf",
+     "before": "known-elsewhere",
+     "after": "folded Enderunlu Vâsıf"
+    },
+    {
+     "questionId": "edb-sair",
+     "input": "Lamii Çelebi",
+     "before": "known-elsewhere",
+     "after": "folded Lâmiî Çelebi"
+    },
+    {
+     "questionId": "edb-sair",
+     "input": "Dadaloğlu",
+     "before": "known-elsewhere",
+     "after": "exact Dadaloğlu"
+    },
+    {
+     "questionId": "edb-sair",
+     "input": "Erzurumlu Emrah",
+     "before": "known-elsewhere",
+     "after": "exact Erzurumlu Emrah"
+    },
+    {
+     "questionId": "edb-sair",
+     "input": "Bayburtlu Zihni",
+     "before": "known-elsewhere",
+     "after": "exact Bayburtlu Zihni"
+    },
+    {
+     "questionId": "edb-sair",
+     "input": "Kul Nesimi",
+     "before": "known-elsewhere",
+     "after": "folded Kul Nesîmî"
+    },
+    {
+     "questionId": "edb-sair",
+     "input": "Sait Faik Abasıyanık",
+     "before": "known-elsewhere",
+     "after": "exact Sait Faik Abasıyanık"
+    },
+    {
+     "questionId": "edb-sair",
+     "input": "Orhan Kemal",
+     "before": "known-elsewhere",
+     "after": "exact Orhan Kemal"
+    },
+    {
+     "questionId": "edb-sair",
+     "input": "Aziz Nesin",
+     "before": "known-elsewhere",
+     "after": "exact Aziz Nesin"
+    },
+    {
+     "questionId": "edb-sair",
+     "input": "Ferit Edgü",
+     "before": "known-elsewhere",
+     "after": "exact Ferit Edgü"
+    },
+    {
+     "questionId": "edb-romanci",
+     "input": "Murathan Mungan",
+     "before": "known-elsewhere",
+     "after": "exact Murathan Mungan"
+    },
+    {
+     "questionId": "edb-romanci",
+     "input": "Sait Faik Abasıyanık",
+     "before": "known-elsewhere",
+     "after": "exact Sait Faik Abasıyanık"
+    },
+    {
+     "questionId": "edb-romanci",
+     "input": "Sevim Burak",
+     "before": "known-elsewhere",
+     "after": "exact Sevim Burak"
+    },
+    {
+     "questionId": "edb-romanci",
+     "input": "Murathan Mungan",
+     "before": "known-elsewhere",
+     "after": "exact Murathan Mungan"
+    },
+    {
+     "questionId": "edb-romanci",
+     "input": "Necati Tosuner",
+     "before": "known-elsewhere",
+     "after": "exact Necati Tosuner"
+    },
+    {
+     "questionId": "sin-yesilcam",
+     "input": "Şerif Gören",
+     "before": "known-elsewhere",
+     "after": "exact Şerif Gören"
+    },
+    {
+     "questionId": "sin-yesilcam",
+     "input": "Kartal Tibet",
+     "before": "known-elsewhere",
+     "after": "exact Kartal Tibet"
+    },
+    {
+     "questionId": "sin-yesilcam",
+     "input": "Natuk Baytan",
+     "before": "known-elsewhere",
+     "after": "exact Natuk Baytan"
+    },
+    {
+     "questionId": "sin-yesilcam",
+     "input": "Tuncel Kurtiz",
+     "before": "known-elsewhere",
+     "after": "exact Tuncel Kurtiz"
+    },
+    {
+     "questionId": "sin-yesilcam",
+     "input": "Müjdat Gezen",
+     "before": "known-elsewhere",
+     "after": "exact Müjdat Gezen"
+    },
+    {
+     "questionId": "sin-dizi",
+     "input": "Masumiyet",
+     "before": "known-elsewhere",
+     "after": "exact Masumiyet"
+    },
+    {
+     "questionId": "sin-dizi",
+     "input": "Survivor",
+     "before": "known-elsewhere",
+     "after": "exact Survivor Türkiye"
+    },
+    {
+     "questionId": "sin-dizi",
+     "input": "O Ses Türkiye",
+     "before": "known-elsewhere",
+     "after": "exact O Ses Türkiye"
+    },
+    {
+     "questionId": "sin-dizi",
+     "input": "Güldür Güldür",
+     "before": "known-elsewhere",
+     "after": "exact Güldür Güldür Show"
+    }
+   ]
+  }
+ },
+ "bankCheck": {
+  "errors": [],
+  "warnings": 1
+ },
+ "perQuestion": {
+  "yer-antik": {
+   "category": "yerler",
+   "before": 49,
+   "after": 276,
+   "added": 227,
+   "aliasesAdded": 8,
+   "tiers": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 36,
+    "6": 191
+   },
+   "discovered": {
+    "validated": 310,
+    "uncertain": 16,
+    "rejected": 0,
+    "deferred": 0
+   },
+   "pending": 108
+  },
+  "yer-cami": {
+   "category": "yerler",
+   "before": 31,
+   "after": 83,
+   "added": 52,
+   "aliasesAdded": 18,
+   "tiers": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 52,
+    "6": 0
+   },
+   "discovered": {
+    "validated": 60,
+    "uncertain": 1,
+    "rejected": 0,
+    "deferred": 0
+   },
+   "pending": 28
+  },
+  "doga-gol": {
+   "category": "doga",
+   "before": 37,
+   "after": 94,
+   "added": 57,
+   "aliasesAdded": 8,
+   "tiers": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 3,
+    "6": 54
+   },
+   "discovered": {
+    "validated": 82,
+    "uncertain": 10,
+    "rejected": 0,
+    "deferred": 0
+   },
+   "pending": 38
+  },
+  "doga-dag": {
+   "category": "doga",
+   "before": 40,
+   "after": 108,
+   "added": 68,
+   "aliasesAdded": 3,
+   "tiers": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 19,
+    "6": 49
+   },
+   "discovered": {
+    "validated": 103,
+    "uncertain": 11,
+    "rejected": 0,
+    "deferred": 0
+   },
+   "pending": 50
+  },
+  "doga-ada": {
+   "category": "doga",
+   "before": 28,
+   "after": 56,
+   "added": 28,
+   "aliasesAdded": 1,
+   "tiers": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 28,
+    "6": 0
+   },
+   "discovered": {
+    "validated": 47,
+    "uncertain": 18,
+    "rejected": 0,
+    "deferred": 0
+   },
+   "pending": 39
+  },
+  "doga-park": {
+   "category": "doga",
+   "before": 33,
+   "after": 71,
+   "added": 38,
+   "aliasesAdded": 13,
+   "tiers": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 38,
+    "6": 0
+   },
+   "discovered": {
+    "validated": 38,
+    "uncertain": 0,
+    "rejected": 0,
+    "deferred": 0
+   },
+   "pending": 8
+  },
+  "doga-kanyon": {
+   "category": "doga",
+   "before": 29,
+   "after": 79,
+   "added": 50,
+   "aliasesAdded": 4,
+   "tiers": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 50,
+    "6": 0
+   },
+   "discovered": {
+    "validated": 52,
+    "uncertain": 1,
+    "rejected": 1,
+    "deferred": 0
+   },
+   "pending": 3
+  },
+  "doga-selale": {
+   "category": "doga",
+   "before": 28,
+   "after": 111,
+   "added": 83,
+   "aliasesAdded": 1,
+   "tiers": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 7,
+    "5": 76,
+    "6": 0
+   },
+   "discovered": {
+    "validated": 90,
+    "uncertain": 1,
+    "rejected": 0,
+    "deferred": 0
+   },
+   "pending": 8
+  },
+  "mutfak-kebap": {
+   "category": "mutfak",
+   "before": 34,
+   "after": 34,
+   "added": 0,
+   "aliasesAdded": 7,
+   "tiers": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0
+   },
+   "discovered": {
+    "validated": 1,
+    "uncertain": 0,
+    "rejected": 0,
+    "deferred": 0
+   },
+   "pending": 3
+  },
+  "mutfak-tatli": {
+   "category": "mutfak",
+   "before": 46,
+   "after": 64,
+   "added": 18,
+   "aliasesAdded": 2,
+   "tiers": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 17,
+    "6": 0
+   },
+   "discovered": {
+    "validated": 20,
+    "uncertain": 1,
+    "rejected": 0,
+    "deferred": 0
+   },
+   "pending": 5
+  },
+  "mutfak-corba": {
+   "category": "mutfak",
+   "before": 37,
+   "after": 39,
+   "added": 2,
+   "aliasesAdded": 4,
+   "tiers": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 2,
+    "6": 0
+   },
+   "discovered": {
+    "validated": 7,
+    "uncertain": 0,
+    "rejected": 0,
+    "deferred": 0
+   },
+   "pending": 5
+  },
+  "mutfak-borek": {
+   "category": "mutfak",
+   "before": 33,
+   "after": 34,
+   "added": 1,
+   "aliasesAdded": 0,
+   "tiers": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 1,
+    "6": 0
+   },
+   "discovered": {
+    "validated": 2,
+    "uncertain": 0,
+    "rejected": 0,
+    "deferred": 0
+   },
+   "pending": 1
+  },
+  "mutfak-peynir": {
+   "category": "mutfak",
+   "before": 28,
+   "after": 33,
+   "added": 5,
+   "aliasesAdded": 0,
+   "tiers": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 2,
+    "5": 3,
+    "6": 0
+   },
+   "discovered": {
+    "validated": 7,
+    "uncertain": 0,
+    "rejected": 0,
+    "deferred": 0
+   },
+   "pending": 2
+  },
+  "tarih-savas": {
+   "category": "tarih",
+   "before": 38,
+   "after": 285,
+   "added": 247,
+   "aliasesAdded": 15,
+   "tiers": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 243,
+    "6": 4
+   },
+   "discovered": {
+    "validated": 284,
+    "uncertain": 24,
+    "rejected": 0,
+    "deferred": 0
+   },
+   "pending": 68
+  },
+  "tarih-antlasma": {
+   "category": "tarih",
+   "before": 35,
+   "after": 60,
+   "added": 25,
+   "aliasesAdded": 18,
+   "tiers": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 8,
+    "6": 16
+   },
+   "discovered": {
+    "validated": 28,
+    "uncertain": 9,
+    "rejected": 0,
+    "deferred": 0
+   },
+   "pending": 12
+  },
+  "edb-sair": {
+   "category": "edebiyat",
+   "before": 55,
+   "after": 201,
+   "added": 146,
+   "aliasesAdded": 17,
+   "tiers": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 84,
+    "6": 62
+   },
+   "discovered": {
+    "validated": 191,
+    "uncertain": 64,
+    "rejected": 0,
+    "deferred": 0
+   },
+   "pending": 110
+  },
+  "edb-romanci": {
+   "category": "edebiyat",
+   "before": 48,
+   "after": 74,
+   "added": 26,
+   "aliasesAdded": 4,
+   "tiers": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 26,
+    "6": 0
+   },
+   "discovered": {
+    "validated": 39,
+    "uncertain": 7,
+    "rejected": 0,
+    "deferred": 0
+   },
+   "pending": 25
+  },
+  "edb-roman": {
+   "category": "edebiyat",
+   "before": 51,
+   "after": 62,
+   "added": 11,
+   "aliasesAdded": 1,
+   "tiers": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 5,
+    "6": 6
+   },
+   "discovered": {
+    "validated": 13,
+    "uncertain": 0,
+    "rejected": 0,
+    "deferred": 0
+   },
+   "pending": 2
+  },
+  "sin-yesilcam": {
+   "category": "sinema",
+   "before": 47,
+   "after": 235,
+   "added": 188,
+   "aliasesAdded": 4,
+   "tiers": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 3,
+    "5": 105,
+    "6": 80
+   },
+   "discovered": {
+    "validated": 210,
+    "uncertain": 132,
+    "rejected": 1128,
+    "deferred": 0
+   },
+   "pending": 155
+  },
+  "sin-dizi": {
+   "category": "sinema",
+   "before": 58,
+   "after": 328,
+   "added": 270,
+   "aliasesAdded": 6,
+   "tiers": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 121,
+    "6": 149
+   },
+   "discovered": {
+    "validated": 406,
+    "uncertain": 3,
+    "rejected": 1,
+    "deferred": 0
+   },
+   "pending": 142
+  },
+  "sin-yonetmen": {
+   "category": "sinema",
+   "before": 43,
+   "after": 208,
+   "added": 165,
+   "aliasesAdded": 11,
+   "tiers": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 55,
+    "6": 110
+   },
+   "discovered": {
+    "validated": 200,
+    "uncertain": 18,
+    "rejected": 0,
+    "deferred": 0
+   },
+   "pending": 53
+  },
+  "sin-film": {
+   "category": "sinema",
+   "before": 59,
+   "after": 389,
+   "added": 330,
+   "aliasesAdded": 6,
+   "tiers": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 39,
+    "5": 82,
+    "6": 209
+   },
+   "discovered": {
+    "validated": 386,
+    "uncertain": 9,
+    "rejected": 2,
+    "deferred": 0
+   },
+   "pending": 69
+  },
+  "sin-oyuncu": {
+   "category": "sinema",
+   "before": 44,
+   "after": 663,
+   "added": 619,
+   "aliasesAdded": 12,
+   "tiers": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 130,
+    "6": 489
+   },
+   "discovered": {
+    "validated": 767,
+    "uncertain": 178,
+    "rejected": 303,
+    "deferred": 0
+   },
+   "pending": 326
+  },
+  "muz-pop": {
+   "category": "muzik",
+   "before": 51,
+   "after": 183,
+   "added": 132,
+   "aliasesAdded": 14,
+   "tiers": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 33,
+    "6": 99
+   },
+   "discovered": {
+    "validated": 235,
+    "uncertain": 0,
+    "rejected": 15,
+    "deferred": 0
+   },
+   "pending": 106
+  },
+  "muz-rock": {
+   "category": "muzik",
+   "before": 42,
+   "after": 105,
+   "added": 63,
+   "aliasesAdded": 3,
+   "tiers": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 25,
+    "6": 38
+   },
+   "discovered": {
+    "validated": 143,
+    "uncertain": 0,
+    "rejected": 5,
+    "deferred": 0
+   },
+   "pending": 82
+  },
+  "muz-rap": {
+   "category": "muzik",
+   "before": 39,
+   "after": 47,
+   "added": 8,
+   "aliasesAdded": 1,
+   "tiers": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 2,
+    "5": 6,
+    "6": 0
+   },
+   "discovered": {
+    "validated": 14,
+    "uncertain": 0,
+    "rejected": 0,
+    "deferred": 0
+   },
+   "pending": 6
+  },
+  "spor-futbolcu": {
+   "category": "spor",
+   "before": 56,
+   "after": 543,
+   "added": 487,
+   "aliasesAdded": 0,
+   "tiers": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 452,
+    "6": 35
+   },
+   "discovered": {
+    "validated": 507,
+    "uncertain": 208,
+    "rejected": 2,
+    "deferred": 0
+   },
+   "pending": 229
+  },
+  "spor-hoca": {
+   "category": "spor",
+   "before": 37,
+   "after": 339,
+   "added": 302,
+   "aliasesAdded": 3,
+   "tiers": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 302,
+    "6": 0
+   },
+   "discovered": {
+    "validated": 406,
+    "uncertain": 0,
+    "rejected": 4,
+    "deferred": 0
+   },
+   "pending": 104
+  },
+  "spor-tesis": {
+   "category": "spor",
+   "before": 29,
+   "after": 145,
+   "added": 116,
+   "aliasesAdded": 14,
+   "tiers": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 116,
+    "6": 0
+   },
+   "discovered": {
+    "validated": 139,
+    "uncertain": 5,
+    "rejected": 0,
+    "deferred": 0
+   },
+   "pending": 37
+  },
+  "gun-banka": {
+   "category": "gundelik",
+   "before": 40,
+   "after": 58,
+   "added": 18,
+   "aliasesAdded": 33,
+   "tiers": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 18,
+    "6": 0
+   },
+   "discovered": {
+    "validated": 25,
+    "uncertain": 0,
+    "rejected": 0,
+    "deferred": 0
+   },
+   "pending": 7
+  },
+  "gun-kanal": {
+   "category": "gundelik",
+   "before": 48,
+   "after": 71,
+   "added": 23,
+   "aliasesAdded": 8,
+   "tiers": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 14,
+    "6": 9
+   },
+   "discovered": {
+    "validated": 29,
+    "uncertain": 0,
+    "rejected": 0,
+    "deferred": 0
+   },
+   "pending": 6
+  },
+  "gun-gazete": {
+   "category": "gundelik",
+   "before": 43,
+   "after": 62,
+   "added": 19,
+   "aliasesAdded": 12,
+   "tiers": {
+    "1": 0,
+    "2": 0,
+    "3": 1,
+    "4": 2,
+    "5": 9,
+    "6": 7
+   },
+   "discovered": {
+    "validated": 21,
+    "uncertain": 1,
+    "rejected": 1,
+    "deferred": 0
+   },
+   "pending": 4
+  },
+  "gun-market": {
+   "category": "gundelik",
+   "before": 32,
+   "after": 32,
+   "added": 0,
+   "aliasesAdded": 2,
+   "tiers": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0
+   },
+   "discovered": {
+    "validated": 0,
+    "uncertain": 23,
+    "rejected": 0,
+    "deferred": 0
+   },
+   "pending": 23
+  },
+  "gun-universite": {
+   "category": "gundelik",
+   "before": 45,
+   "after": 163,
+   "added": 118,
+   "aliasesAdded": 25,
+   "tiers": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 6,
+    "6": 112
+   },
+   "discovered": {
+    "validated": 173,
+    "uncertain": 19,
+    "rejected": 0,
+    "deferred": 0
+   },
+   "pending": 107
+  }
+ }
+}

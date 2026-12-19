@@ -25,6 +25,9 @@ export function pathExpr(p) {
  *   exclude     … but is none of these items (e.g. honorary awards)
  *   excludeVia  … and reaches none of these roots (e.g. Latin Grammy Awards)
  * Deprecated statements are ignored.
+ * Optional source-level filters (reusable across questions):
+ *   minSitelinks  N   only items with at least N Wikipedia/Wikimedia sitelinks
+ *   requireArticle    "trwiki" | "enwiki": only items with an article on that Wikipedia
  */
 export function discoveryQuery(src) {
   if (!Array.isArray(src.match) || !src.match.length) throw new Error(`${src.id}: wikidata source needs match[]`);
@@ -62,6 +65,15 @@ export function discoveryQuery(src) {
     }
     if (m.capture && !m.v) select.push(`(GROUP_CONCAT(DISTINCT STRAFTER(STR(?v${i}), "entity/"); separator=" ") AS ?${m.capture})`);
   });
+  if (src.minSitelinks != null) {
+    if (!Number.isInteger(src.minSitelinks) || src.minSitelinks < 0) throw new Error(`${src.id}: bad minSitelinks`);
+    where.push(`?item wikibase:sitelinks ?sitelinks FILTER(?sitelinks >= ${src.minSitelinks})`);
+  }
+  if (src.requireArticle) {
+    const site = { trwiki: 'https://tr.wikipedia.org/', enwiki: 'https://en.wikipedia.org/' }[src.requireArticle];
+    if (!site) throw new Error(`${src.id}: requireArticle must be trwiki or enwiki`);
+    where.push(`?article schema:about ?item ; schema:isPartOf <${site}> .`);
+  }
   return `SELECT ${select.join(' ')} WHERE {\n  ${where.join('\n  ')}\n} GROUP BY ?item`;
 }
 

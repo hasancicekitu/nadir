@@ -8,7 +8,7 @@ import { createMatcher } from './core/match.js';
 import { mulberry32, randomSeed } from './core/rng.js';
 import { LocalJsonRepository } from './data/questionRepo.js';
 import { EstimateProvider } from './data/popularity.js';
-import { ExperimentalProvider, resolveRarityMode, DEFAULT_POLICY } from './data/experimentalRarity.js';
+import { ExperimentalProvider, resolveRarityMode, resolveBank, DEFAULT_POLICY } from './data/experimentalRarity.js';
 import { createEventLog } from './data/eventLog.js';
 import { icon } from './ui/icons.js';
 import { createOcean } from './ui/ocean.js';
@@ -47,6 +47,7 @@ applySettings();
 // Rarity scoring: Classic (editorial values) unless the flag says otherwise. The game talks to
 // `provider`, which forwards to whichever scoring is active; the choice is fixed at boot.
 const rarity = resolveRarityMode(RARITY, { search: location.search, hostname: location.hostname });
+const bankSource = resolveBank(RARITY, { search: location.search, hostname: location.hostname });
 const providers = { classic: new EstimateProvider(), experimental: null };
 let scoring = providers.classic;
 const provider = { get: (q, i) => scoring.get(q, i), source: (q) => scoring.source(q) };
@@ -86,6 +87,9 @@ function startGame(mode) {
 
 function showQuestion() {
   const s = game.state;
+  // build this question's matcher index before the clock starts: on large questions the first
+  // lookup is the costly one, and it must not come out of the player's time
+  bank.matcher.indexOf(s.current.question);
   question.show(s, deck.length);
   showScreen('s-question');
   question.focus();
@@ -213,15 +217,15 @@ function showDevBadge() {
   if (!rarity.dev) return;
   const el = document.createElement('div');
   el.className = 'dev-badge';
-  el.innerHTML = devBadgeHTML(rarity.mode, providers.experimental?.version ?? null);
+  el.innerHTML = devBadgeHTML(rarity.mode, providers.experimental?.version ?? null, bankSource.name);
   document.body.appendChild(el);
-  window.nadirDev = { rarity, providers, get scoring() { return scoring === providers.classic ? 'classic' : 'experimental'; } };
+  window.nadirDev = { rarity, providers, bank: bankSource, get scoring() { return scoring === providers.classic ? 'classic' : 'experimental'; } };
 }
 
 // ── Load the bank ─────────────────────────────────────────────────────────
 async function boot() {
   try {
-    const repo = new LocalJsonRepository({ baseUrl: './data/' });
+    const repo = new LocalJsonRepository({ baseUrl: bankSource.baseUrl });
     const [categories, questions, gazetteer] = await Promise.all([repo.getCategories(), repo.getQuestions(), repo.getGazetteer(), loadExperimental()]);
     showDevBadge();
     const matcher = createMatcher({ questions, gazetteer });

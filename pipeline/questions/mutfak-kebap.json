@@ -1,0 +1,67 @@
+{
+  "id": "mutfak-kebap",
+  "bankQuestionId": "mutfak-kebap",
+  "batch": "expansion-v1",
+  "prompt": "Bir kebap çeşidi söyle.",
+  "category": "mutfak",
+  "origin": "tr",
+  "setType": "curated",
+  "pattern": "kebab",
+  "profile": "dish",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-kebab-inst",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "requireArticle": "trwiki",
+      "match": [
+        {
+          "p": "P31",
+          "via": {
+            "p": "P279*",
+            "v": "Q179010"
+          }
+        },
+        {
+          "p": "P495",
+          "v": "Q43"
+        }
+      ]
+    },
+    {
+      "id": "wd-kebab-sub",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "requireArticle": "trwiki",
+      "match": [
+        {
+          "p": "P279",
+          "via": {
+            "p": "P279*",
+            "v": "Q179010"
+          }
+        },
+        {
+          "p": "P495",
+          "v": "Q43"
+        }
+      ]
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": []
+}

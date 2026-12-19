@@ -1,0 +1,67 @@
+{
+  "id": "muz-rock",
+  "bankQuestionId": "muz-rock",
+  "batch": "expansion-v1",
+  "prompt": "Bir Türk rock grubu ya da rock müzisyeni söyle.",
+  "category": "muzik",
+  "origin": "tr",
+  "setType": "curated",
+  "pattern": "rock",
+  "profile": "musical-artist",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-rock-person",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "requireArticle": "trwiki",
+      "match": [
+        {
+          "p": "P27",
+          "v": "Q43"
+        },
+        {
+          "p": "P136",
+          "via": {
+            "p": "P279*",
+            "v": "Q11399"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wd-rock-group",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "requireArticle": "trwiki",
+      "match": [
+        {
+          "p": "P495",
+          "v": "Q43"
+        },
+        {
+          "p": "P136",
+          "via": {
+            "p": "P279*",
+            "v": "Q11399"
+          }
+        }
+      ]
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": []
+}

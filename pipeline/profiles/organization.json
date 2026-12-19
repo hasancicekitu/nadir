@@ -1,0 +1,28 @@
+{
+  "id": "organization",
+  "description": "An organisation, company or brand: banks, retailers, media outlets, universities, clothing and food brands, sports clubs. Question configs narrow it with isa rules on the kinds below.",
+  "kinds": {
+    "business": "Q4830453", "company": "Q783794", "brand": "Q431289", "bank": "Q22687", "retailChain": "Q507619",
+    "supermarketChain": "Q18043413", "newspaper": "Q11032", "tvChannel": "Q2001305", "university": "Q3918",
+    "higherEducation": "Q38723", "sportsClub": "Q847017", "basketballClub": "Q13393265",
+    "faculty": "Q180958", "academicDepartment": "Q2467461", "conservatory": "Q184644", "vocationalSchool": "Q322563", "militaryAcademy": "Q917182",
+    "list": "Q13406463", "disambiguation": "Q4167410", "human": "Q5"
+  },
+  "types": [{ "kind": "human", "type": "person" }],
+  "defaultType": "organization",
+  "edType": "organization",
+  "lookupRoots": ["Q43229", "Q431289", "Q2001305", "Q11032"],
+  "facts": [
+    { "name": "country", "p": "P17", "type": "item", "multi": true },
+    { "name": "inception", "p": "P571", "type": "year" },
+    { "name": "dissolved", "p": "P576", "type": "year" },
+    { "name": "industry", "p": "P452", "type": "item", "multi": true },
+    { "name": "owner", "p": "P127", "type": "item", "multi": true },
+    { "name": "parent", "p": "P749", "type": "item", "multi": true }
+  ],
+  "closures": [],
+  "names": { "display": ["trwiki", "tr", "enwiki", "en"], "aliases": ["tr-aliases"], "singleTokenAliases": "allow", "dropLeadingArticle": false, "ampersandVariants": true, "aliasChecks": { "fragments": true } },
+  "rules": [
+    { "id": "not-list", "rule": "isa", "none": ["list", "disambiguation", "human"], "onFail": "reject", "onMissing": "review", "label": "Liste, anlam ayrımı ya da kişi değil" }
+  ]
+}

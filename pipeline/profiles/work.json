@@ -1,0 +1,27 @@
+{
+  "id": "work",
+  "description": "A creative work other than a feature film: television series and programmes, novels and other literary works.",
+  "kinds": {
+    "tvSeries": "Q5398426", "tvProgram": "Q15416", "literaryWork": "Q7725634", "novel": "Q8261", "film": "Q11424",
+    "season": "Q3464665", "episode": "Q1983062", "list": "Q13406463", "disambiguation": "Q4167410", "human": "Q5"
+  },
+  "types": [{ "kind": "human", "type": "person" }],
+  "defaultType": "work",
+  "edType": "work",
+  "lookupRoots": ["Q17537576", "Q7725634", "Q15416"],
+  "facts": [
+    { "name": "originCountry", "p": "P495", "type": "item", "multi": true },
+    { "name": "language", "p": "P407", "type": "item", "multi": true },
+    { "name": "originalLanguage", "p": "P364", "type": "item", "multi": true },
+    { "name": "authors", "p": "P50", "type": "item", "multi": true },
+    { "name": "genres", "p": "P136", "type": "item", "multi": true },
+    { "name": "published", "p": "P577", "type": "date", "agg": "min" },
+    { "name": "started", "p": "P580", "type": "date", "agg": "min" },
+    { "name": "episodes", "p": "P1113", "type": "quantity", "agg": "max" }
+  ],
+  "closures": [],
+  "names": { "display": ["trwiki", "tr", "enwiki", "en"], "aliases": ["tr-aliases"], "singleTokenAliases": "allow", "subtitleVariant": true, "aliasChecks": { "fragments": true } },
+  "rules": [
+    { "id": "not-list", "rule": "isa", "none": ["list", "disambiguation", "human", "season", "episode"], "onFail": "reject", "onMissing": "review", "label": "Liste, anlam ayrımı, sezon, bölüm ya da kişi değil" }
+  ]
+}
