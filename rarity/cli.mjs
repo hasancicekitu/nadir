@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Nadir rarity engine v0.2 (experimental), read-only toward the game and the bank.
 //
-//   node rarity/cli.mjs simulate                 assess bank + pipeline candidates, stability, report
+//   node rarity/cli.mjs simulate [--no-enrich] [--out=name]  assess bank + candidates, stability, report
 //   node rarity/cli.mjs assess <question> <text> one answer, full breakdown (JSON)
 //   node rarity/cli.mjs propose engine|observed  write a recalibration proposal (not applied)
 //   node rarity/cli.mjs diff <rc-NNNN>           show a proposal
@@ -26,10 +26,13 @@ const OUT = path.join(RARITY, 'out');
 const CAL = path.join(RARITY, 'calibrations');
 const [cmd, ...args] = process.argv.slice(2);
 
+const enrich = !args.includes('--no-enrich');
+const outName = args.find((a) => a.startsWith('--out='))?.slice(6) ?? 'simulation';
+
 function load() {
   const model = loadModel();
-  const providers = defaultProviders(ROOT);
-  const bank = loadBankItems(ROOT);
+  const providers = defaultProviders(ROOT, { enrich });
+  const bank = loadBankItems(ROOT, { enrich });
   const pipeline = loadPipelineItems(ROOT);
   return { model, providers, bank, pipeline };
 }
@@ -52,13 +55,13 @@ function simulate() {
   const md = buildReport({ results, model, stability, sensitivity: sens, examples, engineProposals, registry: loadRegistry(CAL) });
 
   mkdirSync(assertWritable(OUT), { recursive: true });
-  writeFileSync(assertWritable(path.join(OUT, 'simulation.json')), JSON.stringify({ modelVersion: model.modelVersion, modelHash: model.hash, asOf: model.asOf, stability, sensitivity: sens, engineProposalPreview: engineProposals, results }, null, 1) + '\n');
-  writeFileSync(assertWritable(path.join(OUT, 'karsilastirma.md')), md);
+  writeFileSync(assertWritable(path.join(OUT, `${outName}.json`)), JSON.stringify({ modelVersion: model.modelVersion, modelHash: model.hash, asOf: model.asOf, enriched: providers.enriched.available, stability, sensitivity: sens, engineProposalPreview: engineProposals, results }, null, 1) + '\n');
+  writeFileSync(assertWritable(path.join(OUT, outName === 'simulation' ? 'karsilastirma.md' : `${outName}.md`)), md);
   const n = (f) => results.filter(f).length;
   console.log(`model ${model.modelVersion} (${model.hash})  assessed ${results.length}: bank ${bank.length}, pipeline ${pipeline.length}`);
   console.log(`estimates: bank ${n((r) => r.origin === 'bank' && r.estimate.tier)}, pipeline ${n((r) => r.origin === 'pipeline' && r.estimate.tier)}; insufficient evidence ${n((r) => !r.estimate.tier)}`);
   console.log(`stability: expansion ${stability.expansion.map((e) => `+${e.added}:${e.changed}`).join(' ')}  order ${stability.order.map((e) => e.changed).join('/')}  batch ${stability.batch.map((e) => e.changed).join('/')}`);
-  console.log(`wrote rarity/out/simulation.json, rarity/out/karsilastirma.md`);
+  console.log(`enriched data: ${providers.enriched.available ? 'used' : 'not used'}; wrote rarity/out/${outName}.json`);
 }
 
 function main() {

@@ -11,6 +11,8 @@ export function gatherSignals(item, providers) {
   const lookups = [];
   const P = providers.pilot.lookup({ qid });
   lookups.push(P);
+  const X = providers.enriched ? providers.enriched.lookup({ qid }) : { provider: 'enriched', status: 'unavailable' };
+  lookups.push(X);
   const E = providers.pipeline.lookup({ entityId: item.entityId, qid });
   lookups.push(E);
   const R = providers.portrayal.lookup({ questionId: item.questionId, text: item.text });
@@ -49,6 +51,32 @@ export function gatherSignals(item, providers) {
     if (s.founded == null && yearOf(ef('inception')) != null) s.founded = set('founded', yearOf(ef('inception')), 'pipeline-entities');
   }
   if (R.status === 'measured') s.portrayal = set('portrayal', R.data, 'portrayal');
+
+  // Enriched data (rarity/enrich): current Wikidata facts, category signals, page views.
+  // Enriched values win where both exist (same source, newer read); the pilot fills gaps.
+  const x = X.status === 'measured' ? X.data : null;
+  if (x) {
+    s.linked = true;
+    const put = (k, v) => { if (v != null) { s[k] = v; src[k] = 'enriched'; } };
+    put('sitelinks', x.sitelinks);
+    // a Turkish article is known present or known absent only for a Wikidata item we read
+    s.trwiki = x.trTitle != null; src.trwiki = 'enriched';
+    s.enwiki = x.enTitle != null;
+    for (const k of ['born', 'died', 'ntStart', 'ntEnd', 'ntOpen', 'caps', 'openSpells', 'lastTeamStart', 'lastTeamEnd',
+      'lastCoachStart', 'lastCoachEnd', 'openCoach', 'boxOffice', 'awards', 'lastClub', 'maxClubSitelinks', 'topLevelSpells',
+      'releases', 'productions', 'books', 'inception', 'dissolved', 'published', 'startTime', 'endTime']) put(k, x[k]);
+    if (x.inception != null && s.founded == null) put('founded', x.inception);
+    if (x.published != null && s.released == null) put('released', x.published);
+    if (x.followers && Object.keys(x.followers).length) put('followers', { ...(s.followers ?? {}), ...x.followers });
+    if (x.accounts?.length) s.accounts = [...new Set([...(s.accounts ?? []), ...x.accounts])];
+    // works give an activity span where Wikidata has no explicit one (Grammy artists, writers)
+    const w = x.releases ?? x.productions ?? x.books;
+    if (w?.first != null && s.workStart == null && s.firstWork == null) put('firstWork', w.first);
+    if (w?.last != null && (s.lastWork == null || w.last > s.lastWork)) put('lastWork', w.last);
+    if (w?.count != null && (s.works == null || w.count > s.works)) put('works', w.count);
+    if (x.portrayals) put('portrayals', x.portrayals);
+    if (x.views) put('views', x.views);
+  }
   s.sources = src;
   return { signals: s, lookups, observed: O };
 }

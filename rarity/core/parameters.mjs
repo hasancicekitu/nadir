@@ -37,11 +37,30 @@ export function activitySpan(s, profile, model) {
       let end = s.workEnd ?? s.lastWork ?? null;
       if (s.died != null) end = Math.min(end ?? s.died, s.died);
       const active = alive && end != null && end >= Y - 3;
-      return { start, end: active ? Y : end, active, flags };
+      // A living person's last LISTED work is only a lower bound on activity: Wikidata works
+      // lists are incomplete, so "nothing recorded since" is unknown, not inactivity. Only an
+      // explicit career end (workEnd) or death closes the span.
+      const endUnknown = !active && alive && s.workEnd == null && end != null;
+      if (endUnknown) flags.push('activity-end-unknown');
+      return { start, end: active ? Y : end, active, endUnknown, flags };
     }
     case 'life': return { start: s.born ?? null, end: s.died ?? null, active: false, flags };
-    case 'founded': return { start: s.founded ?? null, end: s.founded != null ? Y : null, active: s.founded != null, flags };
-    case 'release': return { start: s.released ?? null, end: s.released ?? null, active: false, flags };
+    case 'founded': {
+      // organisations and brands: existence span (inception -> dissolution or today)
+      const start = s.founded ?? s.inception ?? null;
+      const end = s.dissolved ?? (start != null ? Y : null);
+      return { start, end, active: start != null && s.dissolved == null, flags };
+    }
+    case 'release': return { start: s.released ?? s.startTime ?? null, end: s.released ?? s.startTime ?? null, active: false, flags };
+    case 'series': {
+      // TV series and programmes: on air from start to end; no end recorded = still on air
+      // only if it started recently (otherwise the end is just missing in Wikidata)
+      const start = s.startTime ?? s.released ?? null;
+      let end = s.endTime ?? null;
+      if (end == null && start != null && start >= Y - 3) end = Y;
+      if (end == null && start != null) flags.push('open-run-unknown-end');
+      return { start, end: end ?? start, active: end === Y, flags };
+    }
     default: return { start: null, end: null, active: false, flags };
   }
 }
@@ -82,32 +101,57 @@ export function computeParameters(s, profile, model) {
   const { youthWindow, youthTau } = model.audience;
   const lastActive = span.active ? Y : span.end;
 
+  // page-view summaries (rarity/enrich/pageviews.mjs); a missing article or failed request is
+  // unknown, never zero
+  // An article whose title carries a disambiguator ("Davul (çalgı)") is mostly reached through
+  // redirects, whose views Pageviews counts under the redirect title: its own count is only a
+  // lower bound, so it is not used as a level (unknown, flagged).
+  const usable = (v) => v?.status === 'measured' && !/ \(.+\)$/.test(v.title ?? '');
+  for (const v of [s.views?.tr, s.views?.en]) if (v?.status === 'measured' && !usable(v)) flags.push('views-redirect-undercount');
+  const tv = usable(s.views?.tr) ? s.views.tr : null;
+  const ev = usable(s.views?.en) ? s.views.en : null;
+  const PV = T.pageviews;
+  for (const v of [tv, ev]) if (v && v.spikeRatio >= PV.spike.ratio && v.top7Share365 >= PV.spike.top7Share) flags.push('viral-spike');
+
   // youth Turkish-speaking recognition (proxy: public activity inside the youth window)
   let youth = null;
   if (kind === 'sport' || kind === 'work') youth = weightedOverlap(span.start, span.active ? Y : span.end, youthWindow, youthTau);
-  else if (kind === 'release' && span.start != null) youth = weightedOverlap(span.start, Math.min(Y, span.start + 4), [youthWindow[0] - 6, youthWindow[1]], youthTau);
-  else if (kind === 'life' && s.portrayal?.last != null) youth = s.portrayal.last >= youthWindow[0] ? 1 : 0.3;
+  else if ((kind === 'release' || kind === 'series') && span.start != null) {
+    const runEnd = kind === 'series' ? span.end : Math.min(Y, span.start + 4);
+    youth = weightedOverlap(span.start, runEnd, [youthWindow[0] - 6, youthWindow[1]], youthTau);
+  } else if (kind === 'life') {
+    const last = Math.max(s.portrayal?.last ?? -Infinity, s.portrayals?.last ?? -Infinity);
+    if (Number.isFinite(last)) youth = last >= youthWindow[0] ? 1 : 0.3;
+  }
   put('youthTR', youth, 'activity', { start: span.start, end: span.end, active: span.active });
 
-  // domestic visibility in Turkey (Turkish Wikipedia article: weak presence signal, capped)
-  put('domesticTR', s.trwiki == null ? null : s.trwiki ? T.domesticTR.present : T.domesticTR.absent, 'trwiki', { trwiki: s.trwiki });
+  // domestic visibility in Turkey: sustained Turkish Wikipedia readership (12-month median of
+  // daily views). Article present but views not measured: weak presence value, flagged.
+  // No Turkish article: unknown (not zero).
+  if (tv) put('domesticTR', logScale(tv.median365, PV.trSustained), 'trViews', { trMedian365: tv.median365, title: tv.title });
+  else if (s.trwiki === true) { put('domesticTR', T.domesticTR.present, 'trwiki', { trwiki: true }); if (w.domesticTR > 0) flags.push('presence-only-wiki'); }
+  else put('domesticTR', null, 'trViews', { trwiki: s.trwiki ?? null });
 
-  // international recognition (number of Wikipedia language editions)
-  put('international', logScale(s.sitelinks, T.international), 'sitelinks', { sitelinks: s.sitelinks });
+  // international recognition: language editions, and sustained English Wikipedia readership
+  const intl = [logScale(s.sitelinks, T.international), ev ? logScale(ev.median365, PV.enSustained) : null].filter((v) => v != null);
+  put('international', intl.length ? intl.reduce((a, b) => a + b, 0) / intl.length : null, 'international', { sitelinks: s.sitelinks, enMedian365: ev?.median365 ?? null });
 
   // current media visibility
   let current = null;
-  if (kind === 'sport' || kind === 'work' || kind === 'release') current = lastActive == null ? null : decay(Y - lastActive, T.currentMediaTau);
-  // sport: an open club spell alone (any league) is weaker evidence of media visibility than
-  // a current national-team or head-coach role
-  if (kind === 'sport' && current != null && span.active && !(s.ntOpen > 0) && !(s.openCoach > 0)) current *= T.sportClubOnlyCurrent;
-  put('currentMedia', current, 'activity', { lastActive });
+  if (['sport', 'work', 'release', 'series'].includes(kind)) current = lastActive == null || span.endUnknown ? null : decay(Y - lastActive, T.currentMediaTau);
+  // sport: an open club spell is weaker evidence of media visibility than a current national
+  // team or head-coach role, and weaker still below the top division
+  if (kind === 'sport' && current != null && span.active && !(s.ntOpen > 0) && !(s.openCoach > 0)) {
+    const lvl = s.lastClub?.open ? s.lastClub.level : null;
+    current *= lvl === 1 ? T.sportClub.topLevel : lvl != null && lvl > 1 ? T.sportClub.lowerLevel : T.sportClub.unknownLevel;
+  }
+  put('currentMedia', current, 'activity', { lastActive, club: s.lastClub ?? null });
 
   // long-term media exposure: years in public view
   let lt = null;
   if ((kind === 'sport' || kind === 'work') && span.start != null && lastActive != null) lt = (lastActive - span.start + 1) / T.longTermFullYears;
-  else if (kind === 'founded' && span.start != null) lt = (Y - span.start) / T.brandLongTermFullYears;
-  else if (kind === 'release' && span.start != null) lt = (Y - span.start) / T.filmLongTermFullYears;
+  else if (kind === 'founded' && span.start != null) lt = ((span.end ?? Y) - span.start) / T.brandLongTermFullYears;
+  else if ((kind === 'release' || kind === 'series') && span.start != null) lt = (Y - span.start) / T.filmLongTermFullYears;
   put('longTerm', lt == null ? null : Math.max(0, lt), 'activity', { start: span.start, lastActive });
 
   // social media and online video
@@ -115,21 +159,52 @@ export function computeParameters(s, profile, model) {
   flags.push(...so.flags);
   put('socialVideo', so.value, 'followers', so.inputs ?? {});
 
-  // internet and pop culture: screen portrayals (historical figures); Trends/YouTube not wired
-  let pop = null;
-  if (s.portrayal?.screen > 0) pop = T.portrayal.first + T.portrayal.perExtra * (s.portrayal.screen - 1);
-  put('internetPop', pop, 'portrayal', { screen: s.portrayal?.screen ?? null, works: s.portrayal?.works ?? null });
+  // internet and pop-culture relevance: recent online attention (Turkish + English Wikipedia,
+  // 90-day median of daily views; medians ignore short viral peaks). Historical figures with
+  // no views fall back to screen portrayals. Trends/YouTube are not wired in.
+  if (tv || ev) put('internetPop', logScale((tv?.median90 ?? 0) + (ev?.median90 ?? 0), PV.recent), 'recentViews', { trMedian90: tv?.median90 ?? null, enMedian90: ev?.median90 ?? null });
+  else if (s.portrayal?.screen > 0) put('internetPop', T.portrayal.first + T.portrayal.perExtra * (s.portrayal.screen - 1), 'portrayal', { screen: s.portrayal.screen });
+  else put('internetPop', null, 'recentViews', {});
 
   // recency and sustained relevance (longer horizon than current media)
   let rec = null;
-  if ((kind === 'sport' || kind === 'work' || kind === 'release') && lastActive != null) rec = decay(Y - lastActive, T.recencyTau);
-  else if (kind === 'life' && s.portrayal?.last != null) rec = decay(Y - s.portrayal.last, T.recencyTau);
+  if (['sport', 'work', 'release', 'series'].includes(kind) && lastActive != null) rec = decay(Y - lastActive, T.recencyTau);
+  else if (kind === 'life') {
+    const last = Math.max(s.portrayal?.last ?? -Infinity, s.portrayals?.last ?? -Infinity);
+    if (Number.isFinite(last)) rec = decay(Y - last, T.recencyTau);
+  }
   put('recency', rec, 'activity', { lastActive });
 
-  // domain-specific signal
-  const dk = profile.domain;
-  const dv = dk ? s[dk] : null;
-  put('domain', dk && dv != null ? logScale(dv, T.domain[dk]) : null, dk ?? 'domain', { [dk ?? 'domain']: dv ?? null });
+  // domain-specific signal (each component on a frozen absolute scale; mean of those present)
+  const D = T.domain;
+  const comp = {};
+  switch (profile.domain) {
+    case 'caps':
+      if (s.caps != null) comp.caps = logScale(s.caps, D.caps);
+      if (s.maxClubSitelinks != null) comp.clubExposure = logScale(s.maxClubSitelinks, D.clubSitelinks);
+      break;
+    case 'works':
+      if (s.works != null) comp.works = logScale(s.works, D.works);
+      if (s.releases?.recent5 != null) comp.recentReleases = logScale(s.releases.recent5, D.recentWorks);
+      else if (s.productions?.recent5 != null) comp.recentProductions = logScale(s.productions.recent5, D.recentWorks);
+      break;
+    case 'boxOffice':
+      if (s.boxOffice != null) comp.boxOffice = logScale(s.boxOffice, D.boxOffice);
+      if (s.awards != null && s.awards > 0) comp.awards = logScale(s.awards, D.awards);
+      break;
+    case 'books':
+      if (s.books?.count != null) comp.books = logScale(s.books.count, D.works);
+      break;
+    case 'portrayals': {
+      const n = Math.max(s.portrayals?.count ?? 0, s.portrayal?.screen ?? 0);
+      if (s.portrayals || s.portrayal) comp.portrayals = n > 0 ? logScale(n, D.portrayals) : null;
+      if (comp.portrayals == null) delete comp.portrayals; // no recorded portrayal: unknown, not zero
+      break;
+    }
+    default: break;
+  }
+  const cv = Object.values(comp);
+  put('domain', cv.length ? cv.reduce((a, b) => a + b, 0) / cv.length : null, 'domain', comp);
 
   return { params: out, span, flags };
 }

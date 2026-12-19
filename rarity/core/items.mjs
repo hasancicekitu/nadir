@@ -8,10 +8,16 @@ import path from 'node:path';
 
 const readJson = (p) => JSON.parse(readFileSync(p, 'utf8'));
 
-export function loadBankItems(root) {
+const LINKED = new Set(['linked', 'prominent', 'ambiguous', 'untyped']);
+
+// enrich: use rarity/enriched/links.json (whole-bank linker) when present; otherwise, and for
+// the "before" comparison, only the pilot probe's links for its 15 questions.
+export function loadBankItems(root, { enrich = true } = {}) {
   const manifest = readJson(path.join(root, 'data/manifest.json'));
   const feat = path.join(root, 'pilot/out/recognition-features.json');
   const probe = existsSync(feat) ? readJson(feat).questions : {};
+  const lf = path.join(root, 'rarity/enriched/links.json');
+  const links = enrich && existsSync(lf) ? readJson(lf).questions : null;
   const items = [];
   for (const cat of manifest.categories) {
     const file = readJson(path.join(root, 'data/questions', cat.file));
@@ -19,9 +25,15 @@ export function loadBankItems(root) {
       const probed = probe[q.id];
       q.answers.forEach((a, index) => {
         const link = probed?.answers.find((x) => x.index === index && x.text === a.text);
+        const el = links?.[q.id]?.find((x) => x.index === index && x.text === a.text);
+        const useEnriched = !!links;
+        const qid = useEnriched ? (el && LINKED.has(el.status) ? el.qid : null) : link?.qid ?? null;
         items.push({
           origin: 'bank', category: cat.id, questionId: q.id, index, text: a.text, pop: a.pop,
-          qid: link?.qid ?? null, ambiguous: (link?.matches ?? 0) > 1,
+          qid,
+          ambiguous: useEnriched ? ['ambiguous', 'untyped'].includes(el?.status) : (link?.matches ?? 0) > 1,
+          link: useEnriched ? { source: 'enriched', status: el?.status ?? 'missing', reasons: el?.reasons ?? [], pilotQid: link ? link.qid ?? null : undefined }
+            : { source: link ? 'pilot' : 'none', status: link?.qid ? ((link.matches ?? 0) > 1 ? 'ambiguous' : 'linked') : 'unlinked' },
           probeMismatch: link && link.pop !== a.pop ? { probePop: link.pop } : null,
           validity: { status: 'bank', source: 'editorial' },
         });

@@ -12,3 +12,5 @@ pipeline/review/
 
 # rarity engine: regenerable simulation output
 rarity/out/
+rarity/cache/
+rarity/enriched/

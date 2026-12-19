@@ -65,8 +65,8 @@ test('missing data is not zero recognition', () => {
 
 test('unavailable providers report unavailable, never a value', () => {
   const { lookups } = gatherSignals(item({ qid: 'Q192974' }), providers);
-  const future = lookups.filter((l) => ['pageviews', 'googleTrends', 'youtube', 'musicPlatforms'].includes(l.provider));
-  assert.equal(future.length, 4);
+  const future = lookups.filter((l) => ['googleTrends', 'youtube', 'musicPlatforms'].includes(l.provider));
+  assert.equal(future.length, 3);
   for (const l of future) { assert.equal(l.status, 'unavailable'); assert.equal(l.data, undefined); }
   const r = assess(item({ text: 'Nobody', qid: null }), providers, model);
   assert.equal(r.recognition, null);
@@ -131,7 +131,12 @@ test('low confidence never reaches the highest rarity rewards', () => {
     if (r.confidence.level === 'low') assert.ok(r.estimate.tier <= 4, `${r.text} low -> ${r.estimate.tier}`);
     if (r.confidence.level === 'medium') assert.ok(r.estimate.tier <= 5, `${r.text} medium -> ${r.estimate.tier}`);
   }
-  assert.ok(all.some((r) => r.estimate?.capped), 'cap exercised at least once');
+  // an explicit weak-evidence case: an old, briefly capped player known only from sitelinks and national-team dates
+  const weak = assessWithSignals(item(), { linked: true, qid: 'QW', sources: {}, sitelinks: 3, born: 1900, ntStart: 1920, ntEnd: 1925 }, model);
+  assert.equal(weak.confidence.level, 'medium');
+  assert.equal(weak.estimate.uncappedTier, 6);
+  assert.equal(weak.estimate.tier, 5);
+  assert.ok(weak.estimate.capped);
 });
 
 test('concepts stay separate in the output', () => {

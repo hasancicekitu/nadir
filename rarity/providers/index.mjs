@@ -77,7 +77,6 @@ export function portrayalProvider(root) {
 // Declared so that the engine, config and reports already carry the slot. They answer
 // 'unavailable' until someone implements them with an allowed, free source.
 export const FUTURE_PROVIDERS = {
-  pageviews: 'Wikimedia Pageviews: restricted by project decision for now',
   googleTrends: 'Google Trends: no free, stable API wired in',
   youtube: 'YouTube channel/video statistics: no key, not wired in',
   musicPlatforms: 'Spotify / Apple Music / Deezer listeners: not wired in',
@@ -112,8 +111,30 @@ export function observedPlayProvider(dir) {
   };
 }
 
-export function defaultProviders(root) {
+// ---------------------------------------------------------------- enrichment (Task 3)
+// rarity/enriched/{links,entities}.json written by rarity/enrich/run.mjs: whole-bank entity
+// links, Wikidata facts, category signals and Wikimedia Pageviews summaries.
+export function enrichedProvider(root, { enabled = true } = {}) {
+  const dir = path.join(root, 'rarity/enriched');
+  const ents = enabled && existsSync(path.join(dir, 'entities.json')) ? readJson(path.join(dir, 'entities.json')) : null;
+  const links = enabled && existsSync(path.join(dir, 'links.json')) ? readJson(path.join(dir, 'links.json')) : null;
   return {
+    name: 'enriched',
+    available: !!ents,
+    links,
+    viewsWindow: ents?.viewsWindow ?? null,
+    lookup({ qid }) {
+      if (!ents) return { provider: 'enriched', status: 'unavailable', note: 'run rarity/enrich/run.mjs' };
+      const e = qid && ents.entities[qid];
+      if (!e) return { provider: 'enriched', status: 'not-found' };
+      return { provider: 'enriched', status: 'measured', retrievedAt: ents.asOf, data: e };
+    },
+  };
+}
+
+export function defaultProviders(root, { enrich = true } = {}) {
+  return {
+    enriched: enrichedProvider(root, { enabled: enrich }),
     pilot: pilotFeaturesProvider(root),
     pipeline: pipelineEntitiesProvider(root),
     portrayal: portrayalProvider(root),

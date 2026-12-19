@@ -65,5 +65,14 @@ core/recalibration.mjs proposals, apply, rollback, effective values, write guard
 core/stability.mjs     expansion / order / batch checks, coefficient sensitivity
 core/report.mjs        Turkish comparison tables
 cli.mjs                commands
-tests/                 engine.test.mjs, calibration.test.mjs
+tests/                 engine.test.mjs, calibration.test.mjs, enrich.test.mjs
+enrich/                recognition data enrichment: linking, Wikidata facts, Pageviews (see enrich/README.md)
+ZENGINLESTIRME.md      Task 3 enrichment report (Turkish)
 ```
+
+## Enriched data
+
+`node rarity/cli.mjs simulate` uses `rarity/enriched/{links,entities}.json` when present
+(`--no-enrich` turns it off). Those files and the HTTP cache are regenerable and not tracked;
+rebuild them with `rarity/enrich/run.mjs` (see `enrich/README.md`, including how to resume
+Pageviews collection).

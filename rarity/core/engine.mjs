@@ -104,6 +104,9 @@ function confidenceOf(params, weights, flags, agg, model, item) {
   if (yv.status === 'measured' && yv.value < 0.1 && ((iv.value ?? 0) >= 0.5 || (dv.value ?? 0) >= 0.7)) all.add('legacy-youth-gap');
   const families = new Set(measured.map((k) => params[k].family));
   if (families.size < C.minInputFamilies) all.add('narrow-evidence');
+  // every measured input comes from Wikipedia/Wikidata readership or presence: one ecosystem,
+  // however many parameters it feeds
+  if (families.size && C.wikiOnlyFamilies && [...families].every((f) => C.wikiOnlyFamilies.includes(f))) all.add('wiki-only-evidence');
   let score = agg ? agg.coverage : 0;
   for (const fl of all) score *= C.penalties[fl] ?? 1;
   const level = score >= C.levels.high ? 'high' : score >= C.levels.medium ? 'medium' : score >= C.levels.low ? 'low' : 'insufficient';
