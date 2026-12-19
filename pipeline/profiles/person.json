@@ -1,0 +1,20 @@
+{
+  "id": "person",
+  "description": "A human being (Wikidata Q5). Used for athletes, actors, historical figures.",
+  "kinds": { "human": "Q5" },
+  "types": [{ "kind": "human", "type": "person" }],
+  "defaultType": "person",
+  "lookupRoots": ["Q5"],
+  "facts": [
+    { "name": "sex", "p": "P21", "type": "item" },
+    { "name": "born", "p": "P569", "type": "year" },
+    { "name": "died", "p": "P570", "type": "year" },
+    { "name": "citizenship", "p": "P27", "type": "item", "multi": true },
+    { "name": "occupations", "p": "P106", "type": "item", "multi": true }
+  ],
+  "closures": [],
+  "names": { "display": ["trwiki", "tr", "enwiki", "en"], "aliases": ["tr-aliases"], "singleTokenAliases": "drop" },
+  "rules": [
+    { "id": "is-human", "rule": "isa", "any": ["human"], "onFail": "reject", "onMissing": "review", "label": "İnsan (Q5)" }
+  ]
+}

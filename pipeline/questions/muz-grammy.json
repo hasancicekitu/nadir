@@ -1,0 +1,68 @@
+{
+  "id": "muz-grammy",
+  "prompt": "Grammy Ödülü kazanmış bir şarkıcı, müzisyen ya da müzik grubu söyle.",
+  "category": "muzik",
+  "origin": "intl",
+  "setType": "curated",
+  "pattern": "award-artist",
+  "profile": "musical-artist",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-grammy",
+      "adapter": "wikidata",
+      "weight": 0.7,
+      "claim": "Wikidata: P166 (aldığı ödül) bir Grammy kategorisi (Q41254’ün parçası ya da türü)",
+      "match": [
+        {
+          "p": "P166",
+          "via": {
+            "p": "P361|P31|P279",
+            "v": "Q41254"
+          },
+          "capture": "awards"
+        }
+      ]
+    },
+    {
+      "id": "enwiki-category",
+      "adapter": "wikipedia",
+      "weight": 0.8,
+      "claim": "English Wikipedia: Category:Grammy Award winners (and its rap / dance subcategories)",
+      "wiki": "enwiki",
+      "category": "Category:Grammy Award winners",
+      "depth": 1,
+      "excludeSubcategories": [
+        "Category:Grammy Award–winning albums",
+        "Category:Lists of Grammy Award winners and nominees by nationality"
+      ]
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.1,
+      "detail": "Türkçe Vikipedi maddesi var"
+    }
+  ],
+  "rules": [
+    {
+      "id": "known-for-music",
+      "rule": "isa",
+      "path": "facts.occupationKinds",
+      "none": [
+        "politician",
+        "comedian",
+        "filmDirector"
+      ],
+      "when": {
+        "path": "kinds",
+        "includes": "human"
+      },
+      "onFail": "review",
+      "onMissing": "ignore",
+      "label": "Asıl ünü müzik mi? (Grammy’yi sözlü albüm ya da komedi dalında almış siyasetçi, komedyen, yönetmen: insan bakar)"
+    }
+  ],
+  "notes": "Weights set after the first run: the English Wikipedia category states the criterion itself and covered 1,695 winners Wikidata's P166 lacks (spot check of the most visible: all valid), so it validates alone (0.8). A Wikidata-only award stays below the threshold (0.7) and is reviewed."
+}

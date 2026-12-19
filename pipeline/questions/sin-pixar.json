@@ -1,0 +1,16 @@
+{
+  "id": "sin-pixar",
+  "prompt": "Bir Pixar uzun metrajlı animasyon filmi söyle.",
+  "category": "sinema",
+  "origin": "intl",
+  "setType": "closed",
+  "pattern": "studio-film",
+  "profile": "film",
+  "ruleVersion": 1,
+  "sources": [
+    { "id": "wd-pixar", "adapter": "wikidata", "weight": 0.4, "claim": "Wikidata: P272 (yapım şirketi) = Pixar (Q127552)", "match": [{ "p": "P272", "v": "Q127552" }] },
+    { "id": "enwiki-category", "adapter": "wikipedia", "weight": 0.5, "claim": "English Wikipedia: Category:Pixar animated films", "wiki": "enwiki", "category": "Category:Pixar animated films", "depth": 0 },
+    { "id": "trwiki-category", "adapter": "wikipedia", "weight": 0.4, "claim": "Türkçe Vikipedi: Kategori:Pixar filmleri", "wiki": "trwiki", "category": "Kategori:Pixar filmleri", "depth": 0 }
+  ],
+  "rules": []
+}

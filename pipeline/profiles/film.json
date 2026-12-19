@@ -1,0 +1,29 @@
+{
+  "id": "film",
+  "description": "A released feature film (not a short, not a list or TV series).",
+  "kinds": { "film": "Q11424", "short": "Q24862", "list": "Q13406463", "series": "Q5398426", "tvFilm": "Q506240" },
+  "types": [{ "kind": "film", "type": "work" }, { "kind": "series", "type": "work" }],
+  "defaultType": "work",
+  "edType": "work",
+  "lookupRoots": ["Q11424"],
+  "facts": [
+    { "name": "released", "p": "P577", "type": "date", "agg": "min" },
+    { "name": "durationMin", "p": "P2047", "type": "quantity", "normalized": true, "scale": 0.016666666666666666, "agg": "max" },
+    { "name": "companies", "p": "P272", "type": "item", "multi": true },
+    { "name": "originCountry", "p": "P495", "type": "item", "multi": true }
+  ],
+  "closures": [],
+  "names": {
+    "display": ["trwiki", "tr", "enwiki", "en"],
+    "aliases": ["en", "enwiki", "tr-aliases"],
+    "singleTokenAliases": "allow",
+    "dropLeadingArticle": true,
+    "subtitleVariant": true
+  },
+  "rules": [
+    { "id": "is-film", "rule": "isa", "any": ["film"], "onFail": "reject", "onMissing": "review", "label": "Film" },
+    { "id": "not-short-or-list", "rule": "isa", "none": ["short", "list", "series"], "onFail": "reject", "onMissing": "review", "label": "Kısa film, liste ya da dizi değil" },
+    { "id": "released", "rule": "before", "path": "facts.released", "date": "today", "onFail": "reject", "onMissing": "review", "label": "Vizyona girmiş" },
+    { "id": "feature-length", "rule": "min", "path": "facts.durationMin", "min": 40, "onFail": "reject", "onMissing": "ignore", "label": "Uzun metraj (en az 40 dakika)" }
+  ]
+}

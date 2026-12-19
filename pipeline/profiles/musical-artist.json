@@ -1,0 +1,137 @@
+{
+  "id": "musical-artist",
+  "description": "A singer, rapper, musician or musical group. Groups and people are both entities; the type follows the item. Question configs can narrow it (e.g. singers only).",
+  "kinds": {
+    "human": "Q5",
+    "group": "Q215380",
+    "ensemble": "Q2088357",
+    "work": "Q386724",
+    "list": "Q13406463"
+  },
+  "types": [
+    {
+      "kind": "human",
+      "type": "person"
+    },
+    {
+      "kind": "group",
+      "type": "group"
+    },
+    {
+      "kind": "ensemble",
+      "type": "group"
+    },
+    {
+      "kind": "work",
+      "type": "work"
+    }
+  ],
+  "defaultType": "other",
+  "edType": "artist",
+  "lookupRoots": [
+    "Q5",
+    "Q215380"
+  ],
+  "facts": [
+    {
+      "name": "sex",
+      "p": "P21",
+      "type": "item"
+    },
+    {
+      "name": "born",
+      "p": "P569",
+      "type": "year"
+    },
+    {
+      "name": "inception",
+      "p": "P571",
+      "type": "year"
+    },
+    {
+      "name": "occupations",
+      "p": "P106",
+      "type": "item",
+      "multi": true
+    },
+    {
+      "name": "genres",
+      "p": "P136",
+      "type": "item",
+      "multi": true
+    },
+    {
+      "name": "citizenship",
+      "p": "P27",
+      "type": "item",
+      "multi": true
+    },
+    {
+      "name": "originCountry",
+      "p": "P495",
+      "type": "item",
+      "multi": true
+    }
+  ],
+  "closures": [
+    {
+      "fact": "occupations",
+      "as": "occupationKinds",
+      "roots": {
+        "singer": "Q177220",
+        "rapper": "Q2252262",
+        "musician": "Q639669",
+        "politician": "Q82955",
+        "comedian": "Q245068",
+        "filmDirector": "Q2526255"
+      }
+    }
+  ],
+  "names": {
+    "display": [
+      "trwiki",
+      "tr",
+      "enwiki",
+      "en"
+    ],
+    "aliases": [
+      "en",
+      "enwiki",
+      "tr-aliases"
+    ],
+    "singleTokenAliases": "drop",
+    "dropLeadingArticle": true,
+    "ampersandVariants": true
+  },
+  "rules": [
+    {
+      "id": "person-or-group",
+      "rule": "isa",
+      "any": [
+        "human",
+        "group",
+        "ensemble"
+      ],
+      "onFail": "reject",
+      "onMissing": "review",
+      "label": "Kişi ya da müzik grubu"
+    },
+    {
+      "id": "performs-music",
+      "rule": "isa",
+      "path": "facts.occupationKinds",
+      "any": [
+        "singer",
+        "rapper",
+        "musician"
+      ],
+      "when": {
+        "path": "kinds",
+        "includes": "human"
+      },
+      "onFail": "reject",
+      "onMissing": "review",
+      "label": "Mesleği müzisyen, şarkıcı ya da rapçi"
+    }
+  ]
+}

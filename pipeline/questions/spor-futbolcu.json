@@ -1,0 +1,32 @@
+{
+  "id": "spor-futbolcu",
+  "bankQuestionId": "spor-futbolcu",
+  "prompt": "Türk milli takımında oynamış bir futbolcu söyle.",
+  "category": "spor",
+  "origin": "tr",
+  "setType": "curated",
+  "pattern": "footballer",
+  "profile": "person",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-senior-team", "adapter": "wikidata", "weight": 0.35,
+      "claim": "Wikidata: P54 (oynadığı takım) = Türkiye A Milli Futbol Takımı (Q483856)",
+      "match": [{ "p": "P54", "v": "Q483856", "qualifiers": { "caps": { "p": "P1350", "agg": "max", "type": "number" } } }],
+      "weightWhen": [{ "path": "caps", "min": 1, "weight": 0.6 }]
+    },
+    {
+      "id": "trwiki-category", "adapter": "wikipedia", "weight": 0.45,
+      "claim": "Türkçe Vikipedi: Kategori:Türkiye millî futbol takımı futbolcuları",
+      "wiki": "trwiki", "category": "Kategori:Türkiye millî futbol takımı futbolcuları", "depth": 0
+    }
+  ],
+  "support": [
+    { "path": "titles.trwiki", "weight": 0.05, "detail": "Türkçe Vikipedi maddesi var" },
+    { "path": "labels.tr", "weight": 0.05, "detail": "Türkçe etiket var" }
+  ],
+  "rules": [
+    { "id": "men-only", "rule": "equals", "path": "facts.sex", "value": "Q6581097", "onFail": "reject", "onMissing": "review", "label": "Erkek A milli takımı (karar: kadın futbolu kapsam dışı)" },
+    { "id": "has-cap", "rule": "min", "path": "source.wd-senior-team.caps", "min": 1, "onFail": "reject", "onMissing": "ignore", "label": "A takımda en az bir maç (Wikidata maç sayısı varsa)" }
+  ]
+}
