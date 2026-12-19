@@ -17,10 +17,14 @@ const LEVEL_RANK = { insufficient: 0, low: 1, medium: 2, high: 3 };
 export const keyOf = (it) => `${it.questionId}#${it.index}#${it.text}`;
 
 // Writes are allowed only inside rarity/ (or an explicitly given test directory under the OS temp dir).
-export function assertWritable(file, { allowTemp = false } = {}) {
+// The one exception is the generated runtime dataset directory data/rarity/, and only when the
+// caller asks for it (build-runtime); the answer bank and everything else under data/ stay read-only.
+export const RUNTIME_DIR = path.resolve(RARITY_ROOT, '..', 'data', 'rarity');
+export function assertWritable(file, { allowTemp = false, allowRuntime = false } = {}) {
   const abs = path.resolve(file);
   const inside = (dir) => abs === dir || abs.startsWith(dir + path.sep);
   if (inside(RARITY_ROOT)) return abs;
+  if (allowRuntime && inside(RUNTIME_DIR)) return abs;
   if (allowTemp && (inside(path.resolve(process.env.TMPDIR || '/tmp')) || inside('/tmp'))) return abs;
   throw new Error(`refusing to write outside rarity/: ${abs}`);
 }

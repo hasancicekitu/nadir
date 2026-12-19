@@ -65,9 +65,14 @@ core/recalibration.mjs proposals, apply, rollback, effective values, write guard
 core/stability.mjs     expansion / order / batch checks, coefficient sensitivity
 core/report.mjs        Turkish comparison tables
 cli.mjs                commands
-tests/                 engine.test.mjs, calibration.test.mjs, enrich.test.mjs
+tests/                 engine.test.mjs, calibration.test.mjs, enrich.test.mjs, runtime.test.mjs
 enrich/                recognition data enrichment: linking, Wikidata facts, Pageviews (see enrich/README.md)
+runtime/snapshot.mjs   frozen engine inputs for the bank (snapshot/bank-signals.json, tracked)
+runtime/build.mjs      snapshot + model -> data/rarity/experimental.json (offline, deterministic)
+runtime/calibrate.mjs  Classic vs Experimental on the bank, threshold and policy sensitivity
+config/calibration-examples.json  answers named in the calibration report (selection only)
 ZENGINLESTIRME.md      Task 3 enrichment report (Turkish)
+KALIBRASYON.md         Task 4 Classic vs Experimental comparison (Turkish)
 ```
 
 ## Enriched data
@@ -76,3 +81,36 @@ ZENGINLESTIRME.md      Task 3 enrichment report (Turkish)
 (`--no-enrich` turns it off). Those files and the HTTP cache are regenerable and not tracked;
 rebuild them with `rarity/enrich/run.mjs` (see `enrich/README.md`, including how to resume
 Pageviews collection).
+
+## Game integration (V0.2, behind a flag)
+
+The game can score with this engine through a reversible flag; Classic (editorial values) is
+the default and is unchanged.
+
+```
+rarity/enriched/ (untracked) --snapshot--> rarity/snapshot/bank-signals.json (tracked)
+  --build-runtime--> data/rarity/experimental.json (tracked, ~100 KB) --fetch--> ExperimentalProvider
+```
+
+- `node rarity/cli.mjs snapshot` freezes the signal bundle the engine reads for every bank
+  answer. Needs the enrichment outputs; run it after an enrichment refresh or a bank change.
+- `npm run build:rarity` (`build-runtime`) rebuilds the runtime dataset from the snapshot and
+  `config/model.json` only: no network, no enrichment files, same bytes every time.
+  `npm run check:rarity` fails if the tracked dataset is stale. This is the only command allowed
+  to write outside `rarity/`, and only to `data/rarity/`.
+- The dataset holds, per answer: text key (FNV-1a), model tier or null, confidence, link kind and
+  a depth in metres. It holds no percentage: the recognition index is not a player share.
+- Fallback policy, confidence handling and the dev switch: `src/data/experimentalRarity.js`
+  and `RARITY` in `src/config.js`.
+  Default policy: high confidence within ±2 tiers of editorial, medium within ±1, low and
+  insufficient keep editorial; ambiguous/untyped links never score. The clamps are a temporary
+  safety rail, not a claim that editorial values are right; the raw model tier stays in the
+  dataset and in every stat (`model.rawTier`). Revert with `RARITY.policy = { high: 'model' }`.
+- Recognition, spontaneous recall and gameplay answer frequency are different quantities. This
+  engine estimates only the first; the game's tiers describe the last (all 81 provinces are
+  recognised, most are rarely named). See KALIBRASYON.md section 9. Dev view: `http://localhost:8080/?dev&rarity=experimental`.
+- `node rarity/cli.mjs calibrate` writes `out/kalibrasyon.json`; findings in `KALIBRASYON.md`.
+
+After a model change: bump `modelVersion`, then `npm run build:rarity` (the dataset version
+changes with it). After adding bank answers: until the snapshot and dataset are rebuilt, new
+answers score with their editorial value and existing answers are untouched.

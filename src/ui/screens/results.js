@@ -1,7 +1,7 @@
 // Results screen: score count-up, rank, dive log, deepest answer, tier bars, stats, round list.
 
 import { TIERS } from '../../config.js';
-import { esc, pctHTML, tierBadge, fmtSeconds, diveLogPoints, shareText } from '../format.js';
+import { esc, statHTML, tierBadge, fmtSeconds, diveLogPoints, shareText } from '../format.js';
 
 const ZONE_FILL = ['rgb(64 160 190 / .30)', 'rgb(40 120 160 / .26)', 'rgb(20 80 130 / .28)', 'rgb(12 46 90 / .38)', 'rgb(8 24 54 / .52)', 'rgb(4 10 26 / .75)'];
 
@@ -95,7 +95,7 @@ export function createResultsScreen({ onAgain, onHome }) {
       $('res-deep').innerHTML = d
         ? `<h3>En derin cevabın</h3>${tierBadge(d.tier)}<p class="ans">${esc(d.answer.text)}</p>
            <p class="dq">${esc(d.question.prompt)}</p>
-           <p class="dq">Popülerlik ${pctHTML(d.pct, d.source, d.sampleSize)} · ${d.total} cevap arasında en nadir ${d.rarityRank}.</p>`
+           <p class="dq">${d.source === 'model' ? 'Tahmin' : 'Popülerlik'} ${statHTML(d)} · ${d.total} cevap arasında en nadir ${d.rarityRank}.</p>`
         : `<h3>En derin cevabın</h3><p class="dq">Bu dalışta doğru cevap yok. Bir dahakine en az bir cevap yakala.</p>`;
 
       // Tier bars (and timeouts).

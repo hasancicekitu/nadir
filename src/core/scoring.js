@@ -21,6 +21,13 @@ export function depthFor(pct, tiers = TIERS) {
   return Math.round(t.depthFrom + f * (t.depthTo - t.depthFrom));
 }
 
+/**
+ * Ordering key, higher = rarer. Classic providers give only a percentage (key = -pct, so the
+ * order is exactly "lower % is rarer"); the experimental provider gives `rarity` (metres)
+ * because its model-scored answers have a tier and no percentage.
+ */
+export const rarityKey = (stat) => stat.rarity ?? -stat.pct;
+
 export function rankFor(avgPoints, ranks = RANKS) {
   let r = ranks[0];
   for (const x of ranks) if (avgPoints >= x.minAvg) r = x;

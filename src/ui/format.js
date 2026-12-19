@@ -2,7 +2,7 @@
 // Everything that ends up in innerHTML goes through esc().
 
 import { TIERS } from '../config.js';
-import { formatPct, tierRangeLabel } from '../core/scoring.js';
+import { formatPct, tierRangeLabel, rarityKey } from '../core/scoring.js';
 
 export function esc(v) {
   return String(v ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -14,6 +14,20 @@ export function pctHTML(pct, source = 'estimate', sampleSize = null) {
     ? `<span class="est players" title="Gerçek oyuncu verisi">oyuncu verisi${sampleSize ? ` · n = ${esc(sampleSize.toLocaleString('tr-TR'))}` : ''}</span>`
     : '<span class="est" title="Editör tahmini; gerçek oyuncu verisi değil">tahmini</span>';
   return `<span class="pct">${esc(formatPct(pct))}</span>${label}`;
+}
+
+const CONF_TR = { high: 'yüksek', medium: 'orta', low: 'düşük', insufficient: 'yetersiz' };
+export const confidenceLabel = (c) => CONF_TR[c] ?? '—';
+
+/**
+ * A row's stat, whatever the scoring. Experimental model rows have a tier and NO percentage:
+ * the recognition index is not a share of players and is never printed as one.
+ * Everything else is pctHTML, unchanged.
+ */
+export function statHTML(row, tiers = TIERS) {
+  if (row.source !== 'model') return pctHTML(row.pct, row.source, row.sampleSize);
+  const t = row.tier ?? tiers.find((x) => x.id === row.tierId); // a round carries its tier; a provider row its tierId
+  return `<span class="pct model">${esc(t?.name ?? '—')}</span><span class="est model" title="Deneysel tanınırlık modeli; oyuncu yüzdesi değil">deneysel model</span>`;
 }
 
 export function tierBadge(tier) {
@@ -63,7 +77,8 @@ export function attemptMessage(res, question) {
 /** The answers to reveal after a round: 3 most common and 3 rarest, each with its stat. */
 export function revealLists(question, provider, chosenIndex = null) {
   const rows = question.answers.map((a, i) => ({ i, text: a.text, ...provider.get(question, i) }));
-  const byPop = rows.slice().sort((a, b) => b.pct - a.pct);
+  // most common first; rarityKey keeps the classic order (by %) and also orders model rows
+  const byPop = rows.slice().sort((a, b) => rarityKey(a) - rarityKey(b));
   const common = byPop.slice(0, 3);
   const rare = byPop.slice(-3).reverse();
   const mark = (r) => ({ ...r, me: r.i === chosenIndex });
@@ -74,7 +89,7 @@ export function revealLists(question, provider, chosenIndex = null) {
 export function feedbackHTML(round, { provider, tiers = TIERS, lives = null, mode = 'classic' } = {}) {
   const q = round.question;
   const lists = revealLists(q, provider, round.answerIndex);
-  const li = (r) => `<li class="${r.me ? 'me' : ''}"><span class="t">${esc(r.text)}</span><span class="pv">${pctHTML(r.pct, r.source, r.sampleSize)}</span></li>`;
+  const li = (r) => `<li class="${r.me ? 'me' : ''}"><span class="t">${esc(r.text)}</span><span class="pv">${statHTML(r, tiers)}</span></li>`;
 
   let verdict;
   let why = '';
@@ -87,7 +102,12 @@ export function feedbackHTML(round, { provider, tiers = TIERS, lives = null, mod
         <h2 class="tier-name">${esc(t.name)}</h2>
         <p class="pts">+${t.points} puan <small>${esc(metres(round.depth))} derinlik</small></p>
       </div>`;
-    why = `
+    why = round.source === 'model' ? `
+      <dl class="steps">
+        <div><dt>Tahmin</dt><dd>${statHTML(round, tiers)}</dd></div>
+        <div><dt>Dayanak</dt><dd>tanınırlık modeli · güven ${esc(confidenceLabel(round.model?.confidence))} → ${esc(t.name)}</dd></div>
+        <div><dt>Puan</dt><dd>${t.points}</dd></div>
+      </dl>` : `
       <dl class="steps">
         <div><dt>Popülerlik</dt><dd>${pctHTML(round.pct, round.source, round.sampleSize)}</dd></div>
         <div><dt>Aralık</dt><dd>${esc(tierRangeLabel(t))} → ${esc(t.name)}</dd></div>

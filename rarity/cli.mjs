@@ -8,8 +8,11 @@
 //   node rarity/cli.mjs apply <rc-NNNN>          apply a reviewed proposal (overlay; bank untouched)
 //   node rarity/cli.mjs rollback [rc-NNNN]       undo the last (or from a given) applied proposal
 //   node rarity/cli.mjs status                   applied proposals and history
+//   node rarity/cli.mjs snapshot                 freeze engine inputs (needs rarity/enriched/)
+//   node rarity/cli.mjs build-runtime [--check]  data/rarity/experimental.json from the snapshot (offline)
+//   node rarity/cli.mjs calibrate                Classic vs Experimental on the bank → rarity/out/kalibrasyon.json
 //
-// Outputs go to rarity/out/ and rarity/calibrations/ only.
+// Outputs go to rarity/out/, rarity/calibrations/, rarity/snapshot/ and (build-runtime only) data/rarity/.
 
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
@@ -19,11 +22,16 @@ import { loadBankItems, loadPipelineItems } from './core/items.mjs';
 import { defaultProviders } from './providers/index.mjs';
 import { stabilityChecks, sensitivity, syntheticPrepared } from './core/stability.mjs';
 import { buildReport } from './core/report.mjs';
+import { buildSnapshot, serializeSnapshot } from './runtime/snapshot.mjs';
+import { readSnapshot, buildRuntime, serializeRuntime } from './runtime/build.mjs';
+import { calibrate, examples } from './runtime/calibrate.mjs';
 import { assertWritable, keyOf, baselineOf, proposeFromEngine, proposeFromObserved, writeProposal, applyProposal, rollback, diffText, loadRegistry, effectiveValues } from './core/recalibration.mjs';
 
 const RARITY = path.join(ROOT, 'rarity');
 const OUT = path.join(RARITY, 'out');
 const CAL = path.join(RARITY, 'calibrations');
+const SNAPSHOT = path.join(RARITY, 'snapshot/bank-signals.json');
+const RUNTIME = path.join(ROOT, 'data/rarity/experimental.json');
 const [cmd, ...args] = process.argv.slice(2);
 
 const enrich = !args.includes('--no-enrich');
@@ -88,8 +96,38 @@ function main() {
     case 'apply': { const { bank } = load(); applyProposal(CAL, args[0], baselineOf(bank)); return console.log(`applied ${args[0]} (overlay only; data/ untouched)`); }
     case 'rollback': { const r = rollback(CAL, args[0] ?? null); return console.log(`rolled back ${r.removed.join(', ')}`); }
     case 'status': return console.log(JSON.stringify(loadRegistry(CAL), null, 2));
+    case 'snapshot': {
+      const model = loadModel();
+      const snap = buildSnapshot(ROOT, { asOf: model.asOf });
+      mkdirSync(assertWritable(path.dirname(SNAPSHOT)), { recursive: true });
+      writeFileSync(assertWritable(SNAPSHOT), serializeSnapshot(snap));
+      return console.log(`wrote rarity/snapshot/bank-signals.json: ${snap.items.length} answers, hash ${snap.hash}`);
+    }
+    case 'calibrate': {
+      const model = loadModel();
+      const cal = calibrate(readSnapshot(SNAPSHOT), model);
+      const ex = JSON.parse(readFileSync(path.join(RARITY, 'config/calibration-examples.json'), 'utf8'));
+      cal.examples = Object.fromEntries(Object.entries(ex.groups).map(([g, list]) => [g, examples(cal, list)]));
+      mkdirSync(assertWritable(OUT), { recursive: true });
+      writeFileSync(assertWritable(path.join(OUT, 'kalibrasyon.json')), JSON.stringify(cal, null, 1) + '\n');
+      const { rows, byCategory, disagreements, unfair, ...head } = cal;
+      return console.log(JSON.stringify(head, null, 1));
+    }
+    case 'build-runtime': {
+      const model = loadModel();
+      const text = serializeRuntime(buildRuntime(readSnapshot(SNAPSHOT), model));
+      const d = JSON.parse(text);
+      if (args.includes('--check')) {
+        let cur = null; try { cur = readFileSync(RUNTIME, 'utf8'); } catch {}
+        if (cur !== text) { console.error(`data/rarity/experimental.json is stale (expected ${d.datasetVersion}); run: npm run build:rarity`); process.exit(1); }
+        return console.log(`data/rarity/experimental.json up to date (${d.datasetVersion})`);
+      }
+      mkdirSync(assertWritable(path.dirname(RUNTIME), { allowRuntime: true }), { recursive: true });
+      writeFileSync(assertWritable(RUNTIME, { allowRuntime: true }), text);
+      return console.log(`wrote data/rarity/experimental.json ${d.datasetVersion}: ${d.counts.entries} answers, ${d.counts.modelTier} with a model tier, ${(text.length / 1024).toFixed(0)} KB`);
+    }
     default:
-      console.log(readFileSync(new URL(import.meta.url), 'utf8').split('\n').slice(1, 13).join('\n'));
+      console.log(readFileSync(new URL(import.meta.url), 'utf8').split('\n').slice(1, 17).join('\n'));
   }
 }
 main();

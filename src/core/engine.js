@@ -4,8 +4,8 @@
 //
 // phase: 'question' -> 'feedback' -> 'question' ... -> 'over'
 
-import { CONFIG } from '../config.js';
-import { tierFor, depthFor, rankFor } from './scoring.js';
+import { CONFIG, TIERS } from '../config.js';
+import { tierFor, depthFor, rankFor, rarityKey } from './scoring.js';
 
 export function createGame({ mode, deck, matcher, provider, config = CONFIG, seed = null, log = null }) {
   const limitMs = config.roundSeconds * 1000;
@@ -31,9 +31,9 @@ export function createGame({ mode, deck, matcher, provider, config = CONFIG, see
 
   function rarityRank(q, answerIndex) {
     // 1 = rarest answer of the question.
-    const pcts = q.answers.map((_, i) => provider.get(q, i).pct);
-    const mine = pcts[answerIndex];
-    return 1 + pcts.filter((p) => p < mine).length;
+    const keys = q.answers.map((_, i) => rarityKey(provider.get(q, i)));
+    const mine = keys[answerIndex];
+    return 1 + keys.filter((k) => k > mine).length;
   }
 
   function finishRound(now, outcome) {
@@ -43,15 +43,18 @@ export function createGame({ mode, deck, matcher, provider, config = CONFIG, see
     let round;
     if (outcome.kind === 'correct') {
       const stat = provider.get(q, outcome.answerIndex);
-      const tier = tierFor(stat.pct, config.tiers);
+      // A provider may score by tier instead of by percentage (experimental model, pct null).
+      const tier = stat.tierId != null ? (config.tiers ?? TIERS).find((t) => t.id === stat.tierId) : tierFor(stat.pct, config.tiers);
       round = {
         question: q, result: 'correct', input: outcome.input, answerIndex: outcome.answerIndex,
         answer: q.answers[outcome.answerIndex], via: outcome.via,
         pct: stat.pct, source: stat.source, sampleSize: stat.sampleSize,
-        tier, points: tier.points, depth: depthFor(stat.pct),
+        tier, points: tier.points, depth: stat.depth ?? depthFor(stat.pct),
         rarityRank: rarityRank(q, outcome.answerIndex), total: q.answers.length,
         ms, attempts: c.attempts.length,
       };
+      if (stat.rarity != null) round.rarity = stat.rarity;
+      if (stat.model) round.model = stat.model;
     } else {
       round = {
         question: q, result: 'timeout', input: null, answerIndex: null, answer: null, via: null,
@@ -136,7 +139,7 @@ export function createGame({ mode, deck, matcher, provider, config = CONFIG, see
       const rounds = state.rounds;
       const n = rounds.length || 1;
       const correct = rounds.filter((r) => r.result === 'correct');
-      const deepest = correct.reduce((best, r) => (!best || r.pct < best.pct ? r : best), null);
+      const deepest = correct.reduce((best, r) => (!best || rarityKey(r) > rarityKey(best) ? r : best), null);
       const tierCounts = new Map();
       for (const r of correct) tierCounts.set(r.tier.id, (tierCounts.get(r.tier.id) || 0) + 1);
       const totalMs = rounds.reduce((s, r) => s + r.ms, 0);

@@ -1,13 +1,14 @@
 // Bootstrap: load the bank, wire repository → matcher → deck → engine → screens.
 // The core stays pure; everything browser-specific lives here and in src/ui/.
 
-import { CONFIG } from './config.js';
+import { CONFIG, RARITY } from './config.js';
 import { createGame } from './core/engine.js';
 import { createDeck } from './core/selector.js';
 import { createMatcher } from './core/match.js';
 import { mulberry32, randomSeed } from './core/rng.js';
 import { LocalJsonRepository } from './data/questionRepo.js';
 import { EstimateProvider } from './data/popularity.js';
+import { ExperimentalProvider, resolveRarityMode, DEFAULT_POLICY } from './data/experimentalRarity.js';
 import { createEventLog } from './data/eventLog.js';
 import { icon } from './ui/icons.js';
 import { createOcean } from './ui/ocean.js';
@@ -16,6 +17,7 @@ import { createMenu } from './ui/screens/menu.js';
 import { createQuestionScreen } from './ui/screens/question.js';
 import { createFeedbackScreen } from './ui/screens/feedback.js';
 import { createResultsScreen } from './ui/screens/results.js';
+import { devCompareHTML, devTotalsHTML, devBadgeHTML } from './ui/dev.js';
 
 const $ = (id) => document.getElementById(id);
 const root = document.documentElement;
@@ -42,7 +44,12 @@ motionQuery.addEventListener?.('change', (e) => { settings.reduced = e.matches; 
 applySettings();
 
 // ── Session state ─────────────────────────────────────────────────────────
-const provider = new EstimateProvider();
+// Rarity scoring: Classic (editorial values) unless the flag says otherwise. The game talks to
+// `provider`, which forwards to whichever scoring is active; the choice is fixed at boot.
+const rarity = resolveRarityMode(RARITY, { search: location.search, hostname: location.hostname });
+const providers = { classic: new EstimateProvider(), experimental: null };
+let scoring = providers.classic;
+const provider = { get: (q, i) => scoring.get(q, i), source: (q) => scoring.source(q) };
 const log = createEventLog();
 const seen = new Set();   // question ids seen this session, shared across games
 const clock = createClock();
@@ -121,6 +128,7 @@ function showFeedback(round) {
   setDive(diveLevel());
   const last = game.isOver();
   feedback.show(round, game.state, deck.length, { last });
+  if (rarity.dev) $('fb-body').insertAdjacentHTML('beforeend', devCompareHTML(round, providers, rarity.mode));
   showScreen('s-feedback');
   feedbackAt = performance.now();
   feedback.focus();
@@ -144,6 +152,10 @@ function showResults() {
   const s = game.summary();
   showScreen('s-results');
   results.show(s, { reduced: settings.reduced });
+  if (rarity.dev) {
+    document.getElementById('res-dev')?.remove();
+    $('res-stats').insertAdjacentHTML('afterend', devTotalsHTML(s, providers, rarity.mode).replace('<aside ', '<aside id="res-dev" '));
+  }
   announce(`${s.score} puan. ${s.rank.title}.`);
 }
 
@@ -183,11 +195,35 @@ document.addEventListener('visibilitychange', () => {
   else if (!quitDlg.open) clock.start();
 });
 
+// ── Experimental rarity dataset (only fetched when the flag or the dev view needs it) ──
+async function loadExperimental() {
+  if (rarity.mode !== 'experimental' && !rarity.dev) return;
+  try {
+    const res = await fetch(RARITY.dataset);
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    providers.experimental = new ExperimentalProvider({ dataset: await res.json(), policy: { ...DEFAULT_POLICY, ...RARITY.policy } });
+  } catch (err) {
+    console.warn('Deneysel nadirlik verisi yüklenemedi; Klasik puanlama kullanılıyor.', err);
+    rarity.mode = 'classic';
+  }
+  if (rarity.mode === 'experimental') scoring = providers.experimental;
+}
+
+function showDevBadge() {
+  if (!rarity.dev) return;
+  const el = document.createElement('div');
+  el.className = 'dev-badge';
+  el.innerHTML = devBadgeHTML(rarity.mode, providers.experimental?.version ?? null);
+  document.body.appendChild(el);
+  window.nadirDev = { rarity, providers, get scoring() { return scoring === providers.classic ? 'classic' : 'experimental'; } };
+}
+
 // ── Load the bank ─────────────────────────────────────────────────────────
 async function boot() {
   try {
     const repo = new LocalJsonRepository({ baseUrl: './data/' });
-    const [categories, questions, gazetteer] = await Promise.all([repo.getCategories(), repo.getQuestions(), repo.getGazetteer()]);
+    const [categories, questions, gazetteer] = await Promise.all([repo.getCategories(), repo.getQuestions(), repo.getGazetteer(), loadExperimental()]);
+    showDevBadge();
     const matcher = createMatcher({ questions, gazetteer });
     bank = { questions, matcher, categories };
     question.setCategories(categories);

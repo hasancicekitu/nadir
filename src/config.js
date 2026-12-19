@@ -40,3 +40,22 @@ export const CONFIG = {
     gap: 2,            // runner-up must be at least this much further than the best
   },
 };
+
+/**
+ * Rarity scoring (Nadir V0.2). 'classic' = editorial values (default, unchanged).
+ * 'experimental' = the recognition model's tiers from a local, versioned dataset built
+ * offline by `npm run build:rarity`; no API is called during play. Answers the model is not
+ * confident about keep their editorial value (see src/data/experimentalRarity.js).
+ * devSwitch: on localhost only, `?dev&rarity=experimental|classic` switches the mode and shows
+ * both scorings side by side. Players never see the switch.
+ */
+export const RARITY = {
+  mode: 'classic',
+  dataset: './data/rarity/experimental.json',
+  devSwitch: true,
+  /**
+   * Overrides of DEFAULT_POLICY in src/data/experimentalRarity.js (high: clamp2, medium: clamp1,
+   * low/insufficient: editorial). Example: { high: 'model' } removes the high-confidence clamp.
+   */
+  policy: {},
+};

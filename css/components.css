@@ -246,3 +246,20 @@ dialog[open] { animation: rise 320ms var(--ease); }
 }
 .zones b { font-variant-numeric: tabular-nums; }
 .zones span { color: var(--ink-3); font-size: 14px; }
+
+/* Experimental model rows: a tier, never a percentage. */
+.est.model { color: var(--ink-2); border-style: dashed; }
+
+/* Developer-only rarity inspection (localhost ?dev). */
+.dev-badge {
+  position: fixed; right: 8px; bottom: 8px; z-index: 50;
+  display: flex; gap: 10px; align-items: center;
+  padding: 6px 10px; border-radius: 8px; border: 1px dashed var(--line);
+  background: var(--glass); color: var(--ink-2); font: 600 12px/1.3 var(--sans);
+}
+.dev-badge a { color: var(--lure); }
+.dev-cmp { margin-top: 12px; padding: 12px 14px; border-style: dashed; font-size: 14px; color: var(--ink-2); }
+.dev-cmp h3 { font: 700 13px/1.3 var(--sans); margin-bottom: 6px; }
+.dev-cmp table { border-collapse: collapse; width: 100%; }
+.dev-cmp th, .dev-cmp td { text-align: left; padding: 3px 8px 3px 0; font-weight: 500; }
+.dev-cmp tr.on th, .dev-cmp tr.on td { color: var(--ink); font-weight: 700; }

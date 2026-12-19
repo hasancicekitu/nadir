@@ -1,0 +1,12 @@
+{
+  "note": "Answers shown by name in the calibration report (Task 4 brief). Selection only; no value here affects scoring.",
+  "groups": {
+    "futbol-efsane-genc": [["spor-futbolcu", "Hakan Şükür"], ["spor-futbolcu", "Arda Güler"]],
+    "milli-takim-guncel": [["spor-futbolcu", "Hakan Çalhanoğlu"], ["spor-futbolcu", "Kenan Yıldız"], ["spor-futbolcu", "Kerem Aktürkoğlu"], ["spor-futbolcu", "Ferdi Kadıoğlu"], ["spor-futbolcu", "Uğurcan Çakır"], ["spor-futbolcu", "Mert Günok"]],
+    "arabesk-sanat": [["muz-arabesk", "Müslüm Gürses"], ["muz-arabesk", "Zeki Müren"], ["muz-sanat", "Zeki Müren"], ["muz-arabesk", "Ferdi Tayfur"]],
+    "tarkan": [["muz-pop", "Tarkan"], ["sin-cizgi", "Tarkan"], ["sin-film", "Tarkan"]],
+    "guncel-oyuncular": [["sin-oyuncu", "Kıvanç Tatlıtuğ"], ["sin-oyuncu", "Afra Saraçoğlu"], ["sin-oyuncu", "Hande Erçel"], ["sin-oyuncu", "Çağatay Ulusoy"], ["sin-oyuncu", "Burak Özçivit"], ["sin-oyuncu", "Haluk Bilginer"]],
+    "tarihi-kisiler": [["tarih-cumhurbaskani", "Mustafa Kemal Atatürk"], ["tarih-osmanli-kisi", "Mimar Sinan"], ["edb-masal", "Nasreddin Hoca"]],
+    "markalar-yerler": [["gun-market", "Migros"], ["gun-market", "BİM"], ["gun-market", "A101"], ["gun-giyim", "LC Waikiki"], ["gun-gida", "Eti"], ["gun-gida", "Ülker"], ["yer-unesco", "Kapadokya"], ["yer-unesco", "Pamukkale"], ["yer-antik", "Efes"], ["mutfak-sokak", "Simit"]]
+  }
+}
