@@ -1,0 +1,14 @@
+{
+  "note": "Names shown in the comparison report. Display list only: no expected values are stored here; results come from the engine.",
+  "groups": [
+    { "label": "Futbolcular (istenen)", "items": [["spor-futbolcu", "Hakan Şükür"], ["spor-futbolcu", "Arda Güler"], ["spor-futbolcu", "Barış Alper Yılmaz"], ["spor-futbolcu", "Kerem Aktürkoğlu"], ["spor-futbolcu", "Orkun Kökçü"], ["spor-futbolcu", "Kenan Yıldız"], ["spor-futbolcu", "Lefter Küçükandonyadis"], ["spor-futbolcu", "Rıdvan Dilmen"]] },
+    { "label": "Türk müzisyenler", "items": [["muz-pop", "Tarkan"], ["muz-pop", "Sezen Aksu"], ["muz-pop", "Ajda Pekkan"], ["muz-rap", "Ezhel"], ["muz-rap", "Sagopa Kajmer"], ["muz-rock", "Barış Manço"], ["muz-rock", "Duman"]] },
+    { "label": "Uluslararası müzisyenler (Grammy adayları)", "items": [["muz-grammy", "Taylor Swift"], ["muz-grammy", "Beyoncé"], ["muz-grammy", "Billie Eilish"], ["muz-grammy", "Michael Jackson"], ["muz-grammy", "Bad Bunny"]] },
+    { "label": "Yeşilçam oyuncuları", "items": [["sin-yesilcam", "Kemal Sunal"], ["sin-yesilcam", "Türkan Şoray"], ["sin-yesilcam", "Cüneyt Arkın"]] },
+    { "label": "Güncel oyuncular", "items": [["sin-oyuncu", "Kenan İmirzalıoğlu"], ["sin-oyuncu", "Kıvanç Tatlıtuğ"], ["sin-oyuncu", "Haluk Bilginer"], ["sin-komedyen", "Cem Yılmaz"]] },
+    { "label": "Pixar filmleri (adaylar)", "items": [["sin-pixar", "Oyuncak Hikâyesi"], ["sin-pixar", "Arabalar"], ["sin-pixar", "Coco"], ["sin-pixar", "Ters Yüz 2"], ["sin-pixar", "Elio"]] },
+    { "label": "Tarihî kişiler", "items": [["tarih-osmanli-kisi", "Mimar Sinan"], ["tarih-osmanli-kisi", "Hürrem Sultan"], ["tarih-kurtulus", "Mustafa Kemal"], ["tarih-kadin", "Sabiha Gökçen"], ["tarih-kadin", "Halide Edib Adıvar"]] },
+    { "label": "Gündelik kültür ve markalar", "items": [["gun-gida", "Ülker"], ["gun-gida", "Eti"], ["gun-giyim", "LC Waikiki"], ["gun-market", "BİM"], ["gun-market", "Migros"]] },
+    { "label": "Diğer spor", "items": [["spor-voleybol", "Eda Erdem"], ["spor-hoca", "Fatih Terim"], ["spor-hoca", "Şenol Güneş"]] }
+  ]
+}

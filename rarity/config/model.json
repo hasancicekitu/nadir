@@ -1,0 +1,119 @@
+{
+  "modelVersion": "0.2.0-exp.1",
+  "status": "experimental",
+  "note": "All coefficients, reference points and thresholds below are EXPERIMENTAL PRIORS. None is fitted to player data. Change them only through a new modelVersion; every output records the version and a hash of this file.",
+  "asOf": "2026-12-18",
+  "audience": {
+    "label": "Türkçe konuşan genç oyuncu (14-25)",
+    "youthWindow": [2012, 2026],
+    "youthTau": 6
+  },
+
+  "parameters": {
+    "youthTR":       { "label": "Genç Türkçe konuşan kitlede tanınırlık (vekil: 2012-2026 penceresinde görünürlük)" },
+    "domesticTR":    { "label": "Türkiye'de yurt içi görünürlük (vekil: Türkçe Vikipedi maddesi)" },
+    "international": { "label": "Uluslararası tanınırlık (vekil: Vikipedi dil sayısı)" },
+    "currentMedia":  { "label": "Güncel medya görünürlüğü (son etkinlik yılı)" },
+    "longTerm":      { "label": "Uzun dönem medya maruziyeti (kamusal etkinlik süresi)" },
+    "socialVideo":   { "label": "Sosyal medya ve çevrimiçi video (platform içi takipçi)" },
+    "internetPop":   { "label": "İnternet ve popüler kültür (ekran uyarlaması; Trends/YouTube henüz yok)" },
+    "recency":       { "label": "Yakınlık ve kalıcı ilgi (son etkinlikten bu yana, uzun ufuk)" },
+    "domain":        { "label": "Alana özgü sinyal (milli maç, eser sayısı, gişe)" }
+  },
+
+  "transforms": {
+    "international": { "kind": "log", "lo": 3, "hi": 150 },
+    "domesticTR": { "present": 0.6, "absent": 0.1 },
+    "currentMediaTau": 3,
+    "recencyTau": 12,
+    "longTermFullYears": 20,
+    "brandLongTermFullYears": 40,
+    "filmLongTermFullYears": 20,
+    "socialVideo": {
+      "x":         { "lo": 10000, "hi": 10000000 },
+      "instagram": { "lo": 30000, "hi": 50000000 },
+      "youtube":   { "lo": 10000, "hi": 20000000 },
+      "tiktok":    { "lo": 30000, "hi": 30000000 },
+      "facebook":  { "lo": 30000, "hi": 30000000 },
+      "presenceOnly": 0.3,
+      "staleAfterYears": 3
+    },
+    "domain": {
+      "caps":      { "kind": "log", "lo": 5, "hi": 120 },
+      "works":     { "kind": "log", "lo": 2, "hi": 80 },
+      "boxOffice": { "kind": "log", "lo": 50000000, "hi": 1500000000 }
+    },
+    "portrayal": { "first": 0.45, "perExtra": 0.2 },
+    "openSpellSuspectAge": 38,
+    "sportClubOnlyCurrent": 0.6,
+    "derivedStartOffset": { "athlete": 18, "default": 20 }
+  },
+
+  "profiles": {
+    "footballer":    { "domain": "caps",  "activity": "sport",   "target": { "youthTR": 0.22, "domesticTR": 0.05, "international": 0.12, "currentMedia": 0.18, "longTerm": 0.08, "socialVideo": 0.12, "internetPop": 0.05, "recency": 0.08, "domain": 0.10 } },
+    "athlete":       { "domain": "caps",  "activity": "sport",   "target": { "youthTR": 0.22, "domesticTR": 0.05, "international": 0.10, "currentMedia": 0.18, "longTerm": 0.07, "socialVideo": 0.18, "internetPop": 0.05, "recency": 0.07, "domain": 0.08 } },
+    "coach":         { "domain": "caps",  "activity": "sport",   "target": { "youthTR": 0.15, "domesticTR": 0.08, "international": 0.12, "currentMedia": 0.20, "longTerm": 0.15, "socialVideo": 0.05, "internetPop": 0.05, "recency": 0.12, "domain": 0.08 } },
+    "classic-actor": { "domain": "works", "activity": "work",    "target": { "youthTR": 0.05, "domesticTR": 0.10, "international": 0.10, "currentMedia": 0.05, "longTerm": 0.25, "socialVideo": 0.03, "internetPop": 0.15, "recency": 0.07, "domain": 0.20 } },
+    "current-actor": { "domain": "works", "activity": "work",    "target": { "youthTR": 0.18, "domesticTR": 0.07, "international": 0.08, "currentMedia": 0.22, "longTerm": 0.07, "socialVideo": 0.20, "internetPop": 0.05, "recency": 0.08, "domain": 0.05 } },
+    "comedian":      { "domain": "works", "activity": "work",    "target": { "youthTR": 0.17, "domesticTR": 0.08, "international": 0.05, "currentMedia": 0.18, "longTerm": 0.08, "socialVideo": 0.25, "internetPop": 0.10, "recency": 0.05, "domain": 0.04 } },
+    "musician":      { "domain": "works", "activity": "work",    "target": { "youthTR": 0.18, "domesticTR": 0.07, "international": 0.06, "currentMedia": 0.22, "longTerm": 0.08, "socialVideo": 0.22, "internetPop": 0.05, "recency": 0.07, "domain": 0.05 } },
+    "musician-intl": { "domain": "works", "activity": "work",    "target": { "youthTR": 0.15, "domesticTR": 0.15, "international": 0.20, "currentMedia": 0.15, "longTerm": 0.05, "socialVideo": 0.15, "internetPop": 0.05, "recency": 0.05, "domain": 0.05 } },
+    "historical":    { "domain": null,    "activity": "life",    "target": { "youthTR": 0.10, "domesticTR": 0.15, "international": 0.30, "currentMedia": 0.00, "longTerm": 0.10, "socialVideo": 0.00, "internetPop": 0.25, "recency": 0.00, "domain": 0.10 } },
+    "brand":         { "domain": null,    "activity": "founded", "target": { "youthTR": 0.10, "domesticTR": 0.20, "international": 0.15, "currentMedia": 0.15, "longTerm": 0.10, "socialVideo": 0.20, "internetPop": 0.10, "recency": 0.00, "domain": 0.00 } },
+    "film":          { "domain": "boxOffice", "activity": "release", "target": { "youthTR": 0.22, "domesticTR": 0.10, "international": 0.20, "currentMedia": 0.12, "longTerm": 0.08, "socialVideo": 0.00, "internetPop": 0.08, "recency": 0.05, "domain": 0.15 } },
+    "unprofiled":    { "domain": null,    "activity": null,      "target": { "youthTR": 0.20, "domesticTR": 0.20, "international": 0.10, "currentMedia": 0.15, "longTerm": 0.10, "socialVideo": 0.10, "internetPop": 0.10, "recency": 0.05, "domain": 0.00 } }
+  },
+
+  "questionProfiles": {
+    "spor-futbolcu": "footballer",
+    "spor-voleybol": "athlete",
+    "spor-hoca": "coach",
+    "sin-yesilcam": "classic-actor",
+    "sin-oyuncu": "current-actor",
+    "sin-komedyen": "comedian",
+    "muz-pop": "musician",
+    "muz-rap": "musician",
+    "muz-rock": "musician",
+    "tarih-osmanli-kisi": "historical",
+    "tarih-kurtulus": "historical",
+    "tarih-kadin": "historical",
+    "gun-gida": "brand",
+    "gun-giyim": "brand",
+    "gun-market": "brand",
+    "sin-pixar": "film",
+    "muz-grammy": "musician-intl"
+  },
+
+  "aggregation": {
+    "maxFamilyShare": 0.4,
+    "note": "No raw input family (activity span, sitelinks, trwiki, followers, caps/works, portrayal) may carry more than this share of the measured weight."
+  },
+
+  "confidence": {
+    "levels": { "high": 0.7, "medium": 0.5, "low": 0.3 },
+    "penalties": {
+      "ambiguous-link": 0.7,
+      "stale-social": 0.9,
+      "presence-only-social": 0.95,
+      "open-spell-suspect": 0.8,
+      "derived-start": 0.9,
+      "conflicting-signals": 0.9,
+      "narrow-evidence": 0.85,
+      "legacy-youth-gap": 0.8
+    },
+    "conflictSd": 0.3,
+    "minInputFamilies": 3,
+    "maxTierByLevel": { "high": 6, "medium": 5, "low": 4 }
+  },
+
+  "tiers": {
+    "note": "Recognition index (0-100, target audience) -> estimated rarity tier. Lower bound of each tier, Yüzey first. Uncalibrated. Lookup order: question id, profile, default. A question-level entry may only come from a reviewed calibration (player data); none exists yet.",
+    "indexThresholds": { "default": [75, 60, 45, 30, 15] },
+    "conservative": "rarity uses index + (upperBound - index) * (1 - confidenceScore)"
+  },
+
+  "recalibration": {
+    "engineProposal": { "minLevel": "high", "minTierGap": 2 },
+    "observedProposal": { "minRounds": 200, "z": 1.96 }
+  }
+}
