@@ -3,6 +3,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { mkdtemp, readFile, rm } from 'node:fs/promises';
+import { readFileSync } from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -11,17 +12,20 @@ import { createStore } from '../core/store.mjs';
 import { runQuestion } from '../core/run.mjs';
 import { loadProfile, checkQuestion } from '../core/config.mjs';
 import { buildStaging } from '../core/export.mjs';
-import { buildQueue, writeQueueCsv, readCsv, decisionsFromRows } from '../core/review.mjs';
+import { buildQueue, writeQueueCsv, readCsv, decisionsFromRows, queueRow } from '../core/review.mjs';
 import { makeDecision } from '../core/decisions.mjs';
 import { parseArgs } from '../cli.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const T1 = '2026-12-19', T2 = '2026-12-20', T3 = '2026-12-21';
 const FEATURE = 'Q29168811', SHORT = 'Q24862', FILM = 'Q11424', HUMAN = 'Q5', MALE = 'Q6581097', FEMALE = 'Q6581072';
+const GROUP = 'Q215380', MUSICIAN = 'Q639669', DTV = 'Q844580';
+const realConfig = (id) => JSON.parse(readFileSync(path.join(here, '..', 'questions', `${id}.json`), 'utf8'));
 
 function db() {
   const film = (tr, en, released, seconds, extra = {}) => ({ tr, trwiki: tr, en, enwiki: en, classes: [FEATURE], claims: { P577: [`${released}T00:00:00Z`] }, quantities: { P2047: [seconds] }, sitelinks: 40, ...extra });
   const person = (tr, sex, extra = {}) => ({ tr, trwiki: tr, en: tr, classes: [HUMAN], claims: { P21: [sex], P569: ['1971-09-01T00:00:00Z'] }, sitelinks: 30, ...extra });
+  const musician = (en, claims = {}) => ({ en, enwiki: en, classes: [HUMAN], claims: { P21: [MALE], P106: [MUSICIAN], ...claims }, sitelinks: 20 });
   return {
     items: {
       Q1: film('Oyuncak Hikayesi', 'Toy Story', '1995-11-22', 4860, { trwiki: 'Oyuncak Hikâyesi', sitelinks: 90 }),
@@ -35,17 +39,36 @@ function db() {
       Q12: person('Aylin Test', FEMALE),
       Q13: person('Sıfır Maç', MALE),
       Q14: person('Kategori Oyuncu', MALE, { sitelinks: 2 }),
+      Q15: person('Mevlüt Deneme', MALE, { aliases: { tr: ['Mevlüde Denemi', 'Mevlüd Deneme'], en: [] } }),
+      Q8: film(null, 'Buzz Lightyear of Star Command: The Adventure Begins', '2000-08-08', 4200, { claims: { P577: ['2000-08-08T00:00:00Z'], P437: ['Q723685', DTV] } }),
+      Q16: film('Oyuncak Hikâyesi 2', 'Toy Story 2', '1999-11-24', 5520, { claims: { P577: ['1999-11-24T00:00:00Z'], P437: [DTV], P2142: ['497366869'] } }),
+      // Grammy: musicians and a group
+      Q40: { en: 'TLC', enwiki: 'TLC (group)', classes: [GROUP], aliases: { tr: ['Diggin on you', 'T Boz Chilli Left Eye'], en: [] }, sitelinks: 60 },
+      Q41: musician('Frank Testo'), Q42: musician('Old Legend'), Q43: musician('Honor Only'),
+      Q44: musician('Latin Star'), Q45: musician('Band Member', { P463: ['Q40'] }), Q46: musician('Real Winner'),
     },
-    subclass: { [FEATURE]: [FEATURE, FILM], [SHORT]: [SHORT, FILM], [HUMAN]: [HUMAN] },
+    subclass: { [FEATURE]: [FEATURE, FILM], [SHORT]: [SHORT, FILM], [HUMAN]: [HUMAN], [GROUP]: [GROUP], [MUSICIAN]: [MUSICIAN] },
+    partOf: { Q41254: ['Q900', 'Q935843'], Q921469: ['Q960'] }, // a competitive category, an honorary award; a Latin Grammy category
+    works: [{ work: 'Q50', label: "Diggin' on You", p: 'P175', item: 'Q40' }],
+    givenNames: { Mevlüde: ['Q11879590'], Mevlut: ['Q12308941'] },
     statements: [
       { item: 'Q1', p: 'P272', v: 'Q127552' }, { item: 'Q2', p: 'P272', v: 'Q127552' }, { item: 'Q3', p: 'P272', v: 'Q127552' },
       { item: 'Q4', p: 'P272', v: 'Q127552' }, { item: 'Q6', p: 'P272', v: 'Q127552' }, { item: 'Q7', p: 'P272', v: 'Q127552' },
       { item: 'Q10', p: 'P54', v: 'Q483856', qualifiers: { P1350: 112 } }, { item: 'Q11', p: 'P54', v: 'Q483856', qualifiers: { P1350: 2 } },
       { item: 'Q12', p: 'P54', v: 'Q483856', qualifiers: { P1350: 4 } }, { item: 'Q13', p: 'P54', v: 'Q483856', qualifiers: { P1350: 0 } },
+      { item: 'Q15', p: 'P54', v: 'Q483856', qualifiers: { P1350: 3 } }, { item: 'Q8', p: 'P272', v: 'Q127552' }, { item: 'Q16', p: 'P272', v: 'Q127552' },
+      { item: 'Q40', p: 'P166', v: 'Q900' }, { item: 'Q46', p: 'P166', v: 'Q900' }, { item: 'Q41', p: 'P1411', v: 'Q900' },
+      { item: 'Q43', p: 'P166', v: 'Q935843' }, { item: 'Q44', p: 'P166', v: 'Q960' },
     ],
     categories: {
-      'en.wikipedia.org|Category:Pixar animated films': { pages: [{ title: 'Toy Story', item: 'Q9' }, { title: 'Cars (film)', item: 'Q6' }, { title: 'Cars (2011 film)', item: 'Q7' }, { title: 'Coco 2', item: 'Q3' }, { title: 'Loving Dory' }], subcats: [] },
-      'tr.wikipedia.org|Kategori:Futbolcular': { pages: [{ title: 'Hakan Şükür', item: 'Q10' }, { title: 'Lefter Küçükandonyadis', item: 'Q11' }, { title: 'Kategori Oyuncu', item: 'Q14' }], subcats: [] },
+      'en.wikipedia.org|Category:Pixar animated films': { pages: [{ title: 'Toy Story', item: 'Q9' }, { title: 'Cars (film)', item: 'Q6' }, { title: 'Cars (2011 film)', item: 'Q7' }, { title: 'Coco 2', item: 'Q3' }, { title: 'Loving Dory' }, { title: 'Buzz Lightyear of Star Command: The Adventure Begins', item: 'Q8' }, { title: 'Toy Story 2', item: 'Q16' }], subcats: [] },
+      'tr.wikipedia.org|Kategori:Futbolcular': { pages: [{ title: 'Hakan Şükür', item: 'Q10' }, { title: 'Lefter Küçükandonyadis', item: 'Q11' }, { title: 'Kategori Oyuncu', item: 'Q14' }, { title: 'Mevlüt Deneme', item: 'Q15' }], subcats: [] },
+      'en.wikipedia.org|Category:Grammy Award winners': {
+        pages: ['Q40', 'Q41', 'Q43', 'Q44', 'Q45'].map((item) => ({ title: item, item })),
+        subcats: ['Category:Grammy Lifetime Achievement Award winners', 'Category:Grammy Award–winning albums'],
+      },
+      'en.wikipedia.org|Category:Grammy Lifetime Achievement Award winners': { pages: [{ title: 'Old Legend', item: 'Q42' }], subcats: [] },
+      'en.wikipedia.org|Category:Grammy Award–winning albums': { pages: [{ title: 'Some Album', item: 'Q99' }], subcats: [] },
     },
     redirects: { Q9: 'Q1' },
   };
@@ -57,7 +80,9 @@ const FILMQ = checkQuestion({
     { id: 'wd', adapter: 'wikidata', weight: 0.4, match: [{ p: 'P272', v: 'Q127552' }] },
     { id: 'enwiki', adapter: 'wikipedia', weight: 0.5, wiki: 'enwiki', category: 'Category:Pixar animated films' },
   ],
+  rules: realConfig('sin-pixar').rules, // the real direct-to-video rule
 });
+const GRAMQ = checkQuestion(realConfig('muz-grammy'));
 const FUTQ = checkQuestion({
   id: 'test-fut', bankQuestionId: 'test-fut', prompt: 'Bir milli futbolcu söyle.', category: 'spor', origin: 'tr', setType: 'curated', profile: 'person',
   sources: [
@@ -83,7 +108,7 @@ const BANK = {
 
 async function setup() {
   const dir = await mkdtemp(path.join(os.tmpdir(), 'nadir-pipeline-'));
-  const profiles = { film: await loadProfile('film'), person: await loadProfile('person') };
+  const profiles = { film: await loadProfile('film'), person: await loadProfile('person'), 'musical-artist': await loadProfile('musical-artist') };
   const data = db();
   const client = fakeWikidata(data);
   const store = createStore(dir);
@@ -103,6 +128,10 @@ test('films: discovery, redirects, editorial ids, rules, conflicts, staging', as
     assert.deepEqual(r.get('wd:Q1').aliases.map((a) => a.text), ['Toy Story']);
     assert.equal(r.get('wd:Q2').validity.status, 'rejected'); // short
     assert.equal(r.get('wd:Q3').validity.status, 'rejected'); // not released yet
+    // both sources list it, but it went straight to video (quality check 2026-12-19)
+    assert.equal(r.get('wd:Q8').validity.status, 'rejected');
+    assert.equal(r.get('wd:Q8').validity.hardFails[0].key, 'rule:theatrical');
+    assert.equal(r.get('wd:Q16').validity.status, 'validated'); // also "direct-to-video", but has a box office
     assert.equal(r.get('wd:Q4').validity.status, 'uncertain'); // one source only
     assert.ok(r.has('ed:work/loving-dory'));
     assert.equal(r.get('ed:work/loving-dory').validity.status, 'uncertain');
@@ -118,7 +147,7 @@ test('films: discovery, redirects, editorial ids, rules, conflicts, staging', as
     assert.equal(r.get('wd:Q1').visibility.sitelinks, 90);
 
     const staging = buildStaging({ question: FILMQ, membership: await store.loadMembership('test-pixar'), bank: BANK, today: T1 });
-    assert.deepEqual(staging.additions.map((a) => a.text).sort(), ['Cars', 'Oyuncak Hikâyesi']);
+    assert.deepEqual(staging.additions.map((a) => a.text).sort(), ['Cars', 'Oyuncak Hikâyesi', 'Oyuncak Hikâyesi 2']);
     assert.ok(staging.additions.every((a) => a.pop === null));
     assert.equal(staging.published, false);
     assert.equal(staging.question.setType, 'closed');
@@ -144,7 +173,9 @@ test('footballers: existing answers linked and untouched; women and zero caps re
     const staging = buildStaging({ question: FUTQ, membership: await store.loadMembership('test-fut'), bank: BANK, today: T1 });
     assert.deepEqual(staging.question.answers, BANK.questions[0].answers);
     assert.ok(staging.checks.anchored.unchanged && staging.checks.anchored.tiersUnchanged);
-    assert.equal(staging.additions.length, 0);
+    // a corrupted alias with a woman's given name is held; the spelling variant stays
+    assert.deepEqual(staging.additions.map((a) => [a.text, a.aliases]), [['Mevlüt Deneme', ['Mevlüd Deneme']]]);
+    assert.deepEqual(r.get('wd:Q15').aliasesHeld.map((a) => [a.text, a.check]), [['Mevlüde Denemi', 'given-name-sex']]);
   } finally { await rm(dir, { recursive: true, force: true }); }
 });
 
@@ -200,7 +231,7 @@ test('incremental runs keep decisions, dates and dropped candidates; decisions a
     assert.equal(third.stats.carried, 1);
     assert.ok(third.stats.entityChanges.some((c) => c.id === 'wd:Q6' && c.changes.some((x) => x.field === 'signals.sitelinks')));
     const staging = buildStaging({ question: FILMQ, membership: await store.loadMembership('test-pixar'), bank: BANK, today: T3 });
-    assert.deepEqual(staging.additions.map((a) => a.text), ['Cars']);
+    assert.deepEqual(staging.additions.map((a) => a.text), ['Cars', 'Oyuncak Hikâyesi 2']);
     assert.equal(staging.excluded.editorRejected, 1);
     assert.equal(staging.excluded.deferred, 1);
     const m = await store.loadMembership('test-pixar');
@@ -240,6 +271,57 @@ test('approved decisions with overrides reach staging; review sheet keeps human 
     assert.ok(planes.meta.editorApproved);
     assert.ok(planes.aliases.includes('Planes 1'));
     assert.ok(staging.checks.ok, JSON.stringify(staging.checks.matcher));
+  } finally { await rm(dir, { recursive: true, force: true }); }
+});
+
+test('Grammy: only a competitive-award statement validates; category-only candidates wait for verification and are promoted later', async () => {
+  const { dir, data, run, store } = await setup();
+  try {
+    const first = await run(GRAMQ, T1);
+    const r = byId(first);
+    // verified competitive winners
+    for (const id of ['wd:Q40', 'wd:Q46']) {
+      assert.equal(r.get(id).validity.status, 'validated', id);
+      assert.deepEqual(r.get(id).verification.by, ['wd-grammy']);
+    }
+    // the song title is not an alias of the group
+    assert.deepEqual(r.get('wd:Q40').aliasesHeld.map((a) => [a.text, a.check]), [['Diggin on you', 'work-title']]);
+    assert.ok(!r.get('wd:Q40').aliases.some((a) => a.text === 'Diggin on you'));
+    // everything the category alone found is kept as uncertain, pending, with the reason told apart
+    const note = (id) => r.get(id).flags.filter((f) => f.level === 'note').map((f) => f.key).filter((k) => k !== 'alias-held');
+    const expect = { 'wd:Q41': ['nominee-only'], 'wd:Q42': ['honorary-only'], 'wd:Q43': ['honorary-only'], 'wd:Q44': ['latin-grammy-only'], 'wd:Q45': ['band-credit-only'] };
+    for (const [id, keys] of Object.entries(expect)) {
+      assert.equal(r.get(id).validity.status, 'uncertain', id);
+      assert.equal(r.get(id).verification.status, 'pending', id);
+      assert.equal(r.get(id).validity.review[0].key, 'unverified', id);
+      assert.deepEqual(note(id), keys, id);
+    }
+    assert.ok(!r.has('wd:Q99'), 'albums subcategory excluded');
+    const { byStatus, ...verif } = first.stats.verification;
+    assert.deepEqual(verif, { verified: 2, pending: 5, notRequired: 0, newlyVerified: 0 });
+    assert.deepEqual(byStatus, { 'verified/validated': 2, 'pending/uncertain': 5 });
+    // all of them are in the review queue, after anything that needs a human for another reason
+    const queue = buildQueue(first.records);
+    assert.deepEqual(queue.map((q) => q.record.entityId).sort(), Object.keys(expect).sort());
+    assert.match(queueRow(queue[0]).verification, /pending/);
+    const staging = buildStaging({ question: GRAMQ, membership: await store.loadMembership('muz-grammy'), bank: BANK, today: T1 });
+    assert.deepEqual(staging.additions.map((a) => a.meta.entityId).sort(), ['wd:Q40', 'wd:Q46']);
+    assert.ok(staging.additions.every((a) => a.meta.verification === 'verified' && a.pop === null));
+
+    // an editor approves one by hand; Wikidata later records a win for another
+    await store.appendDecisions('muz-grammy', [makeDecision({ questionId: 'muz-grammy', entityId: 'wd:Q42', action: 'approve', by: 'editör', at: T1, basis: r.get('wd:Q42').basis })]);
+    data.statements.push({ item: 'Q41', p: 'P166', v: 'Q900' });
+    const second = await run(GRAMQ, T2);
+    const r2 = byId(second);
+    assert.equal(r2.get('wd:Q41').validity.status, 'validated');
+    assert.equal(r2.get('wd:Q41').previousStatus, 'uncertain');
+    assert.equal(r2.get('wd:Q41').verification.since, T2);
+    assert.equal(second.stats.verification.newlyVerified, 1);
+    assert.equal(r2.get('wd:Q42').reviewState, 'approved'); // the decision is kept
+    assert.ok(!r2.get('wd:Q42').flags.some((f) => f.key === 'decision-stale'));
+    assert.deepEqual([...r2.keys()].sort(), [...r.keys()].sort()); // stable ids
+    const staging2 = buildStaging({ question: GRAMQ, membership: await store.loadMembership('muz-grammy'), bank: BANK, today: T2 });
+    assert.deepEqual(staging2.additions.map((a) => a.meta.entityId).sort(), ['wd:Q40', 'wd:Q41', 'wd:Q42', 'wd:Q46']);
   } finally { await rm(dir, { recursive: true, force: true }); }
 });
 

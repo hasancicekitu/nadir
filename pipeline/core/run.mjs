@@ -1,7 +1,8 @@
 // One question through the shared pipeline:
 //   discover -> redirects -> describe (+ subclass closures) -> link existing answers
-//   -> shared entity store -> names -> rules -> evidence -> validity -> decisions
-//   -> duplicates / conflicts -> incremental merge -> membership + review queue
+//   -> shared entity store -> names -> rules -> evidence (roles, verification)
+//   -> alias quality -> validity -> decisions -> duplicates / conflicts
+//   -> incremental merge -> membership + review queue
 // Nothing is published: the bank is only read.
 
 import { createHash } from 'node:crypto';
@@ -12,6 +13,8 @@ import { editorial, fromWikidata, markMissing, mergeEntity } from './entity.mjs'
 import { spellings, stripQualifier } from './names.mjs';
 import { evaluateRules } from './rules.mjs';
 import { evidenceFor, validate } from './validate.mjs';
+import { evidenceNotes, evidencePolicy, relatedNotes, roleOf, verificationFor } from './evidence.mjs';
+import { aliasLookups, checkAliases } from './aliases.mjs';
 import { gameIndex, homonymsElsewhere, nearNames, possibleDuplicates, resolveNames, sharedEntities } from './dedupe.mjs';
 import { applyDecision, fingerprint, latestByEntity } from './decisions.mjs';
 import { linkBankAnswers } from './link.mjs';
@@ -52,16 +55,31 @@ export async function runQuestion({ question, profile, client, bank, store, toda
   if (bankQ && bankQ.prompt !== question.prompt) throw new Error(`${question.id}: prompt differs from the bank question`);
   const keyRules = { suffixes: bankQ?.suffixes ?? question.suffixes, ignoreWords: bankQ?.ignoreWords ?? question.ignoreWords, ordinals: bankQ?.ordinals ?? question.ordinals };
   const edType = profile.edType || profile.defaultType || 'other';
+  const evPolicy = evidencePolicy(question);
 
   // 1. Discovery: every source adds observations to one pool keyed by entity id.
+  //    Context sources run last and only annotate candidates the others found.
   const pool = new Map();
   const touch = (id) => {
-    if (!pool.has(id)) pool.set(id, { id, sources: {}, titles: {}, editorialNames: [] });
+    if (!pool.has(id)) pool.set(id, { id, sources: {}, titles: {}, editorialNames: [], context: {} });
     return pool.get(id);
   };
   const sourceStats = {}, noItem = [];
-  for (const src of question.sources) {
+  const ordered = [...question.sources.filter((s) => roleOf(s, evPolicy) !== 'context'), ...question.sources.filter((s) => roleOf(s, evPolicy) === 'context')];
+  for (const src of ordered) {
     const obs = await adapterFor(src.adapter).discover(client, src, { today, baseDir });
+    if (roleOf(src, evPolicy) === 'context') {
+      let matched = 0;
+      for (const o of obs) {
+        const e = o.qid && pool.get(wdId(o.qid));
+        if (!e) continue;
+        e.context[src.id] = { facts: o.facts || {}, retrievedAt: o.retrievedAt };
+        matched++;
+      }
+      sourceStats[src.id] = { adapter: src.adapter, role: 'context', observations: obs.length, matched, withoutItem: 0 };
+      log(`  ${src.id} (${src.adapter}, context): ${obs.length} observations, ${matched} on candidates`);
+      continue;
+    }
     let withoutItem = 0;
     for (const o of obs) {
       let id;
@@ -79,7 +97,7 @@ export async function runQuestion({ question, profile, client, bank, store, toda
       for (const n of [o.names?.tr, ...(o.names?.aliases || [])]) if (n && !e.editorialNames.includes(n)) e.editorialNames.push(n);
       if (o.sourceLabel) e.sourceLabel = o.sourceLabel;
     }
-    sourceStats[src.id] = { adapter: src.adapter, observations: obs.length, withoutItem };
+    sourceStats[src.id] = { adapter: src.adapter, role: roleOf(src, evPolicy), observations: obs.length, withoutItem };
     log(`  ${src.id} (${src.adapter}): ${obs.length} observations${withoutItem ? `, ${withoutItem} without a Wikidata item` : ''}`);
   }
   const discovered = pool.size;
@@ -97,7 +115,7 @@ export async function runQuestion({ question, profile, client, bank, store, toda
       const o = pool.get(from);
       pool.delete(from);
       const t = touch(to);
-      Object.assign(t.sources, o.sources); Object.assign(t.titles, o.titles);
+      Object.assign(t.sources, o.sources); Object.assign(t.titles, o.titles); Object.assign(t.context, o.context);
       t.mergedFrom = [...(t.mergedFrom || []), from];
     }
   }
@@ -167,7 +185,7 @@ export async function runQuestion({ question, profile, client, bank, store, toda
   }
   const build = (id, link) => {
     const ent = stored.get(id);
-    const entry = pool.get(id) || { sources: {}, titles: {} };
+    const entry = pool.get(id) || { sources: {}, titles: {}, context: {} };
     const view = {
       kinds: ent.kinds, facts: mapValues(ent.facts, (f) => f.value), labels: ent.labels, titles: ent.titles,
       source: mapValues(entry.sources, (s) => s.facts), sources: Object.keys(entry.sources),
@@ -176,7 +194,8 @@ export async function runQuestion({ question, profile, client, bank, store, toda
     view.names = { display: names.display };
     const ruleResults = evaluateRules(rules, view, { today });
     const evidence = evidenceFor(question, entry, view);
-    const flags = [];
+    const verification = verificationFor(question, evPolicy, entry);
+    const flags = [...evidenceNotes(question, entry, verification)];
     const a = link ? bankQ.answers[link.answerIndex] : null;
     if (!link && !names.display) flags.push({ key: 'no-display-name', level: 'review', detail: 'no usable Latin-script name' });
     if (ent.status !== 'active') flags.push({ key: `entity-${ent.status}`, level: 'review', detail: ent.mergedInto ? `merged into ${ent.mergedInto}` : 'not returned by Wikidata' });
@@ -196,8 +215,9 @@ export async function runQuestion({ question, profile, client, bank, store, toda
       namesDropped: names.dropped.length,
       labels: ent.labels, titles: ent.titles,
       sources: mapValues(entry.sources, (s) => ({ retrievedAt: s.retrievedAt, facts: s.facts })),
-      evidence, rules: ruleResults.filter((x) => x.outcome !== 'pass'), flags,
-      validity: validate({ evidence, ruleResults, flags, maxStatus: question.maxStatus }),
+      context: mapValues(entry.context, (s) => ({ retrievedAt: s.retrievedAt, facts: s.facts })),
+      evidence, verification, rules: ruleResults.filter((x) => x.outcome !== 'pass'), flags,
+      validity: validate({ evidence, ruleResults, flags, maxStatus: question.maxStatus, verification }),
       visibility: { sitelinks: ent.signals?.sitelinks?.value ?? null, trwiki: !!ent.titles?.trwiki, enwiki: !!ent.titles?.enwiki },
       recognition: null,
       rarity: link ? { status: 'anchored', pop: a.pop } : { status: 'unassigned' },
@@ -210,6 +230,14 @@ export async function runQuestion({ question, profile, client, bank, store, toda
   for (const [id, ls] of linkedIds) ls.forEach((l, i) => { const r = build(id, l); if (i) r.key = `${id}#bank${l.answerIndex}`; records.push(r); });
   for (const id of pool.keys()) if (!linkedIds.has(id) && stored.has(id)) records.push(build(id, null));
 
+  // 7b. Related-entity notes (band credit) and alias quality, before editors' overrides.
+  const factOf = (id, p) => (p.startsWith('facts.') ? stored.get(id)?.facts?.[p.slice(6)]?.value : undefined);
+  relatedNotes(question, records, factOf);
+  const need = aliasLookups(records, stored, policy);
+  const works = await wikidata.worksBy(client, need.qids, { ...(policy.aliasChecks || {}) }.workProps || []);
+  const givenNames = need.firstNames.length ? await wikidata.givenNameSexes(client, need.firstNames) : new Map();
+  const { held: aliasesHeld } = checkAliases(records, { entities: stored, policy, works, givenNames });
+
   // 8. Decisions, then duplicates and conflicts, then final validity (flags included).
   let decisionsApplied = 0;
   for (const r of records) if (latest.has(r.entityId)) { applyDecision(r, latest.get(r.entityId)); decisionsApplied++; }
@@ -220,7 +248,7 @@ export async function runQuestion({ question, profile, client, bank, store, toda
   const homonyms = homonymsElsewhere(gameIndex(bank, bankQ?.id), records);
   for (const r of records) {
     const ruleResults = r.rules;
-    r.validity = validate({ evidence: r.evidence, ruleResults, flags: r.flags, maxStatus: question.maxStatus });
+    r.validity = validate({ evidence: r.evidence, ruleResults, flags: r.flags, maxStatus: question.maxStatus, verification: r.verification });
     if (r.origin === 'existing' && r.validity.hardFails.length) r.flags.push({ key: 'existing-fails-rule', level: 'review', detail: r.validity.hardFails.map((h) => h.key).join(', ') });
   }
 
@@ -231,6 +259,10 @@ export async function runQuestion({ question, profile, client, bank, store, toda
     r.firstSeen = p?.firstSeen || today;
     r.lastSeen = today;
     if (p && p.validity?.status !== r.validity.status) r.previousStatus = p.validity.status;
+    else if (p?.previousStatus) r.previousStatus = p.previousStatus; // keep the last change on record
+    // a candidate kept for later verification that a source now verifies: promoted automatically
+    if (p?.verification?.status === 'pending' && r.verification?.status === 'verified') r.verification.since = today;
+    else if (p?.verification?.since && r.verification?.status === 'verified') r.verification.since = p.verification.since;
   }
   let carried = 0;
   for (const [k, p] of prevByKey) {
@@ -239,6 +271,8 @@ export async function runQuestion({ question, profile, client, bank, store, toda
     const c = { ...p, flags: [...(p.flags || []).filter((f) => f.key !== 'source-dropped'), { key: 'source-dropped', level: 'review', detail: `no source has returned it since ${p.lastSeen}` }] };
     c.missingSince = p.missingSince || today;
     c.validity = { ...p.validity, status: p.validity.status === 'rejected' ? 'rejected' : 'uncertain' };
+    // no source vouches for it now: nothing verifies it until one does again
+    if (evPolicy.requireVerification) c.verification = { status: 'pending', by: [], discoveredBy: [], requirement: evPolicy.requirement, note: 'no source returns it' };
     c.reviewState = null; c.decision = null;
     if (latest.has(c.entityId)) applyDecision(c, latest.get(c.entityId));
     records.push(c);
@@ -258,10 +292,26 @@ export async function runQuestion({ question, profile, client, bank, store, toda
     stats: {
       discovered, multiSource, noItem, redirected, missingItems, carried, newEntities, sharedWithOtherQuestions,
       entityChanges, decisionsLogged: decisions.length, decisionsApplied,
+      verification: countVerification(records), aliasesHeld,
     },
     dedupe: { shared, conflicts, droppedAliases, near, duplicates, homonyms },
     entities: stored,
   };
+}
+
+/** Verification outcomes of discovered candidates; newlyVerified = pending last run, verified now. */
+export function countVerification(records) {
+  const c = { verified: 0, pending: 0, notRequired: 0, newlyVerified: 0, byStatus: {} };
+  for (const r of records) {
+    if (r.origin === 'existing') continue;
+    const v = r.verification?.status;
+    if (v === 'verified') { c.verified++; if (r.verification.since === r.lastSeen) c.newlyVerified++; }
+    else if (v === 'pending') c.pending++;
+    else c.notRequired++;
+    const k = `${v || 'not-required'}/${r.validity.status}`;
+    c.byStatus[k] = (c.byStatus[k] || 0) + 1;
+  }
+  return c;
 }
 
 export function countStatuses(records) {

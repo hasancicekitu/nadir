@@ -8,6 +8,7 @@ import { fileURLToPath } from 'node:url';
 import { ADAPTERS } from '../sources/index.mjs';
 import { checkRule } from './rules.mjs';
 import { DEFAULT_POLICY } from './names.mjs';
+import { ROLES, EVIDENCE_KIND } from './evidence.mjs';
 
 export const PIPELINE_DIR = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const readJson = async (f) => JSON.parse(await readFile(f, 'utf8'));
@@ -30,8 +31,16 @@ export function checkQuestion(c) {
     if (!s.id || ids.has(s.id)) errs.push(`source id missing or repeated: ${s.id}`);
     ids.add(s.id);
     if (!ADAPTERS[s.adapter]) errs.push(`source ${s.id}: unknown adapter ${s.adapter}`);
-    if (!(s.weight >= 0 && s.weight <= 1)) errs.push(`source ${s.id}: weight must be 0..1`);
+    if (s.role && !ROLES.has(s.role)) errs.push(`source ${s.id}: role must be ${[...ROLES].join(', ')}`);
+    if (s.kind && !Object.values(EVIDENCE_KIND).includes(s.kind)) errs.push(`source ${s.id}: unknown evidence kind ${s.kind}`);
+    if (s.role === 'context') { if (s.weight) errs.push(`source ${s.id}: a context source carries no weight`); }
+    else if (!(s.weight >= 0 && s.weight <= 1)) errs.push(`source ${s.id}: weight must be 0..1`);
+    if (s.flag && !s.flag.key) errs.push(`source ${s.id}: flag needs a key`);
+    for (const [cat, t] of Object.entries(s.tags || {})) if (!t?.key) errs.push(`source ${s.id}: tag for ${cat} needs a key`);
   }
+  if (!(c.sources || []).some((s) => s.role !== 'context')) errs.push('at least one source must discover candidates (role verify or discovery)');
+  for (const k of Object.keys(c.evidence || {})) if (!['requireVerification', 'verifyKinds', 'requirement'].includes(k)) errs.push(`evidence.${k}: unknown key`);
+  for (const r of c.related || []) if (!r.path || !r.key) errs.push('related[] entries need path and key');
   for (const r of c.rules || []) { try { checkRule(r); } catch (e) { errs.push(e.message); } }
   for (const k of Object.keys(c.names || {})) if (!(k in DEFAULT_POLICY)) errs.push(`names.${k}: unknown policy key`);
   if (errs.length) throw new Error(`question ${c.id || '?'}: ${errs.join('; ')}`);

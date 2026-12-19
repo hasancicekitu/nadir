@@ -5,7 +5,7 @@
 import { mergeWrite, readCsv } from '../../pilot/tools/lib/sheets.mjs';
 import { makeDecision, latestByEntity, fingerprint } from './decisions.mjs';
 
-export const QUEUE_COLUMNS = ['priority', 'entityId', 'display', 'aliases', 'origin', 'status', 'confidence', 'evidence', 'issues', 'sitelinks', 'trwiki', 'enwiki',
+export const QUEUE_COLUMNS = ['priority', 'entityId', 'display', 'aliases', 'held_aliases', 'origin', 'status', 'verification', 'confidence', 'evidence', 'issues', 'sitelinks', 'trwiki', 'enwiki',
   'decision', 'display_override', 'add_aliases', 'remove_aliases', 'note', 'reviewer'];
 export const HUMAN_COLUMNS = ['decision', 'display_override', 'add_aliases', 'remove_aliases', 'note', 'reviewer'];
 
@@ -19,6 +19,8 @@ function group(r) {
   if (r.origin === 'existing') return 0;
   if (r.flags.some((f) => f.key === 'decision-stale')) return 1;
   if (r.flags.some((f) => f.key.startsWith('same-name'))) return 2;
+  // only waiting for an independent verifying source: re-checked automatically every run
+  if (r.verification?.status === 'pending' && r.validity.review.every((x) => x.key === 'unverified') && !r.validity.hardFails.length) return 4;
   return 3;
 }
 
@@ -35,10 +37,12 @@ export function queueRow({ priority, record: r }) {
     entityId: r.entityId,
     display: r.display || '',
     aliases: r.aliases.map((a) => a.text).join(' | '),
+    held_aliases: ((r.origin === 'existing' ? r.proposed?.aliasesHeld : r.aliasesHeld) || []).map((a) => `${a.text} [${a.check}]`).join(' | '),
     origin: r.origin,
     status: r.origin === 'existing' ? 'existing' : r.validity.status,
+    verification: r.verification?.status === 'verified' ? `verified: ${r.verification.by.join(' + ')}` : r.verification?.status === 'pending' ? 'pending' : '',
     confidence: r.validity.confidence,
-    evidence: r.evidence.map((e) => `${e.key} (${e.weight})`).join('; '),
+    evidence: r.evidence.map((e) => `${e.key} (${e.weight}${e.role && e.role !== 'verify' ? `, ${e.role}` : ''})`).join('; '),
     issues: [...r.validity.hardFails, ...r.validity.review, ...r.flags.filter((f) => f.level === 'note'),
       ...(r.validity.status === 'uncertain' && !r.validity.review.length
         ? [{ key: 'low-confidence', detail: `${r.validity.confidence} < 0.8; only ${r.evidence.filter((e) => !e.key.startsWith('support:')).map((e) => e.key).join(' + ') || 'no source'}` }] : [])]

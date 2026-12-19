@@ -16,6 +16,7 @@ export const DEFAULT_POLICY = {
   subtitleVariant: false,     // "Elemental: Doğanın Güçleri" -> also "Elemental"
   maxWords: 6,
   maxLength: 60,
+  aliasChecks: null,          // alias quality checks (core/aliases.mjs): { fragments, personNames, givenNameSex, workProps }
 };
 
 /** Latin-script text with at least one letter (the game's keyboard is Turkish/Latin). */

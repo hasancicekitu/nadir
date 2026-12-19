@@ -10,7 +10,9 @@
     { "name": "released", "p": "P577", "type": "date", "agg": "min" },
     { "name": "durationMin", "p": "P2047", "type": "quantity", "normalized": true, "scale": 0.016666666666666666, "agg": "max" },
     { "name": "companies", "p": "P272", "type": "item", "multi": true },
-    { "name": "originCountry", "p": "P495", "type": "item", "multi": true }
+    { "name": "originCountry", "p": "P495", "type": "item", "multi": true },
+    { "name": "distribution", "p": "P437", "type": "item", "multi": true },
+    { "name": "boxOffice", "p": "P2142", "type": "quantity", "agg": "max" }
   ],
   "closures": [],
   "names": {

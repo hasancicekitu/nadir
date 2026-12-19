@@ -63,12 +63,17 @@ Write `questions/<id>.json`. Here is the whole Pixar question:
     { "id": "enwiki-category", "adapter": "wikipedia", "weight": 0.5, "wiki": "enwiki", "category": "Category:Pixar animated films" },
     { "id": "trwiki-category", "adapter": "wikipedia", "weight": 0.4, "wiki": "trwiki", "category": "Kategori:Pixar filmleri" }
   ],
-  "rules": []
+  "rules": [
+    { "id": "theatrical", "rule": "isa", "path": "facts.distribution", "none": ["Q844580"],
+      "when": { "path": "facts.boxOffice", "absent": true }, "onFail": "reject", "onMissing": "ignore" }
+  ]
 }
 ```
 
 - **profile**: what kind of entity the answer is. It sets the facts to fetch, the kinds (subclass roots), the base rules and the name policy. Profiles live in `profiles/`: `person`, `film` and `musical-artist`.
-- **sources**: where candidates come from and how much each one proves (`weight`). `weightWhen` raises a weight when a source fact holds, for example `caps ≥ 1`. `support` adds small weights for corroborating facts.
+- **sources**: where candidates come from and how much each one proves (`weight`). `weightWhen` raises a weight when a source fact holds, for example `caps ≥ 1`. `support` adds small weights for corroborating facts. Each source has a **role** (`verify`, `discovery` or `context`): see *Evidence and verification* below.
+- **evidence** (optional): `{ requireVerification, verifyKinds, requirement }`, overriding the pattern's evidence policy.
+- **related** (optional): `[{ path, key, detail }]`. An unverified candidate whose related entity (for example `facts.memberOf`, the band) is verified gets a note, for example `band-credit-only`.
 - **rules**: question-specific eligibility, added to the profile's rules. Rule types:
   - `isa` (any / none)
   - `equals`
@@ -76,14 +81,15 @@ Write `questions/<id>.json`. Here is the whole Pixar question:
   - `before` (a date, `"today"` allowed)
   - `present`
 
-  Each rule has an optional `when` condition. `onFail` and `onMissing` say what a failure or a gap means: `reject`, `review`, `note` or `ignore`.
+  Each rule has an optional `when` condition (`includes`, `equals` or `absent: true`). `onFail` and `onMissing` say what a failure or a gap means: `reject`, `review`, `note` or `ignore`.
 - **names**: overrides of the name policy:
   - display order (Turkish Wikipedia title, Turkish label, English…);
   - alias sources;
   - single-word aliases;
   - "The …" variants;
   - `&` → `ve` / `and`;
-  - subtitle variants.
+  - subtitle variants;
+  - `aliasChecks`: which alias-quality checks run (see *Alias quality* below).
 - `origin` (`tr` / `intl`) tags the question for the 55/45 round mix. The round scheduler enforces the mix; this pipeline does not.
 - `bankQuestionId` links an existing bank question. Its answers are linked to entities and reported, never changed.
 
@@ -95,8 +101,8 @@ An adapter is a module with `discover(client, sourceConfig, { today, baseDir }) 
 
 | Adapter | What it reads | Notes |
 | --- | --- | --- |
-| `wikidata` | Declarative statement matches: property, value or `via` path, qualifiers, captured values | Also `describe`, subclass closures, redirects and type-constrained lookup by name |
-| `wikipedia` | Category members on `trwiki` / `enwiki`, with depth and excluded subcategories | Only titles and item ids are stored; article text never is (CC BY-SA) |
+| `wikidata` | Declarative statement matches: property; value, `values` or `via` path; `exclude` / `excludeVia`; qualifiers; captured values | Also `describe`, subclass closures, redirects, type-constrained lookup by name, works by an entity, given-name sexes |
+| `wikipedia` | Category members on `trwiki` / `enwiki`, with depth, excluded subcategories and `tags` per subcategory (for example honorary-award branches) | Only titles and item ids are stored; article text never is (CC BY-SA) |
 | `editorial` | A curated JSON list in the repository | For weakly covered domains (food, everyday culture) or a domain dataset converted offline (an award list, a federation roster) |
 
 ## Concepts that stay separate
@@ -111,9 +117,37 @@ An adapter is a module with `discover(client, sourceConfig, { today, baseDir }) 
 Missing data stays `null`. It never turns into a low visibility or a high rarity.
 
 Validity statuses:
-- `validated`: confidence ≥ 0.8 and nothing asks for a human;
-- `uncertain`: goes to the review queue;
+- `validated`: confidence ≥ 0.8, verifying evidence where the question requires it, and nothing asks for a human;
+- `uncertain`: goes to the review queue (never deleted);
 - `rejected`: a rule said so.
+
+## Evidence and verification
+
+Each source has a role:
+
+| Role | Finds candidates | Adds confidence | Can validate |
+| --- | --- | --- | --- |
+| `verify` | yes | yes | yes |
+| `discovery` | yes | yes | no |
+| `context` | no (annotates candidates found by others) | no | no |
+
+- **Default roles:** without an explicit `role`, the evidence policy of the question's `pattern` (`core/evidence.mjs`) decides. For award questions (`award-*`), only statements (Wikidata) and editorial lists verify. A Wikipedia category is enough to **find** an award winner but not to **validate** one. Other patterns accept categories as evidence.
+- **Pending verification:** when a question requires verification and a candidate has none, its `verification` is `pending`. It stays `uncertain` whatever its confidence, goes to the review queue (sorted after the items that need a human for another reason), and is re-checked on every run.
+- **Automatic promotion:** when a verifying source covers a pending candidate later (a new Wikidata statement, or a new verifier source added to the config), the candidate is promoted with no human step. `verification.since` and `previousStatus` record the change.
+- **Notes on unverified candidates:** non-verifying sources can carry a `flag`, and category branches can carry `tags`. Both explain an unverified candidate. For Grammy these are `nominee-only`, `honorary-only`, `latin-grammy-only` and `band-credit-only`.
+
+## Alias quality
+
+Every proposed alias passes `core/aliases.mjs`. A failing alias is **held**: it stays on the record (`aliasesHeld`, review column `held_aliases`), is not given to the matcher, and an editor can add it back with `add_aliases`. Bank aliases are never touched.
+
+| Check | Holds | Example |
+| --- | --- | --- |
+| `work-title` | the title of a work credited to the entity (performer / composer / lyricist); self-titled works do not count | TLC: “Diggin on you” |
+| `given-name-sex` | a respelled given name that Wikidata records only for the other sex | Mevlüt Erdinç: “Mevlüde Erdiniç” |
+| `unrelated-name` | a person alias sharing no name with the person's names, birth name, pseudonyms or nicknames on Wikidata | Pardison Fontaine: “Klay Thompson” |
+| `ambiguous-fragment` | a shortened own name that also fits another candidate of the question | Monsters, Inc.: “Monsters” (Monsters University) |
+
+Profiles switch checks on with `names.aliasChecks`. `fragments` is on by default; `person` and `musical-artist` add the person checks, and `musical-artist` adds `workProps`.
 
 Editor decisions sit on top: `approved` / `rejected` / `deferred`.
 
@@ -178,11 +212,11 @@ Re-running on unchanged data changes nothing.
 ```
 pipeline/
   cli.mjs                 run · export · decide · import-review · list
-  core/                   ids, names, entity, rules, validate, dedupe, decisions, review, store, link, run, export, report, config
+  core/                   ids, names, aliases, entity, rules, evidence, validate, dedupe, decisions, review, store, link, run, export, report, config
   sources/                wikidata, wikipedia, editorial adapters (+ registry)
   profiles/               person, film, musical-artist
   questions/              spor-futbolcu, sin-pixar, muz-grammy
-  tests/                  offline unit + end-to-end tests (fake Wikidata)
+  tests/                  offline unit, quality-regression and end-to-end tests (fake Wikidata)
   tools/sample.mjs        reproducible random sample for a human quality check
   content/                the store: entities/, memberships/, decisions/ (decisions are the editorial record)
   review/                 review sheets (human columns preserved)

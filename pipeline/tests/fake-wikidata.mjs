@@ -19,6 +19,8 @@ const valuesOf = (q, v) => {
  *   categories: { 'en.wikipedia.org|Category:X': { pages: [{ title, item }], subcats: [] } },
  *   subclass: { Q11424: ['Q11424'] }, // value -> classes it reaches (itself included)
  *   redirects: { Q9: 'Q1' },
+ *   works: [{ work: 'Q50', label: "Diggin' on You", p: 'P175', item: 'Q40' }],
+ *   givenNames: { Mevlüde: ['Q11879590'] },  // name -> given-name classes
  * }
  */
 export function fakeWikidata(db) {
@@ -28,6 +30,16 @@ export function fakeWikidata(db) {
     if ((m = /wikibase:endpoint "([^"]+)".*mwapi:gcmtitle "([^"]+)".*mwapi:gcmtype "(\w+)"/s.exec(q))) {
       const c = db.categories?.[`${m[1]}|${m[2]}`] || { pages: [], subcats: [] };
       return m[3] === 'page' ? c.pages.map((p) => ({ title: lit(p.title), ...(p.item ? { item: uri(p.item) } : {}) })) : c.subcats.map((t) => ({ title: lit(t) }));
+    }
+    if (/\?gn rdfs:label \?name/.test(q)) {
+      const names = [...new Set([...q.matchAll(/"((?:[^"\\]|\\.)*)"@tr/g)].map((x) => x[1]))];
+      const classes = new Set(valuesOf(q, 'cls'));
+      return names.flatMap((n) => (db.givenNames?.[n] || []).filter((c) => classes.has(c)).map((c) => ({ name: lit(n), cls: uri(c) })));
+    }
+    if (/\?work \(?wdt:/.test(q) || /\?work wdt:P\d+(\|wdt:P\d+)* \?item/.test(q)) {
+      const items = new Set(valuesOf(q, 'item'));
+      const props = new Set([...q.matchAll(/wdt:(P\d+)/g)].map((x) => x[1]));
+      return (db.works || []).filter((w) => items.has(w.item) && props.has(w.p)).map((w) => ({ item: uri(w.item), work: uri(w.work), label: lit(w.label) }));
     }
     if (/owl:sameAs/.test(q)) return valuesOf(q, 'old').filter((x) => db.redirects?.[x]).map((x) => ({ old: uri(x), new: uri(db.redirects[x]) }));
     if (/MAX\(\?trL\)/.test(q)) {
@@ -74,7 +86,11 @@ export function fakeWikidata(db) {
     const ms = [...q.matchAll(/\?item p:(P\d+) \?s(\d+) \. \?s\d+ ps:P\d+ (wd:(Q\d+)|\?v\d+)/g)];
     if (ms.length) {
       const quals = [...q.matchAll(/pq:(P\d+) \?q_(\w+)/g)].map((x) => ({ p: x[1], name: x[2] }));
-      const via = /\?v0 \([^)]*\) wd:(Q\d+)/.exec(q);
+      const via = /\n  \?v0 \([^)]*\) wd:(Q\d+) \./.exec(q);
+      const valuesList = valuesOf(q, 'v0');
+      const notIn = /FILTER\(\?v0 NOT IN \(([^)]*)\)\)/.exec(q);
+      const excluded = new Set(notIn ? [...notIn[1].matchAll(/wd:(Q\d+)/g)].map((x) => x[1]) : []);
+      for (const m of q.matchAll(/FILTER NOT EXISTS \{ \?v0 \([^)]*\) wd:(Q\d+) \. \}/g)) for (const x of db.partOf?.[m[1]] || []) excluded.add(x);
       const capture = /AS \?(\w+)\)\nWHERE|GROUP_CONCAT\(DISTINCT STRAFTER\(STR\(\?v0\), "entity\/"\); separator=" "\) AS \?(\w+)/.exec(q);
       const [first] = ms;
       const p = first[1], v = first[4];
@@ -84,6 +100,8 @@ export function fakeWikidata(db) {
         if (s.p !== p) continue;
         if (v && s.v !== v) continue;
         if (allowed && !allowed.has(s.v)) continue;
+        if (valuesList.length && !valuesList.includes(s.v)) continue;
+        if (excluded.has(s.v)) continue;
         if (!by.has(s.item)) by.set(s.item, { item: uri(s.item), caps: [], vals: [] });
         const r = by.get(s.item);
         r.vals.push(s.v);

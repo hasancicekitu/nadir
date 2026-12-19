@@ -11,8 +11,8 @@ export function questionReport(result, staging) {
   const L = [];
   L.push(`# ${q.id}: ${q.prompt}`, '');
   L.push(`Profile \`${result.profile.id}\` · category ${q.category} · origin ${q.origin === 'tr' ? 'Turkish' : 'international'} · ${q.setType}${q.bankQuestionId ? ` · bank question \`${q.bankQuestionId}\`` : ' · new question (not in the bank)'}`, '');
-  L.push('## Sources', '', row(['Source', 'Adapter', 'Observations', 'Without Wikidata item']), row(['---', '---', '---', '---']));
-  for (const [id, s] of Object.entries(sourceStats)) L.push(row([id, s.adapter, s.observations, s.withoutItem]));
+  L.push('## Sources', '', row(['Source', 'Adapter', 'Role', 'Observations', 'Without Wikidata item']), row(['---', '---', '---', '---', '---']));
+  for (const [id, s] of Object.entries(sourceStats)) L.push(row([id, s.adapter, s.role === 'context' ? `context (${s.matched} on candidates)` : s.role || 'verify', s.observations, s.withoutItem]));
   L.push('', `Distinct entities discovered: **${stats.discovered}**, of which ${stats.multiSource} found by more than one source (merged by id).`, '');
 
   L.push('## Candidates', '', row(['Status', 'Count']), row(['---', '---']));
@@ -27,6 +27,25 @@ export function questionReport(result, staging) {
   }
   if (rej.size) L.push('Rejection reasons: ' + top(rej).map(([k, n]) => `${k} ${n}`).join(', ') + '.', '');
   if (rev.size) L.push('Why uncertain: ' + top(rev).map(([k, n]) => `${k} ${n}`).join(', ') + '.', '');
+
+  const v = stats.verification;
+  if (v && (v.verified || v.pending)) {
+    L.push('## Verification', '', `Only verifying evidence can validate (${q.evidence?.requirement || 'see the evidence policy'}).`, '');
+    const b = (k) => v.byStatus?.[k] || 0;
+    L.push(`- Verified by an independent source: ${v.verified} (validated ${b('verified/validated')}, uncertain for another reason ${b('verified/uncertain')}, rejected by a rule ${b('verified/rejected')})${v.newlyVerified ? `; ${v.newlyVerified} newly verified this run, promoted automatically` : ''}`);
+    L.push(`- Pending verification: ${v.pending} (kept as uncertain, in the review queue and re-checked every run: ${b('pending/uncertain')}; rejected by a rule anyway: ${b('pending/rejected')})`);
+    const notes = new Map();
+    for (const r of disc) if (r.verification?.status === 'pending') for (const f of r.flags) if (f.level === 'note' && !['homonym-elsewhere', 'no-wikidata-item', 'alias-held'].includes(f.key)) notes.set(f.key, (notes.get(f.key) || 0) + 1);
+    if (notes.size) L.push(`- What the context sources say about pending candidates: ${top(notes).map(([k, n]) => `${k} ${n}`).join(', ')}`);
+    L.push('');
+  }
+  if (stats.aliasesHeld?.length) {
+    const by = new Map();
+    for (const h of stats.aliasesHeld) by.set(h.check, (by.get(h.check) || 0) + 1);
+    L.push('## Aliases held by quality checks', '', `${stats.aliasesHeld.length} aliases held (kept on the record, not accepted by the matcher; an editor can add them back): ${top(by).map(([k, n]) => `${k} ${n}`).join(', ')}.`, '');
+    for (const h of stats.aliasesHeld.slice(0, 12)) L.push(`- ${h.display}: “${h.alias}” (${h.check}; ${h.detail})`);
+    L.push('');
+  }
 
   if (links.length) {
     const via = new Map();

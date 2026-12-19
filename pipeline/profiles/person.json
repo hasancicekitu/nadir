@@ -10,10 +10,13 @@
     { "name": "born", "p": "P569", "type": "year" },
     { "name": "died", "p": "P570", "type": "year" },
     { "name": "citizenship", "p": "P27", "type": "item", "multi": true },
-    { "name": "occupations", "p": "P106", "type": "item", "multi": true }
+    { "name": "occupations", "p": "P106", "type": "item", "multi": true },
+    { "name": "birthName", "p": "P1477", "type": "text", "multi": true },
+    { "name": "pseudonyms", "p": "P742", "type": "text", "multi": true },
+    { "name": "nicknames", "p": "P1449", "type": "text", "multi": true }
   ],
   "closures": [],
-  "names": { "display": ["trwiki", "tr", "enwiki", "en"], "aliases": ["tr-aliases"], "singleTokenAliases": "drop" },
+  "names": { "display": ["trwiki", "tr", "enwiki", "en"], "aliases": ["tr-aliases"], "singleTokenAliases": "drop", "aliasChecks": { "fragments": true, "personNames": true, "givenNameSex": true } },
   "rules": [
     { "id": "is-human", "rule": "isa", "any": ["human"], "onFail": "reject", "onMissing": "review", "label": "İnsan (Q5)" }
   ]

@@ -6,13 +6,14 @@
   "setType": "curated",
   "pattern": "award-artist",
   "profile": "musical-artist",
-  "ruleVersion": 1,
+  "ruleVersion": 2,
   "sources": [
     {
       "id": "wd-grammy",
       "adapter": "wikidata",
-      "weight": 0.7,
-      "claim": "Wikidata: P166 (aldığı ödül) bir Grammy kategorisi (Q41254’ün parçası ya da türü)",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: P166 (aldığı ödül) yarışmalı bir Grammy kategorisi (Q41254’ün parçası ya da türü; onursal ödüller ve Latin Grammy hariç)",
       "match": [
         {
           "p": "P166",
@@ -20,6 +21,18 @@
             "p": "P361|P31|P279",
             "v": "Q41254"
           },
+          "exclude": [
+            "Q935843",
+            "Q1542347",
+            "Q5593916",
+            "Q17011048"
+          ],
+          "excludeVia": [
+            {
+              "p": "P361|P31|P279",
+              "v": "Q921469"
+            }
+          ],
           "capture": "awards"
         }
       ]
@@ -27,15 +40,86 @@
     {
       "id": "enwiki-category",
       "adapter": "wikipedia",
-      "weight": 0.8,
-      "claim": "English Wikipedia: Category:Grammy Award winners (and its rap / dance subcategories)",
+      "role": "discovery",
+      "weight": 0.5,
+      "claim": "English Wikipedia: Category:Grammy Award winners (and its rap / dance / honorary subcategories): discovery only",
       "wiki": "enwiki",
       "category": "Category:Grammy Award winners",
       "depth": 1,
       "excludeSubcategories": [
         "Category:Grammy Award–winning albums",
         "Category:Lists of Grammy Award winners and nominees by nationality"
-      ]
+      ],
+      "tags": {
+        "Category:Grammy Lifetime Achievement Award winners": {
+          "key": "honorary-only",
+          "detail": "yalnızca onursal ödül kategorisinde (Lifetime Achievement); yarışmalı ödül kanıtı yok"
+        },
+        "Category:Grammy Legend Award winners": {
+          "key": "honorary-only",
+          "detail": "yalnızca onursal ödül kategorisinde (Legend Award); yarışmalı ödül kanıtı yok"
+        }
+      }
+    },
+    {
+      "id": "wd-grammy-nominee",
+      "adapter": "wikidata",
+      "role": "context",
+      "claim": "Wikidata: P1411 (aday gösterildiği ödül) bir Grammy kategorisi",
+      "match": [
+        {
+          "p": "P1411",
+          "via": {
+            "p": "P361|P31|P279",
+            "v": "Q41254"
+          }
+        }
+      ],
+      "flag": {
+        "key": "nominee-only",
+        "detail": "Wikidata’da Grammy adaylığı var, kazandığına dair kayıt yok"
+      }
+    },
+    {
+      "id": "wd-grammy-honorary",
+      "adapter": "wikidata",
+      "role": "discovery",
+      "weight": 0.3,
+      "claim": "Wikidata: P166 onursal Grammy ödülü (Lifetime Achievement, Legend, Trustees, Technical): keşif, doğrulama değil",
+      "match": [
+        {
+          "p": "P166",
+          "values": [
+            "Q935843",
+            "Q1542347",
+            "Q5593916",
+            "Q17011048"
+          ]
+        }
+      ],
+      "flag": {
+        "key": "honorary-only",
+        "detail": "Wikidata’da yalnızca onursal Grammy ödülü var"
+      }
+    },
+    {
+      "id": "wd-latin-grammy",
+      "adapter": "wikidata",
+      "role": "context",
+      "claim": "Wikidata: P166 bir Latin Grammy kategorisi (ayrı bir ödül)",
+      "match": [
+        {
+          "p": "P166",
+          "via": {
+            "p": "P361|P31|P279",
+            "v": "Q921469"
+          }
+        }
+      ],
+      "flag": {
+        "key": "latin-grammy-only",
+        "detail": "Wikidata’da Latin Grammy var; Latin Grammy, Grammy değildir"
+      }
     }
   ],
   "support": [
@@ -64,5 +148,16 @@
       "label": "Asıl ünü müzik mi? (Grammy’yi sözlü albüm ya da komedi dalında almış siyasetçi, komedyen, yönetmen: insan bakar)"
     }
   ],
-  "notes": "Weights set after the first run: the English Wikipedia category states the criterion itself and covered 1,695 winners Wikidata's P166 lacks (spot check of the most visible: all valid), so it validates alone (0.8). A Wikidata-only award stays below the threshold (0.7) and is reviewed."
+  "notes": "Evidence model (quality check 2026-12-19, pipeline/QUALITY-CHECK.md): only a Wikidata P166 statement for a competitive Grammy category verifies a winner. The English category discovers candidates but cannot validate them (18 of 46 category-only samples were unconfirmed or wrong), so category-only candidates stay uncertain with verification pending and are re-checked every run. Nominations, honorary awards and Latin Grammys are context: they explain an unverified candidate, never verify it.",
+  "evidence": {
+    "requireVerification": true,
+    "requirement": "Kişinin ya da grubun yarışmalı bir Grammy kategorisini bizzat kazandığına dair kanıt (Wikidata P166)"
+  },
+  "related": [
+    {
+      "path": "facts.memberOf",
+      "key": "band-credit-only",
+      "detail": "Üyesi olduğu grubun doğrulanmış Grammy’si var; bireysel ödül kanıtı yok"
+    }
+  ]
 }

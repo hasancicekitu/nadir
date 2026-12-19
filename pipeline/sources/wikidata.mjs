@@ -17,7 +17,13 @@ export function pathExpr(p) {
 
 /**
  * SPARQL for a declarative discovery source.
- * match: [{ p, v?, via?: { p, v }, qualifiers?: { name: { p, agg?, type? } }, capture? }] (all must hold)
+ * match: [{ p, v? | values? | via?: { p, v }, exclude?: [Q…], excludeVia?: [{ p, v }],
+ *           qualifiers?: { name: { p, agg?, type? } }, capture? }] (all must hold)
+ *   v           the statement value is exactly this item
+ *   values      the value is one of these items
+ *   via         the value reaches v through a property path (e.g. a Grammy category -> Grammy Award)
+ *   exclude     … but is none of these items (e.g. honorary awards)
+ *   excludeVia  … and reaches none of these roots (e.g. Latin Grammy Awards)
  * Deprecated statements are ignored.
  */
 export function discoveryQuery(src) {
@@ -30,9 +36,23 @@ export function discoveryQuery(src) {
     const v = m.v ? `wd:${m.v}` : `?v${i}`;
     if (m.v && !QID.test(m.v)) throw new Error(`${src.id}: bad value ${m.v}`);
     where.push(`?item p:${m.p} ${s} . ${s} ps:${m.p} ${v} . ${s} wikibase:rank ?r${i} FILTER(?r${i} != wikibase:DeprecatedRank)`);
+    const qids = (xs, what) => {
+      if (!Array.isArray(xs) || !xs.length || !xs.every((x) => QID.test(x))) throw new Error(`${src.id}: bad ${what}`);
+      return xs.map((x) => `wd:${x}`).join(' ');
+    };
+    if ([m.v, m.values, m.via].filter(Boolean).length > 1) throw new Error(`${src.id}: use one of v, values or via`);
+    if (m.values) where.push(`VALUES ?v${i} { ${qids(m.values, 'values')} }`);
     if (m.via) {
-      if (m.v) throw new Error(`${src.id}: use either v or via`);
+      if (!QID.test(m.via.v || '')) throw new Error(`${src.id}: bad via value`);
       where.push(`?v${i} ${pathExpr(m.via.p)} wd:${m.via.v} .`);
+    }
+    if (m.exclude) {
+      if (m.v) throw new Error(`${src.id}: exclude needs values or via`);
+      where.push(`FILTER(?v${i} NOT IN (${qids(m.exclude, 'exclude').split(' ').join(', ')}))`);
+    }
+    for (const x of m.excludeVia || []) {
+      if (m.v || !QID.test(x.v || '')) throw new Error(`${src.id}: bad excludeVia`);
+      where.push(`FILTER NOT EXISTS { ?v${i} ${pathExpr(x.p)} wd:${x.v} . }`);
     }
     for (const [name, q] of Object.entries(m.qualifiers || {})) {
       where.push(`OPTIONAL { ${s} pq:${q.p} ?q_${name} }`);
@@ -208,6 +228,57 @@ export async function findByNames(client, names, roots, { batch = 80 } = {}) {
       if (!out.has(r.name)) out.set(r.name, []);
       const list = out.get(r.name);
       if (!list.some((x) => x.qid === r.item)) list.push({ qid: r.item, sitelinks: r.sitelinks || 0 });
+    }
+  }
+  return out;
+}
+
+/**
+ * Titles of creative works credited to each entity (performer, composer, lyricist, …),
+ * in Turkish and English. Used to keep song and album titles out of an artist's aliases.
+ * @returns Map<qid, [{ qid, label }]>
+ */
+export async function worksBy(client, qids, props, { batch = 20 } = {}) {
+  const out = new Map();
+  if (!props?.length) return out;
+  for (const p of props) if (!/^P\d+$/.test(p)) throw new Error(`bad work property ${p}`);
+  const path = props.map((p) => `wdt:${p}`).join('|');
+  for (const part of chunk([...new Set(qids)].filter((q) => QID.test(q)), batch)) {
+    const rows = await sparql(client, `SELECT DISTINCT ?item ?work ?label WHERE {
+  VALUES ?item { ${values(part)} }
+  ?work ${path} ?item .
+  ?work rdfs:label ?label FILTER(lang(?label) = "en" || lang(?label) = "tr")
+}`);
+    for (const r of rows) {
+      if (!QID.test(r.item || '') || !r.label) continue;
+      if (!out.has(r.item)) out.set(r.item, []);
+      out.get(r.item).push({ qid: r.work, label: r.label });
+    }
+  }
+  return out;
+}
+
+export const GIVEN_NAME_CLASSES = { Q12308941: 'male', Q11879590: 'female', Q3409032: 'unisex', Q202444: 'unisex' };
+
+/**
+ * Which sexes a given name is recorded for on Wikidata (male / female / unisex given-name
+ * items whose Turkish, English or multilingual label is exactly the name).
+ * @returns Map<name, string[]>  (names Wikidata does not know are absent)
+ */
+export async function givenNameSexes(client, names, { batch = 60 } = {}) {
+  const out = new Map();
+  const classes = Object.keys(GIVEN_NAME_CLASSES);
+  for (const part of chunk([...new Set(names)].filter(Boolean), batch)) {
+    const rows = await sparql(client, `SELECT DISTINCT ?name ?cls WHERE {
+  VALUES ?name { ${part.flatMap((n) => ['tr', 'en', 'mul'].map((l) => `"${esc(n)}"@${l}`)).join(' ')} }
+  VALUES ?cls { ${values(classes)} }
+  ?gn rdfs:label ?name ; wdt:P31 ?cls .
+}`);
+    for (const r of rows) {
+      const sex = GIVEN_NAME_CLASSES[r.cls];
+      if (!sex) continue;
+      if (!out.has(r.name)) out.set(r.name, []);
+      if (!out.get(r.name).includes(sex)) out.get(r.name).push(sex);
     }
   }
   return out;

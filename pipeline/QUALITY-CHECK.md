@@ -103,6 +103,60 @@ The enwiki weight (0.8) was set after a check of the most visible names. That ch
 - lower the English-category weight below the 0.8 threshold, so those candidates go to review unless Wikidata or the Turkish article supports them;
 - or keep 0.8 and add review rules for band membership, producers and engineers, and the honorary subcategories.
 
-Either change would move roughly 2,000 candidates into review. That is a product decision about review effort against coverage.
+Either change would move roughly 2,000 candidates into review. That is a product decision about review effort against coverage. **Decided:** move them to review and verify by evidence (see the follow-up below).
 
 3. **Everything staged stays `published: false`.** No candidate has a rarity value, and nothing reaches the game without an editor.
+
+## Follow-up: what changed after this check
+
+These changes are implemented in the pipeline; no candidate was researched by hand.
+
+**Evidence-based validation** (`core/evidence.mjs`):
+- Sources now have roles: verify, discovery or context.
+- Award questions (`award-*`) validate only on verifying evidence. For Grammy that is a Wikidata P166 statement for a **competitive** Grammy category.
+- The English category still discovers candidates and adds confidence (its weight drops from 0.8 to 0.5), but it cannot validate.
+
+**All 2,276 category-only Grammy candidates** are now `uncertain` with verification `pending`. None was deleted or rejected. They sit in the review queue, after the items that need a human for another reason, and are re-checked on every run. A verifying source that covers one later promotes it automatically.
+
+**Grammy evidence classes:**
+- **Competitive winners:** P166 on a Grammy category. Honorary awards are excluded (Lifetime Achievement Q935843, Legend Q1542347, Trustees Q5593916, Technical Q17011048), and so are Latin Grammy categories (anything reaching Q921469).
+- **Honorary recipients:** a discovery source. They are kept as candidates with the note `honorary-only`, and so are entries from the English Lifetime Achievement and Legend subcategories.
+- **Nominees:** P1411, a context source, giving the note `nominee-only`.
+- **Latin Grammy winners:** a context source, giving the note `latin-grammy-only`. Zeca Baleiro, uncertain in the sample, now carries it.
+- **Band members:** `band-credit-only` when a group the person belongs to (P463) holds a verified award but the person does not.
+
+**Pixar:**
+- *Buzz Lightyear of Star Command: The Adventure Begins* is now rejected by the rule `theatrical`: distribution direct-to-video (P437 = Q844580) and no box office (P2142).
+- The box-office condition matters. *Toy Story 2* and *Monsters University* are also marked direct-to-video on Wikidata but have box-office figures, so they are unaffected.
+
+**Alias quality** (`core/aliases.mjs`, reusable and switched on per profile):
+- **work-title** holds "Diggin on you" (TLC). Self-titled albums do not count.
+- **given-name-sex** holds "Mevlüde Erdiniç" (Mevlüt Erdinç). It applies only to a respelled own given name, not to honorifics such as "Dame".
+- **unrelated-name** holds names with nothing in common with the person's names. Birth names, pseudonyms and nicknames recorded on Wikidata count as the person's names.
+- **ambiguous-fragment** holds "Monsters" (*Monsters, Inc.* vs *Monsters University*).
+- Held aliases stay on the record for an editor and are not given to the matcher.
+
+### Counts before and after (same data, run of 2026-12-19)
+
+| Question | Validated | Uncertain | Rejected | Staged | Aliases held |
+|---|---|---|---|---|---|
+| muz-grammy | 3,092 → **692** | 279 → **2,679** | 629 → 629 | 3,092 → **692** | 19 |
+| sin-pixar | 32 → **31** | 7 → **6** | 68 → **70** | 32 → **31** | 1 |
+| spor-futbolcu | 507 → 507 | 208 → 208 | 2 → 2 | 507 → 507 | 2 |
+
+Ids are stable: every candidate key is unchanged, and none was dropped.
+
+**Grammy transitions:**
+- 2,458 went from validated to uncertain:
+  - 2,276 were category-only;
+  - 182 had only an honorary Grammy on Wikidata (the old query counted honorary awards as wins).
+- 58 went from uncertain to validated. They have a competitive P166 statement but no English category; the Wikidata-only weight rose from 0.7 to 0.8.
+- 634 stayed validated.
+
+**The 60-name Grammy sample now:**
+- 13 validated (verified);
+- 47 pending, among them every case this check found likely incorrect or uncertain.
+
+**Known false negative:** Stevie Wonder is now pending. His Wikidata item records only the Lifetime Achievement award (P166), none of his competitive Grammys. Strict verification is working as designed, but Wikidata's award coverage is incomplete.
+- Winner statements on award items (P1346) were checked as a second verifier. Only 102 winners are recorded across 3 award items, too sparse to help.
+- The next scalable step is a second verifying source: for example an editorial list built from the official winners' database, added with `role: verify`.

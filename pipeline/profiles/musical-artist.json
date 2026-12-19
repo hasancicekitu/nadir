@@ -71,6 +71,30 @@
       "p": "P495",
       "type": "item",
       "multi": true
+    },
+    {
+      "name": "memberOf",
+      "p": "P463",
+      "type": "item",
+      "multi": true
+    },
+    {
+      "name": "birthName",
+      "p": "P1477",
+      "type": "text",
+      "multi": true
+    },
+    {
+      "name": "pseudonyms",
+      "p": "P742",
+      "type": "text",
+      "multi": true
+    },
+    {
+      "name": "nicknames",
+      "p": "P1449",
+      "type": "text",
+      "multi": true
     }
   ],
   "closures": [
@@ -101,7 +125,17 @@
     ],
     "singleTokenAliases": "drop",
     "dropLeadingArticle": true,
-    "ampersandVariants": true
+    "ampersandVariants": true,
+    "aliasChecks": {
+      "fragments": true,
+      "personNames": true,
+      "givenNameSex": true,
+      "workProps": [
+        "P175",
+        "P86",
+        "P676"
+      ]
+    }
   },
   "rules": [
     {

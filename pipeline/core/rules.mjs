@@ -6,7 +6,8 @@
 //     "onFail": "reject", "onMissing": "review", "label": "…" }
 //
 // Rules: isa (any / none over a list), equals (value / values), min, max,
-//        before (date, "today" allowed), present. Optional "when": { path, includes | equals }.
+//        before (date, "today" allowed), present.
+// Optional "when": { path, includes | equals | absent: true } (the rule applies only then).
 
 const EFFECTS = new Set(['reject', 'review', 'note', 'ignore']);
 export const RULE_TYPES = new Set(['isa', 'equals', 'min', 'max', 'before', 'present']);
@@ -32,6 +33,7 @@ export function checkRule(r) {
 function condition(when, view) {
   if (!when) return true;
   const v = get(view, when.path);
+  if (when.absent) return v === undefined || v === null || (Array.isArray(v) && !v.length);
   if ('includes' in when) return Array.isArray(v) && v.includes(when.includes);
   if ('equals' in when) return v === when.equals;
   return v !== undefined && v !== null;
