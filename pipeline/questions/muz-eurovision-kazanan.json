@@ -1,0 +1,71 @@
+{
+  "id": "muz-eurovision-kazanan",
+  "bankQuestionId": null,
+  "newQuestion": true,
+  "batch": "intl-v1",
+  "prompt": "Eurovision Şarkı Yarışması’nı kazanmış bir şarkıcı ya da grup söyle.",
+  "category": "muzik",
+  "origin": "intl",
+  "setType": "curated",
+  "pattern": "award-artist",
+  "profile": "musical-artist",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-esc-winner",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: bir Eurovision yarışmasının (P179 = Q276) kazananı (P1346)",
+      "match": [
+        {
+          "reverse": "P1346",
+          "from": [
+            {
+              "p": "P179",
+              "v": "Q276"
+            }
+          ],
+          "capture": "contests"
+        }
+      ]
+    },
+    {
+      "id": "wd-esc-song-performer",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: bir Eurovision yarışmasını (P179 = Q276) kazanan şarkının (P1346) seslendiricisi (P175)",
+      "match": [
+        {
+          "reverse": "P175",
+          "from": [
+            {
+              "reverse": "P1346",
+              "from": [
+                {
+                  "p": "P179",
+                  "v": "Q276"
+                }
+              ]
+            }
+          ],
+          "capture": "songs"
+        }
+      ]
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": []
+}

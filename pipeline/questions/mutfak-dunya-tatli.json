@@ -1,0 +1,95 @@
+{
+  "id": "mutfak-dunya-tatli",
+  "bankQuestionId": null,
+  "newQuestion": true,
+  "batch": "intl-v1",
+  "prompt": "Dünya mutfağından bir tatlı söyle (Türk tatlıları hariç).",
+  "category": "mutfak",
+  "origin": "intl",
+  "setType": "curated",
+  "pattern": "kind-of",
+  "profile": "dish",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-dessert-trwiki",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: tatlı (Q182940 örneği ya da alt türü), menşei Türkiye olmayan (Türkçe Vikipedi maddesi olanlar)",
+      "match": [
+        {
+          "p": "P31|P279",
+          "via": {
+            "p": "P279*",
+            "v": "Q182940"
+          }
+        }
+      ],
+      "requireArticle": "trwiki",
+      "notMatch": [
+        {
+          "p": "P495",
+          "v": "Q43"
+        },
+        {
+          "p": "P495",
+          "v": "Q12560"
+        }
+      ]
+    },
+    {
+      "id": "wd-dessert-sl20",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: tatlı (Q182940 örneği ya da alt türü), menşei Türkiye olmayan (en az 20 Vikipedi dilinde maddesi olanlar)",
+      "match": [
+        {
+          "p": "P31|P279",
+          "via": {
+            "p": "P279*",
+            "v": "Q182940"
+          }
+        }
+      ],
+      "minSitelinks": 20,
+      "notMatch": [
+        {
+          "p": "P495",
+          "v": "Q43"
+        },
+        {
+          "p": "P495",
+          "v": "Q12560"
+        }
+      ]
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": [],
+  "names": {
+    "display": [
+      "trwiki",
+      "tr",
+      "enwiki",
+      "en"
+    ],
+    "aliases": [
+      "en",
+      "enwiki",
+      "tr-aliases"
+    ]
+  }
+}

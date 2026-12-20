@@ -1,0 +1,24 @@
+{
+  "id": "concept",
+  "description": "A country, currency, sport or other general concept with a Turkish name. Question configs narrow it with sources and isa rules.",
+  "kinds": {
+    "sovereignState": "Q3624078", "country": "Q6256", "currency": "Q8142", "sport": "Q349",
+    "list": "Q13406463", "disambiguation": "Q4167410", "human": "Q5"
+  },
+  "types": [{ "kind": "human", "type": "person" }],
+  "defaultType": "concept",
+  "edType": "place",
+  "lookupRoots": ["Q6256", "Q8142", "Q349"],
+  "facts": [
+    { "name": "continent", "p": "P30", "type": "item", "multi": true },
+    { "name": "capital", "p": "P36", "type": "item", "multi": true },
+    { "name": "inception", "p": "P571", "type": "year" },
+    { "name": "dissolved", "p": "P576", "type": "year" },
+    { "name": "isoCode", "p": "P498", "type": "text", "multi": true }
+  ],
+  "closures": [],
+  "names": { "display": ["trwiki", "tr", "enwiki", "en"], "aliases": ["tr-aliases"], "singleTokenAliases": "allow", "aliasChecks": { "fragments": true } },
+  "rules": [
+    { "id": "not-list", "rule": "isa", "none": ["list", "disambiguation", "human"], "onFail": "reject", "onMissing": "ignore", "label": "Liste, anlam ayrımı ya da kişi değil" }
+  ]
+}

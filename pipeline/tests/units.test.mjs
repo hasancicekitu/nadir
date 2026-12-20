@@ -212,3 +212,41 @@ test('wikidata adapter: declarative discovery queries; property paths are whitel
   assert.throws(() => discoveryQuery({ id: 'bad', match: [{ p: 'P31', v: 'Q1"' }] }));
   assert.match(categoryQuery('en.wikipedia.org', 'Category:A "b"', 'page'), /Category:A \\"b\\"/);
 });
+
+test('wikidata adapter: reverse (inverse) matches, chains, current statements and item filters', () => {
+  // Champions League winners: a season item records the winner
+  const ucl = discoveryQuery({ id: 'u', match: [{ reverse: 'P1346', from: [{ p: 'P3450', v: 'Q18756' }], capture: 'titles' }] });
+  assert.match(ucl, /\?x0 p:P1346 \?s0 \. \?s0 ps:P1346 \?item/);
+  assert.match(ucl, /\?x0 p:P3450 \?s0_0 \. \?s0_0 ps:P3450 wd:Q18756/);
+  assert.match(ucl, /GROUP_CONCAT\(DISTINCT STRAFTER\(STR\(\?x0\), "entity\/"\); separator=" "\) AS \?titles/);
+  // two-step chain: country <-P17- team <-P1923- tournament
+  const wc = discoveryQuery({ id: 'w', match: [{ reverse: 'P17', from: [{ reverse: 'P1923', from: [{ p: 'P3450', v: 'Q19317' }] }] }] });
+  assert.match(wc, /\?x0 p:P17 \?s0 \. \?s0 ps:P17 \?item/);
+  assert.match(wc, /\?x0_0 p:P1923 \?s0_0 \. \?s0_0 ps:P1923 \?x0 /);
+  assert.match(wc, /\?x0_0 p:P3450 \?s0_0_0 \. \?s0_0_0 ps:P3450 wd:Q19317/);
+  // current capitals only; not dissolved; not a kind of pasta; a quantity threshold; a forward path
+  const cap = discoveryQuery({ id: 'c', match: [{ reverse: 'P36', current: true, from: [{ p: 'P30', v: 'Q46' }] }, { p: 'P31|P279', via: { p: 'P279*', v: 'Q515' } }],
+    notMatch: [{ p: 'P576' }, { p: 'P279*', v: 'Q178' }], minQuantity: { p: 'P1174', min: 1000000 } });
+  assert.match(cap, /FILTER NOT EXISTS \{ \?s0 pq:P582 \[\] \}/);
+  assert.match(cap, /FILTER NOT EXISTS \{ \?item \(wdt:P576\) \[\] \. \}/);
+  assert.match(cap, /FILTER NOT EXISTS \{ \?item \(wdt:P279\*\) wd:Q178 \. \}/);
+  assert.match(cap, /\?item wdt:P1174 \?mq FILTER\(\?mq >= 1000000\)/);
+  assert.match(cap, /\?item \(wdt:P31\|wdt:P279\) \?v1 \./);
+  assert.throws(() => discoveryQuery({ id: 'r', match: [{ reverse: 'P1346' }] }), /needs from/);
+  assert.throws(() => discoveryQuery({ id: 'r', match: [{ reverse: 'P1346', p: 'P31', from: [{ p: 'P31', v: 'Q5' }] }] }), /takes from/);
+  assert.throws(() => discoveryQuery({ id: 'r', match: [{ p: 'P31|P279', v: 'Q5', qualifiers: { a: { p: 'P580' } } }] }), /single property/);
+  assert.throws(() => discoveryQuery({ id: 'r', match: [{ p: 'P31', v: 'Q5' }], notMatch: [{ p: 'P31} ?x', v: 'Q1' }] }));
+  // the forward query shape is unchanged (existing configs keep their cached queries)
+  assert.equal(discoveryQuery({ id: 's', match: [{ p: 'P31', v: 'Q5' }] }),
+    'SELECT ?item WHERE {\n  ?item p:P31 ?s0 . ?s0 ps:P31 wd:Q5 . ?s0 wikibase:rank ?r0 FILTER(?r0 != wikibase:DeprecatedRank)\n} GROUP BY ?item');
+});
+
+test('wikidata adapter: captures and qualifiers inside reverse chains become observation facts', async () => {
+  const { discover } = await import('../sources/wikidata.mjs');
+  const client = { post: async () => ({ status: 200, text: JSON.stringify({ head: { vars: ['item', 'titles'] }, results: { bindings: [
+    { item: { type: 'uri', value: 'http://www.wikidata.org/entity/Q8682' }, titles: { type: 'literal', value: 'Q3 Q1 Q2' } }] } }) }),
+    get: async () => ({ status: 200, text: '{}' }) };
+  const obs = await discover(client, { id: 'u', match: [{ reverse: 'P1346', from: [{ p: 'P3450', v: 'Q18756' }], capture: 'titles' }] }, { today: '2026-12-20' });
+  assert.equal(obs[0].qid, 'Q8682');
+  assert.deepEqual(obs[0].facts.titles, ['Q1', 'Q2', 'Q3']);
+});

@@ -1,0 +1,143 @@
+{
+  "id": "mutfak-kahve",
+  "bankQuestionId": null,
+  "newQuestion": true,
+  "batch": "intl-v1",
+  "prompt": "Bir kahve çeşidi ya da kahve içeceği söyle.",
+  "category": "mutfak",
+  "origin": "intl",
+  "setType": "curated",
+  "pattern": "kind-of",
+  "profile": "dish",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-coffee-trwiki",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: kahvenin (Q8486) alt türü (Türkçe Vikipedi maddesi olanlar)",
+      "match": [
+        {
+          "p": "P279",
+          "via": {
+            "p": "P279*",
+            "v": "Q8486"
+          }
+        }
+      ],
+      "requireArticle": "trwiki"
+    },
+    {
+      "id": "wd-coffee-sl8",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: kahvenin (Q8486) alt türü (en az 8 Vikipedi dilinde maddesi olanlar)",
+      "match": [
+        {
+          "p": "P279",
+          "via": {
+            "p": "P279*",
+            "v": "Q8486"
+          }
+        }
+      ],
+      "minSitelinks": 8
+    },
+    {
+      "id": "wd-coffee-drink-trwiki",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: kahve içeceğinin (Q37756327) alt türü (Türkçe Vikipedi maddesi olanlar)",
+      "match": [
+        {
+          "p": "P279",
+          "via": {
+            "p": "P279*",
+            "v": "Q37756327"
+          }
+        }
+      ],
+      "requireArticle": "trwiki"
+    },
+    {
+      "id": "wd-coffee-drink-sl8",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: kahve içeceğinin (Q37756327) alt türü (en az 8 Vikipedi dilinde maddesi olanlar)",
+      "match": [
+        {
+          "p": "P279",
+          "via": {
+            "p": "P279*",
+            "v": "Q37756327"
+          }
+        }
+      ],
+      "minSitelinks": 8
+    },
+    {
+      "id": "wd-caffe-trwiki",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: caffè (Q17075804) alt türü (espresso ailesi) (Türkçe Vikipedi maddesi olanlar)",
+      "match": [
+        {
+          "p": "P279",
+          "via": {
+            "p": "P279*",
+            "v": "Q17075804"
+          }
+        }
+      ],
+      "requireArticle": "trwiki"
+    },
+    {
+      "id": "wd-caffe-sl8",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: caffè (Q17075804) alt türü (espresso ailesi) (en az 8 Vikipedi dilinde maddesi olanlar)",
+      "match": [
+        {
+          "p": "P279",
+          "via": {
+            "p": "P279*",
+            "v": "Q17075804"
+          }
+        }
+      ],
+      "minSitelinks": 8
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": [],
+  "names": {
+    "display": [
+      "trwiki",
+      "tr",
+      "enwiki",
+      "en"
+    ],
+    "aliases": [
+      "en",
+      "enwiki",
+      "tr-aliases"
+    ]
+  }
+}

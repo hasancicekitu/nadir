@@ -1,0 +1,62 @@
+{
+  "id": "oyun-konsol",
+  "bankQuestionId": null,
+  "newQuestion": true,
+  "batch": "intl-v1",
+  "prompt": "Bir oyun konsolu söyle.",
+  "category": "oyun",
+  "origin": "intl",
+  "setType": "curated",
+  "pattern": "product",
+  "profile": "product",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-console",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: video oyun konsolu (Q8076) örneği ya da alt türü (ev, el konsolu)",
+      "match": [
+        {
+          "p": "P31|P279",
+          "via": {
+            "p": "P279*",
+            "v": "Q8076"
+          }
+        }
+      ],
+      "minSitelinks": 10
+    },
+    {
+      "id": "wd-console-model",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: video oyun konsolu modeli (Q56682555)",
+      "match": [
+        {
+          "p": "P31|P279",
+          "via": {
+            "p": "P279*",
+            "v": "Q56682555"
+          }
+        }
+      ],
+      "minSitelinks": 10
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": []
+}

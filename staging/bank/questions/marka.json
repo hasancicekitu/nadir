@@ -1,0 +1,9115 @@
+{
+ "category": "marka",
+ "questions": [
+  {
+   "id": "marka-otomobil",
+   "prompt": "Bir otomobil markası söyle.",
+   "setType": "curated",
+   "pattern": "brand",
+   "popSource": "estimate",
+   "meta": {
+    "contentScope": "everyday",
+    "category": "marka",
+    "subcategory": "otomotiv",
+    "questionType": "association",
+    "timeSensitivity": {
+     "kind": "permanent"
+    },
+    "verificationStatus": "source-verified",
+    "sourceReferences": [
+     "Wikidata: otomobil markası (Q10429667) (Türkçe Vikipedi maddesi olanlar)",
+     "Wikidata: otomobil markası (Q10429667) (en az 15 Vikipedi dilinde maddesi olanlar)",
+     "Wikidata: otomobil üreticisi (Q786820), en az 40 Vikipedi dilinde maddesi olan (BMW, Ford, Renault gibi büyük markalar şirket olarak kayıtlı)"
+    ],
+    "lastVerified": "2026-12-20",
+    "relatedTopics": [
+     "gun-otomobil"
+    ]
+   },
+   "answers": [
+    {
+     "text": "Abarth",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Acura",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Alfa Romeo",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Alpine",
+     "aliases": [
+      "Automobiles Alpine"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "AM General",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Audi",
+     "aliases": [
+      "Audi AG"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Autosan",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "AvtoVAZ",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Bentley",
+     "aliases": [
+      "Bentley Motors"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "BMW",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Borgward",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Buick",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Busscar",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Cadillac",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Chery",
+     "aliases": [
+      "Chery Automobile"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Chevrolet",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Citroën",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Dacia",
+     "aliases": [
+      "Automobile Dacia"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "DAF",
+     "aliases": [
+      "DAF Trucks"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Daihatsu",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Datsun",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "DeSoto",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Dodge",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Donkervoort",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ducati",
+     "aliases": [
+      "Ducati Motor Holding S.p.A.",
+      "Ducati Motor"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Eagle",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Edsel",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ferrari",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ferrari Dino",
+     "aliases": [
+      "Dino"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Fiat",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Fiat Professional",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Ford Motor Company",
+     "aliases": [
+      "Ford"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "FSC Żuk",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "GAZ",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Geely",
+     "aliases": [
+      "Zhejiang Geely Holding Group Co., Ltd",
+      "Zhejiang Geely Holding"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "General Motors",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "GMC",
+     "aliases": [
+      "GMC araçları",
+      "GMC otomobilleri"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Groupe PSA",
+     "aliases": [
+      "PSA Group",
+      "PSA",
+      "PSA Peugeot Citroën"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Harley-Davidson",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Holden",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Honda",
+     "aliases": [
+      "Honda Motor Company, Ltd."
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hongqi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hummer",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hyundai Motor Company",
+     "aliases": [
+      "Hyundai"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Imperial",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Infiniti",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Isuzu",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Itala",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Iveco",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Jaguar Cars",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Jeep",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kamaz",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kia",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Koenigsegg",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "KTM",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Lada",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Lagonda",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Lamborghini",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Lancia",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Land Rover",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Lexus",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Lincoln",
+     "aliases": [
+      "Lincoln Motor Company"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Lotus",
+     "aliases": [
+      "Lotus Cars"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Mahindra",
+     "aliases": [
+      "Mahindra & Mahindra",
+      "Mahindra ve Mahindra",
+      "Mahindra and Mahindra"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "MAN",
+     "aliases": [
+      "MAN SE"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Maserati",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Maybach",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "MAZ",
+     "aliases": [
+      "Minsk Automobile Plant"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Mazda",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Mercedes-AMG",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Mercedes-Benz",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Mercedes-Benz Group",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Mercury",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "MINI",
+     "aliases": [
+      "Mini-Cooper"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Mitsubishi Motors",
+     "aliases": [
+      "Mitsubishi Motors Corporation"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Monteverdi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Nissan",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "O.S.C.A.",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Oldsmobile",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Opel",
+     "aliases": [
+      "Adam Opel AG",
+      "Adam Opel"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Pagani",
+     "aliases": [
+      "Pagani Automobili"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Pegaso",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Piaggio",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Plymouth",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Polski Fiat",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Pontiac",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Porsche",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Proton",
+     "aliases": [
+      "Proton Holdings"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Rambler",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Renault",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Rolls-Royce Motor Cars",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Saab Automobile",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Scania AB",
+     "aliases": [
+      "Scania"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "SEAT",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Setra",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Škoda Auto",
+     "aliases": [
+      "Skoda Oto",
+      "Şkoda"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Smart",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "SsangYong",
+     "aliases": [
+      "KG Mobility"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Subaru",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Suzuki",
+     "aliases": [
+      "Suzuki Motor Corporation"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Talbot",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Toyota",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Vauxhall",
+     "aliases": [
+      "Vauxhall Motors"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Vignale",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Volkswagen",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Volkswagen AG",
+     "aliases": [
+      "Volkswagen Group"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Volvo",
+     "aliases": [
+      "AB Volvo"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Volvo Cars",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Warszawa",
+     "aliases": [
+      "FSO Warszawa"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Wartburg",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Williams Racing",
+     "aliases": [
+      "AT&T Williams F1 Team",
+      "AT&T Williams-Toyota F1 Team",
+      "Williams F1"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Yamaha Motor Company",
+     "aliases": [
+      "Yamaha Motor Corporation",
+      "Yamaha Motor Şirketi",
+      "Yamaha"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Yunan Araç Endüstrisi",
+     "aliases": [
+      "ELBO",
+      "Hellenic Vehicle Industry"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "ZiL",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Aeolus",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "AITO",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Aiways",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Arcfox",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Aston Martin",
+     "aliases": [
+      "Aston Martin Lagonda",
+      "Aston Martin Lagonda Limited"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "BMW i",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "BYD Auto",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Chrysler",
+     "aliases": [
+      "Stellantis North America"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Cupra",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "DS Automobiles",
+     "aliases": [
+      "DS"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Fiat Chrysler Automobiles",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "GAC Trumpchi",
+     "aliases": [
+      "Trumpchi"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Genesis Motor",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Geo",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Haval",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Jaecoo",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Jiguli",
+     "aliases": [
+      "Zhiguli"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kaiyi Auto",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Lynk & Co",
+     "aliases": [
+      "Lynk ve Co",
+      "Lynk and Co"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Mercedes",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "NIO",
+     "aliases": [
+      "Nio Inc."
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Nobel",
+     "aliases": [
+      "Fuldamobil"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Omoda",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ora",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Panther",
+     "aliases": [
+      "Panther Westwinds"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Polestar",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ram Trucks",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Roewe",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Scion",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Stellantis",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tata Motors",
+     "aliases": [
+      "Tata Motors Limited",
+      "Tata Holding",
+      "Tata Motor",
+      "Tata"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Togg",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Toyota Gazoo Racing",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Zeekr",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Alfa Romeo Tonale",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Baojun",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "BMW Dixi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Fangchengbao",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "FSO Polonez",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "FSO Syrena",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "GAZ Volga",
+     "aliases": [
+      "Volga"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Jetta",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Lepas",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Luxeed",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Maextro",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ranz",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Stelato",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Waymo",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "ZAZ Zaporojets",
+     "aliases": [
+      "Zaporozhets",
+      "ZAZ Zaporozhets"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "ZSD Nysa",
+     "aliases": [
+      "Nysa"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    }
+   ]
+  },
+  {
+   "id": "marka-spor-giyim",
+   "prompt": "Bir spor giyim ya da spor ayakkabı markası söyle.",
+   "setType": "curated",
+   "pattern": "brand",
+   "popSource": "estimate",
+   "meta": {
+    "contentScope": "everyday",
+    "category": "marka",
+    "subcategory": "giyim",
+    "questionType": "association",
+    "timeSensitivity": {
+     "kind": "permanent"
+    },
+    "verificationStatus": "source-verified",
+    "sourceReferences": [
+     "Wikidata: ürettiği ürün (P1056) ya da sektörü (P452) spor giyim / spor ayakkabı",
+     "Wikidata: ürettiği ürün (P1056) spor ayakkabı (Q815554)",
+     "Wikidata: ürettiği ürün (P1056) spor malzemesi (Q768186), en az 15 dilde",
+     "Wikidata: sektörü (P452) giyim sanayii (Q11828862) ve ürettiği ürün ayakkabı (Q161928), en az 15 dilde"
+    ],
+    "lastVerified": "2026-12-20",
+    "relatedTopics": [
+     "gun-giyim"
+    ]
+   },
+   "answers": [
+    {
+     "text": "Abarth",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Adidas",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Adler",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Amer Sports",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Arena",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "ASICS",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Atomic Skis",
+     "aliases": [
+      "Atomik Kayak Ayakkabısı"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Audi Sport GmbH",
+     "aliases": [
+      "Audi Sport"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Babolat",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Beuchat",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Bianchi",
+     "aliases": [
+      "Bianchi Bicycles"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Birmingham Small Arms Company",
+     "aliases": [
+      "Birmingham Small Arms"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "BMW M",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Bridgestone",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Brompton Bicycle",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "BRP Inc.",
+     "aliases": [
+      "Bombardier Recreational Products"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Brunswick Corporation",
+     "aliases": [
+      "Brunswick"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Bugatti",
+     "aliases": [
+      "Bugatti Automobiles"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Burton Snowboards",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Callaway Golf Company",
+     "aliases": [
+      "Callaway Golf"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Campagnolo",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Champion",
+     "aliases": [
+      "Champion USA"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Chloé",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Colnago",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Columbia Sportswear",
+     "aliases": [
+      "Columbia Sportswear Company",
+      "Columbia"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Converse",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "De Tomaso",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "DeLorean Motor Company",
+     "aliases": [
+      "DeLorean"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Diadora",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Dickies",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Elan",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Erreà",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Everlast",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Ferrari",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Fila",
+     "aliases": [
+      "Fila, Inc."
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Garelli",
+     "aliases": [
+      "Garelli Motorcycles"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "GasGas",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Giant Bicycles",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Ginetta Cars",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Giorgio Armani",
+     "aliases": [
+      "Armani",
+      "Armani Jeans"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hasbro",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Head",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Humber",
+     "aliases": [
+      "Humber Limited"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hummel",
+     "aliases": [
+      "Hummel International"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Isdera",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Iso",
+     "aliases": [
+      "Iso Rivolta"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "J. Barbour and Sons",
+     "aliases": [
+      "Barbour"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Joma",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "K-Swiss",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Kelme",
+     "aliases": [
+      "New Millennium Sports, S.L.",
+      "New Millennium Sports"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Koenigsegg",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "KTM",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Lacoste",
+     "aliases": [
+      "Izod Lacoste",
+      "Lakost"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Lamborghini",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Laurin & Klement",
+     "aliases": [
+      "Laurin ve Klement",
+      "Laurin and Klement"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Le Coq Sportif",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Lexus",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Li-Ning",
+     "aliases": [
+      "Li-Ning Company Limited"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Lonsdale",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Look Cycle International",
+     "aliases": [
+      "Look"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Lotto",
+     "aliases": [
+      "Lotto Sport Italia"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Macron",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Mango",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "McLaren Automotive",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "McLaren Group",
+     "aliases": [
+      "McLaren Technology Group",
+      "McLaren Technology"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Merida Bikes",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Mikasa Sports",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Minerva",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Mitre Sports International",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Mizuno",
+     "aliases": [
+      "Mizuno Corporation"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "New Balance",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "New Era Cap Company",
+     "aliases": [
+      "New Era Cap"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Nike",
+     "aliases": [
+      "Nike, Inc."
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Pagani",
+     "aliases": [
+      "Pagani Automobili"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Pegaso",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Pinarello",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Pirelli",
+     "aliases": [
+      "Pirelli&C.SpA"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Polaris Inc.",
+     "aliases": [
+      "Polaris"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Porsche",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Puma",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Quiksilver",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ralph Lauren Corporation",
+     "aliases": [
+      "Ralph Lauren"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Reebok",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Royal Enfield",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Ruf Automobile",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Salomon",
+     "aliases": [
+      "Salomon Group",
+      "Salomon Sports"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Salvatore Ferragamo",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Saucony",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Scott Sports",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Simson",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Skis Rossignol",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Slazenger",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Spalding",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Sparco",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Specialized Bicycle Components",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Speedo",
+     "aliases": [
+      "Speedo International Limited",
+      "Speedo International"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Steyr",
+     "aliases": [
+      "Steyr-Daimler-Puch"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Stutz Motor Car Company",
+     "aliases": [
+      "Stutz Motor Company",
+      "Stutz Motor Car",
+      "Stutz"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Sunbeam",
+     "aliases": [
+      "Sunbeam Motor Car Company",
+      "Sunbeam Motor Car"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Suunto",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "The North Face",
+     "aliases": [
+      "North Face",
+      "The North Face, Inc.",
+      "North Face, Inc."
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "TVR",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Umbro",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Vans",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Volkswagen",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Wilson Sporting Goods",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Yamaha",
+     "aliases": [
+      "Yamaha Corporation"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Admiral Sportswear",
+     "aliases": [
+      "Admiral Sports"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "AND 1",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Anta Sports",
+     "aliases": [
+      "Anta"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Arc'teryx",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Aston Martin",
+     "aliases": [
+      "Aston Martin Lagonda",
+      "Aston Martin Lagonda Limited"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Billabong",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Brooks Sports",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Canterbury of New Zealand",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Decathlon",
+     "aliases": [
+      "Dekatlon"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Ellesse",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Finta",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Fitbit",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Fox Racing",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Fred Perry",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Gilbert Rugby",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Gillet",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Gottex",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hurley International",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Karhu",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Keds",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Legea",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Lululemon Athletica",
+     "aliases": [
+      "Lululemon"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Marathon Sports",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Marussia Motors",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Mitchell & Ness",
+     "aliases": [
+      "Mitchell ve Ness",
+      "Mitchell and Ness"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "O'Neills",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Onitsuka Tiger",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Patrick",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Peak Sport Products",
+     "aliases": [
+      "Peak Sport"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Penalty",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Proto Motors",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Rawlings",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Reusch",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Rimac Automobili",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Select Sport",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Shein",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Skechers",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Spyker Cars",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "SSC North America",
+     "aliases": [
+      "North America"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Supreme",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Topper",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Vibram",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Warrior Sports",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Zenvo",
+     "aliases": [
+      "Zenvo Automotive"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "361 Degrees",
+     "aliases": [
+      "361˚"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Andrew Christian",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Erke",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Givova",
+     "aliases": [
+      "Givova Sport"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Gymshark",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Hoka",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Juicy Couture",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "On",
+     "aliases": [
+      "On AG"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Patagonia, Inc.",
+     "aliases": [
+      "Patagonia"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Saraç",
+     "aliases": [
+      "saddler",
+      "Saddlery"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Veja",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Venturi",
+     "aliases": [
+      "Venturi Automobiles"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Warrix Sports",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Xtep",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    }
+   ]
+  },
+  {
+   "id": "marka-telefon",
+   "prompt": "Bir cep telefonu markası söyle.",
+   "setType": "curated",
+   "pattern": "brand",
+   "popSource": "estimate",
+   "meta": {
+    "contentScope": "everyday",
+    "category": "marka",
+    "subcategory": "teknoloji",
+    "questionType": "association",
+    "timeSensitivity": {
+     "kind": "permanent"
+    },
+    "verificationStatus": "source-verified",
+    "sourceReferences": [
+     "Wikidata: bir cep telefonu modelinin (Q19723444 / Q19723451) üreticisi (P176)"
+    ],
+    "lastVerified": "2026-12-20",
+    "relatedTopics": [
+     "marka-bilgisayar"
+    ]
+   },
+   "answers": [
+    {
+     "text": "Acer",
+     "aliases": [
+      "Acer Inc."
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Alcatel",
+     "aliases": [
+      "Alcatel Mobile"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Alcatel-Lucent",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Apple",
+     "aliases": [
+      "Apple Inc."
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Asus",
+     "aliases": [
+      "ASUSTeK"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Bang & Olufsen",
+     "aliases": [
+      "Bang ve Olufsen",
+      "Bang and Olufsen"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "BBK Electronics",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "BenQ",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "BlackBerry",
+     "aliases": [
+      "BlackBerry Limited",
+      "RIM",
+      "Research In Motion"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Bosch",
+     "aliases": [
+      "Robert Bosch"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Casio",
+     "aliases": [
+      "CASIO COMPUTER CO.,LTD"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Compal Electronics",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Dell",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Denso",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ericsson",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Fairphone",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Flex",
+     "aliases": [
+      "Flex Ltd."
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Foxconn",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Fujitsu",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Gigabyte Technology",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Google",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Haier",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Handspring",
+     "aliases": [
+      "Handspring, Inc."
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hewlett-Packard",
+     "aliases": [
+      "HP"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hitachi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "HMD Global",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Honor",
+     "aliases": [
+      "Huawei Honor"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "HTC",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Huawei",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Infinix Mobile",
+     "aliases": [
+      "Infinix"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Intel",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Inventec",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Jolla",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "KDDI",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kenwood Corporation",
+     "aliases": [
+      "Kenwood"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kyocera",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Lenovo",
+     "aliases": [
+      "Lenovo Group",
+      "Lenovo Group Limited",
+      "Lenovo Group Ltd."
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "LG",
+     "aliases": [
+      "LG Group"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "LG Electronics",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Meizu",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Micromax",
+     "aliases": [
+      "Micromax Informatics"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Microsoft",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Microsoft Mobile",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Mitsubishi Electric",
+     "aliases": [
+      "Mitsubishi Electric Corporation"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Motorola",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Motorola Mobility",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "NEC",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Nokia",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Nothing",
+     "aliases": [
+      "Nothing Technology Ltd.",
+      "Nothing Technology"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "OnePlus",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Oppo",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Palm",
+     "aliases": [
+      "Palm, Inc."
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Panasonic",
+     "aliases": [
+      "Panasonic Holdings Corporation",
+      "Matsushita",
+      "Panasonic Holdings"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Pantech",
+     "aliases": [
+      "Pandora Technogies"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Philips",
+     "aliases": [
+      "Koninklijke Philips NV",
+      "Koninklijke Philips Electronics N.V.",
+      "Koninklijke Philips",
+      "Koninklijke Philips Electronics"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Pioneer",
+     "aliases": [
+      "Pioneer Corporation"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Realme",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Rohde & Schwarz",
+     "aliases": [
+      "Rohde ve Schwarz",
+      "Rohde and Schwarz"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "SAGEM",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Samsung",
+     "aliases": [
+      "Samsung Group"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Samsung Electronics",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sanyo",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sharp",
+     "aliases": [
+      "Sharp Corporation"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Siemens AG",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Siemens Mobile",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sony",
+     "aliases": [
+      "Sony Group",
+      "Sony Europe"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sony Mobile",
+     "aliases": [
+      "Sony Mobile Communications"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "TCL Technology",
+     "aliases": [
+      "TCL"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tecno Mobile",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Toshiba",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "TP-Link",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Verizon Communications",
+     "aliases": [
+      "Verizon"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Vivo",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Xiaomi",
+     "aliases": [
+      "Xiaomi Türkiye"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Yandex",
+     "aliases": [
+      "Yandeks"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "ZTE",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Anycall",
+     "aliases": [
+      "Samsung Anycall"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Archos",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "BQ",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Canonical",
+     "aliases": [
+      "Canonical Ltd."
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Essential Products",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "First International Computer",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "HP Inc.",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "InFocus",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Lava International",
+     "aliases": [
+      "LAVA"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Openmoko",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Polycom",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Red Digital Cinema",
+     "aliases": [
+      "Red Digital Cinema Camera Company",
+      "Red Digital Cinema Camera"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Transsion",
+     "aliases": [
+      "Transsion Holdings"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "VK Mobile",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Wiko",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Boeing Defense, Space & Security",
+     "aliases": [
+      "Boeing Defense, Space ve Security",
+      "Boeing Defense, Space and Security"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Itel Mobile",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Meitu",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Nubia Technology",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Pine64",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Reliance Communications",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Trump Mobile",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    }
+   ]
+  },
+  {
+   "id": "marka-bilgisayar",
+   "prompt": "Bir bilgisayar markası söyle.",
+   "setType": "curated",
+   "pattern": "brand",
+   "popSource": "estimate",
+   "meta": {
+    "contentScope": "everyday",
+    "category": "marka",
+    "subcategory": "teknoloji",
+    "questionType": "association",
+    "timeSensitivity": {
+     "kind": "permanent"
+    },
+    "verificationStatus": "source-verified",
+    "sourceReferences": [
+     "Wikidata: bir kişisel bilgisayar ya da dizüstü modelinin (Q16338 / Q3962 alt sınıfı) üreticisi (P176)"
+    ],
+    "lastVerified": "2026-12-20",
+    "relatedTopics": [
+     "marka-telefon"
+    ]
+   },
+   "answers": [
+    {
+     "text": "Acer",
+     "aliases": [
+      "Acer Inc."
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Amstrad",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Apple",
+     "aliases": [
+      "Apple Inc."
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Asus",
+     "aliases": [
+      "ASUSTeK"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Canon Inc.",
+     "aliases": [
+      "Canon"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Casio",
+     "aliases": [
+      "CASIO COMPUTER CO.,LTD"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Compaq",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Dell",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Digital Equipment Corporation",
+     "aliases": [
+      "Digital Equipment"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "ETH Zürih",
+     "aliases": [
+      "ETH Zurich",
+      "Zürih Federal Teknoloji Enstitüsü"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Google",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hewlett-Packard",
+     "aliases": [
+      "HP"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Huawei",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "IBM",
+     "aliases": [
+      "Uluslararası İş Makineleri"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Lenovo",
+     "aliases": [
+      "Lenovo Group",
+      "Lenovo Group Limited",
+      "Lenovo Group Ltd."
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Medion",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Micro-Star International",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Microsoft",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Mitsubishi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Olivetti",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Omron",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Philips",
+     "aliases": [
+      "Koninklijke Philips NV",
+      "Koninklijke Philips Electronics N.V.",
+      "Koninklijke Philips",
+      "Koninklijke Philips Electronics"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Samsung Electronics",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sharp",
+     "aliases": [
+      "Sharp Corporation"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Silicon Graphics",
+     "aliases": [
+      "Silicon Grafikleri"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sony",
+     "aliases": [
+      "Sony Group",
+      "Sony Europe"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sun Microsystems",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tandy Corporation",
+     "aliases": [
+      "Tandy"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Toshiba",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Wang Laboratories",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Zenith Electronics",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Data General",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Facit",
+     "aliases": [
+      "Facit AB",
+      "Åtvidaberg AB"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Fujitsu Siemens Computers",
+     "aliases": [
+      "Fujitsu Siemens"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Psion",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Pine64",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    }
+   ]
+  },
+  {
+   "id": "marka-enerji-icecegi",
+   "prompt": "Bir enerji içeceği markası söyle.",
+   "setType": "curated",
+   "pattern": "brand",
+   "popSource": "estimate",
+   "meta": {
+    "contentScope": "everyday",
+    "category": "marka",
+    "subcategory": "içecek",
+    "questionType": "association",
+    "timeSensitivity": {
+     "kind": "permanent"
+    },
+    "verificationStatus": "source-verified",
+    "sourceReferences": [
+     "Wikidata: enerji içeceği (Q215754) örneği (marka)",
+     "Wikidata: enerji içeceğinin (Q215754) alt türü olarak kayıtlı marka (Red Bull, Burn, Rockstar)"
+    ],
+    "lastVerified": "2026-12-20",
+    "relatedTopics": [
+     "marka-gazli-icecek"
+    ]
+   },
+   "answers": [
+    {
+     "text": "Krating Daeng",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Red Bull",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Burn",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hell Energy",
+     "aliases": [
+      "Hell Energy Drink"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Lipovitan",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "M-150",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Monster Energy",
+     "aliases": [
+      "Monster"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Oronamin C",
+     "aliases": [
+      "Oronamin"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Bacchus-F",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Bajigur",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Bandrek",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Bang Energy",
+     "aliases": [
+      "Bang"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Battery",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Battery energy drink",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Bir pletok",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Carabao Energy Drink",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Dark Dog",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Dynami:t",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Eastroc Super Drink",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "G Fuel",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Golden Eagle",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Gorilla Energy",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Juvee",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Mad-Croc",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Mother",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Nalu",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "NOCCO",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "NOS",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Powerking",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Prime Energy Drink Strawberry Banana",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Pussy",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Red Devil Energy Drink",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Relentless",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Revo",
+     "aliases": [
+      "Revo drink"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Rockstar Energy",
+     "aliases": [
+      "Rockstar"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Sekoteng",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Semtex",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Shark Energy",
+     "aliases": [
+      "Shark"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Speed Energy",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Sting Energy",
+     "aliases": [
+      "Sting Energy Drink"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Storm",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Tab Energy",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "TEHO",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Tiger Energy Drink",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Venom Energy",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "X-Ray",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    }
+   ]
+  },
+  {
+   "id": "marka-fast-food",
+   "prompt": "Bir fast food zinciri söyle.",
+   "setType": "curated",
+   "pattern": "brand",
+   "popSource": "estimate",
+   "meta": {
+    "contentScope": "everyday",
+    "category": "marka",
+    "subcategory": "yeme-içme",
+    "questionType": "association",
+    "timeSensitivity": {
+     "kind": "permanent"
+    },
+    "verificationStatus": "source-verified",
+    "sourceReferences": [
+     "Wikidata: fast food restoran zinciri (Q18509232) (Türkçe Vikipedi maddesi olanlar)",
+     "Wikidata: fast food restoran zinciri (Q18509232) (en az 10 Vikipedi dilinde maddesi olanlar)"
+    ],
+    "lastVerified": "2026-12-20",
+    "relatedTopics": [
+     "mutfak-sokak"
+    ]
+   },
+   "answers": [
+    {
+     "text": "A&W Restaurants",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Arby's",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Baskin-Robbins",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ben & Jerry's",
+     "aliases": [
+      "Ben ve Jerry's",
+      "Ben and Jerry's"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Buffalo Wild Wings",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Burger King",
+     "aliases": [
+      "börgır king"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Carl's Jr.",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Checkers Drive In Restaurants",
+     "aliases": [
+      "Checkers and Rally's"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Chick-fil-A",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Church's Texas Chicken",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Dairy Queen",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Domino's Pizza",
+     "aliases": [
+      "Domino's"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Dunkin' Donuts",
+     "aliases": [
+      "Dunkin'"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Five Guys",
+     "aliases": [
+      "Five Guys Burgers & Fries",
+      "Five Guys Burgers ve Fries",
+      "Five Guys Burgers and Fries"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Häagen-Dazs",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hesburger",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "In-N-Out Burger",
+     "aliases": [
+      "In-N-Out"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Jack in the Box",
+     "aliases": [
+      "JITB"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Jollibee",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "KFC",
+     "aliases": [
+      "KFC Restaurant"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Krispy Kreme",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Little Caesars",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Long John Silver's",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Lotteria",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Max Hamburgers",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "McDonald's",
+     "aliases": [
+      "Mc donalts"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "MOS Burger",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Nordsee",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Panda Express",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Papa John's Pizza",
+     "aliases": [
+      "Papa John's"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Pizza Hut",
+     "aliases": [
+      "Pizza Hut Express",
+      "Pizza Hut, Inc."
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Popeyes",
+     "aliases": [
+      "Popeyes Louisiana Kitchen"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Quick",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Quiznos",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Sbarro",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Subway",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sukiya",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Taco Bell",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Wendy's",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Whataburger",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "White Castle",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Wienerschnitzel",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Wimpy",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Yoshinoya",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Bojangles",
+     "aliases": [
+      "Bojangles' Famous Chicken 'n Biscuits"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Burgeranch",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Cold Stone",
+     "aliases": [
+      "Cold Stone Creamery"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Del Taco",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Goralı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hungry Jack's",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Johnny Rockets",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Krystal",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Mister Donut",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Mixue Ice Cream & Tea",
+     "aliases": [
+      "Mixue Ice Cream ve Tea",
+      "Mixue Ice Cream and Tea"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "MrBeast Burger",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Nathan's Famous",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Paris Baguette",
+     "aliases": [
+      "Paris Croissant"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Planet Hollywood",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Raising Cane's Chicken Fingers",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sonic Drive-In",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Twisters",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Vkusno i toçka",
+     "aliases": [
+      "Vkusno i Tochka"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "WingStreet",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Dodo Pizza",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Gelateria Italiana",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Gong Cha",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Wingstop",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    }
+   ]
+  },
+  {
+   "id": "marka-cikolata",
+   "prompt": "Bir çikolata markası ya da çikolata ürünü söyle.",
+   "setType": "curated",
+   "pattern": "brand",
+   "popSource": "estimate",
+   "meta": {
+    "contentScope": "everyday",
+    "category": "marka",
+    "subcategory": "atıştırmalık",
+    "questionType": "association",
+    "timeSensitivity": {
+     "kind": "permanent"
+    },
+    "verificationStatus": "source-verified",
+    "sourceReferences": [
+     "Wikidata: çikolata markası (Q131620254)",
+     "Wikidata: çikolata bar (Q1361086) markası",
+     "Wikidata: ürettiği ürün (P1056) çikolata (Q195) olan marka ya da şirket",
+     "Wikidata: çikolatanın (Q195) alt türü olarak kayıtlı marka (Q431289) (Milka, Toblerone, Snickers, Kit Kat)",
+     "Wikidata: çikolata barın (Q1361086) alt türü olarak kayıtlı marka (Snickers, Toblerone, Kit Kat, Twix)",
+     "Wikidata: çikolatalı ezmenin (Q1754566) alt türü olarak kayıtlı marka (Nutella)"
+    ],
+    "lastVerified": "2026-12-20",
+    "relatedTopics": [
+     "gun-gida"
+    ]
+   },
+   "answers": [
+    {
+     "text": "Bounty",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Côte d'Or",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ferrero",
+     "aliases": [
+      "Ferrero SpA"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Guylian",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kinder Bueno",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kinder Chocolate",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kit Kat",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ladurée",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Lindt & Sprüngli",
+     "aliases": [
+      "Lindt ve Sprüngli",
+      "Lindt and Sprüngli",
+      "Lindt"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Mars",
+     "aliases": [
+      "Mars bar"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Milka",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Milo",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Neuhaus",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Nutella",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ritter Sport",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Snickers",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Toblerone",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Twix",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "A. Korkunov",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Amedei",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Atlantic Grupa",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Baby Ruth",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Balisto",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Barry Callebaut",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Baton",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Cadbury Caramilk",
+     "aliases": [
+      "Caramilk"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Callebaut",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Caramello Koala",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Chocolat Poulain",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Cloetta",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Demel",
+     "aliases": [
+      "Ch. Demel's Söhne",
+      "K.u.K Hofzuckerbäckerei Ch. Demel’s Söhne GmbH",
+      "K.u.K Hofzuckerbäckerei Ch. Demel’s Söhne"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Droste",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Flake",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Freddo",
+     "aliases": [
+      "Nerds And Monsters & Sonic X",
+      "Nerds And Monsters ve Sonic X",
+      "Nerds And Monsters and Sonic X"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Galaxy",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ghirardelli Chocolate Company",
+     "aliases": [
+      "Ghirardelli Chocolate"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Green & Black's",
+     "aliases": [
+      "Green ve Black's",
+      "Green and Black's"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hachez",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Hershey bar",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hershey's Cookies 'n' Creme",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "J. S. Fry & Sons",
+     "aliases": [
+      "J. S. Fry ve Sons",
+      "J. S. Fry and Sons"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Kinder Joy",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kinder Surprise",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Kofila",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Kommunarka",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Krasnıy Oktyabr",
+     "aliases": [
+      "Krasny Oktyabr Open Joint-Stock Company",
+      "Krasny Oktyabr",
+      "Krasny Oktyabr Open Joint-Stock"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Lacasa S.A.",
+     "aliases": [
+      "Lacasa"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Lacta",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Läderach",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Lion Bar",
+     "aliases": [
+      "Lion"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Malaco",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Mr. Goodbar",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Nidar",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Oh Henry!",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Patchi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Roshen",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Russell Stover Candies",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Spartak",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Starbar",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Thorntons",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Toms International",
+     "aliases": [
+      "Toms Group",
+      "Toms"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Tupla",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Ülker",
+     "aliases": [
+      "Ülker Bisküvi Sanayi A.Ş.",
+      "Ülker Gıda",
+      "Ülker Çikolata San. A.Ş."
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Valrhona",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Van Houten",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Venchi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Wittamer",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Yorkie",
+     "aliases": [
+      "Yorkie chocolate bar"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "3 Musketeers",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Aero",
+     "aliases": [
+      "Aero chocolate"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Almond Joy",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Cadbury",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Cadbury Dairy Milk",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Chocolate Surpresa",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Coffee Crisp",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Crunchie",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Dove",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Eurocrem",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Giandor",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Milkybar",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Nuts",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Picnic",
+     "aliases": [
+      "Cadbury Picnic"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Prince Polo",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Scharffen Berger Chocolate Maker",
+     "aliases": [
+      "Scharffen Berger"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Sport szelet",
+     "aliases": [
+      "Sport slice"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Topic",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Verkade",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "ZERO bar",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Zotter Schokolade",
+     "aliases": [
+      "Zotter"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    }
+   ]
+  },
+  {
+   "id": "marka-saat",
+   "prompt": "Bir saat markası söyle.",
+   "setType": "curated",
+   "pattern": "brand",
+   "popSource": "estimate",
+   "meta": {
+    "contentScope": "everyday",
+    "category": "marka",
+    "subcategory": "aksesuar",
+    "questionType": "association",
+    "timeSensitivity": {
+     "kind": "permanent"
+    },
+    "verificationStatus": "source-verified",
+    "sourceReferences": [
+     "Wikidata: ürettiği ürün (P1056) kol/cep saati (Q178794)",
+     "Wikidata: bir saat modelinin üreticisi (P176)"
+    ],
+    "lastVerified": "2026-12-20",
+    "relatedTopics": [
+     "marka-luks"
+    ]
+   },
+   "answers": [
+    {
+     "text": "A. Lange & Söhne",
+     "aliases": [
+      "A. Lange ve Söhne",
+      "A. Lange and Söhne"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Apple",
+     "aliases": [
+      "Apple Inc."
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Audemars Piguet",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Baume et Mercier",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Blancpain",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Breguet",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Breitling",
+     "aliases": [
+      "Breitling SA"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Bulgari",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Bulova",
+     "aliases": [
+      "Bulova Watch Company"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Cartier",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Casio",
+     "aliases": [
+      "CASIO COMPUTER CO.,LTD"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Chopard",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Epson",
+     "aliases": [
+      "Seiko Epson"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Festina",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Garmin",
+     "aliases": [
+      "Garmin Group"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Giorgio Armani",
+     "aliases": [
+      "Armani",
+      "Armani Jeans"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Girard-Perregaux",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Glashütte Original",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Hamilton Watch Company",
+     "aliases": [
+      "Hamilton"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Huawei",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Jaeger-LeCoultre",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Junghans",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Leica",
+     "aliases": [
+      "Leica Camera"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "LG Electronics",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Longines",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Mango",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Moschino",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Omega SA",
+     "aliases": [
+      "Omega"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Orient Watch",
+     "aliases": [
+      "Orient Watch Company",
+      "Orient"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Panerai",
+     "aliases": [
+      "Panerai Watches"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Patek Philippe",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Piaget SA",
+     "aliases": [
+      "Piaget"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Rado",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Richemont",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Rolex",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Samsung",
+     "aliases": [
+      "Samsung Group"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Samsung Electronics",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Seiko",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Suunto",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Swatch Group",
+     "aliases": [
+      "The Swatch Group",
+      "Swatch",
+      "The Swatch"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "TAG Heuer",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Timex Group USA",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Tissot",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ulysse Nardin",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Vacheron Constantin",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Victorinox",
+     "aliases": [
+      "İsviçre ordu çakısı"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Vostok",
+     "aliases": [
+      "Vostok watches"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Zenith",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Bovet Fleurier",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Breil",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Buccellati",
+     "aliases": [
+      "Buccellati Holding Italia"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Carl F. Bucherer",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Cyma Watches",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Ebel",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Eberhard & Co.",
+     "aliases": [
+      "Eberhard ve Co.",
+      "Eberhard and Co.",
+      "Eberhard &",
+      "Eberhard ve",
+      "Eberhard and"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Ecko Unltd.",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Edox",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Epos",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Eterna",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Fossil Group",
+     "aliases": [
+      "Fossil"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Frédérique Constant",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Glycine Watch",
+     "aliases": [
+      "Glycine Watch SA"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Harry Winston, Inc.",
+     "aliases": [
+      "Harry Winston"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Honor",
+     "aliases": [
+      "Huawei Honor"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "House of Fabergé",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Invicta Watch Group",
+     "aliases": [
+      "Invicta Watch"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Kienzle Uhren",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Lemania",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "LIP",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Luminox",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Maurice Lacroix",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Mido",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Mondaine",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Motorola Mobility",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Movado",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Pequignet",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Polar Electro",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Poljot",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Raymond Weil",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Roamer of Switzerland",
+     "aliases": [
+      "Roamer"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Roger Dubuis",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "S. T. Dupont",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Sector No Limits",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Solvil et Titus",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Stowa",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Titan Company",
+     "aliases": [
+      "Titan Industries",
+      "Titan"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Tudor Watch",
+     "aliases": [
+      "Tudor Watches"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Universal Genève",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Van Cleef & Arpels",
+     "aliases": [
+      "Van Cleef ve Arpels",
+      "Van Cleef and Arpels"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Waltham Watch Company",
+     "aliases": [
+      "Waltham"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "West End Watch Co.",
+     "aliases": [
+      "West End Watch"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Yema",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Zeno-Watch Basel",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Amazfit",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Bremont",
+     "aliases": [
+      "Bremont Watch Company"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "F. P. Journe",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Ice-Watch",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Nixon",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Vostok Europe",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Withings",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    }
+   ]
+  },
+  {
+   "id": "marka-luks",
+   "prompt": "Bir lüks moda markası söyle.",
+   "setType": "curated",
+   "pattern": "brand",
+   "popSource": "estimate",
+   "meta": {
+    "contentScope": "everyday",
+    "category": "marka",
+    "subcategory": "moda",
+    "questionType": "association",
+    "timeSensitivity": {
+     "kind": "permanent"
+    },
+    "verificationStatus": "source-verified",
+    "sourceReferences": [
+     "Wikidata: moda evi (Q1941779) (Türkçe Vikipedi maddesi olanlar)",
+     "Wikidata: moda evi (Q1941779) (en az 12 Vikipedi dilinde maddesi olanlar)",
+     "Wikidata: hem giyim (Q11460) hem parfüm (Q131746) üreten marka ya da şirket, en az 25 dilde (Chanel, Dior)"
+    ],
+    "lastVerified": "2026-12-20",
+    "relatedTopics": [
+     "marka-saat"
+    ]
+   },
+   "answers": [
+    {
+     "text": "Alexander McQueen",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Balmain",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Bottega Veneta",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Bulgari",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Burberry",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Calvin Klein",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Céline",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Chanel",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Chloé",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Comme des Garçons",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "DKNY",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Dolce & Gabbana",
+     "aliases": [
+      "Dolce ve Gabbana",
+      "Dolce and Gabbana"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Escada",
+     "aliases": [
+      "Escada SE"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Giorgio Armani",
+     "aliases": [
+      "Armani",
+      "Armani Jeans"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Givenchy",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Gucci",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hermès",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hugo Boss",
+     "aliases": [
+      "Aktiengesellschaft",
+      "HUGO BOSS AG"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kenzo",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Lanvin",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Louis Vuitton",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Mango",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Massimo Dutti",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Missoni",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Prada",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Pull and Bear",
+     "aliases": [
+      "Pull&Bear"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ralph Lauren Corporation",
+     "aliases": [
+      "Ralph Lauren"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Salvatore Ferragamo",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Tommy Hilfiger",
+     "aliases": [
+      "Tommy Hilfiger B.V.",
+      "Tommy Hilfiger Grup"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Trussardi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Valentino",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Versace",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Zara",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Zegna",
+     "aliases": [
+      "Ermenegildo Zegna Group",
+      "Ermenegildo Zegna"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Blufin",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Cacharel",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Etro",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Maison Margiela",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Miu Miu",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Rabanne",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Stradivarius",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Viktor & Rolf",
+     "aliases": [
+      "Viktor ve Rolf",
+      "Viktor and Rolf"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Nina Ricci",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    }
+   ]
+  },
+  {
+   "id": "marka-gazli-icecek",
+   "prompt": "Bir gazlı içecek markası söyle.",
+   "setType": "curated",
+   "pattern": "brand",
+   "popSource": "estimate",
+   "meta": {
+    "contentScope": "everyday",
+    "category": "marka",
+    "subcategory": "içecek",
+    "questionType": "association",
+    "timeSensitivity": {
+     "kind": "permanent"
+    },
+    "verificationStatus": "source-verified",
+    "sourceReferences": [
+     "Wikidata: alkolsüz/gazlı içecek (Q147538) markası (örnek) (Türkçe Vikipedi maddesi olanlar)",
+     "Wikidata: alkolsüz/gazlı içecek (Q147538) markası (örnek) (en az 4 Vikipedi dilinde maddesi olanlar)",
+     "Wikidata: gazlı içeceğin (Q147538) alt türü olarak kayıtlı marka (Q431289) (Coca-Cola, Fanta, Sprite)"
+    ],
+    "lastVerified": "2026-12-20",
+    "relatedTopics": [
+     "marka-enerji-icecegi",
+     "mutfak-icecek"
+    ]
+   },
+   "answers": [
+    {
+     "text": "7 Up",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Club-Mate",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Coca-Cola",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Coca-Cola Cherry",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Coca-Cola Light",
+     "aliases": [
+      "Diet Coke"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Dr. Pepper",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Fanta",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Inca Kola",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Irn-Bru",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Kofola",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Mountain Dew",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "New Coke",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Orangina",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Pepsi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ramune",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "RC Cola",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Red Bull",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Schweppes",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sprite",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Yedigün",
+     "aliases": [
+      "Mirinda"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "A&W Root Beer",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Afri-Cola",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ambasa",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Barbican",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Barq's",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Burn",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Cappy",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Citra",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Coca-Cola Black Cherry Vanilla",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Coca-Cola BlāK",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Coca-Cola Citra",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Coca-Cola Lemon",
+     "aliases": [
+      "Coca-Cola with Lemon"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Coca-Cola Life",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Coca-Cola Light Plus",
+     "aliases": [
+      "Diet Coke Plus"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Coca-Cola Light Sango",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Coca-Cola Orange",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Coca-Cola Vanilla",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Crush",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Dad's Root Beer",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Düşes",
+     "aliases": [
+      "Duchess"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Faygo",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Fresca",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Gold Spot",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Guaraná Antarctica",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Guaraná Jesus",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hires Root Beer",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "IBC Root Beer",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Jarritos",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Kafeinsiz Coca-Cola",
+     "aliases": [
+      "Caffeine-Free Coca-Cola"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kas",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kola Real",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Kristal Pepsi",
+     "aliases": [
+      "Crystal Pepsi"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Kuat",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Lemon & Paeroa",
+     "aliases": [
+      "Lemon ve Paeroa",
+      "Lemon and Paeroa"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Lilt",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Limca",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Lucozade",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Mello Yello",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Mezzo Mix",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Milkis",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Monster Energy",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Moxie",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Mug Root",
+     "aliases": [
+      "Mug Root Beer"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "OpenCola",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Oronamin C",
+     "aliases": [
+      "Oronamin"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Pepsi Blue",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Pepsi Light",
+     "aliases": [
+      "Diet Pepsi"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Pepsi Max",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ribena",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Sierra Mist",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Slice",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Solo",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Spezi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Spiro Spathis",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Sunkist",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Surge",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tab",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Teem",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Thums Up",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Vimto",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Vinea",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Voss",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Akpan",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Apple Sidra",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Battery",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Bireley's",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Breizh Cola",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "C.C. Lemon",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Frescolita",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Hawaï",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Kinley",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Laoshan Cola",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Leninade",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Lift",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "NOCCO",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Pepsi Next",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Pepsi One",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Pepsi Raw",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Pussy",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Rockstar Energy",
+     "aliases": [
+      "Rockstar"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Shark Energy",
+     "aliases": [
+      "Shark"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Sparletta",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Sprite Zero Sugar",
+     "aliases": [
+      "Sprite Zero"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Strong Zero",
+     "aliases": [
+      "-196˚C Strong Zero"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Tarak",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    }
+   ]
+  }
+ ]
+}

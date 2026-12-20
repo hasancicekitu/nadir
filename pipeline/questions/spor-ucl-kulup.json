@@ -1,0 +1,67 @@
+{
+  "id": "spor-ucl-kulup",
+  "bankQuestionId": null,
+  "newQuestion": true,
+  "batch": "intl-v1",
+  "prompt": "UEFA Şampiyonlar Ligi’ni (eski adıyla Avrupa Şampiyon Kulüpler Kupası) kazanmış bir kulüp söyle.",
+  "category": "spor",
+  "origin": "intl",
+  "setType": "closed",
+  "pattern": "award-team",
+  "profile": "organization",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-ucl-winner",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: bir UEFA Şampiyonlar Ligi sezonunun (P3450 = Q18756) kazananı (P1346)",
+      "match": [
+        {
+          "reverse": "P1346",
+          "from": [
+            {
+              "p": "P3450",
+              "v": "Q18756"
+            }
+          ],
+          "capture": "titles"
+        }
+      ]
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": [
+    {
+      "id": "is-club",
+      "rule": "isa",
+      "any": [
+        "sportsClub"
+      ],
+      "onFail": "reject",
+      "onMissing": "review",
+      "label": "Spor kulübü"
+    },
+    {
+      "id": "mens-team",
+      "rule": "pattern",
+      "path": "names.display",
+      "pattern": "^(?!.*(Féminine|Women|Kadın|Frauen|Femenino)).*$",
+      "onFail": "reject",
+      "onMissing": "review",
+      "label": "Erkek takımı (kadın futbolu kapsam dışı)"
+    }
+  ]
+}

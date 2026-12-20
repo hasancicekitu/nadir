@@ -1,0 +1,76 @@
+{
+  "id": "dij-mobil-oyun",
+  "bankQuestionId": null,
+  "newQuestion": true,
+  "batch": "intl-v1",
+  "prompt": "Bir mobil oyun söyle.",
+  "category": "dijital",
+  "origin": "intl",
+  "setType": "curated",
+  "pattern": "game",
+  "profile": "product",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-mobile-game-trwiki",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: video oyunu (Q7889), platformu (P400) Android ya da iOS (Türkçe Vikipedi maddesi olanlar)",
+      "match": [
+        {
+          "p": "P31",
+          "via": {
+            "p": "P279*",
+            "v": "Q7889"
+          }
+        },
+        {
+          "p": "P400",
+          "values": [
+            "Q94",
+            "Q48493"
+          ]
+        }
+      ],
+      "requireArticle": "trwiki"
+    },
+    {
+      "id": "wd-mobile-game-sl30",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: video oyunu (Q7889), platformu (P400) Android ya da iOS (en az 30 Vikipedi dilinde maddesi olanlar)",
+      "match": [
+        {
+          "p": "P31",
+          "via": {
+            "p": "P279*",
+            "v": "Q7889"
+          }
+        },
+        {
+          "p": "P400",
+          "values": [
+            "Q94",
+            "Q48493"
+          ]
+        }
+      ],
+      "minSitelinks": 30
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": []
+}

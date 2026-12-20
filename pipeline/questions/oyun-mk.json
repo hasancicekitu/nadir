@@ -1,0 +1,74 @@
+{
+  "id": "oyun-mk",
+  "bankQuestionId": null,
+  "newQuestion": true,
+  "batch": "intl-v1",
+  "prompt": "Mortal Kombat serisinden bir karakter söyle.",
+  "category": "oyun",
+  "origin": "intl",
+  "setType": "curated",
+  "pattern": "game-character",
+  "profile": "character",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-mk",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: Mortal Kombat serisinden (P179 = Q241163) bir oyunda (P1441) yer alan kurgusal karakter",
+      "match": [
+        {
+          "p": "P1441",
+          "via": {
+            "p": "P179",
+            "v": "Q241163"
+          }
+        },
+        {
+          "p": "P31",
+          "via": {
+            "p": "P279*",
+            "v": "Q95074"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wd-mk-franchise",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: medya serisi (P8345) Mortal Kombat olan kurgusal karakter",
+      "match": [
+        {
+          "p": "P8345",
+          "via": {
+            "p": "P279*|P31",
+            "v": "Q241163"
+          }
+        },
+        {
+          "p": "P31",
+          "via": {
+            "p": "P279*",
+            "v": "Q95074"
+          }
+        }
+      ]
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": []
+}

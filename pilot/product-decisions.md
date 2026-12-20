@@ -2,6 +2,14 @@
 
 Product decisions made by the project owner, newest first. A decision recorded here overrides earlier recommendations in `pilot/out/*.md`. Changing a decision needs a new dated entry here, not an edit to an old one.
 
+## 2026-12-20: gameplay content mix 35 / 35 / 30 (Task 6A)
+
+| # | Decision | Replaces or affects |
+| --- | --- | --- |
+| D8 | **Gameplay content mix: 35% Turkish-focused, 35% international, 30% everyday-life and association-based questions, measured across gameplay rounds** (not by the number of questions in the database). | **Replaces D2** (55% Turkish / 45% international). The round scheduler that enforces it is Task 7; it is not implemented yet. Every new question carries `contentScope` (`turkey` / `international` / `everyday`) and the other distribution metadata so the scheduler can use them. |
+| D9 | **Identity restated.** Nadir is a Turkish-language social rarity-trivia game for friends: competition, creativity, unexpected answers, discovery and replayability. It must not feel like an academic exam. | Refines D1. Question wording stays short and natural; eligibility rules stay clear and defensible. |
+| D10 | **Task split.** Task 6A adds international knowledge and popular-culture questions; Task 6B adds everyday-life and association-based questions. | Sequencing only. |
+
 ## 2026-12-18: product-oriented calibration plan approved in principle, with adjustments
 
 Source: `pilot/out/product-calibration-plan.md`, approved in principle with the seven adjustments below.

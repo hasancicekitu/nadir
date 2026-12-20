@@ -266,3 +266,20 @@ test('matcherConfig: only matcher.relaxNear is read from a manifest; production 
   const c = matcherConfig({ matcher: { relaxNear: true, gap: 0, minLength: 1 }, fuzzy: { gap: 0 } });
   assert.deepEqual(c.fuzzy, { ...CONFIG.fuzzy, relaxNear: true });
 });
+
+test('near set: the length-windowed computation equals the all-pairs definition (large lists)', () => {
+  let seed = 7;
+  const rnd = () => ((seed = (Math.imul(seed, 1103515245) + 12345) >>> 0) / 2 ** 32);
+  const letters = 'abcdefgh';
+  const word = () => Array.from({ length: 3 + Math.floor(rnd() * 6) }, () => letters[Math.floor(rnd() * letters.length)]).join('');
+  const q = { id: 'near-big', answers: Array.from({ length: 400 }, () => ({ text: word(), aliases: rnd() < 0.3 ? [word()] : [] })) };
+  const m = createMatcher({ questions: [q] });
+  const idx = m.indexOf(q);
+  const brute = new Set();
+  const keys = idx.fuzzyKeys;
+  for (let x = 0; x < keys.length; x++) for (let y = x + 1; y < keys.length; y++) {
+    if (keys[x].answer !== keys[y].answer && editDistance(keys[x].key, keys[y].key, 2) <= 2) { brute.add(keys[x].answer); brute.add(keys[y].answer); }
+  }
+  assert.deepEqual([...idx.near].sort((a, b) => a - b), [...brute].sort((a, b) => a - b));
+  assert.ok(brute.size > 10);
+});

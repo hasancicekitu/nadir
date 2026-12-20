@@ -1,0 +1,70 @@
+{
+  "id": "sin-tr-dijital",
+  "bankQuestionId": null,
+  "newQuestion": true,
+  "batch": "intl-v1",
+  "prompt": "Bir dijital platformda (Netflix, Disney+, BluTV/HBO Max, Exxen, puhutv, Prime Video) yayımlanmış Türk dizisi söyle.",
+  "category": "sinema",
+  "origin": "tr",
+  "setType": "curated",
+  "pattern": "platform-series",
+  "profile": "work",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-tr-digital-series",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: televizyon dizisi, menşei Türkiye (P495 = Q43), ilk yayın platformu (P449) BluTV, Exxen, puhutv, Netflix, Disney+ ya da Prime Video",
+      "match": [
+        {
+          "p": "P31",
+          "via": {
+            "p": "P279*",
+            "v": "Q5398426"
+          }
+        },
+        {
+          "p": "P495",
+          "v": "Q43"
+        },
+        {
+          "p": "P449",
+          "values": [
+            "Q28823222",
+            "Q100250512",
+            "Q29840121",
+            "Q907311",
+            "Q54958752",
+            "Q4740856"
+          ]
+        }
+      ]
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": [
+    {
+      "id": "is-series",
+      "rule": "isa",
+      "any": [
+        "tvSeries"
+      ],
+      "onFail": "reject",
+      "onMissing": "review",
+      "label": "Dizi"
+    }
+  ]
+}

@@ -26,7 +26,9 @@ const metaFile = (f) => JSON.parse(readFileSync(new URL(`../staging/meta/${f}`, 
 const stageCfg = skip ? null : matcherConfig(stage.manifest);
 
 test('staging: same questions, prompts and settings; production files untouched by the build', { skip }, () => {
-  assert.deepEqual([...S.keys()].sort(), [...P.keys()].sort());
+  // every production question is there; any other question is a NEW one (Task 6A, tests/new-questions.test.mjs)
+  for (const id of P.keys()) assert.ok(S.has(id), id);
+  for (const [id, q] of S) if (!P.has(id)) assert.ok(q.meta?.contentScope, `${id}: an extra question must be a new, annotated one`);
   for (const [id, p] of P) {
     const s = S.get(id);
     for (const k of ['prompt', 'setType', 'pattern', 'popSource', 'category', 'suffixes', 'ignoreWords', 'ordinals', 'hints']) assert.deepEqual(s[k], p[k], `${id}.${k}`);
@@ -96,10 +98,11 @@ test('staging: Classic and Experimental scores of every existing answer are unch
   assert.equal(n, 2 * prod.questions.reduce((x, q) => x + q.answers.length, 0));
 });
 
-test('staging: matcher options come from the staging manifest (relaxNear only); production stays default', { skip }, () => {
-  assert.deepEqual(stage.manifest.matcher, { relaxNear: true });
+test('staging: matcher options come from the staging manifest (relaxNear; category-scoped guard with new questions); production stays default', { skip }, () => {
+  assert.deepEqual(stage.manifest.matcher, stage.manifest.newQuestions ? { relaxNear: true, guardScope: 'category' } : { relaxNear: true });
   assert.equal(prod.manifest.matcher, undefined);
   assert.equal(matcherConfig(prod.manifest), CONFIG);
+  assert.equal(CONFIG.fuzzy.guardScope, 'all');
   assert.equal(stageCfg.fuzzy.relaxNear, true);
 });
 
@@ -146,7 +149,7 @@ test('staging: a valid exact answer beats another question\'s answer with the sa
 
 test('staging: QC decisions are applied (incorrect out, ambiguous in and listed, display fixed)', { skip }, () => {
   const qc = JSON.parse(readFileSync(new URL('../tools/bank-src/staging-qc.json', import.meta.url), 'utf8'));
-  const has = (qid, text) => S.get(qid).answers.slice(P.get(qid).answers.length).some((a) => a.text === text);
+  const has = (qid, text) => S.get(qid).answers.slice(P.get(qid)?.answers.length ?? 0).some((a) => a.text === text); // new questions: all answers are additions
   const review = metaFile('review.json').inBank;
   for (const d of qc.incorrect) assert.ok(!has(d.questionId, d.text), `incorrect still in: ${d.text}`);
   for (const d of qc.ambiguous) {
@@ -157,6 +160,7 @@ test('staging: QC decisions are applied (incorrect out, ambiguous in and listed,
     assert.ok(has(d.questionId, d.display) && !has(d.questionId, d.text), d.display);
     assert.ok(S.get(d.questionId).answers.find((a) => a.text === d.display).aliases.includes(d.text));
   }
+  for (const d of qc.aliases ?? []) for (const al of d.add) assert.ok(S.get(d.questionId).answers.find((a) => a.text === d.text)?.aliases.includes(al), `${d.questionId}: ${d.text} +${al}`);
 });
 
 test('staging: every new spelling reaches its own answer', { skip }, () => {

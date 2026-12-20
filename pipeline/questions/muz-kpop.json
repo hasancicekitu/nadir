@@ -1,0 +1,70 @@
+{
+  "id": "muz-kpop",
+  "bankQuestionId": null,
+  "newQuestion": true,
+  "batch": "intl-v1",
+  "prompt": "Bir K-pop grubu söyle.",
+  "category": "muzik",
+  "origin": "intl",
+  "setType": "curated",
+  "pattern": "genre-group",
+  "profile": "musical-artist",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-kpop-group-trwiki",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: müzik grubu (Q215380), türü K-pop (P136 = Q213665) (Türkçe Vikipedi maddesi olanlar)",
+      "match": [
+        {
+          "p": "P31",
+          "via": {
+            "p": "P279*",
+            "v": "Q215380"
+          }
+        },
+        {
+          "p": "P136",
+          "v": "Q213665"
+        }
+      ],
+      "requireArticle": "trwiki"
+    },
+    {
+      "id": "wd-kpop-group-sl20",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: müzik grubu (Q215380), türü K-pop (P136 = Q213665) (en az 20 Vikipedi dilinde maddesi olanlar)",
+      "match": [
+        {
+          "p": "P31",
+          "via": {
+            "p": "P279*",
+            "v": "Q215380"
+          }
+        },
+        {
+          "p": "P136",
+          "v": "Q213665"
+        }
+      ],
+      "minSitelinks": 20
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": []
+}

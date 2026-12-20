@@ -1,0 +1,44 @@
+{
+  "id": "oyun-minecraft",
+  "bankQuestionId": null,
+  "newQuestion": true,
+  "batch": "intl-v1",
+  "prompt": "Minecraft’ta bulunan bir yaratık (mob) söyle.",
+  "category": "oyun",
+  "origin": "intl",
+  "setType": "curated",
+  "pattern": "game-character",
+  "profile": "character",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-minecraft-mob",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: Minecraft yaratığı (Q113904998 ya da alt sınıfı)",
+      "match": [
+        {
+          "p": "P31|P279",
+          "via": {
+            "p": "P279*",
+            "v": "Q113904998"
+          }
+        }
+      ]
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": []
+}

@@ -1,0 +1,85 @@
+{
+  "id": "dunya-avrupa-baskent",
+  "bankQuestionId": null,
+  "newQuestion": true,
+  "batch": "intl-v1",
+  "prompt": "Bir Avrupa ülkesinin başkentini söyle.",
+  "category": "dunya",
+  "origin": "intl",
+  "setType": "closed",
+  "pattern": "capital",
+  "profile": "place",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-eu-capital",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: kıtası (P30) Avrupa olan egemen bir devletin (Q3624078) başkenti (P36)",
+      "match": [
+        {
+          "reverse": "P36",
+          "current": true,
+          "from": [
+            {
+              "p": "P30",
+              "v": "Q46"
+            },
+            {
+              "p": "P31",
+              "v": "Q3624078"
+            }
+          ],
+          "capture": "states"
+        }
+      ],
+      "notMatch": [
+        {
+          "p": "P576"
+        }
+      ]
+    },
+    {
+      "id": "wd-asia-capital",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: kıtası (P30) Asya olan egemen bir devletin başkenti (yalnızca referanstaki kıtalararası devletler için: Erivan, Bakü, Tiflis …)",
+      "match": [
+        {
+          "reverse": "P36",
+          "current": true,
+          "from": [
+            {
+              "p": "P30",
+              "v": "Q48"
+            },
+            {
+              "p": "P31",
+              "v": "Q3624078"
+            }
+          ]
+        }
+      ],
+      "notMatch": [
+        {
+          "p": "P576"
+        }
+      ]
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": []
+}

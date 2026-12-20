@@ -1,0 +1,59 @@
+{
+  "id": "spor-ballon-dor",
+  "bankQuestionId": null,
+  "newQuestion": true,
+  "batch": "intl-v1",
+  "prompt": "Ballon d’Or (Altın Top) kazanmış bir futbolcu söyle.",
+  "category": "spor",
+  "origin": "intl",
+  "setType": "closed",
+  "pattern": "award-athlete",
+  "profile": "person",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-ballon",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: aldığı ödül (P166) Ballon d’Or (Q166177)",
+      "match": [
+        {
+          "p": "P166",
+          "v": "Q166177"
+        }
+      ]
+    },
+    {
+      "id": "ed-ballon-missing",
+      "adapter": "editorial",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Editör listesi: resmi Ballon d’Or listesinde olup Wikidata’da ödül kaydı eksik kazananlar (Luis Suárez Miramontes, 1960)",
+      "file": "content/editorial/ballon-dor-missing.json"
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": [
+    {
+      "id": "men-only",
+      "rule": "equals",
+      "path": "facts.sex",
+      "value": "Q6581097",
+      "onFail": "reject",
+      "onMissing": "review",
+      "label": "Erkek sporcu (kadın futbolu kapsam dışı)"
+    }
+  ]
+}

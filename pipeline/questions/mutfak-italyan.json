@@ -1,0 +1,95 @@
+{
+  "id": "mutfak-italyan",
+  "bankQuestionId": null,
+  "newQuestion": true,
+  "batch": "intl-v1",
+  "prompt": "Bir İtalyan yemeği söyle (makarna çeşitleri hariç).",
+  "category": "mutfak",
+  "origin": "intl",
+  "setType": "curated",
+  "pattern": "origin-dish",
+  "profile": "dish",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-italian-dish-trwiki",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: yemek (Q746549 örneği ya da alt sınıfı), menşei İtalya (P495 = Q38); makarna türleri hariç (Türkçe Vikipedi maddesi olanlar)",
+      "match": [
+        {
+          "p": "P31|P279",
+          "via": {
+            "p": "P279*",
+            "v": "Q746549"
+          }
+        },
+        {
+          "p": "P495",
+          "v": "Q38"
+        }
+      ],
+      "requireArticle": "trwiki",
+      "notMatch": [
+        {
+          "p": "P279*",
+          "v": "Q178"
+        }
+      ]
+    },
+    {
+      "id": "wd-italian-dish-sl15",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: yemek (Q746549 örneği ya da alt sınıfı), menşei İtalya (P495 = Q38); makarna türleri hariç (en az 15 Vikipedi dilinde maddesi olanlar)",
+      "match": [
+        {
+          "p": "P31|P279",
+          "via": {
+            "p": "P279*",
+            "v": "Q746549"
+          }
+        },
+        {
+          "p": "P495",
+          "v": "Q38"
+        }
+      ],
+      "minSitelinks": 15,
+      "notMatch": [
+        {
+          "p": "P279*",
+          "v": "Q178"
+        }
+      ]
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": [],
+  "names": {
+    "display": [
+      "trwiki",
+      "tr",
+      "enwiki",
+      "en"
+    ],
+    "aliases": [
+      "en",
+      "enwiki",
+      "tr-aliases"
+    ]
+  }
+}

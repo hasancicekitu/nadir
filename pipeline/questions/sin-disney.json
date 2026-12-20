@@ -1,0 +1,75 @@
+{
+  "id": "sin-disney",
+  "bankQuestionId": null,
+  "newQuestion": true,
+  "batch": "intl-v1",
+  "prompt": "Bir Walt Disney Animasyon Stüdyoları filmi söyle.",
+  "category": "sinema",
+  "origin": "intl",
+  "setType": "curated",
+  "pattern": "studio-film",
+  "profile": "film",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-wdas",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: yapım şirketi (P272) Walt Disney Animation Studios (Q1047410), animasyon filmi",
+      "match": [
+        {
+          "p": "P272",
+          "v": "Q1047410"
+        },
+        {
+          "p": "P31",
+          "via": {
+            "p": "P279*",
+            "v": "Q202866"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wd-disney-classic",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: yapım şirketi (P272) The Walt Disney Company (Q7414), animasyon filmi, Pixar (Q127552) yapımı olmayan, en az 25 dilde (klasikler: Pamuk Prenses, Pinokyo)",
+      "match": [
+        {
+          "p": "P272",
+          "v": "Q7414"
+        },
+        {
+          "p": "P31",
+          "via": {
+            "p": "P279*",
+            "v": "Q202866"
+          }
+        }
+      ],
+      "minSitelinks": 25,
+      "notMatch": [
+        {
+          "p": "P272",
+          "v": "Q127552"
+        }
+      ]
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": []
+}

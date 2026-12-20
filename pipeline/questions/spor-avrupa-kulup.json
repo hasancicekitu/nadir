@@ -1,0 +1,102 @@
+{
+  "id": "spor-avrupa-kulup",
+  "bankQuestionId": null,
+  "newQuestion": true,
+  "batch": "intl-v1",
+  "prompt": "Premier Lig, La Liga, Serie A, Bundesliga ya da Ligue 1’de mücadele etmiş bir futbol kulübü söyle.",
+  "category": "spor",
+  "origin": "intl",
+  "setType": "curated",
+  "pattern": "league-team",
+  "profile": "organization",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-big5-club-trwiki",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: futbol kulübü (Q476028), ligi (P118) Avrupa’nın beş büyük liginden biri (Türkçe Vikipedi maddesi olanlar)",
+      "match": [
+        {
+          "p": "P31",
+          "via": {
+            "p": "P279*",
+            "v": "Q476028"
+          }
+        },
+        {
+          "p": "P118",
+          "values": [
+            "Q9448",
+            "Q324867",
+            "Q15804",
+            "Q82595",
+            "Q13394"
+          ]
+        }
+      ],
+      "requireArticle": "trwiki"
+    },
+    {
+      "id": "wd-big5-club-sl30",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: futbol kulübü (Q476028), ligi (P118) Avrupa’nın beş büyük liginden biri (en az 30 Vikipedi dilinde maddesi olanlar)",
+      "match": [
+        {
+          "p": "P31",
+          "via": {
+            "p": "P279*",
+            "v": "Q476028"
+          }
+        },
+        {
+          "p": "P118",
+          "values": [
+            "Q9448",
+            "Q324867",
+            "Q15804",
+            "Q82595",
+            "Q13394"
+          ]
+        }
+      ],
+      "minSitelinks": 30
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": [
+    {
+      "id": "is-club",
+      "rule": "isa",
+      "any": [
+        "sportsClub"
+      ],
+      "onFail": "reject",
+      "onMissing": "review",
+      "label": "Spor kulübü"
+    },
+    {
+      "id": "mens-team",
+      "rule": "pattern",
+      "path": "names.display",
+      "pattern": "^(?!.*(Féminine|Women|Kadın|Frauen|Femenin|\\bII\\b|\\bB\\b)).*$",
+      "onFail": "reject",
+      "onMissing": "review",
+      "label": "Erkek A takımı"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "muz-dj",
+  "bankQuestionId": null,
+  "newQuestion": true,
+  "batch": "intl-v1",
+  "prompt": "Bir DJ söyle.",
+  "category": "muzik",
+  "origin": "intl",
+  "setType": "curated",
+  "pattern": "occupation-artist",
+  "profile": "musical-artist",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-dj-trwiki",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: mesleği DJ (P106 = Q130857) (Türkçe Vikipedi maddesi olanlar)",
+      "match": [
+        {
+          "p": "P106",
+          "v": "Q130857"
+        }
+      ],
+      "requireArticle": "trwiki"
+    },
+    {
+      "id": "wd-dj-sl30",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: mesleği DJ (P106 = Q130857) (en az 30 Vikipedi dilinde maddesi olanlar)",
+      "match": [
+        {
+          "p": "P106",
+          "v": "Q130857"
+        }
+      ],
+      "minSitelinks": 30
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": [
+    {
+      "id": "known-as-dj",
+      "rule": "isa",
+      "path": "facts.occupationKinds",
+      "any": [
+        "musician",
+        "singer",
+        "rapper"
+      ],
+      "when": {
+        "path": "kinds",
+        "includes": "human"
+      },
+      "onFail": "review",
+      "onMissing": "review",
+      "label": "Müzisyen olarak tanınıyor"
+    }
+  ]
+}

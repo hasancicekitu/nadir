@@ -1,0 +1,65 @@
+{
+  "id": "dunya-para-birimi",
+  "bankQuestionId": null,
+  "newQuestion": true,
+  "batch": "intl-v1",
+  "prompt": "Bir para birimi söyle.",
+  "category": "dunya",
+  "origin": "intl",
+  "setType": "curated",
+  "pattern": "currency",
+  "profile": "concept",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-currency",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: bir egemen devletin (Q3624078) para birimi (P38)",
+      "match": [
+        {
+          "reverse": "P38",
+          "current": true,
+          "from": [
+            {
+              "p": "P31",
+              "v": "Q3624078"
+            }
+          ],
+          "capture": "states"
+        }
+      ]
+    },
+    {
+      "id": "wd-historic-currency",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: para birimi (Q8142), en az 40 Vikipedi dilinde maddesi olan (tarihî para birimleri dahil: Drahmi, Mark, Frank)",
+      "match": [
+        {
+          "p": "P31",
+          "via": {
+            "p": "P279*",
+            "v": "Q8142"
+          }
+        }
+      ],
+      "minSitelinks": 40
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": []
+}

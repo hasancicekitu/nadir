@@ -24,47 +24,98 @@ export function pathExpr(p) {
  *   via         the value reaches v through a property path (e.g. a Grammy category -> Grammy Award)
  *   exclude     … but is none of these items (e.g. honorary awards)
  *   excludeVia  … and reaches none of these roots (e.g. Latin Grammy Awards)
- * Deprecated statements are ignored.
+ * Reverse (inverse) statements, for facts recorded on another item:
+ *   { reverse: P, from: [match…], qualifiers?, capture? }
+ *     some subject ?x has a P statement whose value is the item, and ?x satisfies every
+ *     match in `from` (which may itself contain reverse matches). E.g. Champions League
+ *     winners: { reverse: 'P1346', from: [{ p: 'P3450', v: 'Q18756' }], capture: 'seasons' }
+ *     = ?x wdt:P1346 ?item . ?x wdt:P3450 wd:Q18756 (the seasons are captured: how many
+ *     titles, for context only). World Cup countries chain two: country <-P17- team
+ *     <-P1923- edition (P3450 = FIFA World Cup).
+ * Deprecated statements are ignored; current: true also drops statements with an end time
+ * (P582), e.g. a state's former capitals or currencies.
  * Optional source-level filters (reusable across questions):
  *   minSitelinks  N   only items with at least N Wikipedia/Wikimedia sitelinks
  *   requireArticle    "trwiki" | "enwiki": only items with an article on that Wikipedia
+ *   notMatch      [{ p, v? }]   the item has no such statement / path (p may be a path: "P279*")
+ *   minQuantity   { p, min }    a numeric statement >= min
  */
 export function discoveryQuery(src) {
   if (!Array.isArray(src.match) || !src.match.length) throw new Error(`${src.id}: wikidata source needs match[]`);
   const where = [];
   const select = ['?item'];
-  src.match.forEach((m, i) => {
-    if (!/^P\d+$/.test(m.p)) throw new Error(`${src.id}: bad property ${m.p}`);
-    const s = `?s${i}`;
-    const v = m.v ? `wd:${m.v}` : `?v${i}`;
-    if (m.v && !QID.test(m.v)) throw new Error(`${src.id}: bad value ${m.v}`);
-    where.push(`?item p:${m.p} ${s} . ${s} ps:${m.p} ${v} . ${s} wikibase:rank ?r${i} FILTER(?r${i} != wikibase:DeprecatedRank)`);
-    const qids = (xs, what) => {
-      if (!Array.isArray(xs) || !xs.length || !xs.every((x) => QID.test(x))) throw new Error(`${src.id}: bad ${what}`);
-      return xs.map((x) => `wd:${x}`).join(' ');
-    };
-    if ([m.v, m.values, m.via].filter(Boolean).length > 1) throw new Error(`${src.id}: use one of v, values or via`);
-    if (m.values) where.push(`VALUES ?v${i} { ${qids(m.values, 'values')} }`);
-    if (m.via) {
-      if (!QID.test(m.via.v || '')) throw new Error(`${src.id}: bad via value`);
-      where.push(`?v${i} ${pathExpr(m.via.p)} wd:${m.via.v} .`);
-    }
-    if (m.exclude) {
-      if (m.v) throw new Error(`${src.id}: exclude needs values or via`);
-      where.push(`FILTER(?v${i} NOT IN (${qids(m.exclude, 'exclude').split(' ').join(', ')}))`);
-    }
-    for (const x of m.excludeVia || []) {
-      if (m.v || !QID.test(x.v || '')) throw new Error(`${src.id}: bad excludeVia`);
-      where.push(`FILTER NOT EXISTS { ?v${i} ${pathExpr(x.p)} wd:${x.v} . }`);
-    }
+  const qids = (xs, what) => {
+    if (!Array.isArray(xs) || !xs.length || !xs.every((x) => QID.test(x))) throw new Error(`${src.id}: bad ${what}`);
+    return xs.map((x) => `wd:${x}`).join(' ');
+  };
+  const qualifiersOf = (m, s) => {
     for (const [name, q] of Object.entries(m.qualifiers || {})) {
+      if (!/^P\d+$/.test(q.p || '')) throw new Error(`${src.id}: bad qualifier ${name}`);
       where.push(`OPTIONAL { ${s} pq:${q.p} ?q_${name} }`);
       const agg = (q.agg || 'sample').toUpperCase();
       if (!['MAX', 'MIN', 'SAMPLE'].includes(agg)) throw new Error(`${src.id}: bad agg ${q.agg}`);
       select.push(`(${agg}(?q_${name}) AS ?${name})`);
     }
-    if (m.capture && !m.v) select.push(`(GROUP_CONCAT(DISTINCT STRAFTER(STR(?v${i}), "entity/"); separator=" ") AS ?${m.capture})`);
-  });
+  };
+  const capture = (name, v) => select.push(`(GROUP_CONCAT(DISTINCT STRAFTER(STR(${v}), "entity/"); separator=" ") AS ?${name})`);
+  // one match on subject `subj`; `t` makes its variables unique (top level: the index)
+  const clause = (subj, m, t, depth) => {
+    const s = `?s${t}`;
+    if (m.reverse) {
+      if (!/^P\d+$/.test(m.reverse)) throw new Error(`${src.id}: bad reverse property ${m.reverse}`);
+      if (m.p || m.v || m.values || m.via) throw new Error(`${src.id}: a reverse match takes from[], not p/v/values/via`);
+      if (!Array.isArray(m.from) || !m.from.length) throw new Error(`${src.id}: reverse ${m.reverse} needs from[]`);
+      if (depth > 3) throw new Error(`${src.id}: reverse chain too deep`);
+      const x = `?x${t}`;
+      where.push(`${x} p:${m.reverse} ${s} . ${s} ps:${m.reverse} ${subj} . ${s} wikibase:rank ?r${t} FILTER(?r${t} != wikibase:DeprecatedRank)`);
+      if (m.current) where.push(`FILTER NOT EXISTS { ${s} pq:P582 [] }`);
+      m.from.forEach((n, j) => clause(x, n, `${t}_${j}`, depth + 1));
+      qualifiersOf(m, s);
+      if (m.capture) capture(m.capture, x);
+      return;
+    }
+    const v = m.v ? `wd:${m.v}` : `?v${t}`;
+    if (m.v && !QID.test(m.v)) throw new Error(`${src.id}: bad value ${m.v}`);
+    if (/^P\d+$/.test(m.p)) where.push(`${subj} p:${m.p} ${s} . ${s} ps:${m.p} ${v} . ${s} wikibase:rank ?r${t} FILTER(?r${t} != wikibase:DeprecatedRank)`);
+    else {
+      // a property path ("P31|P279", "P1056|P452"): truthy statements, no qualifiers
+      if (m.qualifiers) throw new Error(`${src.id}: qualifiers need a single property, not ${m.p}`);
+      where.push(`${subj} ${pathExpr(m.p || '')} ${v} .`);
+    }
+    if (m.current) {
+      if (!/^P\d+$/.test(m.p)) throw new Error(`${src.id}: current needs a single property`);
+      where.push(`FILTER NOT EXISTS { ${s} pq:P582 [] }`);
+    }
+    if ([m.v, m.values, m.via].filter(Boolean).length > 1) throw new Error(`${src.id}: use one of v, values or via`);
+    if (m.values) where.push(`VALUES ?v${t} { ${qids(m.values, 'values')} }`);
+    if (m.via) {
+      if (!QID.test(m.via.v || '')) throw new Error(`${src.id}: bad via value`);
+      where.push(`?v${t} ${pathExpr(m.via.p)} wd:${m.via.v} .`);
+    }
+    if (m.exclude) {
+      if (m.v) throw new Error(`${src.id}: exclude needs values or via`);
+      where.push(`FILTER(?v${t} NOT IN (${qids(m.exclude, 'exclude').split(' ').join(', ')}))`);
+    }
+    for (const x of m.excludeVia || []) {
+      if (m.v || !QID.test(x.v || '')) throw new Error(`${src.id}: bad excludeVia`);
+      where.push(`FILTER NOT EXISTS { ?v${t} ${pathExpr(x.p)} wd:${x.v} . }`);
+    }
+    qualifiersOf(m, s);
+    if (m.capture && !m.v) capture(m.capture, `?v${t}`);
+  };
+  src.match.forEach((m, i) => clause('?item', m, String(i), 0));
+  for (const x of src.notMatch || []) {
+    // the item must NOT have this statement or path (e.g. no dissolution date; not a kind of pasta):
+    // { p: 'P576' } | { p: 'P495', v: 'Q43' } | { p: 'P279*', v: 'Q178' }
+    if (x.v && !QID.test(x.v)) throw new Error(`${src.id}: bad notMatch`);
+    where.push(`FILTER NOT EXISTS { ?item ${pathExpr(x.p || '')} ${x.v ? `wd:${x.v}` : '[]'} . }`);
+  }
+  if (src.minQuantity) {
+    // a numeric statement at or above a threshold (e.g. annual visitors P1174 >= 1,000,000)
+    const { p, min } = src.minQuantity;
+    if (!/^P\d+$/.test(p || '') || !Number.isFinite(min)) throw new Error(`${src.id}: bad minQuantity`);
+    where.push(`?item wdt:${p} ?mq FILTER(?mq >= ${min})`);
+  }
   if (src.minSitelinks != null) {
     if (!Number.isInteger(src.minSitelinks) || src.minSitelinks < 0) throw new Error(`${src.id}: bad minSitelinks`);
     where.push(`?item wikibase:sitelinks ?sitelinks FILTER(?sitelinks >= ${src.minSitelinks})`);
@@ -77,6 +128,17 @@ export function discoveryQuery(src) {
   return `SELECT ${select.join(' ')} WHERE {\n  ${where.join('\n  ')}\n} GROUP BY ?item`;
 }
 
+/** Names of the captures and qualifiers a match list (with reverse chains) produces. */
+function outputsOf(matches) {
+  const out = [];
+  for (const m of matches) {
+    for (const [name, q] of Object.entries(m.qualifiers || {})) out.push({ name, kind: 'qualifier', type: q.type });
+    if (m.capture && (m.reverse || !m.v)) out.push({ name: m.capture, kind: 'capture' });
+    if (m.reverse) out.push(...outputsOf(m.from || []));
+  }
+  return out;
+}
+
 /** Observations: one per entity, with the facts the source asserts. */
 export async function discover(client, src, { today }) {
   const rows = await sparql(client, discoveryQuery(src));
@@ -84,12 +146,10 @@ export async function discover(client, src, { today }) {
   for (const r of rows) {
     if (!QID.test(r.item || '')) continue;
     const facts = {};
-    for (const m of src.match) {
-      for (const [name, q] of Object.entries(m.qualifiers || {})) {
-        const v = r[name];
-        facts[name] = v === undefined || v === null || v === '' ? null : q.type === 'number' ? Number(v) : v;
-      }
-      if (m.capture && !m.v) facts[m.capture] = r[m.capture] ? r[m.capture].split(' ').filter(Boolean).sort() : [];
+    for (const o of outputsOf(src.match)) {
+      const v = r[o.name];
+      if (o.kind === 'capture') facts[o.name] = v ? String(v).split(' ').filter(Boolean).sort() : [];
+      else facts[o.name] = v === undefined || v === null || v === '' ? null : o.type === 'number' ? Number(v) : v;
     }
     out.push({ qid: r.item, facts, retrievedAt: today });
   }

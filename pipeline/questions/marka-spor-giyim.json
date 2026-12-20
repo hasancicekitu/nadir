@@ -1,0 +1,100 @@
+{
+  "id": "marka-spor-giyim",
+  "bankQuestionId": null,
+  "newQuestion": true,
+  "batch": "intl-v1",
+  "prompt": "Bir spor giyim ya da spor ayakkabı markası söyle.",
+  "category": "marka",
+  "origin": "intl",
+  "setType": "curated",
+  "pattern": "brand",
+  "profile": "product",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-sportswear",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: ürettiği ürün (P1056) ya da sektörü (P452) spor giyim / spor ayakkabı",
+      "match": [
+        {
+          "p": "P1056|P452",
+          "via": {
+            "p": "P279*",
+            "v": "Q645292"
+          }
+        }
+      ],
+      "minSitelinks": 8
+    },
+    {
+      "id": "wd-athletic-shoe",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: ürettiği ürün (P1056) spor ayakkabı (Q815554)",
+      "match": [
+        {
+          "p": "P1056",
+          "via": {
+            "p": "P279*",
+            "v": "Q815554"
+          }
+        }
+      ],
+      "minSitelinks": 8
+    },
+    {
+      "id": "wd-sport-equipment-maker",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: ürettiği ürün (P1056) spor malzemesi (Q768186), en az 15 dilde",
+      "match": [
+        {
+          "p": "P1056",
+          "via": {
+            "p": "P279*",
+            "v": "Q768186"
+          }
+        }
+      ],
+      "minSitelinks": 15
+    },
+    {
+      "id": "wd-clothing-footwear",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: sektörü (P452) giyim sanayii (Q11828862) ve ürettiği ürün ayakkabı (Q161928), en az 15 dilde",
+      "match": [
+        {
+          "p": "P452",
+          "v": "Q11828862"
+        },
+        {
+          "p": "P1056",
+          "via": {
+            "p": "P279*",
+            "v": "Q161928"
+          }
+        }
+      ],
+      "minSitelinks": 15
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": []
+}

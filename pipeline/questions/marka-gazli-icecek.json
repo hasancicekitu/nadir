@@ -1,0 +1,86 @@
+{
+  "id": "marka-gazli-icecek",
+  "bankQuestionId": null,
+  "newQuestion": true,
+  "batch": "intl-v1",
+  "prompt": "Bir gazlı içecek markası söyle.",
+  "category": "marka",
+  "origin": "intl",
+  "setType": "curated",
+  "pattern": "brand",
+  "profile": "product",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-soft-drink-trwiki",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: alkolsüz/gazlı içecek (Q147538) markası (örnek) (Türkçe Vikipedi maddesi olanlar)",
+      "match": [
+        {
+          "p": "P31",
+          "via": {
+            "p": "P279*",
+            "v": "Q147538"
+          }
+        }
+      ],
+      "requireArticle": "trwiki"
+    },
+    {
+      "id": "wd-soft-drink-sl4",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: alkolsüz/gazlı içecek (Q147538) markası (örnek) (en az 4 Vikipedi dilinde maddesi olanlar)",
+      "match": [
+        {
+          "p": "P31",
+          "via": {
+            "p": "P279*",
+            "v": "Q147538"
+          }
+        }
+      ],
+      "minSitelinks": 4
+    },
+    {
+      "id": "wd-soft-drink-brand",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: gazlı içeceğin (Q147538) alt türü olarak kayıtlı marka (Q431289) (Coca-Cola, Fanta, Sprite)",
+      "match": [
+        {
+          "p": "P31",
+          "via": {
+            "p": "P279*",
+            "v": "Q431289"
+          }
+        },
+        {
+          "p": "P279",
+          "via": {
+            "p": "P279*",
+            "v": "Q147538"
+          }
+        }
+      ],
+      "minSitelinks": 5
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": []
+}

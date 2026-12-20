@@ -1,0 +1,50 @@
+{
+  "id": "dunya-afrika-ulke",
+  "bankQuestionId": null,
+  "newQuestion": true,
+  "batch": "intl-v1",
+  "prompt": "Bir Afrika ülkesi söyle.",
+  "category": "dunya",
+  "origin": "intl",
+  "setType": "closed",
+  "pattern": "continent-country",
+  "profile": "concept",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-africa-country",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: egemen devlet (Q3624078), kıtası (P30) Afrika (Q15), feshedilmemiş",
+      "match": [
+        {
+          "p": "P31",
+          "v": "Q3624078"
+        },
+        {
+          "p": "P30",
+          "v": "Q15"
+        }
+      ],
+      "notMatch": [
+        {
+          "p": "P576"
+        }
+      ]
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": []
+}

@@ -1,0 +1,160 @@
+{
+  "id": "spor-grand-slam",
+  "bankQuestionId": null,
+  "newQuestion": true,
+  "batch": "intl-v1",
+  "prompt": "Grand Slam turnuvasında tekler şampiyonu olmuş bir tenisçi söyle.",
+  "category": "spor",
+  "origin": "intl",
+  "setType": "curated",
+  "pattern": "award-athlete",
+  "profile": "person",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-slam-singles",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: bir Grand Slam turnuvasının (Avustralya, Fransa, Wimbledon, ABD Açık; baskısı P361 → P31) erkek ya da kadın tekler (P2094) etkinliğinin kazananı (P1346)",
+      "match": [
+        {
+          "reverse": "P1346",
+          "from": [
+            {
+              "p": "P361",
+              "via": {
+                "p": "P31",
+                "v": "Q41520"
+              }
+            },
+            {
+              "p": "P2094",
+              "values": [
+                "Q16893072",
+                "Q16893403"
+              ]
+            }
+          ],
+          "capture": "titles"
+        },
+        {
+          "p": "P31",
+          "v": "Q5"
+        }
+      ]
+    },
+    {
+      "id": "wd-slam-Q60874",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: Q60874 turnuvası tekler kazananı (P1346)",
+      "match": [
+        {
+          "reverse": "P1346",
+          "from": [
+            {
+              "p": "P361",
+              "via": {
+                "p": "P31",
+                "v": "Q60874"
+              }
+            },
+            {
+              "p": "P2094",
+              "values": [
+                "Q16893072",
+                "Q16893403"
+              ]
+            }
+          ],
+          "capture": "titlesQ60874"
+        },
+        {
+          "p": "P31",
+          "v": "Q5"
+        }
+      ]
+    },
+    {
+      "id": "wd-slam-Q43605",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: Q43605 turnuvası tekler kazananı (P1346)",
+      "match": [
+        {
+          "reverse": "P1346",
+          "from": [
+            {
+              "p": "P361",
+              "via": {
+                "p": "P31",
+                "v": "Q43605"
+              }
+            },
+            {
+              "p": "P2094",
+              "values": [
+                "Q16893072",
+                "Q16893403"
+              ]
+            }
+          ],
+          "capture": "titlesQ43605"
+        },
+        {
+          "p": "P31",
+          "v": "Q5"
+        }
+      ]
+    },
+    {
+      "id": "wd-slam-Q123577",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: Q123577 turnuvası tekler kazananı (P1346)",
+      "match": [
+        {
+          "reverse": "P1346",
+          "from": [
+            {
+              "p": "P361",
+              "via": {
+                "p": "P31",
+                "v": "Q123577"
+              }
+            },
+            {
+              "p": "P2094",
+              "values": [
+                "Q16893072",
+                "Q16893403"
+              ]
+            }
+          ],
+          "capture": "titlesQ123577"
+        },
+        {
+          "p": "P31",
+          "v": "Q5"
+        }
+      ]
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": []
+}

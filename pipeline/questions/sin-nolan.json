@@ -1,0 +1,48 @@
+{
+  "id": "sin-nolan",
+  "bankQuestionId": null,
+  "newQuestion": true,
+  "batch": "intl-v1",
+  "prompt": "Christopher Nolan’ın yönettiği bir uzun metrajlı film söyle.",
+  "category": "sinema",
+  "origin": "intl",
+  "setType": "closed",
+  "pattern": "director-film",
+  "profile": "film",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-nolan",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: yönetmeni (P57) Christopher Nolan (Q25191), film (Q11424)",
+      "match": [
+        {
+          "p": "P57",
+          "v": "Q25191"
+        },
+        {
+          "p": "P31",
+          "via": {
+            "p": "P279*",
+            "v": "Q11424"
+          }
+        }
+      ]
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": []
+}

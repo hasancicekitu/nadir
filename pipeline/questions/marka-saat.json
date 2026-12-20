@@ -1,0 +1,67 @@
+{
+  "id": "marka-saat",
+  "bankQuestionId": null,
+  "newQuestion": true,
+  "batch": "intl-v1",
+  "prompt": "Bir saat markası söyle.",
+  "category": "marka",
+  "origin": "intl",
+  "setType": "curated",
+  "pattern": "brand",
+  "profile": "product",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-watch-maker",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: ürettiği ürün (P1056) kol/cep saati (Q178794)",
+      "match": [
+        {
+          "p": "P1056",
+          "via": {
+            "p": "P279*",
+            "v": "Q178794"
+          }
+        }
+      ],
+      "minSitelinks": 6
+    },
+    {
+      "id": "wd-watch-model-maker",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: bir saat modelinin üreticisi (P176)",
+      "match": [
+        {
+          "reverse": "P176",
+          "from": [
+            {
+              "p": "P31",
+              "via": {
+                "p": "P279*",
+                "v": "Q178794"
+              }
+            }
+          ]
+        }
+      ],
+      "minSitelinks": 6
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": []
+}

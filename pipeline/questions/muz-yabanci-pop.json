@@ -1,0 +1,61 @@
+{
+  "id": "muz-yabanci-pop",
+  "bankQuestionId": null,
+  "newQuestion": true,
+  "batch": "intl-v1",
+  "prompt": "Yabancı bir pop şarkıcısı söyle.",
+  "category": "muzik",
+  "origin": "intl",
+  "setType": "curated",
+  "pattern": "genre-artist",
+  "profile": "musical-artist",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-intl-pop",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: şarkıcı (P106 = Q177220), türü pop (P136 → Q37073), en az 35 Vikipedi dilinde maddesi olan",
+      "match": [
+        {
+          "p": "P106",
+          "v": "Q177220"
+        },
+        {
+          "p": "P136",
+          "via": {
+            "p": "P279*",
+            "v": "Q37073"
+          }
+        }
+      ],
+      "minSitelinks": 35
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": [
+    {
+      "id": "not-turkish",
+      "rule": "isa",
+      "path": "facts.citizenship",
+      "none": [
+        "Q43"
+      ],
+      "onFail": "reject",
+      "onMissing": "ignore",
+      "label": "Türk değil (Türk olanlar ayrı bir soruda)"
+    }
+  ]
+}

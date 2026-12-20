@@ -887,6 +887,36 @@
  ],
  "edb-romanci": [
   {
+   "index": 0,
+   "text": "Ferit Orhan Pamuk",
+   "from": "tr-aliases",
+   "entityId": "wd:Q241248"
+  },
+  {
+   "index": 0,
+   "text": "Orhan Ferit Pamuk",
+   "from": "tr-aliases",
+   "entityId": "wd:Q241248"
+  },
+  {
+   "index": 2,
+   "text": "Kemal Sadık Gökçeli",
+   "from": "tr-aliases",
+   "entityId": "wd:Q327142"
+  },
+  {
+   "index": 2,
+   "text": "Kemal Sadık Göğceli",
+   "from": "tr-aliases",
+   "entityId": "wd:Q327142"
+  },
+  {
+   "index": 2,
+   "text": "Kemal Sağdık Göğçeli",
+   "from": "tr-aliases",
+   "entityId": "wd:Q327142"
+  },
+  {
    "index": 16,
    "text": "Mehmet Nusret Nesin",
    "from": "tr-aliases",
@@ -943,6 +973,12 @@
    "text": "Mehmet Sadrettin Alışık",
    "from": "tr-aliases",
    "entityId": "wd:Q7398100"
+  },
+  {
+   "index": 35,
+   "text": "Mehmet Salih Güney",
+   "from": "tr-aliases",
+   "entityId": "wd:Q7404493"
   }
  ],
  "sin-dizi": [
@@ -1681,6 +1717,12 @@
    "text": "Posta gazetesi",
    "from": "tr-aliases",
    "entityId": "wd:Q1543309"
+  },
+  {
+   "index": 24,
+   "text": "Radikal Gazetesi",
+   "from": "tr-aliases",
+   "entityId": "wd:Q2098195"
   },
   {
    "index": 0,

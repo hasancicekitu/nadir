@@ -1,0 +1,70 @@
+{
+  "id": "spor-nba-oyuncu",
+  "bankQuestionId": null,
+  "newQuestion": true,
+  "batch": "intl-v1",
+  "prompt": "NBA’de oynamış bir basketbolcu söyle.",
+  "category": "spor",
+  "origin": "intl",
+  "setType": "curated",
+  "pattern": "league-athlete",
+  "profile": "person",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-nba-player-trwiki",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: bir NBA takımında (P54 → P118 = Q155223) oynamış basketbolcu (P106 = Q3665646) (Türkçe Vikipedi maddesi olanlar)",
+      "match": [
+        {
+          "p": "P106",
+          "v": "Q3665646"
+        },
+        {
+          "p": "P54",
+          "via": {
+            "p": "P118",
+            "v": "Q155223"
+          }
+        }
+      ],
+      "requireArticle": "trwiki"
+    },
+    {
+      "id": "wd-nba-player-sl25",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: bir NBA takımında (P54 → P118 = Q155223) oynamış basketbolcu (P106 = Q3665646) (en az 25 Vikipedi dilinde maddesi olanlar)",
+      "match": [
+        {
+          "p": "P106",
+          "v": "Q3665646"
+        },
+        {
+          "p": "P54",
+          "via": {
+            "p": "P118",
+            "v": "Q155223"
+          }
+        }
+      ],
+      "minSitelinks": 25
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": []
+}

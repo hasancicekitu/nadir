@@ -1,0 +1,48 @@
+{
+  "id": "oyun-valorant",
+  "bankQuestionId": null,
+  "newQuestion": true,
+  "batch": "intl-v1",
+  "prompt": "Bir Valorant ajanı söyle.",
+  "category": "oyun",
+  "origin": "intl",
+  "setType": "curated",
+  "pattern": "game-character",
+  "profile": "character",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-valorant",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: Valorant’ta (P1441 = Q86919275) yer alan video oyunu karakteri (Q1569167)",
+      "match": [
+        {
+          "p": "P1441",
+          "v": "Q86919275"
+        },
+        {
+          "p": "P31",
+          "via": {
+            "p": "P279*",
+            "v": "Q1569167"
+          }
+        }
+      ]
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": []
+}

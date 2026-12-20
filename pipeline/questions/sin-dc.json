@@ -1,0 +1,70 @@
+{
+  "id": "sin-dc",
+  "bankQuestionId": null,
+  "newQuestion": true,
+  "batch": "intl-v1",
+  "prompt": "Bir DC Comics karakteri söyle.",
+  "category": "sinema",
+  "origin": "intl",
+  "setType": "curated",
+  "pattern": "universe-character",
+  "profile": "character",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-dc-trwiki",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: kurgu evreni (P1080) DC Evreni (Q1152150), kurgusal karakter (Türkçe Vikipedi maddesi olanlar)",
+      "match": [
+        {
+          "p": "P1080",
+          "v": "Q1152150"
+        },
+        {
+          "p": "P31",
+          "via": {
+            "p": "P279*",
+            "v": "Q95074"
+          }
+        }
+      ],
+      "requireArticle": "trwiki"
+    },
+    {
+      "id": "wd-dc-sl10",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: kurgu evreni (P1080) DC Evreni (Q1152150), kurgusal karakter (en az 10 Vikipedi dilinde maddesi olanlar)",
+      "match": [
+        {
+          "p": "P1080",
+          "v": "Q1152150"
+        },
+        {
+          "p": "P31",
+          "via": {
+            "p": "P279*",
+            "v": "Q95074"
+          }
+        }
+      ],
+      "minSitelinks": 10
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": []
+}

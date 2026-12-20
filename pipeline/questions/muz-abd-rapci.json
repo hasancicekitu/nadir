@@ -1,0 +1,64 @@
+{
+  "id": "muz-abd-rapci",
+  "bankQuestionId": null,
+  "newQuestion": true,
+  "batch": "intl-v1",
+  "prompt": "Amerikalı bir rapçi söyle.",
+  "category": "muzik",
+  "origin": "intl",
+  "setType": "curated",
+  "pattern": "nation-artist",
+  "profile": "musical-artist",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-us-rapper-trwiki",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: mesleği rapçi (P106 = Q2252262), ABD vatandaşı (P27 = Q30) (Türkçe Vikipedi maddesi olanlar)",
+      "match": [
+        {
+          "p": "P106",
+          "v": "Q2252262"
+        },
+        {
+          "p": "P27",
+          "v": "Q30"
+        }
+      ],
+      "requireArticle": "trwiki"
+    },
+    {
+      "id": "wd-us-rapper-sl30",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: mesleği rapçi (P106 = Q2252262), ABD vatandaşı (P27 = Q30) (en az 30 Vikipedi dilinde maddesi olanlar)",
+      "match": [
+        {
+          "p": "P106",
+          "v": "Q2252262"
+        },
+        {
+          "p": "P27",
+          "v": "Q30"
+        }
+      ],
+      "minSitelinks": 30
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": []
+}

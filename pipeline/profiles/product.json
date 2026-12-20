@@ -1,0 +1,29 @@
+{
+  "id": "product",
+  "description": "A product, brand, company or digital service: car and phone brands, drinks and snacks, video games and series, consoles, apps, platforms and websites. Question configs narrow it with sources and isa rules.",
+  "kinds": {
+    "company": "Q783794", "business": "Q4830453", "brand": "Q431289", "videoGame": "Q7889", "videoGameSeries": "Q7058673",
+    "console": "Q8076", "software": "Q7397", "website": "Q35127", "onlineService": "Q19967801", "product": "Q2424752",
+    "list": "Q13406463", "disambiguation": "Q4167410", "human": "Q5", "videoGameCharacter": "Q1569167", "fictionalCharacter": "Q95074"
+  },
+  "types": [{ "kind": "human", "type": "person" }],
+  "defaultType": "product",
+  "edType": "organization",
+  "lookupRoots": ["Q431289", "Q783794", "Q7889", "Q7397", "Q2424752"],
+  "facts": [
+    { "name": "country", "p": "P17", "type": "item", "multi": true },
+    { "name": "originCountry", "p": "P495", "type": "item", "multi": true },
+    { "name": "inception", "p": "P571", "type": "year" },
+    { "name": "published", "p": "P577", "type": "date", "agg": "min" },
+    { "name": "dissolved", "p": "P576", "type": "year" },
+    { "name": "developer", "p": "P178", "type": "item", "multi": true },
+    { "name": "manufacturer", "p": "P176", "type": "item", "multi": true },
+    { "name": "owner", "p": "P127", "type": "item", "multi": true },
+    { "name": "platforms", "p": "P400", "type": "item", "multi": true }
+  ],
+  "closures": [],
+  "names": { "display": ["trwiki", "tr", "enwiki", "en"], "aliases": ["en", "enwiki", "tr-aliases"], "singleTokenAliases": "allow", "dropLeadingArticle": true, "ampersandVariants": true, "subtitleVariant": true, "aliasChecks": { "fragments": true } },
+  "rules": [
+    { "id": "not-list", "rule": "isa", "none": ["list", "disambiguation", "human", "videoGameCharacter", "fictionalCharacter"], "onFail": "reject", "onMissing": "ignore", "label": "Liste, anlam ayrımı, kişi ya da karakter değil" }
+  ]
+}

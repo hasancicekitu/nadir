@@ -2772,6 +2772,9241 @@
      "pop": 0.64
     }
    ]
+  },
+  {
+   "id": "mutfak-italyan",
+   "prompt": "Bir İtalyan yemeği söyle (makarna çeşitleri hariç).",
+   "setType": "curated",
+   "pattern": "origin-dish",
+   "popSource": "estimate",
+   "meta": {
+    "contentScope": "international",
+    "category": "mutfak",
+    "subcategory": "İtalyan",
+    "questionType": "knowledge",
+    "timeSensitivity": {
+     "kind": "permanent"
+    },
+    "verificationStatus": "source-verified",
+    "sourceReferences": [
+     "Wikidata: yemek (Q746549 örneği ya da alt sınıfı), menşei İtalya (P495 = Q38); makarna türleri hariç (Türkçe Vikipedi maddesi olanlar)",
+     "Wikidata: yemek (Q746549 örneği ya da alt sınıfı), menşei İtalya (P495 = Q38); makarna türleri hariç (en az 15 Vikipedi dilinde maddesi olanlar)"
+    ],
+    "lastVerified": "2026-12-20",
+    "relatedTopics": [
+     "mutfak-makarna"
+    ]
+   },
+   "answers": [
+    {
+     "text": "Carbonara",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Lazanya",
+     "aliases": [
+      "lasagna"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Pizza",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Polenta",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Risotto",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tiramisu",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Acquacotta",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Agliata",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Antipasto",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Arabiata sos",
+     "aliases": [
+      "Arrabbiata sauce"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Arancini",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Ayva peltesi",
+     "aliases": [
+      "quince cheese"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Biscotti",
+     "aliases": [
+      "Cantuccio"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Blancmange",
+     "aliases": [
+      "Biancomangiare PAT"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Bolognese sauce",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Bruschetta",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Calzone",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Cannoli",
+     "aliases": [
+      "Sicilian cannoli",
+      "cannolo"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Caprese salad",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Ciabatta",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Domates sosu",
+     "aliases": [
+      "tomato sauce"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Dondurma külahı",
+     "aliases": [
+      "ice cream cone"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Dört mevsim pizza",
+     "aliases": [
+      "pizza quattro stagioni"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Dört peynirli pizza",
+     "aliases": [
+      "pizza quattro formaggi"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Elmalı strudel",
+     "aliases": [
+      "apple strudel"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Etli turta",
+     "aliases": [
+      "meat pie"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Farinata",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Fettuccine Alfredo",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Focaccia",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Frittata",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Gianduya",
+     "aliases": [
+      "Gianduja"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Granita",
+     "aliases": [
+      "Granita PAT"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Grissini",
+     "aliases": [
+      "breadstick"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Karpaçyo",
+     "aliases": [
+      "carpaccio"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kedidili",
+     "aliases": [
+      "Savoiarde PAT",
+      "Ladyfingers",
+      "saveyer"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kestane şekeri",
+     "aliases": [
+      "marron glacé"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Krokan",
+     "aliases": [
+      "brittle"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "küçük ekmek",
+     "aliases": [
+      "bread roll"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Margarita pizza",
+     "aliases": [
+      "Pizza Margherita"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Marinara pizza",
+     "aliases": [
+      "pizza marinara"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Minestrone",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Napoli pizzası",
+     "aliases": [
+      "Neapolitan pizza"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ossobuco",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Pandoro",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Panettone",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Panforte",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Panini",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Panna cotta",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Panzanella",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Panzerotto",
+     "aliases": [
+      "Panzerotti PAT",
+      "Panzerotti"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Parmigiana",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Pasta Puttanesca",
+     "aliases": [
+      "spaghetti alla puttanesca"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Piadina",
+     "aliases": [
+      "Piadina romagnola"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Pissaladière",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Pizza capricciosa",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Prosciutto",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ragù",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Roma dondurması",
+     "aliases": [
+      "gelato"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "sabayon",
+     "aliases": [
+      "zabaione"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Sarımsaklı ekmek",
+     "aliases": [
+      "garlic bread"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sezar salatası",
+     "aliases": [
+      "Caesar salad"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sfogliatella",
+     "aliases": [
+      "sfogliatelle"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sicilya pizzası",
+     "aliases": [
+      "Sicilian pizza"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Spagetti alle vongole",
+     "aliases": [
+      "spaghetti alle vongole"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sünger kek",
+     "aliases": [
+      "sponge cake"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Torta caprese",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Yumurta dolması",
+     "aliases": [
+      "deviled egg"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Abbamele",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Agnolotti",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Amaretto macaron",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Amatriciana",
+     "aliases": [
+      "amatriciana sauce"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "badem ezmesi",
+     "aliases": [
+      "Pasta di mandorle PAT",
+      "Almond paste"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Biscuit Tortoni",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Bomboloni",
+     "aliases": [
+      "bombolone"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Buccellato",
+     "aliases": [
+      "Buccellato PAT"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Buridda",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Cabrito",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Cacciucco",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Cacio e pepe",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Caponata",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Cappon magro",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Carrozza",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Cassata",
+     "aliases": [
+      "Cassata siciliana PAT"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Cassoeula",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Ciambotta",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Ciceri e tria",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Colomba pasquale",
+     "aliases": [
+      "Colomba di Pasqua"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Cotoletta alla milanese",
+     "aliases": [
+      "Milanesa",
+      "Veal Milanese"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Crostata",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Crostini",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Deniz ürünlü pizza",
+     "aliases": [
+      "Seafood pizza"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Frico",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "fried calamari",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Frittella",
+     "aliases": [
+      "Frittelle"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Gianduiotto",
+     "aliases": [
+      "Giandujotto PAT"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Gibanica",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Gofret",
+     "aliases": [
+      "wafer cookie",
+      "Oblea"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Head cheese",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Italian ice",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Lampredotto",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Marinara sauce",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Mostaccino",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Mozaik pasta",
+     "aliases": [
+      "Salame turco PAT",
+      "Chocolate salami"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Neapolitan ice cream",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Neapolitan ragù",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Pane carasau",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Pani câ meusa",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Parma ham",
+     "aliases": [
+      "Prosciutto di Parma PDO"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Pasta alla Norma",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Pasta con le sarde",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Pasta e fagioli",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Pasta salad",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Piccata",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Pignolata",
+     "aliases": [
+      "Pignolata di Messina PAT"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Pizza bagel",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Pizzelle",
+     "aliases": [
+      "pizelle"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Pizzetta",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Porchetta",
+     "aliases": [
+      "Porchetta PAT"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Ribollita",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Ricciarelli",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Roma pizzası",
+     "aliases": [
+      "Roman pizza"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Saltimbocca",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Scaccia",
+     "aliases": [
+      "Scacciata PAT"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Semifreddo",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Semmelknödel",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Sfincione",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Spaghetti aglio e olio",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Stracciatella",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Struffoli",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Supplì",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Taralli",
+     "aliases": [
+      "Taralli PAT"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Tartufo",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Timballo",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Tomato purée",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Vitello tonnato",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Zeppole",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Zuccotto",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Zuppa inglese",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Metrelik pizza",
+     "aliases": [
+      "pizza al metro"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sütlaç keki",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "question-model"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mutfak-makarna",
+   "prompt": "Bir makarna çeşidi söyle.",
+   "setType": "curated",
+   "pattern": "kind-of",
+   "popSource": "estimate",
+   "meta": {
+    "contentScope": "international",
+    "category": "mutfak",
+    "subcategory": "İtalyan",
+    "questionType": "knowledge",
+    "timeSensitivity": {
+     "kind": "permanent"
+    },
+    "verificationStatus": "source-verified",
+    "sourceReferences": [
+     "Wikidata: makarnanın (Q178) alt türü (Türkçe Vikipedi maddesi olanlar)",
+     "Wikidata: makarnanın (Q178) alt türü (en az 6 Vikipedi dilinde maddesi olanlar)"
+    ],
+    "lastVerified": "2026-12-20",
+    "relatedTopics": [
+     "mutfak-italyan"
+    ]
+   },
+   "answers": [
+    {
+     "text": "Macaroni",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Pelmeni",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Spagetti",
+     "aliases": [
+      "spaghetti"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Arpa şehriye",
+     "aliases": [
+      "orzo"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Baozi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Bigoli",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Bucatini",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Cam erişte",
+     "aliases": [
+      "cellophane noodles",
+      "Glass noodles"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Cannelloni",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Çi börek",
+     "aliases": [
+      "chebureki"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Çin böreği",
+     "aliases": [
+      "spring roll"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Dango",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Dim sum",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Empanada",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Farfalle",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Fettuccine",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Fusilli",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Gnocchi",
+     "aliases": [
+      "niyokki"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Jiaozi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Mandu",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Mantı",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Penne",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Piruhi",
+     "aliases": [
+      "pierogi"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ravioli",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Rigatoni",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Spätzle",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Tagliatelle",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tortellini",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Vareniki",
+     "aliases": [
+      "varenyky"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Vermicelli",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Wonton",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Yumurta tartı",
+     "aliases": [
+      "egg tart"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ziti",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Acini di pepe",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Alphabet pasta",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Anelli",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Bah-oân",
+     "aliases": [
+      "Ba-wan"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Banh cuon",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Bavette",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Boraki",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Busiate",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Calamarata",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Campanelle",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Capellini",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Cappelletti",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Casarecce",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Casoncelli",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Casunziei",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Cavatappi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Cavatelli",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Cha siu bao",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Conchiglie",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Corunda",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Corzetti",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Crab Rangoon",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Culurgiones",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Ditalini",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Eo-mandu",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Etli hamur",
+     "aliases": [
+      "stuffed pasta",
+      "Filled pasta"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Fagottini",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Farfel",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Fileja",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Filindeu",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Fiori",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Fios de ovos",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Foglie d'ulivo",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Fregula",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Fusi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Garganelli",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Gemelli",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Gnocchi alla romana",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Gnudi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Gujhia",
+     "aliases": [
+      "gujia"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Har gow",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Kalduny",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Kenkey",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Khuushuur",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Kreplach",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Lanterne",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "lasagne sheet",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Lasagnette",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Lazanki",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Linguine",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Lorighittas",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Lumpia",
+     "aliases": [
+      "popiah"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Mafaldine",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Malloreddus",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Maltagliati",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Manicotti",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Maultasche",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Mitarashi dango",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Nikuman",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Orecchiette",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Paccheri",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Pamonha",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "pansotti",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Pappardelle",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Passatelli",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Pasta mollicata",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Pastina",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Pici",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "pipe rigate",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Pizzoccheri",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Radiatori",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Rice noodle roll",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Rotelle",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "rotini",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Sagnarelli",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Salteña",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Schlutzkrapfen",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Scialatielli",
+     "aliases": [
+      "scialatelli"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Seada",
+     "aliases": [
+      "Sebada"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Sedani",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Shengjian mantou",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Shrimp toast",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Shumai",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Siopao",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Songpyeon",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Spaghetti alla chitarra",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Stelline",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Stringozzi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Strozzapreti",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Šúľance",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Şehriye",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tagliolini",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Tangbao",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Tarhana",
+     "aliases": [
+      "egg barley",
+      "Tarhonya"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Testaroli",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Tofu skin roll",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Tortelli",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Tortello amaro di Castel Goffredo",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Tortelloni",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Tortiglioni",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Trenette",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Troccoli",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Trofie",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Uszka",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Kalsonnes b'rishta",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Muz makarnası",
+     "aliases": [
+      "banana pasta"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "question-model"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mutfak-japon",
+   "prompt": "Bir Japon yemeği söyle.",
+   "setType": "curated",
+   "pattern": "origin-dish",
+   "popSource": "estimate",
+   "meta": {
+    "contentScope": "international",
+    "category": "mutfak",
+    "subcategory": "Japon",
+    "questionType": "knowledge",
+    "timeSensitivity": {
+     "kind": "permanent"
+    },
+    "verificationStatus": "source-verified",
+    "sourceReferences": [
+     "Wikidata: yemek (Q746549 örneği ya da alt sınıfı), menşei Japonya (P495 = Q17) (Türkçe Vikipedi maddesi olanlar)",
+     "Wikidata: yemek (Q746549 örneği ya da alt sınıfı), menşei Japonya (P495 = Q17) (en az 12 Vikipedi dilinde maddesi olanlar)",
+     "Wikidata: mutfağı (P2012) Japon mutfağı (Q234138) (Türkçe Vikipedi maddesi olanlar)",
+     "Wikidata: mutfağı (P2012) Japon mutfağı (Q234138) (en az 12 Vikipedi dilinde maddesi olanlar)"
+    ],
+    "lastVerified": "2026-12-20",
+    "relatedTopics": []
+   },
+   "answers": [
+    {
+     "text": "Rāmen",
+     "aliases": [
+      "japon eriştesi",
+      "japon şehriyesi"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Saşimi",
+     "aliases": [
+      "sashimi"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Soya sosu",
+     "aliases": [
+      "soy sauce"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Suşi",
+     "aliases": [
+      "sushi"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tofu",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Abura-age",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Amanattō",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Anmitsu",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Anpan",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Arare",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Botamochi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Butajiru",
+     "aliases": [
+      "Tonjiru"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Castella",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Chankonabe",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Chanpurū",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Chawanmushi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Chazuke",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Chikuwa",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Daifuku",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Dango",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Daşi",
+     "aliases": [
+      "dashi"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Donburi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Dorayaki",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Edamame",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Gyokuro",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Gyūdon",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hayashi rice",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hazır erişte",
+     "aliases": [
+      "instant noodles"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ikizukuri",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Imagawayaki",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Izakaya",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Japon körisi",
+     "aliases": [
+      "Japanese curry"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kabayaki",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kaiseki",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kakigōri",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kamaboko",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Karaage",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Katsudon",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Katsuobushi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kırmızı fasulye ezmesi",
+     "aliases": [
+      "red bean paste"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Konpeitō",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Korokke",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Körili ekmek",
+     "aliases": [
+      "curry bread"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kushikatsu",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Manjū",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Melonpan",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Miso",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Miso çorbası",
+     "aliases": [
+      "miso soup"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Mochi dondurması",
+     "aliases": [
+      "mochi ice cream"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Nabemono",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Narutomaki",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Nattō",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Nikujaga",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Nori",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Oden",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Okonomiyaki",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Omuraisu",
+     "aliases": [
+      "omurice"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Onigiri",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Osechi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Oyakodon",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sakuramochi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Senbei",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sencha",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Shabu-shabu",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Shiokara",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Shiruko",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sichuan biberi",
+     "aliases": [
+      "Sichuan pepper"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Soya küspesi",
+     "aliases": [
+      "soy pulp",
+      "Okara"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sukiyaki",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Taiyaki",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Takikomi gohan",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Takoyaki",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tamagoyaki",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Teppanyaki",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tonkatsu",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tsukemono",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Udon",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Unadon",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Unagi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Wagashi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Wakame",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Warabimochi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Yağmur damlası keki",
+     "aliases": [
+      "raindrop cake"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Yakiniku",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Yakisoba",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Yakitori",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Yengeç çubuğu",
+     "aliases": [
+      "crab stick"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Yeşil çaylı dondurma",
+     "aliases": [
+      "green tea ice cream"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Yōkan",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Zōni",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Agedashi dōfu",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Akashiyaki",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Amezaiku",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ankimo",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Chahan",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Champon",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Chicken katsu",
+     "aliases": [
+      "torikatsu"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Chinmi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Chūkadon",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Coffee jelly",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Funazushi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Giri choco",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Gyūtan",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Hanabiramochi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Hiyashi chūka",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Hiyayakko",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Honmei choco",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Hōtō",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Ikameshi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Japanese milk bread",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Japon cheesecake",
+     "aliases": [
+      "Light cheese cake",
+      "Japanese cheesecake"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Jingisukan",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Kagami mochi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Kaki no tane",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kakiage",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Kakuni",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kamameshi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Katsu curry",
+     "aliases": [
+      "katsukarē"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Katsu-sando",
+     "aliases": [
+      "katsu sandwich"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kiritanpo",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Kōji",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kusa mochi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Kuzumochi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Makizushi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Meat floss",
+     "aliases": [
+      "rousong"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Menchi-katsu",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Mizuame",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Momiji manjū",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Monaka",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Monjayaki",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Namasu",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Naporitan",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Nikuman",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Okinawa soba",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Onsen tamago",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Pirinç burger",
+     "aliases": [
+      "rice burger"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Pork shōgayaki",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Ryōtei",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sata andagi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "sekihan",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Suimono",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tamago kake gohan",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Tekkadon",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Tendon",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Tenshindon",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Tokoroten",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Toruko pilavı",
+     "aliases": [
+      "Toruko rice"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tsukudani",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Tsukune",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Uirō",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Yaki udon",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Yatsuhashi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Zōsui",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Pizza tost",
+     "aliases": [
+      "pizza toast"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "question-model"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mutfak-kahve",
+   "prompt": "Bir kahve çeşidi ya da kahve içeceği söyle.",
+   "setType": "curated",
+   "pattern": "kind-of",
+   "popSource": "estimate",
+   "meta": {
+    "contentScope": "everyday",
+    "category": "mutfak",
+    "subcategory": "içecek",
+    "questionType": "association",
+    "timeSensitivity": {
+     "kind": "permanent"
+    },
+    "verificationStatus": "source-verified",
+    "sourceReferences": [
+     "Wikidata: kahvenin (Q8486) alt türü (Türkçe Vikipedi maddesi olanlar)",
+     "Wikidata: kahvenin (Q8486) alt türü (en az 8 Vikipedi dilinde maddesi olanlar)",
+     "Wikidata: kahve içeceğinin (Q37756327) alt türü (Türkçe Vikipedi maddesi olanlar)",
+     "Wikidata: kahve içeceğinin (Q37756327) alt türü (en az 8 Vikipedi dilinde maddesi olanlar)",
+     "Wikidata: caffè (Q17075804) alt türü (espresso ailesi) (Türkçe Vikipedi maddesi olanlar)",
+     "Wikidata: caffè (Q17075804) alt türü (espresso ailesi) (en az 8 Vikipedi dilinde maddesi olanlar)"
+    ],
+    "lastVerified": "2026-12-20",
+    "relatedTopics": [
+     "mutfak-icecek"
+    ]
+   },
+   "answers": [
+    {
+     "text": "Cappuccino",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Espresso",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kahve",
+     "aliases": [
+      "coffee"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Türk kahvesi",
+     "aliases": [
+      "Turkish coffee"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Arap kahvesi",
+     "aliases": [
+      "Arabic coffee"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Bicerin",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Black Russian",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Buzlu kahve",
+     "aliases": [
+      "iced coffee"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Café au lait",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Caffè Americano",
+     "aliases": [
+      "Americano",
+      "Amerikano"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Caffè macchiato",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Caffè mocha",
+     "aliases": [
+      "cafè mocha"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Carajillo",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Cortado",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Espresso martini",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Filtre kahve",
+     "aliases": [
+      "drip coffee"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Flat white",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Frappé",
+     "aliases": [
+      "frappé coffee"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Frappuccino",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Galão",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hazır kahve",
+     "aliases": [
+      "instant coffee"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "İrlanda kahvesi",
+     "aliases": [
+      "Irish coffee"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kopi Luwak",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Latte",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Latte macchiato",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Lungo",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ristretto",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Soğuk demlenmiş kahve",
+     "aliases": [
+      "cold brew coffee"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sütlü kahve",
+     "aliases": [
+      "milk coffee"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Vietnam buzlu kahvesi",
+     "aliases": [
+      "Vietnamese coffee",
+      "Vietnamese iced coffee"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Wiener Melange",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Asiático",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Bica",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Black Ivory kahvesi",
+     "aliases": [
+      "Black Ivory coffee"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Boss Coffee",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Bourbon coffee",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Café con leche",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Café de olla",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Café Touba",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Caffè crema",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Caffè sospeso",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Canned coffee",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Cava kahvesi",
+     "aliases": [
+      "Java coffee"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Dandelion coffee",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Doppio",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Egg coffee",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Espresso con panna",
+     "aliases": [
+      "caffè con panna"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "franziskaner",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Geisha",
+     "aliases": [
+      "Geisha coffee"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Hint filtre kahvesi",
+     "aliases": [
+      "Indian filter coffee"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ipoh beyaz kahvesi",
+     "aliases": [
+      "Ipoh white coffee"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Jamaican Blue Mountain Coffee",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Karsk",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kona coffee",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Kopi",
+     "aliases": [
+      "Kopi O"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Kopi tubruk",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Küba espressosu",
+     "aliases": [
+      "Cuban espresso"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Likörlü kahve",
+     "aliases": [
+      "liqueur coffee"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Long black",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Maraba kahvesi",
+     "aliases": [
+      "Maraba coffee"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Marocchino",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Mazagran",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Mırra",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Monsooned Malabar",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Moretta",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "nitelikli kahve",
+     "aliases": [
+      "specialty coffee"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Oliang",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Pharisees",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Raf coffee",
+     "aliases": [
+      "Raph Coffee"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "White coffee",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Yuenyeung",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Café com Cheirinho",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Nitro brew",
+     "aliases": [
+      "nitro cold brew coffee"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "question-model"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mutfak-dunya-tatli",
+   "prompt": "Dünya mutfağından bir tatlı söyle (Türk tatlıları hariç).",
+   "setType": "curated",
+   "pattern": "kind-of",
+   "popSource": "estimate",
+   "meta": {
+    "contentScope": "international",
+    "category": "mutfak",
+    "subcategory": "tatlı",
+    "questionType": "knowledge",
+    "timeSensitivity": {
+     "kind": "permanent"
+    },
+    "verificationStatus": "source-verified",
+    "sourceReferences": [
+     "Wikidata: tatlı (Q182940 örneği ya da alt türü), menşei Türkiye olmayan (Türkçe Vikipedi maddesi olanlar)",
+     "Wikidata: tatlı (Q182940 örneği ya da alt türü), menşei Türkiye olmayan (en az 20 Vikipedi dilinde maddesi olanlar)"
+    ],
+    "lastVerified": "2026-12-20",
+    "relatedTopics": [
+     "mutfak-tatli"
+    ]
+   },
+   "answers": [
+    {
+     "text": "Browni",
+     "aliases": [
+      "chocolate brownie"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Çerez",
+     "aliases": [
+      "cookie",
+      "kuru pasta"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Dondurma",
+     "aliases": [
+      "ice cream"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Donut",
+     "aliases": [
+      "doughnut"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Puding",
+     "aliases": [
+      "pudding"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sachertorte",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sorbet",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sütlaç",
+     "aliases": [
+      "rice pudding"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tiramisu",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Yumurtalı ekmek",
+     "aliases": [
+      "French toast",
+      "Fransız tostu",
+      "Yumurtalı tost"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Affogato",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Alaska Tatlısı",
+     "aliases": [
+      "Baked Alaska"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Alman pastası",
+     "aliases": [
+      "Berliner"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Arare",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Asîde",
+     "aliases": [
+      "Asida"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Aspic",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Aşure",
+     "aliases": [
+      "Ashure",
+      "Aşure tatlısı",
+      "Nuh'un pudingi"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Banana split",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Bavarian cream",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Bingsu",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Blancmange",
+     "aliases": [
+      "Biancomangiare PAT"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Buñuelo",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Christmas pudding",
+     "aliases": [
+      "plum pudding"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Clafoutis",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Congee",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Cranachan",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Crème brûlée",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Çikolatalı dondurma",
+     "aliases": [
+      "chocolate ice cream"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Çikolatalı kek",
+     "aliases": [
+      "chocolate cake"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Damla çikolatalı kurabiye",
+     "aliases": [
+      "chocolate chip cookie"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Dondurmalı pasta",
+     "aliases": [
+      "ice cream cake"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Dondurmalı sandviç",
+     "aliases": [
+      "ice cream sandwich"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Donmuş yoğurt",
+     "aliases": [
+      "frozen yogurt"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Elmalı turta",
+     "aliases": [
+      "apple pie"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Eskimo dondurması",
+     "aliases": [
+      "Alaskan ice cream",
+      "Akutaq",
+      "Akutuk",
+      "Akutuq"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Falooda",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Fortune cookie",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Franjipan",
+     "aliases": [
+      "frangipane"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Gevrek ekmek",
+     "aliases": [
+      "crispbread"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Granita",
+     "aliases": [
+      "Granita PAT"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Haggis",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "İrmik lapası",
+     "aliases": [
+      "semolina pudding"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Jöle",
+     "aliases": [
+      "gelatin dessert",
+      "Gelatine dessert",
+      "jelatin tatlı"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kadayıf",
+     "aliases": [
+      "Tel kadayıf hamuru",
+      "tel kadayıf"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kakigōri",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kar helvası",
+     "aliases": [
+      "shaved ice"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Karaorman pastası",
+     "aliases": [
+      "Black Forest cake",
+      "Black Forest gateau"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kataif",
+     "aliases": [
+      "qatayef"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Komposto",
+     "aliases": [
+      "compote"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Koyu krema",
+     "aliases": [
+      "custard"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kraker",
+     "aliases": [
+      "cracker"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Krem Anglez",
+     "aliases": [
+      "crème anglaise"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Krem karamel",
+     "aliases": [
+      "crème caramel"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kulfi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kurabiye",
+     "aliases": [
+      "qurabiya",
+      "Ghorayeba"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Künefe",
+     "aliases": [
+      "knafeh"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kütük Pasta",
+     "aliases": [
+      "Yule log",
+      "Buche de Noel"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Laddu",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Makaron",
+     "aliases": [
+      "macaron"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Mämmi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Mâmül",
+     "aliases": [
+      "Ma'amoul"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Meyveli buz",
+     "aliases": [
+      "ice pop"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Miguelitos",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Mochi dondurması",
+     "aliases": [
+      "mochi ice cream"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Muhallebi",
+     "aliases": [
+      "mehallabiyya"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Noel kurabiyesi",
+     "aliases": [
+      "Christmas cookies",
+      "Christmas cookie"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Oreo",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Palmier",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Pandoro",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Panettone",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Panforte",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Panna cotta",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Parfe",
+     "aliases": [
+      "parfait"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Pavidla",
+     "aliases": [
+      "powidl"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Pavlova tatlısı",
+     "aliases": [
+      "pavlova"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Peksimet",
+     "aliases": [
+      "hardtack"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Peşmelba",
+     "aliases": [
+      "Peach Melba"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ponçik",
+     "aliases": [
+      "pączki",
+      "ponçiki"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Profiterol",
+     "aliases": [
+      "profiterole"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Pryanik",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Rom baba",
+     "aliases": [
+      "rum baba"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Roma dondurması",
+     "aliases": [
+      "gelato"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "sabayon",
+     "aliases": [
+      "zabaione"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Samanu",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sandviç bisküvi",
+     "aliases": [
+      "sandwich cookie"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Senbei",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Soft serve",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Spotted dick",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Stollen",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Sundae",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Süt reçeli",
+     "aliases": [
+      "dulce de leche"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Şarlot pastası",
+     "aliases": [
+      "charlotte"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tarte Tatin",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Torta caprese",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Trifle",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tufahije",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tulumba tatlısı",
+     "aliases": [
+      "tulumba"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tutti frutti",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Vanilyalı dondurma",
+     "aliases": [
+      "vanilla ice cream"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Vla",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Yeşil çaylı dondurma",
+     "aliases": [
+      "green tea ice cream"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Yorkshire pudingi",
+     "aliases": [
+      "Yorkshire pudding"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Youtiao",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Yüzen ada",
+     "aliases": [
+      "floating island"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Abbamele",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Acarajé",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Apple cake",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Bananas Foster",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Bastani",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Bebinca",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Biscuit Tortoni",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Booza",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Bread pudding",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Café liégeois",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Cajeta",
+     "aliases": [
+      "Cajeta de Celaya"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Capirotada",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Cendol",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Chiboust kreması",
+     "aliases": [
+      "Chiboust cream"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Chipwich",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Christmas cake",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Crème catalane",
+     "aliases": [
+      "crema catalana"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Crêpes Suzette",
+     "aliases": [
+      "Crêpe Suzette"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Crumble",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Çikolatalı pizza",
+     "aliases": [
+      "Chocolate pizza"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Demir tatlısı",
+     "aliases": [
+      "rosette"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Dondurulmuş muhallebi",
+     "aliases": [
+      "frozen custard"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Dondurulmuş tatlı",
+     "aliases": [
+      "frozen dessert"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Fried ice cream",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Halo-halo",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Hamantash",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Hawaii meyveli buz tatlısı",
+     "aliases": [
+      "Hawaian shave ice",
+      "Hawaiian shave ice"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Head cheese",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Italian ice",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Jian dui",
+     "aliases": [
+      "Jin deui"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Jokpyeon",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kaki no tane",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kalıp dondurma",
+     "aliases": [
+      "ice cream bar"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kogel mogel",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Krem şanti",
+     "aliases": [
+      "chantilly cream"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kugel",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Lebkuchen",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Leibniz-Keks",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Makroudh",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Mango sticky rice",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Meyve kreması",
+     "aliases": [
+      "fruit curd"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Mohnpielen",
+     "aliases": [
+      "Makówki"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Mozaik pasta",
+     "aliases": [
+      "Salame turco PAT",
+      "Chocolate salami"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Muzlu kek",
+     "aliases": [
+      "bánh chuối"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Nauryz kozhe",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Neapolitan ice cream",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Oatcake",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Oliebol",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Om Ali",
+     "aliases": [
+      "Umm Ali"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "pastry cream",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Plombières",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Plombir",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Rahibe pufları",
+     "aliases": [
+      "nun's puffs"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ras malai",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Rasgulla",
+     "aliases": [
+      "rosogolla"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Rocky road",
+     "aliases": [
+      "rocky road ice cream"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sable kurabiye",
+     "aliases": [
+      "Sablé"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Semifreddo",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Soan papdi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Spaghettieis",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Stracciatella",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Struffoli",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Şambali",
+     "aliases": [
+      "Şam tatlısı"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Şeki helvası",
+     "aliases": [
+      "Sheki halva"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tahinli kurabiye",
+     "aliases": [
+      "Tahini cookie"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tartufo",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Toruń zencefilli keki",
+     "aliases": [
+      "Toruń gingerbread"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "TUC",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Turrón",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Vanillekipferl",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "White pudding",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Yulaf bar",
+     "aliases": [
+      "flapjack"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Zalabiya",
+     "aliases": [
+      "Zalabiyeh"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Zuccotto",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Zuppa inglese",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Concorde pastası",
+     "aliases": [
+      "Concorde"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Creme plombières",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ding Dong",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Dolgulu bisküvi",
+     "aliases": [
+      "Stuffed cookie"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Echaude",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Erzurum kadayıf dolması",
+     "aliases": [
+      "Erzurum kadaifi dolması",
+      "Kadayıf dolması"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Fudgie the Whale",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Helatiye",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kaliçunya",
+     "aliases": [
+      "kalitsounia"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kavala kurabiyesi",
+     "aliases": [
+      "Kavala Almond Cookies"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kerebiç",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Maltoz krakeri",
+     "aliases": [
+      "Maltose with biscuits",
+      "Maltose crackers"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Mos",
+     "aliases": [
+      "mus"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Samsa tatlısı",
+     "aliases": [
+      "Samsa dessert"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sarığı burma tatlısı",
+     "aliases": [
+      "sarı burma"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sno-ball",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Splice",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sulu muhallebi",
+     "aliases": [
+      "bici bici muhallebisi"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sütlaç keki",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sxusem",
+     "aliases": [
+      "Indian ice cream"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Şambaba tatlısı",
+     "aliases": [
+      "şambaba dessert",
+      "baba tatlısı"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Twister",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Yanıksı dondurma",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "question-model"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mutfak-dunya-peynir",
+   "prompt": "Yabancı bir peynir çeşidi söyle.",
+   "setType": "curated",
+   "pattern": "kind-of",
+   "popSource": "estimate",
+   "meta": {
+    "contentScope": "international",
+    "category": "mutfak",
+    "subcategory": "peynir",
+    "questionType": "knowledge",
+    "timeSensitivity": {
+     "kind": "permanent"
+    },
+    "verificationStatus": "source-verified",
+    "sourceReferences": [
+     "Wikidata: peynirin (Q10943) alt türü ya da örneği, menşei Türkiye olmayan (Türkçe Vikipedi maddesi olanlar)",
+     "Wikidata: peynirin (Q10943) alt türü ya da örneği, menşei Türkiye olmayan (en az 12 Vikipedi dilinde maddesi olanlar)"
+    ],
+    "lastVerified": "2026-12-20",
+    "relatedTopics": [
+     "mutfak-peynir"
+    ]
+   },
+   "answers": [
+    {
+     "text": "Brie",
+     "aliases": [
+      "Brie peyniri"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Camembert",
+     "aliases": [
+      "Camembert peyniri"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Çedar peyniri",
+     "aliases": [
+      "Cheddar cheese",
+      "Cheddar"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Emmental peyniri",
+     "aliases": [
+      "Emmental",
+      "Emmental cheese"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Feta",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Gorgonzola",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Gouda peyniri",
+     "aliases": [
+      "Gouda",
+      "Gouda cheese"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Mozzarella",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Parmesan peyniri",
+     "aliases": [
+      "Parmesan",
+      "Parmigiano Reggiano"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ricotta",
+     "aliases": [
+      "ricotta peyniri"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Rokfor",
+     "aliases": [
+      "Roquefort cheese",
+      "Roquefort",
+      "Roquefort peyniri"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Amerikan peyniri",
+     "aliases": [
+      "American cheese"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Appenzeller",
+     "aliases": [
+      "Appenzeller cheese"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Beaufort peyniri",
+     "aliases": [
+      "beaufort",
+      "Beaufort cheese"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Burrata",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Casu marzu",
+     "aliases": [
+      "casu martzu"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Comté peyniri",
+     "aliases": [
+      "Comté cheese"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Danimarka mavi peyniri",
+     "aliases": [
+      "Danish Blue",
+      "Danish Blue Cheese"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Edam peyniri",
+     "aliases": [
+      "Edam",
+      "Edam cheese"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Gamalost",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Gloucester peyniri",
+     "aliases": [
+      "Double Gloucester cheese",
+      "Gloucester cheese"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Gravyer peyniri",
+     "aliases": [
+      "Gruyère"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Havarti",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "İşlenmiş peynir",
+     "aliases": [
+      "processed cheese"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Jāņi peyniri",
+     "aliases": [
+      "Jāņi cheese",
+      "Jāņu siers",
+      "kimyon peyniri"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kaşar",
+     "aliases": [
+      "kasseri"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kesmik",
+     "aliases": [
+      "quark"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Krem peynir",
+     "aliases": [
+      "cream cheese"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Langres peyniri",
+     "aliases": [
+      "Langres cheese"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Limburger peyniri",
+     "aliases": [
+      "Limburger"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Lor peyniri",
+     "aliases": [
+      "cottage cheese",
+      "taze peynir"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "manchego",
+     "aliases": [
+      "Manchego cheese PDO"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Mascarpone",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Mavi küflü peynir",
+     "aliases": [
+      "blue cheese"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Mimolette",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Monterey Jack",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Paneer",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Pecorino",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Pecorino romano",
+     "aliases": [
+      "Pecorino Romano PDO"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Saint-Nectaire",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Salers peyniri",
+     "aliases": [
+      "salers",
+      "Salers cheese"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "São Jorge peyniri",
+     "aliases": [
+      "São Jorge cheese"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sbrinz",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Scamorza",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Slovak beyaz peyniri",
+     "aliases": [
+      "Bryndza"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Stilton peyniri",
+     "aliases": [
+      "Stilton"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sulguni",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tête de Moine",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tilsiter",
+     "aliases": [
+      "Tilsit cheese"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tvorog",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Abbaye de Belloc",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Abbaye de Tamié",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Abondance cheese",
+     "aliases": [
+      "abondance"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Afuega'l pitu",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Akkawi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Anari cheese",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Asiago cheese",
+     "aliases": [
+      "Asiago PDO"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Asitli peynir",
+     "aliases": [
+      "acid-set cheese"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Banon cheese",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Bel Paese",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Berner Alpkäse",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Bitto PDO",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Bleu d'Auvergne",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Bleu de Bresse",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Bleu de Gex",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Bleu des Causses",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Bleu du Vercors-Sassenage",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Bocconcini",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Boursin",
+     "aliases": [
+      "Boursin cheese"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Bra cheese",
+     "aliases": [
+      "Bra PDO"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Bread cheese",
+     "aliases": [
+      "Leipäjuusto"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Brie de Meaux",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Brillat-Savarin cheese",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Brocciu",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Brunost",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Buffalo mozzarella",
+     "aliases": [
+      "Mozzarella di Bufala Campana PDO"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Bundz",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Butterkäse",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Cabécou",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Cabrales cheese",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Caciocavallo",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Caerphilly cheese",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Cambozola",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Cancoillotte",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Cantal cheese",
+     "aliases": [
+      "Cantal"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Carré de l'Est",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Castelmagno cheese",
+     "aliases": [
+      "Castelmagno PDO"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Chaource cheese",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Cheshire cheese",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Chevrotin",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Chhena",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Chhurpi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Colby cheese",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Coulommiers cheese",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Crottin de Chavignol",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Çeçil",
+     "aliases": [
+      "chechil",
+      "çeçil peyniri"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Çerkes peyniri",
+     "aliases": [
+      "Circassian cheese"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Dambalkhacho",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Danbo",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Dunlop cheese",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Époisses",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Esrom",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Eşek peyniri",
+     "aliases": [
+      "Pule cheese"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Fontina",
+     "aliases": [
+      "Fontina PDO"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Fourme d'Ambert",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Fourme de Montbrison",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Fresh cheese",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Füme peynir",
+     "aliases": [
+      "smoked cheese"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Gaperon",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Ġbejna",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Granular cheese",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Graviera",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Grevé",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Harzer",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Herrgårdsost",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Herve cheese",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Hushållsost",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Idiazabal cheese",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "İsviçre peyniri",
+     "aliases": [
+      "Swiss cheese"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Jarlsberg cheese",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "keçi sütlü peynir",
+     "aliases": [
+      "sheep milk cheese",
+      "keçi peyniri"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Kefalograviera",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Kefalotyri",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Khoa",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Kopanisti peyniri",
+     "aliases": [
+      "Kopanisti mykonou",
+      "Kopanisti"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Korbáčik",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Laguiole cheese",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Lancashire cheese",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Leerdammer",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Leyden cheese",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Livarot cheese",
+     "aliases": [
+      "livarot"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Livno peyniri",
+     "aliases": [
+      "Livno cheese"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Lor",
+     "aliases": [
+      "whey cheese"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Maasdam cheese",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Mahón cheese",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Manouri",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Maroilles cheese",
+     "aliases": [
+      "Maroilles"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Matar paneer",
+     "aliases": [
+      "Mattar paneer"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Mató",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Milbenkäse",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Minas cheese",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Mizithra",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Mont des Cats cheese",
+     "aliases": [
+      "Mont des Cats"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Montasio",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Morbier cheese",
+     "aliases": [
+      "morbier"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Moretum",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Motal peyniri",
+     "aliases": [
+      "Motal"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Munster cheese",
+     "aliases": [
+      "munster"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Nablus peyniri",
+     "aliases": [
+      "Nabulsi cheese"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Neufchâtel cheese",
+     "aliases": [
+      "neufchâtel"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Oaxaca cheese",
+     "aliases": [
+      "hebra cheese"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Obatzda",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Olomoucké tvarůžky",
+     "aliases": [
+      "Olomouc curd cheese"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Oscypek",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Ossau-Iraty",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Pag cheese",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Parenica",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Pasta filata",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Pecorino di Filiano",
+     "aliases": [
+      "Pecorino di Filiano PDO"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Pecorino sardo",
+     "aliases": [
+      "Pecorino Sardo PDO"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Pélardon",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Petit suisse",
+     "aliases": [
+      "Jourin"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Picodon",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "pizza peyniri",
+     "aliases": [
+      "pizza cheese"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Pont-l'Évêque cheese",
+     "aliases": [
+      "Pont-l'Évêque"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Port Salut",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Pouligny-Saint-Pierre cheese",
+     "aliases": [
+      "Pouligny-saint-pierre"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Provolone",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Queijo coalho",
+     "aliases": [
+      "Queijo de coalho"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Queijo de Azeitão",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Queijo de Nisa",
+     "aliases": [
+      "Nisa cheese"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Queijo do Pico",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Raclette du Valais",
+     "aliases": [
+      "Raclette"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Raschera",
+     "aliases": [
+      "Raschera PDO"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Reblochon",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Red Leicester",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Rocamadour cheese",
+     "aliases": [
+      "Rocamadour"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Roncal cheese",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Rumi cheese",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Sage Derby",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Saint Agur Blue",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Saint-Marcellin",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Saint-Paulin cheese",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Sainte-Maure de Touraine",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Schabziger",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Selles-sur-Cher cheese",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Serra da Estrela cheese",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Shropshire Blue",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sirene",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Smažený sýr",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Stracchino",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Stracciatella",
+     "aliases": [
+      "stracciatella di bufala"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Sürke",
+     "aliases": [
+      "Shanklish"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sürülebilir peynir",
+     "aliases": [
+      "cheese spread"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Swiss cheeses",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Taleggio cheese",
+     "aliases": [
+      "Taleggio PDO"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Telemea",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Telli peynir",
+     "aliases": [
+      "string cheese"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tenili",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tetilla cheese",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Toma cheese",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Tome des Bauges",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Tomme",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tomme de Savoie",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Torta del Casar",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Trappista cheese",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Urda",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Vacherin Mont d'Or",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Valençay cheese",
+     "aliases": [
+      "Valençay"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Västerbotten cheese",
+     "aliases": [
+      "Västerbottenost cheese"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Vlašić peyniri",
+     "aliases": [
+      "Vlašić cheese",
+      "Travnik peyniri"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Wagasi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Washed-rind cheese",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Weisslacker",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Wensleydale cheese",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Zamorano cheese",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Abhaz peyniri",
+     "aliases": [
+      "Abkhazian cheese"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Füme çerkes peyniri",
+     "aliases": [
+      "Circassian smoked cheese"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "İzmir tulum peyniri",
+     "aliases": [
+      "İzmir tulum cheese"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Künefe peyniri",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Provel",
+     "aliases": [
+      "Provel cheese"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Queijo prato",
+     "aliases": [
+      "Queijo prata"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Saganaki peyniri",
+     "aliases": [
+      "Saganaki cheese"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tomas peyniri",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "question-model"
+     }
+    }
+   ]
   }
  ]
 }

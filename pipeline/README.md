@@ -91,7 +91,7 @@ Write `questions/<id>.json`. Here is the whole Pixar question:
   - `&` → `ve` / `and`;
   - subtitle variants;
   - `aliasChecks`: which alias-quality checks run (see *Alias quality* below).
-- `origin` (`tr` / `intl`) tags the question for the 55/45 round mix. The round scheduler enforces the mix; this pipeline does not.
+- `origin` (`tr` / `intl`) tags the question's content origin. The round mix is now 35% Turkish / 35% international / 30% everyday (decision D8, `pilot/product-decisions.md`); bank questions carry it as `meta.contentScope`. The round scheduler (Task 7) enforces the mix; this pipeline does not.
 - `bankQuestionId` links an existing bank question. Its answers are linked to entities and reported, never changed.
 
 Wikidata sources also take two discovery filters, applied in the query itself:

@@ -1,0 +1,62 @@
+{
+  "id": "dunya-yunan-tanri",
+  "bankQuestionId": null,
+  "newQuestion": true,
+  "batch": "intl-v1",
+  "prompt": "Bir Yunan mitolojisi tanrısı ya da tanrıçası söyle.",
+  "category": "dunya",
+  "origin": "intl",
+  "setType": "curated",
+  "pattern": "deity",
+  "profile": "character",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-greek-deity-trwiki",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: Yunan tanrısı/tanrıçası (Q22989102 örneği) (Türkçe Vikipedi maddesi olanlar)",
+      "match": [
+        {
+          "p": "P31",
+          "via": {
+            "p": "P279*",
+            "v": "Q22989102"
+          }
+        }
+      ],
+      "requireArticle": "trwiki"
+    },
+    {
+      "id": "wd-greek-deity-sl25",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: Yunan tanrısı/tanrıçası (Q22989102 örneği) (en az 25 Vikipedi dilinde maddesi olanlar)",
+      "match": [
+        {
+          "p": "P31",
+          "via": {
+            "p": "P279*",
+            "v": "Q22989102"
+          }
+        }
+      ],
+      "minSitelinks": 25
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": []
+}

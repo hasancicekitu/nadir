@@ -1,0 +1,51 @@
+{
+  "id": "dij-tr-youtuber",
+  "bankQuestionId": null,
+  "newQuestion": true,
+  "batch": "intl-v1",
+  "prompt": "Türk bir YouTuber ya da internet fenomeni söyle.",
+  "category": "dijital",
+  "origin": "tr",
+  "setType": "curated",
+  "pattern": "nation-person",
+  "profile": "person",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-tr-youtuber",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: Türk vatandaşı (P27 = Q43), mesleği YouTuber, influencer, TikToker ya da yayıncı (P106)",
+      "match": [
+        {
+          "p": "P27",
+          "v": "Q43"
+        },
+        {
+          "p": "P106",
+          "values": [
+            "Q17125263",
+            "Q2906862",
+            "Q94791573",
+            "Q50279140",
+            "Q57414145"
+          ]
+        }
+      ]
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": []
+}

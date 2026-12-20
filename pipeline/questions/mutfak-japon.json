@@ -1,0 +1,111 @@
+{
+  "id": "mutfak-japon",
+  "bankQuestionId": null,
+  "newQuestion": true,
+  "batch": "intl-v1",
+  "prompt": "Bir Japon yemeği söyle.",
+  "category": "mutfak",
+  "origin": "intl",
+  "setType": "curated",
+  "pattern": "origin-dish",
+  "profile": "dish",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-japanese-dish-trwiki",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: yemek (Q746549 örneği ya da alt sınıfı), menşei Japonya (P495 = Q17) (Türkçe Vikipedi maddesi olanlar)",
+      "match": [
+        {
+          "p": "P31|P279",
+          "via": {
+            "p": "P279*",
+            "v": "Q746549"
+          }
+        },
+        {
+          "p": "P495",
+          "v": "Q17"
+        }
+      ],
+      "requireArticle": "trwiki"
+    },
+    {
+      "id": "wd-japanese-dish-sl12",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: yemek (Q746549 örneği ya da alt sınıfı), menşei Japonya (P495 = Q17) (en az 12 Vikipedi dilinde maddesi olanlar)",
+      "match": [
+        {
+          "p": "P31|P279",
+          "via": {
+            "p": "P279*",
+            "v": "Q746549"
+          }
+        },
+        {
+          "p": "P495",
+          "v": "Q17"
+        }
+      ],
+      "minSitelinks": 12
+    },
+    {
+      "id": "wd-japanese-cuisine-trwiki",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: mutfağı (P2012) Japon mutfağı (Q234138) (Türkçe Vikipedi maddesi olanlar)",
+      "match": [
+        {
+          "p": "P2012",
+          "v": "Q234138"
+        }
+      ],
+      "requireArticle": "trwiki"
+    },
+    {
+      "id": "wd-japanese-cuisine-sl12",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: mutfağı (P2012) Japon mutfağı (Q234138) (en az 12 Vikipedi dilinde maddesi olanlar)",
+      "match": [
+        {
+          "p": "P2012",
+          "v": "Q234138"
+        }
+      ],
+      "minSitelinks": 12
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": [],
+  "names": {
+    "display": [
+      "trwiki",
+      "tr",
+      "enwiki",
+      "en"
+    ],
+    "aliases": [
+      "en",
+      "enwiki",
+      "tr-aliases"
+    ]
+  }
+}

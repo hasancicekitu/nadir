@@ -1,34 +1,679 @@
 {
- "note": "Staging QC decisions (Task 5.1). Owner review 2026-12-20: the five removals are approved for the staging bank; the flagged (ambiguous) entries stay in staging with their review flags; nothing here approves production publication. incorrect: kept out of the staging bank (pending, reason qc-incorrect). ambiguous: stays in the staging bank, listed in staging/meta/review.json. display: the staging answer shows the Turkish title; the old display stays an alias. Production data/ is not affected.",
- "incorrect": [
-  { "questionId": "gun-universite", "text": "Ankara Sosyal Bilimler Üniversitesi Kuzey Kıbrıs Kampüsü", "reason": "a campus, not a university; and it is in Northern Cyprus, not in Türkiye" },
-  { "questionId": "gun-universite", "text": "Marmara Üniversitesi İktisadi ve İdari Bilimler Fakültesi", "reason": "a faculty of Marmara Üniversitesi, not a separate university" },
-  { "questionId": "gun-universite", "text": "İstanbul Üniversitesi Devlet Konservatuvarı", "reason": "a unit of İstanbul Üniversitesi, not a separate university" },
-  { "questionId": "muz-rock", "text": "Ahmet Ertegün", "reason": "record company founder and producer (Atlantic Records), not a rock band or rock musician" },
-  { "questionId": "tarih-antlasma", "text": "Tophane Elçiler Konferansı", "reason": "a conference (1876–77) that produced no treaty" }
- ],
- "ambiguous": [
-  { "questionId": "gun-kanal", "text": "Cartoon Network", "reason": "international channel with a Turkish feed: is it a Turkish channel?" },
-  { "questionId": "gun-kanal", "text": "Disney Channel", "reason": "international channel with a Turkish feed" },
-  { "questionId": "gun-kanal", "text": "Disney Jr.", "reason": "international channel with a Turkish feed" },
-  { "questionId": "gun-kanal", "text": "Eurosport 1", "reason": "international channel with a Turkish feed" },
-  { "questionId": "gun-kanal", "text": "Eurosport 2", "reason": "international channel" },
-  { "questionId": "gun-kanal", "text": "Eurosport News", "reason": "international channel" },
-  { "questionId": "gun-kanal", "text": "FX", "reason": "international brand; the Turkish FX channel has closed" },
-  { "questionId": "spor-hoca", "text": "Murat Yakın", "reason": "Swiss coach of Turkish origin (dual citizenship in Wikidata)" },
-  { "questionId": "spor-hoca", "text": "Eren Derdiyok", "reason": "known as a player; coaching career unclear" },
-  { "questionId": "spor-hoca", "text": "Didier Six", "reason": "French; Wikidata lists only French citizenship (Turkish name Dündar Siz)" },
-  { "questionId": "muz-pop", "text": "Emina Jahović", "reason": "Serbian singer living in Türkiye (dual citizenship in Wikidata)" },
-  { "questionId": "muz-rock", "text": "Nilüfer Yanya", "reason": "British musician of Turkish descent" },
-  { "questionId": "muz-rock", "text": "Altın Gün", "reason": "band from the Netherlands that plays Turkish psychedelic rock" },
-  { "questionId": "tarih-antlasma", "text": "Règlement Organique", "reason": "Mount Lebanon statute (1861); French name, no Turkish title" },
-  { "questionId": "tarih-antlasma", "text": "Karadeniz Tahıl Girişimi", "reason": "an initiative/agreement, not a classic treaty" },
-  { "questionId": "tarih-antlasma", "text": "MARPOL", "reason": "multilateral convention known by its acronym" },
-  { "questionId": "tarih-savas", "text": "Sakız Adası açıklarında Osmanlı amiral gemisinin yakılması", "reason": "a naval incident, not a battle; very long name" },
-  { "questionId": "tarih-savas", "text": "Köprü Faciası", "reason": "a disaster rather than a battle?" },
-  { "questionId": "tarih-savas", "text": "İpsara'nın İmha Edilmesi", "reason": "a destruction/massacre rather than a battle?" }
- ],
- "display": [
-  { "questionId": "tarih-antlasma", "text": "Apostille Convention", "display": "Yabancı Resmî Belgelerin Tasdiki Mecburiyetinin Kaldırılması Sözleşmesi", "reason": "English display while Wikidata and Turkish Wikipedia have the Turkish title" }
- ]
+  "note": "Staging QC decisions (Task 5.1). Owner review 2026-12-20: the five removals are approved for the staging bank; the flagged (ambiguous) entries stay in staging with their review flags; nothing here approves production publication. incorrect: kept out of the staging bank (pending, reason qc-incorrect). ambiguous: stays in the staging bank, listed in staging/meta/review.json. display: the staging answer shows the Turkish title; the old display stays an alias. Production data/ is not affected.",
+  "incorrect": [
+    {
+      "questionId": "gun-universite",
+      "text": "Ankara Sosyal Bilimler Üniversitesi Kuzey Kıbrıs Kampüsü",
+      "reason": "a campus, not a university; and it is in Northern Cyprus, not in Türkiye"
+    },
+    {
+      "questionId": "gun-universite",
+      "text": "Marmara Üniversitesi İktisadi ve İdari Bilimler Fakültesi",
+      "reason": "a faculty of Marmara Üniversitesi, not a separate university"
+    },
+    {
+      "questionId": "gun-universite",
+      "text": "İstanbul Üniversitesi Devlet Konservatuvarı",
+      "reason": "a unit of İstanbul Üniversitesi, not a separate university"
+    },
+    {
+      "questionId": "muz-rock",
+      "text": "Ahmet Ertegün",
+      "reason": "record company founder and producer (Atlantic Records), not a rock band or rock musician"
+    },
+    {
+      "questionId": "tarih-antlasma",
+      "text": "Tophane Elçiler Konferansı",
+      "reason": "a conference (1876–77) that produced no treaty"
+    },
+    {
+      "questionId": "dij-platform",
+      "text": "CAM4",
+      "reason": "adult webcam / adult content site: not suitable for a social party game",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "dij-platform",
+      "text": "LiveJasmin",
+      "reason": "adult webcam / adult content site: not suitable for a social party game",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "dij-platform",
+      "text": "MyFreeCams",
+      "reason": "adult webcam / adult content site: not suitable for a social party game",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "dij-platform",
+      "text": "BongaCams",
+      "reason": "adult webcam / adult content site: not suitable for a social party game",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "dij-platform",
+      "text": "CamSoda",
+      "reason": "adult webcam / adult content site: not suitable for a social party game",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "dij-platform",
+      "text": "Stripchat",
+      "reason": "adult webcam / adult content site: not suitable for a social party game",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "dij-platform",
+      "text": "ManyVids",
+      "reason": "adult webcam / adult content site: not suitable for a social party game",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "dij-platform",
+      "text": "Asia Television",
+      "reason": "a television channel, not a streaming platform",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "dij-platform",
+      "text": "Boomerang",
+      "reason": "a television channel, not a streaming platform",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "dij-platform",
+      "text": "Android TV",
+      "reason": "an operating system / a production studio, not a streaming platform",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "dij-platform",
+      "text": "YouTube Space",
+      "reason": "an operating system / a production studio, not a streaming platform",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "dij-mesajlasma",
+      "text": "Mozilla Thunderbird",
+      "reason": "an e-mail client, not a messaging app",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "dij-mesajlasma",
+      "text": "SeaMonkey",
+      "reason": "an internet suite (browser + mail), not a messaging app",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "dij-mesajlasma",
+      "text": "Shareaza",
+      "reason": "a peer-to-peer file-sharing client",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "dij-mesajlasma",
+      "text": "Tinder",
+      "reason": "a dating app, not a messaging app",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "dij-mesajlasma",
+      "text": "Facebook Dating",
+      "reason": "a dating app, not a messaging app",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "dij-mesajlasma",
+      "text": "Raya",
+      "reason": "a dating app, not a messaging app",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "dij-sosyal-medya",
+      "text": "Zotero",
+      "reason": "a reference manager, not a social media platform",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "dij-sosyal-medya",
+      "text": "Mendeley",
+      "reason": "a reference manager, not a social media platform",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "dij-sosyal-medya",
+      "text": "MusicBrainz",
+      "reason": "a reference database, not a social media platform",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "dij-sosyal-medya",
+      "text": "Discogs",
+      "reason": "a reference database, not a social media platform",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "dij-sosyal-medya",
+      "text": "MobyGames",
+      "reason": "a reference database, not a social media platform",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "dij-sosyal-medya",
+      "text": "WhoSampled",
+      "reason": "a reference database, not a social media platform",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "dij-sosyal-medya",
+      "text": "Hyphanet",
+      "reason": "a network / protocol, not a social media platform",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "dij-sosyal-medya",
+      "text": "Matrix",
+      "reason": "a network / protocol, not a social media platform",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "dij-sosyal-medya",
+      "text": "Nexus Mods",
+      "reason": "a game-mod host, not a social media platform",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "dij-sosyal-medya",
+      "text": "Pasporta Servo",
+      "reason": "a niche community site unknown as social media (hospitality list / directory / ad campaign)",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "dij-sosyal-medya",
+      "text": "Wiser.org",
+      "reason": "a niche community site unknown as social media (hospitality list / directory / ad campaign)",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "dij-sosyal-medya",
+      "text": "Joga Bonito",
+      "reason": "a niche community site unknown as social media (hospitality list / directory / ad campaign)",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "marka-cikolata",
+      "text": "Çikolata dükkânı",
+      "reason": "a generic concept (chocolate shop / chocolatier), not a brand",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "marka-cikolata",
+      "text": "Çikolatacı",
+      "reason": "a generic concept (chocolate shop / chocolatier), not a brand",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "mutfak-dunya-tatli",
+      "text": "Beypazarı kurusu",
+      "reason": "a Turkish dessert: the question excludes Turkish desserts",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "dunya-muze",
+      "text": "Amerika Birleşik Devletleri Kara Harp Okulu",
+      "reason": "a military academy (has a museum), not a world-famous museum",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "dunya-muze",
+      "text": "Avustralya Millî Kütüphanesi",
+      "reason": "a national library, not a museum",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "dunya-muze",
+      "text": "Zürich Zoologischer Garten",
+      "reason": "a zoo, not a museum",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    }
+  ],
+  "ambiguous": [
+    {
+      "questionId": "gun-kanal",
+      "text": "Cartoon Network",
+      "reason": "international channel with a Turkish feed: is it a Turkish channel?"
+    },
+    {
+      "questionId": "gun-kanal",
+      "text": "Disney Channel",
+      "reason": "international channel with a Turkish feed"
+    },
+    {
+      "questionId": "gun-kanal",
+      "text": "Disney Jr.",
+      "reason": "international channel with a Turkish feed"
+    },
+    {
+      "questionId": "gun-kanal",
+      "text": "Eurosport 1",
+      "reason": "international channel with a Turkish feed"
+    },
+    {
+      "questionId": "gun-kanal",
+      "text": "Eurosport 2",
+      "reason": "international channel"
+    },
+    {
+      "questionId": "gun-kanal",
+      "text": "Eurosport News",
+      "reason": "international channel"
+    },
+    {
+      "questionId": "gun-kanal",
+      "text": "FX",
+      "reason": "international brand; the Turkish FX channel has closed"
+    },
+    {
+      "questionId": "spor-hoca",
+      "text": "Murat Yakın",
+      "reason": "Swiss coach of Turkish origin (dual citizenship in Wikidata)"
+    },
+    {
+      "questionId": "spor-hoca",
+      "text": "Eren Derdiyok",
+      "reason": "known as a player; coaching career unclear"
+    },
+    {
+      "questionId": "spor-hoca",
+      "text": "Didier Six",
+      "reason": "French; Wikidata lists only French citizenship (Turkish name Dündar Siz)"
+    },
+    {
+      "questionId": "muz-pop",
+      "text": "Emina Jahović",
+      "reason": "Serbian singer living in Türkiye (dual citizenship in Wikidata)"
+    },
+    {
+      "questionId": "muz-rock",
+      "text": "Nilüfer Yanya",
+      "reason": "British musician of Turkish descent"
+    },
+    {
+      "questionId": "muz-rock",
+      "text": "Altın Gün",
+      "reason": "band from the Netherlands that plays Turkish psychedelic rock"
+    },
+    {
+      "questionId": "tarih-antlasma",
+      "text": "Règlement Organique",
+      "reason": "Mount Lebanon statute (1861); French name, no Turkish title"
+    },
+    {
+      "questionId": "tarih-antlasma",
+      "text": "Karadeniz Tahıl Girişimi",
+      "reason": "an initiative/agreement, not a classic treaty"
+    },
+    {
+      "questionId": "tarih-antlasma",
+      "text": "MARPOL",
+      "reason": "multilateral convention known by its acronym"
+    },
+    {
+      "questionId": "tarih-savas",
+      "text": "Sakız Adası açıklarında Osmanlı amiral gemisinin yakılması",
+      "reason": "a naval incident, not a battle; very long name"
+    },
+    {
+      "questionId": "tarih-savas",
+      "text": "Köprü Faciası",
+      "reason": "a disaster rather than a battle?"
+    },
+    {
+      "questionId": "tarih-savas",
+      "text": "İpsara'nın İmha Edilmesi",
+      "reason": "a destruction/massacre rather than a battle?"
+    },
+    {
+      "questionId": "dij-yabanci-youtuber",
+      "text": "Aleksey Navalni",
+      "reason": "has a YouTube channel but is famous for something else; the tier follows general fame (Yüzey) although few players would give this answer",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "dij-yabanci-youtuber",
+      "text": "Anatoly Kashpirovsky",
+      "reason": "has a YouTube channel but is famous for something else; the tier follows general fame (Yüzey) although few players would give this answer",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "dij-yabanci-youtuber",
+      "text": "Brian May",
+      "reason": "has a YouTube channel but is famous for something else; the tier follows general fame (Yüzey) although few players would give this answer",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "dij-yabanci-youtuber",
+      "text": "Alessia Cara",
+      "reason": "has a YouTube channel but is famous for something else; the tier follows general fame (Yüzey) although few players would give this answer",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "muz-dj",
+      "text": "Bob Dylan",
+      "reason": "Wikidata occupation disc jockey (radio show); not a DJ in the club sense",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "oyun-mk",
+      "text": "Joker",
+      "reason": "guest character (Mortal Kombat vs. DC Universe / MK11); tier follows general fame",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "oyun-mk",
+      "text": "Superman",
+      "reason": "guest character (Mortal Kombat vs. DC Universe / MK11); tier follows general fame",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    }
+  ],
+  "display": [
+    {
+      "questionId": "tarih-antlasma",
+      "text": "Apostille Convention",
+      "display": "Yabancı Resmî Belgelerin Tasdiki Mecburiyetinin Kaldırılması Sözleşmesi",
+      "reason": "English display while Wikidata and Turkish Wikipedia have the Turkish title"
+    }
+  ],
+  "aliases": [
+    {
+      "questionId": "spor-ucl-kulup",
+      "text": "Paris Saint-Germain FC",
+      "add": [
+        "PSG"
+      ],
+      "reason": "common abbreviation",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "spor-ucl-kulup",
+      "text": "Olympique de Marseille",
+      "add": [
+        "Marsilya",
+        "Marseille"
+      ],
+      "reason": "Turkish / French city name used for the club",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "spor-avrupa-kulup",
+      "text": "Paris Saint-Germain FC",
+      "add": [
+        "PSG"
+      ],
+      "reason": "common abbreviation",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "spor-avrupa-kulup",
+      "text": "Olympique de Marseille",
+      "add": [
+        "Marsilya",
+        "Marseille"
+      ],
+      "reason": "Turkish / French city name used for the club",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "sin-disney",
+      "text": "Pamuk Prenses ve Yedi Cüceler",
+      "add": [
+        "Pamuk Prenses",
+        "Snow White"
+      ],
+      "reason": "short title players use",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "muz-abd-rapci",
+      "text": "Tupac Shakur",
+      "add": [
+        "Tupac",
+        "2Pac"
+      ],
+      "reason": "stage name",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "dij-mobil-oyun",
+      "text": "Candy Crush Saga",
+      "add": [
+        "Candy Crush"
+      ],
+      "reason": "short title",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "dij-tarayici",
+      "text": "Google Chrome",
+      "add": [
+        "Chrome"
+      ],
+      "reason": "short name",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "dij-tarayici",
+      "text": "Mozilla Firefox",
+      "add": [
+        "Firefox"
+      ],
+      "reason": "short name",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "dij-mesajlasma",
+      "text": "Windows Live Messenger",
+      "add": [
+        "MSN"
+      ],
+      "reason": "the name Turkish users knew it by",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "dunya-muze",
+      "text": "Metropoliten Sanat Müzesi",
+      "add": [
+        "Metropolitan"
+      ],
+      "reason": "short name",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "dunya-harika",
+      "text": "Keops Piramidi",
+      "add": [
+        "Mısır piramitleri",
+        "Giza piramitleri",
+        "Piramitler"
+      ],
+      "reason": "how players name the only surviving ancient wonder",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "oyun-seri",
+      "text": "Grand Theft Auto",
+      "add": [
+        "GTA"
+      ],
+      "reason": "abbreviation",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "oyun-gta",
+      "text": "Carl Johnson",
+      "add": [
+        "CJ"
+      ],
+      "reason": "in-game nickname",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "dunya-afrika-ulke",
+      "text": "Güney Afrika Cumhuriyeti",
+      "add": [
+        "Güney Afrika"
+      ],
+      "reason": "common name (the gazetteer knows it, so without an alias the answer was called wrong)",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "dunya-para-birimi",
+      "text": "Amerikan doları",
+      "add": [
+        "Dolar"
+      ],
+      "reason": "in Turkish everyday use “dolar” means the US dollar",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "mutfak-kahve",
+      "text": "Caffè Americano",
+      "add": [
+        "Americano",
+        "Amerikano"
+      ],
+      "reason": "short name",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "marka-enerji-icecegi",
+      "text": "Monster Energy",
+      "add": [
+        "Monster"
+      ],
+      "reason": "brand name",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "oyun-konsol",
+      "text": "Mega Drive",
+      "add": [
+        "Sega Mega Drive"
+      ],
+      "reason": "full name",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "dij-mesajlasma",
+      "text": "Facebook Messenger",
+      "add": [
+        "Messenger"
+      ],
+      "reason": "short name",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "sin-marvel",
+      "text": "Demir Adam",
+      "add": [
+        "Tony Stark"
+      ],
+      "reason": "the hero’s civilian name, which players also type",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "sin-marvel",
+      "text": "Örümcek Adam",
+      "add": [
+        "Peter Parker"
+      ],
+      "reason": "the hero’s civilian name, which players also type",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "sin-marvel",
+      "text": "Kaptan Amerika",
+      "add": [
+        "Steve Rogers",
+        "Captain America"
+      ],
+      "reason": "the hero’s civilian name, which players also type",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    },
+    {
+      "questionId": "sin-marvel",
+      "text": "Hulk",
+      "add": [
+        "Bruce Banner"
+      ],
+      "reason": "the hero’s civilian name, which players also type",
+      "task": "6A",
+      "review": "staging-approved 2026-12-20; not approved for production"
+    }
+  ]
 }

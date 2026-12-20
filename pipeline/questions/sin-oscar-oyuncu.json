@@ -1,0 +1,47 @@
+{
+  "id": "sin-oscar-oyuncu",
+  "bankQuestionId": null,
+  "newQuestion": true,
+  "batch": "intl-v1",
+  "prompt": "Oyunculuk dalında Oscar kazanmış bir oyuncu söyle.",
+  "category": "sinema",
+  "origin": "intl",
+  "setType": "curated",
+  "pattern": "award-person",
+  "profile": "person",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-oscar-acting",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: aldığı ödül (P166) En İyi Erkek/Kadın Oyuncu ya da Yardımcı Erkek/Kadın Oyuncu Oscar’ı",
+      "match": [
+        {
+          "p": "P166",
+          "values": [
+            "Q103916",
+            "Q103618",
+            "Q106291",
+            "Q106301"
+          ],
+          "capture": "awards"
+        }
+      ]
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": []
+}

@@ -6,6 +6,7 @@ import { fileURLToPath } from 'node:url';
 import { answerKeys, createMatcher, editDistance } from '../src/core/match.js';
 import { tierFor } from '../src/core/scoring.js';
 import { TIERS } from '../src/config.js';
+import { checkQuestionMeta } from './stage-new.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DATA = path.join(root, 'data');
@@ -18,6 +19,11 @@ export const RULES = {
   maxPatternUses: 6,
   targetClosedShare: 0.6, // a goal, reported as a warning
 };
+// A staging bank with NEW questions (Task 6A, manifest.newQuestions) is not shaped like the
+// production bank yet: categories hold more questions and a template (pattern) such as "brand"
+// serves a whole new category. Everything else is checked exactly as in production.
+const RULES_PROD = RULES;
+export const STAGING_RULES = { ...RULES, perCategory: [5, 30], maxPatternUses: 12 };
 
 /** dir: a bank directory in the data/ layout (default: the production bank). */
 export async function loadBank(dir = DATA) {
@@ -33,6 +39,7 @@ export async function loadBank(dir = DATA) {
 }
 
 export function checkBank({ manifest, questions, gazetteer }) {
+  const RULES = manifest.staging && manifest.newQuestions ? STAGING_RULES : RULES_PROD;
   const errors = [];
   const warnings = [];
   const info = [];
@@ -72,6 +79,8 @@ export function checkBank({ manifest, questions, gazetteer }) {
       tierCount.set(tierFor(a.pop).id, tierCount.get(tierFor(a.pop).id) + 1);
     }
     if (sum > 100.01) err(q, `pop sum ${sum.toFixed(2)} > 100`);
+    // new questions (staging) carry their metadata block (Task 6A §6)
+    if (q.meta) for (const e of checkQuestionMeta(q)) err(null, e);
 
     // No spelling may reach two different answers.
     const owner = new Map();

@@ -1,0 +1,56 @@
+{
+  "id": "spor-f1-pilot",
+  "bankQuestionId": null,
+  "newQuestion": true,
+  "batch": "intl-v1",
+  "prompt": "Formula 1’de yarışmış bir pilot söyle.",
+  "category": "spor",
+  "origin": "intl",
+  "setType": "curated",
+  "pattern": "sport-athlete",
+  "profile": "person",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-f1-driver-trwiki",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: mesleği Formula 1 pilotu (P106 = Q10841764) (Türkçe Vikipedi maddesi olanlar)",
+      "match": [
+        {
+          "p": "P106",
+          "v": "Q10841764"
+        }
+      ],
+      "requireArticle": "trwiki"
+    },
+    {
+      "id": "wd-f1-driver-sl30",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: mesleği Formula 1 pilotu (P106 = Q10841764) (en az 30 Vikipedi dilinde maddesi olanlar)",
+      "match": [
+        {
+          "p": "P106",
+          "v": "Q10841764"
+        }
+      ],
+      "minSitelinks": 30
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": []
+}

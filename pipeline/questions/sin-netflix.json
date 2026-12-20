@@ -1,0 +1,81 @@
+{
+  "id": "sin-netflix",
+  "bankQuestionId": null,
+  "newQuestion": true,
+  "batch": "intl-v1",
+  "prompt": "Bir Netflix orijinal dizisi söyle.",
+  "category": "sinema",
+  "origin": "intl",
+  "setType": "curated",
+  "pattern": "platform-series",
+  "profile": "work",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-netflix-trwiki",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: televizyon dizisi (Q5398426), ilk yayınlandığı kanal/platform (P449) Netflix (Q907311) (Türkçe Vikipedi maddesi olanlar)",
+      "match": [
+        {
+          "p": "P31",
+          "via": {
+            "p": "P279*",
+            "v": "Q5398426"
+          }
+        },
+        {
+          "p": "P449",
+          "v": "Q907311"
+        }
+      ],
+      "requireArticle": "trwiki"
+    },
+    {
+      "id": "wd-netflix-sl25",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: televizyon dizisi (Q5398426), ilk yayınlandığı kanal/platform (P449) Netflix (Q907311) (en az 25 Vikipedi dilinde maddesi olanlar)",
+      "match": [
+        {
+          "p": "P31",
+          "via": {
+            "p": "P279*",
+            "v": "Q5398426"
+          }
+        },
+        {
+          "p": "P449",
+          "v": "Q907311"
+        }
+      ],
+      "minSitelinks": 25
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": [
+    {
+      "id": "is-series",
+      "rule": "isa",
+      "any": [
+        "tvSeries"
+      ],
+      "onFail": "reject",
+      "onMissing": "review",
+      "label": "Dizi"
+    }
+  ]
+}

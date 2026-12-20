@@ -1,0 +1,10781 @@
+{
+ "category": "dunya",
+ "questions": [
+  {
+   "id": "dunya-avrupa-baskent",
+   "prompt": "Bir Avrupa ülkesinin başkentini söyle.",
+   "setType": "closed",
+   "pattern": "capital",
+   "popSource": "estimate",
+   "meta": {
+    "contentScope": "international",
+    "category": "dunya",
+    "subcategory": "coğrafya",
+    "questionType": "closed",
+    "timeSensitivity": {
+     "kind": "changes",
+     "cutoff": "2026-12-20",
+     "note": "başkent ya da devlet değişirse"
+    },
+    "verificationStatus": "reference-verified",
+    "sourceReferences": [
+     "Wikidata: kıtası (P30) Avrupa olan egemen bir devletin (Q3624078) başkenti (P36)",
+     "Wikidata: kıtası (P30) Asya olan egemen bir devletin başkenti (yalnızca referanstaki kıtalararası devletler için: Erivan, Bakü, Tiflis …)"
+    ],
+    "lastVerified": "2026-12-20",
+    "relatedTopics": [
+     "dunya-asya-ulke"
+    ],
+    "reference": {
+     "source": "Avrupa devletlerinin başkentleri (BM üyeleri, Vatikan, Kosova ve kıtalararası devletler; editör derlemesi)",
+     "asOf": "2026-12-20",
+     "size": 51,
+     "missing": 0
+    }
+   },
+   "answers": [
+    {
+     "text": "Amsterdam",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Andorra la Vella",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ankara",
+     "aliases": [
+      "Ankara, Türkiye"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Astana",
+     "aliases": [
+      "Akmola",
+      "Nur-Sultan"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Atina",
+     "aliases": [
+      "Athens"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Bakü",
+     "aliases": [
+      "Rüzgarlar şehri"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Belgrad",
+     "aliases": [
+      "Belgrade"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Berlin",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Bern",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Bratislava",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Brüksel Şehri",
+     "aliases": [
+      "Brussel-stad",
+      "Brüksel",
+      "Stad Brussel",
+      "Stadt Brüssel",
+      "Ville de Bruxelles",
+      "Brussels"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Budapeşte",
+     "aliases": [
+      "Budapest"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Bükreş",
+     "aliases": [
+      "Bükreş, Romanya",
+      "Doğunun Paris'i",
+      "Küçük Paris",
+      "Bucharest"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Dublin",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Erivan",
+     "aliases": [
+      "Revan",
+      "Yerevan"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Helsinki",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kiev",
+     "aliases": [
+      "Kyiv"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kişinev",
+     "aliases": [
+      "Chişinău",
+      "Kişineu"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kopenhag",
+     "aliases": [
+      "Copenhagen"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Lefkoşa",
+     "aliases": [
+      "Nicosia"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Lizbon",
+     "aliases": [
+      "Lisbon"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ljubljana",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Londra",
+     "aliases": [
+      "London"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Lüksemburg",
+     "aliases": [
+      "LU0304",
+      "Luxembourg",
+      "Luxemburg",
+      "Lëtzebuerg",
+      "Lüksemburg Şehri"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Madrid",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Minsk",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Monako",
+     "aliases": [
+      "Monako Prensliği",
+      "Monaco"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Moskova",
+     "aliases": [
+      "Moskof",
+      "Moscow"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Oslo",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Paris",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Podgorica",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Prag",
+     "aliases": [
+      "Prague"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Priştine",
+     "aliases": [
+      "Pazar-ı Priştine",
+      "Piriştina",
+      "Prishtina",
+      "Pristina"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Reykjavík",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Riga",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Roma",
+     "aliases": [
+      "Rome"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "San Marino",
+     "aliases": [
+      "San Marino Şehri"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Saraybosna",
+     "aliases": [
+      "Sarajevo"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sofya",
+     "aliases": [
+      "Sofia"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Stockholm",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tallinn",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tiflis",
+     "aliases": [
+      "Tbilisi"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tiran, Arnavutluk",
+     "aliases": [
+      "Tirana"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Üsküp",
+     "aliases": [
+      "Skopje"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Vaduz",
+     "aliases": [
+      "Vaduz, Lihtenştayn"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Valletta",
+     "aliases": [
+      "Città Umilissima",
+      "Il-Belt Valetta",
+      "La Valleta",
+      "Malta'nın başkenti"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Varşova",
+     "aliases": [
+      "Warsaw"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Vatikan",
+     "aliases": [
+      "Vatican City"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Vilnius",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Viyana",
+     "aliases": [
+      "Viyana, Avusturya",
+      "Vienna"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Zagreb",
+     "aliases": [
+      "Garabiya"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dunya-asya-ulke",
+   "prompt": "Bir Asya ülkesi söyle.",
+   "setType": "closed",
+   "pattern": "continent-country",
+   "popSource": "estimate",
+   "meta": {
+    "contentScope": "international",
+    "category": "dunya",
+    "subcategory": "coğrafya",
+    "questionType": "closed",
+    "timeSensitivity": {
+     "kind": "changes",
+     "cutoff": "2026-12-20"
+    },
+    "verificationStatus": "reference-verified",
+    "sourceReferences": [
+     "Wikidata: egemen devlet (Q3624078), kıtası (P30) Asya (Q48), feshedilmemiş"
+    ],
+    "lastVerified": "2026-12-20",
+    "relatedTopics": [
+     "dunya-afrika-ulke"
+    ],
+    "reference": {
+     "source": "Asya’daki BM üyesi devletler (kıtalararası devletler dahil), Filistin ve Tayvan (editör derlemesi)",
+     "asOf": "2026-12-20",
+     "size": 50,
+     "missing": 0
+    }
+   },
+   "answers": [
+    {
+     "text": "Afganistan",
+     "aliases": [
+      "af",
+      "Afghanistan"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Bahreyn",
+     "aliases": [
+      "Bahreyn Krallığı",
+      "Bahrain"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Bangladeş",
+     "aliases": [
+      "Bangladesh"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Bhutan",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Birleşik Arap Emirlikleri",
+     "aliases": [
+      "BAE",
+      "United Arab Emirates"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Brunei",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Çin",
+     "aliases": [
+      "People's Republic of China"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Doğu Timor",
+     "aliases": [
+      "Timor-Leste"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Endonezya",
+     "aliases": [
+      "Indonesia"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ermenistan",
+     "aliases": [
+      "Ermenistan Cumhuriyeti",
+      "Armenia"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Filipinler",
+     "aliases": [
+      "Philippines"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Filistin",
+     "aliases": [
+      "Filistin Devleti",
+      "Palestine"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Güney Kore",
+     "aliases": [
+      "G. Kore",
+      "Kore Cumhuriyeti",
+      "South Korea"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Gürcistan",
+     "aliases": [
+      "Georgia"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hindistan",
+     "aliases": [
+      "Bharat Ganarajya",
+      "Bharata",
+      "Bharatvarsh",
+      "Hindistan Cumhuriyeti",
+      "India"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Irak",
+     "aliases": [
+      "Iraq"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "İran",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "İsrail",
+     "aliases": [
+      "Siyonist devlet",
+      "İbrani devleti",
+      "İsrail Devleti",
+      "Israel"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Japonya",
+     "aliases": [
+      "Doğan Güneşin Ülkesi",
+      "Japonya Devleti",
+      "Japan"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kamboçya",
+     "aliases": [
+      "Cambodia"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Katar",
+     "aliases": [
+      "Qatar"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kıbrıs Cumhuriyeti",
+     "aliases": [
+      "Güney Kıbrıs",
+      "Güney Kıbrıs Rum Cumhuriyeti",
+      "Güney Kıbrıs Rum Yönetimi",
+      "Kıbrıs Rum Kesimi",
+      "Cyprus"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kuveyt",
+     "aliases": [
+      "Kuwait"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kuzey Kore",
+     "aliases": [
+      "Kore Demokratik Halk Cumhuriyeti",
+      "North Korea"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Laos",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Lübnan",
+     "aliases": [
+      "Lübnan Cumhuriyeti",
+      "lb",
+      "Lebanon"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Maldivler",
+     "aliases": [
+      "Maldives"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Malezya",
+     "aliases": [
+      "Malezya Federasyonu",
+      "Malaysia"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Moğolistan",
+     "aliases": [
+      "Mongolia"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Myanmar",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Nepal",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Pakistan",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Rusya",
+     "aliases": [
+      "Rusya Federasyonu",
+      "Russia"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Singapur",
+     "aliases": [
+      "Singapore"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sri Lanka",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Suriye",
+     "aliases": [
+      "Suriye Arap Cumhuriyeti",
+      "Syria"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Suudi Arabistan",
+     "aliases": [
+      "Arabistan",
+      "Suudi Arabistan Krallığı",
+      "Suudistan",
+      "Saudi Arabia"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tacikistan",
+     "aliases": [
+      "Tajikistan"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tayland",
+     "aliases": [
+      "Thailand"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tayvan",
+     "aliases": [
+      "ÇC",
+      "Çin Cumhuriyeti",
+      "Taiwan"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Türkiye",
+     "aliases": [
+      "Türkiye Cumhuriyeti",
+      "Turkey"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Umman",
+     "aliases": [
+      "Oman"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ürdün",
+     "aliases": [
+      "Jordan"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Vietnam",
+     "aliases": [
+      "Vietnam Sosyalist Cumhuriyeti"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Yemen",
+     "aliases": [
+      "Yemen Cum.",
+      "Yemen Cumhuriyeti",
+      "ye"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Azerbaycan",
+     "aliases": [
+      "Azerbaycan Cumhuriyeti",
+      "aze",
+      "Azerbaijan"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kazakistan",
+     "aliases": [
+      "Kazakhstan"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kırgızistan",
+     "aliases": [
+      "Kyrgyzstan"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Özbekistan",
+     "aliases": [
+      "Uzbekistan"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Türkmenistan",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dunya-afrika-ulke",
+   "prompt": "Bir Afrika ülkesi söyle.",
+   "setType": "closed",
+   "pattern": "continent-country",
+   "popSource": "estimate",
+   "meta": {
+    "contentScope": "international",
+    "category": "dunya",
+    "subcategory": "coğrafya",
+    "questionType": "closed",
+    "timeSensitivity": {
+     "kind": "changes",
+     "cutoff": "2026-12-20"
+    },
+    "verificationStatus": "reference-verified",
+    "sourceReferences": [
+     "Wikidata: egemen devlet (Q3624078), kıtası (P30) Afrika (Q15), feshedilmemiş"
+    ],
+    "lastVerified": "2026-12-20",
+    "relatedTopics": [
+     "dunya-asya-ulke"
+    ],
+    "reference": {
+     "source": "Afrika’daki 54 BM üyesi devlet",
+     "asOf": "2026-12-20",
+     "size": 54,
+     "missing": 0
+    }
+   },
+   "answers": [
+    {
+     "text": "Angola",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Benin",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Botsvana",
+     "aliases": [
+      "Botswana"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Burkina Faso",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Burundi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Cezayir",
+     "aliases": [
+      "Algeria"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Cibuti",
+     "aliases": [
+      "Djibouti"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Çad",
+     "aliases": [
+      "Çad Cumhuriyeti",
+      "Chad"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ekvator Ginesi",
+     "aliases": [
+      "Ekvatoral Gine",
+      "Equatorial Guinea"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Eritre",
+     "aliases": [
+      "Eritrea"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Esvatini",
+     "aliases": [
+      "Svaziland",
+      "Eswatini"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Etiyopya",
+     "aliases": [
+      "Ethiopia"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Fas",
+     "aliases": [
+      "Fas Krallığı",
+      "Morocco"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Fildişi Sahili",
+     "aliases": [
+      "Kotdivuar",
+      "Ivory Coast"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Gabon",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Gambiya",
+     "aliases": [
+      "The Gambia"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Gana",
+     "aliases": [
+      "Gana Cumhuriyeti",
+      "Ghana"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Gine",
+     "aliases": [
+      "Guinea"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Gine-Bissau",
+     "aliases": [
+      "Guinea-Bissau"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Güney Afrika Cumhuriyeti",
+     "aliases": [
+      "South Africa",
+      "Güney Afrika"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Güney Sudan",
+     "aliases": [
+      "South Sudan"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kamerun",
+     "aliases": [
+      "Cameroon"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kenya",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Komorlar",
+     "aliases": [
+      "Comoros"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kongo Cumhuriyeti",
+     "aliases": [
+      "Republic of the Congo"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kongo Demokratik Cumhuriyeti",
+     "aliases": [
+      "KDC",
+      "Kongo DC",
+      "Democratic Republic of the Congo"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Lesotho",
+     "aliases": [
+      "Lesotho Krallığı"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Liberya",
+     "aliases": [
+      "Liberia"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Libya",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Madagaskar",
+     "aliases": [
+      "Madagascar"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Malavi",
+     "aliases": [
+      "Malawi"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Mali",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Mauritius",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Mısır",
+     "aliases": [
+      "Egypt"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Moritanya",
+     "aliases": [
+      "Mauritania"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Mozambik",
+     "aliases": [
+      "Mozambique"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Namibya",
+     "aliases": [
+      "Namibia"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Nijer",
+     "aliases": [
+      "Niger"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Nijerya",
+     "aliases": [
+      "Nigeria"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Orta Afrika Cumhuriyeti",
+     "aliases": [
+      "Central African Republic"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ruanda",
+     "aliases": [
+      "Rwanda"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "São Tomé ve Príncipe",
+     "aliases": [
+      "São Tomé and Príncipe"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Senegal",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Seyşeller",
+     "aliases": [
+      "Seyşeller Cumhuriyeti",
+      "Seychelles"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sierra Leone",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Somali",
+     "aliases": [
+      "Somalia"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sudan",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tanzanya",
+     "aliases": [
+      "Tanzania"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Togo",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tunus",
+     "aliases": [
+      "Tunisia"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Uganda",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Yeşil Burun Adaları",
+     "aliases": [
+      "Cape Verde"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Zambiya",
+     "aliases": [
+      "Zambia"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Zimbabve",
+     "aliases": [
+      "Zimbabi",
+      "Zimbabwe"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dunya-harika",
+   "prompt": "Dünyanın Yedi Harikası’ndan birini söyle (antik ya da yeni yedi harika).",
+   "setType": "closed",
+   "pattern": "wonder",
+   "popSource": "estimate",
+   "meta": {
+    "contentScope": "international",
+    "category": "dunya",
+    "subcategory": "tarihi yapı",
+    "questionType": "closed",
+    "timeSensitivity": {
+     "kind": "permanent"
+    },
+    "verificationStatus": "reference-verified",
+    "sourceReferences": [
+     "Wikidata: parçası olduğu (P361) Antik Dünyanın Yedi Harikası (Q489772)",
+     "New7Wonders Vakfı’nın 2007’de açıkladığı Yeni Yedi Harika (editör listesi, Wikidata kimlikleriyle)"
+    ],
+    "lastVerified": "2026-12-20",
+    "relatedTopics": [
+     "yer-antik",
+     "yer-unesco"
+    ],
+    "reference": {
+     "source": "Antik Dünyanın Yedi Harikası (Philon/Antipatros) ve New7Wonders (2007)",
+     "asOf": "2007-07-07",
+     "size": 14,
+     "missing": 0
+    }
+   },
+   "answers": [
+    {
+     "text": "Artemis Tapınağı",
+     "aliases": [
+      "Artemision",
+      "Diana Tapınağı",
+      "Efes Artemis Tapınağı",
+      "Temple of Ephesian Artemis"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Babil'in Asma Bahçeleri",
+     "aliases": [
+      "Hanging Gardens of Babylon"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Chichén Itzá",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Çin Seddi",
+     "aliases": [
+      "Great Wall of China"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Halikarnas Mozolesi",
+     "aliases": [
+      "Bodrum Mausoleium Anıt Müzesi",
+      "Bodrum mozolesi",
+      "Halikarnas Mozelesi",
+      "Halikarnas Mozolesi Açıkhava Müzesi",
+      "Kral Mausoleus'un Mozolesi",
+      "Mausoleion",
+      "Mausoleum",
+      "Mausoleus'un Mozolesi",
+      "Maussoleion",
+      "Mausoleum at Halicarnassus",
+      "Bodrum Mausoleium Anıt",
+      "Halikarnas Mozolesi Açıkhava"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "İskenderiye Feneri",
+     "aliases": [
+      "Faros Feneri",
+      "Lighthouse of Alexandria"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Keops Piramidi",
+     "aliases": [
+      "Giza Piramidi",
+      "Keops Piramiti",
+      "Khufu Piramidi",
+      "Great Pyramid of Giza",
+      "Mısır piramitleri",
+      "Giza piramitleri",
+      "Piramitler"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kolezyum",
+     "aliases": [
+      "Colosseum"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kurtarıcı İsa",
+     "aliases": [
+      "Christo Redentor",
+      "Corcovado",
+      "Christ the Redeemer"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Machu Picchu",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Petra",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Rodos Heykeli",
+     "aliases": [
+      "Kolossos",
+      "Colossus of Rhodes"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tac Mahal",
+     "aliases": [
+      "Taj Mahal"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Zeus Heykeli",
+     "aliases": [
+      "Olimpos'taki Zeus Heykeli",
+      "Olympia'da Zeus Heykeli",
+      "Zeus'un heykeli",
+      "Statue of Zeus at Olympia"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dunya-yunan-tanri",
+   "prompt": "Bir Yunan mitolojisi tanrısı ya da tanrıçası söyle.",
+   "setType": "curated",
+   "pattern": "deity",
+   "popSource": "estimate",
+   "meta": {
+    "contentScope": "international",
+    "category": "dunya",
+    "subcategory": "mitoloji",
+    "questionType": "knowledge",
+    "timeSensitivity": {
+     "kind": "permanent"
+    },
+    "verificationStatus": "source-verified",
+    "sourceReferences": [
+     "Wikidata: Yunan tanrısı/tanrıçası (Q22989102 örneği) (Türkçe Vikipedi maddesi olanlar)",
+     "Wikidata: Yunan tanrısı/tanrıçası (Q22989102 örneği) (en az 25 Vikipedi dilinde maddesi olanlar)"
+    ],
+    "lastVerified": "2026-12-20",
+    "relatedTopics": [
+     "yer-antik"
+    ]
+   },
+   "answers": [
+    {
+     "text": "Adonis",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Aether",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Afrodit",
+     "aliases": [
+      "Aphrodite",
+      "Afrodite"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Amfitriti",
+     "aliases": [
+      "Amphitrite"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Apollon",
+     "aliases": [
+      "Apollo",
+      "Vulturus"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ares",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Artemis",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Asklepios",
+     "aliases": [
+      "Asclepius",
+      "Asklepion"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Athena",
+     "aliases": [
+      "Minerva"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Atlas",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Dafni",
+     "aliases": [
+      "Daphne"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Demeter",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Dionisos",
+     "aliases": [
+      "Dionysus",
+      "Baküs"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ehidna",
+     "aliases": [
+      "Echidna",
+      "Ekhinda"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Eos",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Epimetheus",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Erebos",
+     "aliases": [
+      "Erebus"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Eris",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Eros",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Foibe",
+     "aliases": [
+      "Phoebe"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Gaia",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hades",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Haribdis",
+     "aliases": [
+      "Charybdis"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Harmonia",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Haron",
+     "aliases": [
+      "Charon"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hebe",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hefaistos",
+     "aliases": [
+      "Hephaestus",
+      "Hephaistos",
+      "Hephaistus"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hekate",
+     "aliases": [
+      "Hecate"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Helios",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hemera",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hera",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Herakles",
+     "aliases": [
+      "Heracles",
+      "Hercules"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hermes",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hestia",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hiperion",
+     "aliases": [
+      "Hyperion"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hipnos",
+     "aliases": [
+      "Hypnos"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "İapetos",
+     "aliases": [
+      "Iapetus"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "İo",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "İris",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kalipso",
+     "aliases": [
+      "Calypso"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kaos",
+     "aliases": [
+      "Chaos"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kibele",
+     "aliases": [
+      "Cybele",
+      "Cibeles",
+      "Cybebe",
+      "Kuvava",
+      "Kybebe",
+      "Kybele",
+      "Matar Kubileya",
+      "Turrigera",
+      "Kubileya",
+      "Matar"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kirke",
+     "aliases": [
+      "Circe",
+      "Kirki"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Koios",
+     "aliases": [
+      "Coeus"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kriyus",
+     "aliases": [
+      "Kreios",
+      "Crius",
+      "Krios"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kronos",
+     "aliases": [
+      "Cronus",
+      "Chronos",
+      "Kronus"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Leto",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Metis",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Mnemosine",
+     "aliases": [
+      "Mnemosyne"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Nemesis",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Nereus",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Nike",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Niks",
+     "aliases": [
+      "Nyx",
+      "Nox"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Okeanos",
+     "aliases": [
+      "Oceanus"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Orion",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Pan",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Persefoni",
+     "aliases": [
+      "Persephone"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Perseus",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Pontus",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Poseidon",
+     "aliases": [
+      "Neptunus",
+      "Neptün",
+      "Posedon",
+      "Poseydon",
+      "Posiedon",
+      "Üç dişli yaba"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Prometheus",
+     "aliases": [
+      "Promete",
+      "Prometeus"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Rea",
+     "aliases": [
+      "Rhea"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Selene",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Skilla",
+     "aliases": [
+      "Scylla"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Stiks",
+     "aliases": [
+      "Styx"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tartaros",
+     "aliases": [
+      "Tartarus"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tethis",
+     "aliases": [
+      "Tethys"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Thanatos",
+     "aliases": [
+      "Tanatos"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Theia",
+     "aliases": [
+      "Basileia"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Themis",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tifon",
+     "aliases": [
+      "Typhon"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Triton",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Uranüs",
+     "aliases": [
+      "Uranos",
+      "Yunan tanrısı Uranüs",
+      "Yunan"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Zeus",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Adikia",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Agave",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Agdistis",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Aglaia",
+     "aliases": [
+      "Aglaea"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ahelous",
+     "aliases": [
+      "Achelous"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ahiroe",
+     "aliases": [
+      "Anchiroe",
+      "Achiroe"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ahlis",
+     "aliases": [
+      "Achlys"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Aiolos",
+     "aliases": [
+      "Aeolus"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Aion",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Akeso",
+     "aliases": [
+      "Aceso"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Alfios",
+     "aliases": [
+      "Alpheus"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Alkioneus",
+     "aliases": [
+      "Alcyoneus"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Amalthea",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ananke",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Anteros",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Apate",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Arethusa",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Aristaeus",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Asopus",
+     "aliases": [
+      "Asopos"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Astarte",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Asteria",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Astraea",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Astraios",
+     "aliases": [
+      "Astraeus"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ate",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Atropos",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Bia",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Boreas",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Britomartis",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Caïssa",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Deimos",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Dike",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Dione",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Doris",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Driope",
+     "aliases": [
+      "Dryope"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Egina",
+     "aliases": [
+      "Aegina",
+      "Aigina"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Eho",
+     "aliases": [
+      "Echo"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Eidyia",
+     "aliases": [
+      "Idyia"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Elektra",
+     "aliases": [
+      "Electra"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Elpis",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Enkelados",
+     "aliases": [
+      "Enceladus"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Enyo",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Eridanos",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ersa",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Eufrosine",
+     "aliases": [
+      "Euphrosyne"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Eunomia",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Euribia",
+     "aliases": [
+      "Eurybia",
+      "Eurybie"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Eurus",
+     "aliases": [
+      "Euros"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Eurynome",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Evridiki",
+     "aliases": [
+      "Eurydice"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Filira",
+     "aliases": [
+      "Philyra"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Filotes",
+     "aliases": [
+      "Philotes"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Fobetör",
+     "aliases": [
+      "Phobetor",
+      "Icelus"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Fobos",
+     "aliases": [
+      "Phobos"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Forkis",
+     "aliases": [
+      "Phorcys"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Fosforus",
+     "aliases": [
+      "Phosphorus"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Geras",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Glikon",
+     "aliases": [
+      "Glycon"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Harpokrates",
+     "aliases": [
+      "Harpocrates"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Helle",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Hepat",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hermafroditos",
+     "aliases": [
+      "Hermaphroditus"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hesperus",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hronos",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hygieia",
+     "aliases": [
+      "Hygeia"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hymen",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "İakhos",
+     "aliases": [
+      "Iacchus"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "İlithiya",
+     "aliases": [
+      "Eileithyia"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "İnahos",
+     "aliases": [
+      "Inachus"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "İrini",
+     "aliases": [
+      "Eirene"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kallisto",
+     "aliases": [
+      "Callisto"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kebren",
+     "aliases": [
+      "Cebren"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Keto",
+     "aliases": [
+      "Ceto"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kimopoleia",
+     "aliases": [
+      "Cymopoleia",
+      "Kymopoleia"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Klimene",
+     "aliases": [
+      "Klymene",
+      "Clymene"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Klitia",
+     "aliases": [
+      "Clytie"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Klotho",
+     "aliases": [
+      "Clotho"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kratos",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Lethe",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Lissa",
+     "aliases": [
+      "Lyssa"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Maia",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Makris",
+     "aliases": [
+      "Macris"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Melinoe",
+     "aliases": [
+      "Melione"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Menoitious",
+     "aliases": [
+      "Menoetius"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Mimas",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Minthe",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Momos",
+     "aliases": [
+      "Momus"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Morfeus",
+     "aliases": [
+      "Morpheus",
+      "Düşler tanrısı Morpheus",
+      "Rüya tanrısı Morpheus",
+      "Düşler",
+      "Rüya"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Moros",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Nerites",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Notus",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Oinone",
+     "aliases": [
+      "Oenone"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Oizis",
+     "aliases": [
+      "Oizys"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ourea",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Paieon",
+     "aliases": [
+      "Paean",
+      "Paeon"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Pallas",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Panakea",
+     "aliases": [
+      "Panacea",
+      "Panakeia",
+      "Panakeya"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Pandia",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Peneus",
+     "aliases": [
+      "Peneios",
+      "Peneius",
+      "Pinios",
+      "Salamvrias"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Perseis",
+     "aliases": [
+      "Perse"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Perses",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Piriflegethon",
+     "aliases": [
+      "Phlegethon"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Pleione",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Plutos",
+     "aliases": [
+      "Plutus"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Polibot",
+     "aliases": [
+      "Polybotes"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Porfirion",
+     "aliases": [
+      "Porphyrion"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Porus",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Proteos",
+     "aliases": [
+      "Proteus"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Psihe",
+     "aliases": [
+      "Psyche"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Resos",
+     "aliases": [
+      "Rhesus of Thrace",
+      "Rhesus",
+      "Thrace"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Rodos",
+     "aliases": [
+      "Rhodos"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sabazios",
+     "aliases": [
+      "Sabazius"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Serapis",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Simoeis",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sinope",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sirinks",
+     "aliases": [
+      "Syrinx",
+      "Pan flütü",
+      "Syrinks"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Skamandros",
+     "aliases": [
+      "Scamander"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sparta",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Taygete",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Thalassa",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Thalia",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Thaumas",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Thoosa",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tike",
+     "aliases": [
+      "Tyche"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Zagreus",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Zefiros",
+     "aliases": [
+      "Zephyrus"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Zelos",
+     "aliases": [
+      "Zelus"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Adefagia",
+     "aliases": [
+      "Adephagia"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Aergia",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Angelos",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Anitos",
+     "aliases": [
+      "Anytos"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Asia",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Asterodeia",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Bolbe",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Callirhoe",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Calu",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Castalia",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Clitunno",
+     "aliases": [
+      "Clitumnus"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Damasen",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Damisos",
+     "aliases": [
+      "Damysos",
+      "Damysus"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Despoina",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Fainon",
+     "aliases": [
+      "Phaenon"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Glaucus",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Hieromneme",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Idaea",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Keroessa",
+     "aliases": [
+      "Ceroessa"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Korykia",
+     "aliases": [
+      "Corycia"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Lachesis",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Lelantos",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Lotis",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Melaina",
+     "aliases": [
+      "Melaena"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Melia",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Melikertes",
+     "aliases": [
+      "Melicertes"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Melite",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Nephele",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Nilus",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Nomia",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Orfne",
+     "aliases": [
+      "Orphne"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Orithyia",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Pasithea",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Peitho",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Penia",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Phantasos",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Pheme",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Phoroneus",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Poena",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Salmakis",
+     "aliases": [
+      "Salmacis"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Stilbon",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Telesto",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Thyia",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Pirois",
+     "aliases": [
+      "Pyroeis"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "question-model"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dunya-muze",
+   "prompt": "Dünyaca ünlü bir müze söyle.",
+   "setType": "curated",
+   "pattern": "museum",
+   "popSource": "estimate",
+   "meta": {
+    "contentScope": "international",
+    "category": "dunya",
+    "subcategory": "sanat",
+    "questionType": "knowledge",
+    "timeSensitivity": {
+     "kind": "permanent"
+    },
+    "verificationStatus": "source-verified",
+    "sourceReferences": [
+     "Wikidata: müze (Q33506), yıllık ziyaretçi sayısı (P1174) 1 milyonun üzerinde",
+     "Wikidata: müze (Q33506), en az 40 Vikipedi dilinde maddesi olan"
+    ],
+    "lastVerified": "2026-12-20",
+    "relatedTopics": [
+     "yer-unesco"
+    ]
+   },
+   "answers": [
+    {
+     "text": "Amerikan Doğa Tarihi Müzesi",
+     "aliases": [
+      "AMNH",
+      "American Museum of Natural History",
+      "Amerikan Doğa Tarihi"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Auschwitz-Birkenau",
+     "aliases": [
+      "KZ Auschwitz"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ayasofya",
+     "aliases": [
+      "Ayasofya Bazilikası",
+      "Ayasofya Camii",
+      "Ayasofya Katedrali",
+      "Ayasofya Kilisesi",
+      "Ayasofya Müzesi",
+      "Ayasofya-i Kebir Camii",
+      "Ayasofya-i Kebîr Câmi-i Şerîfi",
+      "Ayasofyayı Kebir Camii Şerifi",
+      "Azize Sofya Kilisesi",
+      "Büyük Ayasofya Camii",
+      "Kalın Minareler",
+      "Kutsal Bilgelik Kilisesi",
+      "Hagia Sophia"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Balmoral Kalesi",
+     "aliases": [
+      "Balmoral Castle"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Bergama Müzesi",
+     "aliases": [
+      "Berlin Bergama Müzesi",
+      "Berlin'deki Pergamon Müzesi",
+      "Pergamon Museum",
+      "Bergama",
+      "Berlin Bergama",
+      "Berlin'deki Pergamon",
+      "Pergamon"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Bible Lands Museum",
+     "aliases": [
+      "Bible Lands"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "British Museum",
+     "aliases": [
+      "British"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Buchenwald toplama kampı",
+     "aliases": [
+      "Toplama Kampı Buchenwald",
+      "Buchenwald concentration camp"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Buckingham Sarayı",
+     "aliases": [
+      "Buckingham Palace"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Derby Müzesi ve Sanat Galerisi",
+     "aliases": [
+      "Derby Museum and Art Gallery"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Drottningholm Sarayı",
+     "aliases": [
+      "Drottningholm Palace"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ermitaj Müzesi",
+     "aliases": [
+      "Hermitage Müzesi",
+      "Kışlık Saray",
+      "Hermitage Museum",
+      "Ermitaj",
+      "Hermitage"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Floransa Katedrali",
+     "aliases": [
+      "Florence Cathedral"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Galata Kulesi",
+     "aliases": [
+      "Galata Tower"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Greenwich Gözlemevi",
+     "aliases": [
+      "Greenwich Rasathanesi",
+      "İngiltere Kraliyet Rasathanesi",
+      "Royal Observatory"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Guggenheim Müzesi",
+     "aliases": [
+      "Guggenheim Museum Bilbao",
+      "Museo Guggenheim Bilbao"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Halikarnas Mozolesi",
+     "aliases": [
+      "Bodrum Mausoleium Anıt Müzesi",
+      "Bodrum mozolesi",
+      "Halikarnas Mozelesi",
+      "Halikarnas Mozolesi Açıkhava Müzesi",
+      "Kral Mausoleus'un Mozolesi",
+      "Mausoleion",
+      "Mausoleum",
+      "Mausoleus'un Mozolesi",
+      "Maussoleion",
+      "Mausoleum at Halicarnassus",
+      "Bodrum Mausoleium Anıt",
+      "Halikarnas Mozolesi Açıkhava"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Herkulaneum",
+     "aliases": [
+      "Herculaneum"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "İsrail Müzesi",
+     "aliases": [
+      "Israel Museum",
+      "İsrail",
+      "Israel"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kahire Mısır Müzesi",
+     "aliases": [
+      "Egyptian Museum",
+      "Kahire Mısır",
+      "Egyptian"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kolezyum",
+     "aliases": [
+      "Colosseum"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Londra Kalesi",
+     "aliases": [
+      "Londra Kulesi",
+      "Tower of London"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Louvre Müzesi",
+     "aliases": [
+      "Paris Louvre",
+      "Louvre"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Madame Tussauds",
+     "aliases": [
+      "Madame Tussaud",
+      "Madamme Tussauds",
+      "Tussaud Müzesi",
+      "Tussaud"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Metropoliten Sanat Müzesi",
+     "aliases": [
+      "Metropolitan Sanat Müzesi",
+      "New York Metropolitan Müzesi",
+      "Metropolitan Museum of Art",
+      "Metropoliten Sanat",
+      "Metropolitan Sanat",
+      "New York Metropolitan",
+      "Metropolitan"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Modern Sanat Müzesi",
+     "aliases": [
+      "MoMa",
+      "Modern Sanatlar Müzesi",
+      "The Museum of Modern Art",
+      "Çağdaş Sanat Müzesi",
+      "Museum of Modern Art",
+      "Modern Sanat",
+      "Modern Sanatlar"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Montsoreau Şatosu-Çağdaş Sanat Müzesi",
+     "aliases": [
+      "Çağdaş Sanat Müzesi-Montsoreau Şatosu",
+      "Château de Montsoreau-Museum of Contemporary Art",
+      "Montsoreau Şatosu-Çağdaş Sanat"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "National Gallery",
+     "aliases": [
+      "Londra Ulusal Galerisi"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Neuschwanstein Şatosu",
+     "aliases": [
+      "Neuschwanstein Castle"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Orsay Müzesi",
+     "aliases": [
+      "Musee d'Orsay",
+      "Orsay"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Palatino Tepesi",
+     "aliases": [
+      "Palatine Tepesi",
+      "Palatium Tepesi",
+      "Palatine Hill"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Palazzo Ducale",
+     "aliases": [
+      "Doge's Palace"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Pantheon",
+     "aliases": [
+      "Chiesa di Santa Maria ad Martyres",
+      "Santa Maria ad Martyres Kilisesi"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Pisa Kulesi",
+     "aliases": [
+      "Pizza kulesi",
+      "Leaning Tower of Pisa"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Pitti Sarayı",
+     "aliases": [
+      "Palazzo Pitti"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Prado Müzesi",
+     "aliases": [
+      "Museo del Prado",
+      "Prado"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Rijksmuseum Amsterdam",
+     "aliases": [
+      "Rijksmuseum"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Rock and Roll Hall of Fame",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "São Paulo Sanat Müzesi",
+     "aliases": [
+      "São Paulo Museum of Art",
+      "São Paulo Sanat"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Schönbrunn Sarayı",
+     "aliases": [
+      "Schönbrunn Palace"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Smithsonian Enstitüsü",
+     "aliases": [
+      "Smithsonian Institution"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Solomon R. Guggenheim Müzesi",
+     "aliases": [
+      "Solomon R. Guggenheim Museum",
+      "Solomon R. Guggenheim"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Stonehenge",
+     "aliases": [
+      "Stonehedge"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Şelale Evi",
+     "aliases": [
+      "Fallingwater",
+      "Kaufmann Evi"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tate Modern",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Temple Institute",
+     "aliases": [
+      "The Temple Institute"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Topkapı Sarayı",
+     "aliases": [
+      "Saray-ı Cedide-i Amire",
+      "Saray-ı Hümayun",
+      "Topkapı Müzesi",
+      "Topkapı Sarayı Müzesi",
+      "Topkapı Palace",
+      "Topkapı"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Toprak Askerler",
+     "aliases": [
+      "Terrakotta Ordusu",
+      "Terracotta Army"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tretyakov Devlet Galerisi",
+     "aliases": [
+      "Tretyakov Galerisi",
+      "Tretyakov Gallery"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Uffizi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ulusal Sanat Galerisi",
+     "aliases": [
+      "Ulusal Sanat Galerisi, Washington",
+      "National Gallery of Art"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Van Gogh Müzesi",
+     "aliases": [
+      "Van Gogh Museum",
+      "Van Gogh"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Vatikan Müzeleri",
+     "aliases": [
+      "Vatican Museums"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Versay Sarayı",
+     "aliases": [
+      "Palace of Versailles"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Victoria ve Albert Müzesi",
+     "aliases": [
+      "Victoria and Albert Museum",
+      "Victoria ve Albert",
+      "Victoria and Albert"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Windsor Kalesi",
+     "aliases": [
+      "Windsor Castle"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Yad Vaşem",
+     "aliases": [
+      "Yad Vashem"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Yasak Şehir",
+     "aliases": [
+      "Forbidden City"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Zafer Takı",
+     "aliases": [
+      "Arc de Triomphe"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Accademia",
+     "aliases": [
+      "Gallerie dell'Accademia"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Akropolis Müzesi",
+     "aliases": [
+      "Acropolis Museum",
+      "Akropolis",
+      "Acropolis"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Albertina Müzesi",
+     "aliases": [
+      "Albertina"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Aleksandr Nevski Katedrali, Sofya",
+     "aliases": [
+      "Alexander Nevsky Cathedral"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Alman Müzesi",
+     "aliases": [
+      "Deutsches Museum",
+      "Alman",
+      "Deutsches"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Alte Pinakothek",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Altes Museum",
+     "aliases": [
+      "Altes"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Amerika Birleşik Devletleri Hava Kuvvetleri Ulusal Müzesi",
+     "aliases": [
+      "National Museum of the United States Air Force",
+      "Amerika Birleşik Devletleri Hava Kuvvetleri Ulusal"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Amerika Birleşik Devletleri Holokost Anma Müzesi",
+     "aliases": [
+      "United States Holocaust Memorial Museum",
+      "Amerika Birleşik Devletleri Holokost Anma",
+      "United States Holocaust Memorial"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Anadolu Medeniyetleri Müzesi",
+     "aliases": [
+      "Ankara Anadolu Medeniyetleri Müzesi",
+      "Museum of Anatolian Civilizations",
+      "Anadolu Medeniyetleri",
+      "Ankara Anadolu Medeniyetleri"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Anıtkabir",
+     "aliases": [
+      "Anıttepe",
+      "Atatürk'ün ebedi istirahatgâhı",
+      "Rasattepe"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Anne Frank Evi",
+     "aliases": [
+      "Anne Frank House"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ara Pacis",
+     "aliases": [
+      "Augustus Barış Sunağı",
+      "ancient Roman monument in Rome"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Aranjuez Kraliyet Sarayı",
+     "aliases": [
+      "Royal Palace of Aranjuez"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Art Institute of Chicago",
+     "aliases": [
+      "Şikago Sanat Enstitüsü"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ashmolean Müzesi",
+     "aliases": [
+      "Ashmolean Museum",
+      "Ashmolean"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Avrora",
+     "aliases": [
+      "Aurora"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Avusturya Millî Kütüphanesi",
+     "aliases": [
+      "Austrian National Library"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Azerbaycan Ulusal Güzel Sanatlar Müzesi",
+     "aliases": [
+      "National Art Museum of Azerbaijan",
+      "Azerbaycan Ulusal Güzel Sanatlar"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Azerbaycan Ulusal Tarih Müzesi",
+     "aliases": [
+      "National Museum of History of Azerbaijan",
+      "Azerbaycan Ulusal Tarih"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Aziz İshak Katedrali",
+     "aliases": [
+      "Saint Isaac's Cathedral"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Bargello",
+     "aliases": [
+      "Bargello National Museum",
+      "Bargello National"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Berlin Mısır Müzesi",
+     "aliases": [
+      "Egyptian Museum of Berlin",
+      "Berlin Mısır"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Bilim ve Endüstri Şehri",
+     "aliases": [
+      "Cité des Sciences et de l'Industrie"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Blenheim Sarayı",
+     "aliases": [
+      "Blenheim Palace"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Bode Müzesi",
+     "aliases": [
+      "Bode Museum",
+      "Bode"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Bodiam Kalesi",
+     "aliases": [
+      "Bodiam Castle"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Borghese Galerisi",
+     "aliases": [
+      "Galleria Borghese"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Boston Güzel Sanatlar Müzesi",
+     "aliases": [
+      "Museum of Fine Arts Boston",
+      "Boston Güzel Sanatlar"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Boyana Kilisesi",
+     "aliases": [
+      "Boyana Church"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Brest Kalesi",
+     "aliases": [
+      "Brest Fortress"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Brezilya Ulusal Müzesi",
+     "aliases": [
+      "Museu Nacional",
+      "Brezilya Ulusal"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Brooklyn Müzesi",
+     "aliases": [
+      "Brooklyn Museum",
+      "Brooklyn"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Büyük Mısır Müzesi",
+     "aliases": [
+      "Grand Egyptian Museum",
+      "Büyük Mısır",
+      "Grand Egyptian"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Büyük Saray",
+     "aliases": [
+      "Grand Palace"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Capitol Müzesi",
+     "aliases": [
+      "Capitoline Museums",
+      "Capitol"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Caracalla Hamamları",
+     "aliases": [
+      "Baths of Caracalla"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Carnuntum",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Caserta Sarayı",
+     "aliases": [
+      "Royal Palace of Caserta"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Castel del Monte",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Champaner-Pavagadh Arkeolojik Parkı",
+     "aliases": [
+      "Champaner-Pavagadh Archaeological Park"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Charlottenburg Sarayı",
+     "aliases": [
+      "Lietzenburg Sarayı",
+      "Schloss Charlottenburg"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "City of Arts and Sciences",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Cutty Sark",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Çin Ulusal Müzesi",
+     "aliases": [
+      "National Museum of China",
+      "Çin Ulusal"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Dalí Tiyatro ve Müzesi",
+     "aliases": [
+      "Dalí Theatre and Museum",
+      "Dalí Tiyatro ve",
+      "Dalí Theatre and"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Danimarka Millî Müzesi",
+     "aliases": [
+      "National Museum of Denmark",
+      "Danimarka Millî"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Darjeeling Himalaya Demiryolu",
+     "aliases": [
+      "Darjeeling Himalayan Railway"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Devlet Tarih Müzesi",
+     "aliases": [
+      "State Historical Museum",
+      "Devlet Tarih",
+      "State Historical"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Doğa Tarihi Müzesi",
+     "aliases": [
+      "Natural History Museum",
+      "Doğa Tarihi",
+      "Natural History"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Durham Kalesi",
+     "aliases": [
+      "Durham Castle"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "École des Beaux-Arts",
+     "aliases": [
+      "Güzel Sanatlar Yüksek Okulu",
+      "Paris Güzel Sanatlar Yüksek Okulu",
+      "Beaux-Arts de Paris"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Edinburgh Kalesi",
+     "aliases": [
+      "Edinburgh Sarayı",
+      "Edinburgh Castle"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Eltz Kalesi",
+     "aliases": [
+      "Eltz Castle"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Engelsberg Demir Fabrikası",
+     "aliases": [
+      "Engelsberg Ironworks"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "FC Barcelona Müzesi",
+     "aliases": [
+      "FC Barcelona Museum",
+      "Barcelona"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Fontainebleau Sarayı",
+     "aliases": [
+      "Palace of Fontainebleau"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Galleria dell'Accademia",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Getty Center",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Glyptothek",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hadrianus'un Villası",
+     "aliases": [
+      "Villa Adriana",
+      "Hadrian's Villa"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hampton Court Sarayı",
+     "aliases": [
+      "Hampton Court Palace"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Heidelberg Sarayı",
+     "aliases": [
+      "Heidelberg Castle"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "HMS Victory",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hofburg İmparatorluk Sarayı",
+     "aliases": [
+      "Hofburg Palace"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hohensalzburg Kalesi",
+     "aliases": [
+      "Hohensalzburg Fortress"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Hohenzollern Kalesi",
+     "aliases": [
+      "Hohenzollern Castle"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "II. Vittorio Emanuele Abidesi",
+     "aliases": [
+      "Il Vittoriano",
+      "Vittorio Emanuele II anıtı",
+      "Altare della Patria"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Indianapolis Çocuk Müzesi",
+     "aliases": [
+      "Indianapolis Çocukların Müzesi",
+      "The Children's Museum of Indianapolis",
+      "Indianapolis Çocuk",
+      "Indianapolis Çocukların"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "İvanovo Kaya-Oyma Kiliseleri",
+     "aliases": [
+      "Rock-hewn Churches of Ivanovo"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "İzlanda Penis Müzesi",
+     "aliases": [
+      "Icelandic Phallological Museum",
+      "İzlanda Penis",
+      "Icelandic Phallological"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "J. Paul Getty Müzesi",
+     "aliases": [
+      "J. Paul Getty Museum",
+      "J. Paul Getty"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kaliforniya Bilimler Akademisi",
+     "aliases": [
+      "California Academy of Sciences"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kariye Camii",
+     "aliases": [
+      "Azize Kurtarıcı Hora Kilisesi",
+      "Hora Kilisesi",
+      "Hora Manastırı",
+      "Kariye Kilisesi",
+      "Kariye Müzesi",
+      "Khora Kilisesi",
+      "Chora Church",
+      "Kariye"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kazanlık Trak Mezarı",
+     "aliases": [
+      "Thracian Tomb of Kazanlak"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kelvingrove Sanat Galerisi ve Müzesi",
+     "aliases": [
+      "Kelvingrove Art Gallery and Museum",
+      "Kelvingrove Sanat Galerisi ve",
+      "Kelvingrove Art Gallery and"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kensington Sarayı",
+     "aliases": [
+      "Kensington Palace"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kolomenskoye",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kore Ulusal Halk Müzesi",
+     "aliases": [
+      "National Folk Museum of Korea",
+      "Kore Ulusal Halk"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kore Ulusal Müzesi",
+     "aliases": [
+      "National Museum of Korea"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kraliçe Sofia Ulusal Sanat Müzesi",
+     "aliases": [
+      "Museo Nacional Centro de Arte Reina Sofía",
+      "Kraliçe Sofia Ulusal Sanat"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kraliyet İspanyol Akademisi",
+     "aliases": [
+      "Royal Spanish Academy"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kraliyet Sanat Akademisi",
+     "aliases": [
+      "Royal Academy of Arts"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kronborg",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Linderhof Sarayı",
+     "aliases": [
+      "Linderhof Palace"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Livadya Sarayı",
+     "aliases": [
+      "Livadia Palace"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Londra Bilim Müzesi",
+     "aliases": [
+      "Science Museum",
+      "Londra Bilim",
+      "Science"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Lorsch Manastırı",
+     "aliases": [
+      "Lorsch Abbey"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Louis Vuitton Vakfı",
+     "aliases": [
+      "Louis Vuitton Foundation"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Madrid Kraliyet Sarayı",
+     "aliases": [
+      "Royal Palace of Madrid"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Majdanek toplama kampı",
+     "aliases": [
+      "Lublin-Majdanek concentration camp"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Maritime, Fluvial and Harbour Museum of Rouen",
+     "aliases": [
+      "Maritime, Fluvial and Harbor Museum of Rouen"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Matenadaran",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Maulbronn Manastırı",
+     "aliases": [
+      "Maulbronn Monastery"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Mauritshuis",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Mauthausen-Gusen toplama kampı",
+     "aliases": [
+      "Mauthausen concentration camp"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Medinetü'z-Zehra Sarayı",
+     "aliases": [
+      "Madinat al-Zahra"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Melk Manastırı",
+     "aliases": [
+      "Melk Abbey"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Mini Israel",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Montreal Güzel Sanatlar Müzesi",
+     "aliases": [
+      "MBAM",
+      "Musée des beaux-arts de Montréal",
+      "Montreal Museum of Fine Arts",
+      "Montreal Güzel Sanatlar"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Musée d'Art moderne de Paris",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Musée de l'Armée",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Musée des arts et métiers",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Musée National d'Art Moderne",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Museo dell'Opera del Duomo",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Museum of Philistine Culture",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "National Museum",
+     "aliases": [
+      "National Museum in Prague"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Neues Museum",
+     "aliases": [
+      "Neues"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Newgrounds",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Nymphenburg Sarayı",
+     "aliases": [
+      "Nymphenburg Palace"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Orangerie Müzesi",
+     "aliases": [
+      "Musée de l'Orangerie",
+      "Orangerie"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Palais des Papes",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Palazzo Vecchio",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Paris Yeraltı Mezarlıkları",
+     "aliases": [
+      "Catacombs of Paris"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Park Güell",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Petit Palais",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Petro ve Pavel Kalesi",
+     "aliases": [
+      "Peter and Paul Fortress"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Picasso Müzesi",
+     "aliases": [
+      "Museu Picasso",
+      "Picasso"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Pisa Katedrali",
+     "aliases": [
+      "Pisa Cathedral"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Plantin-Moretus Müzesi",
+     "aliases": [
+      "Plantin–Moretus Museum",
+      "Plantin-Moretus"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Puşkin Müzesi",
+     "aliases": [
+      "Pushkin Museum of Fine Arts",
+      "Puşkin"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Resim Galerisi",
+     "aliases": [
+      "Gemäldegalerie"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Riverside Müzesi",
+     "aliases": [
+      "Riverside Museum",
+      "Riverside"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Royal Castle, Warsaw",
+     "aliases": [
+      "Royal Castle in Warsaw"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Royal Ontario Müzesi",
+     "aliases": [
+      "Royal Ontario Museum",
+      "Royal Ontario"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Rus Devlet Müzesi",
+     "aliases": [
+      "Russian Museum",
+      "Rus Devlet",
+      "Russian"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Saatchi Gallery",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sachsenhausen toplama kampı",
+     "aliases": [
+      "Sachsenhausen",
+      "Sachsenhausen concentration camp"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sandringham House",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sant'Angelo Kalesi",
+     "aliases": [
+      "Castel Sant'Angelo"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Santa Croce Bazilikası",
+     "aliases": [
+      "S. Croce Bazilikası",
+      "Basilica of Santa Croce"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Schwerin Kalesi",
+     "aliases": [
+      "Schwerin Castle"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Selinunte",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Skansen Açıkhava Müzesi",
+     "aliases": [
+      "Skansen",
+      "Skansen Açıkhava"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Stockholm Sarayı",
+     "aliases": [
+      "Stockholm Palace"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Stutthof Toplama Kampı",
+     "aliases": [
+      "Stutthof concentration camp"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Taipei Ulusal Saray Müzesi",
+     "aliases": [
+      "National Palace Museum",
+      "Taipei Ulusal Saray",
+      "National Palace"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tel Aviv Sanat Müzesi",
+     "aliases": [
+      "Tel Aviv Museum of Art",
+      "Tel Aviv Sanat"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Terörün Topografyası",
+     "aliases": [
+      "Topography of Terror"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tokyo Ulusal Müzesi",
+     "aliases": [
+      "Tokyo National Museum",
+      "Tokyo Ulusal",
+      "Tokyo National"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tuol Sleng Soykırım Müzesi",
+     "aliases": [
+      "Tuol Sleng torture center",
+      "Tuol Sleng Soykırım"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ulusal Amerikan Tarihi Müzesi",
+     "aliases": [
+      "National Museum of American History",
+      "Ulusal Amerikan Tarihi"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ulusal Antropoloji Müzesi",
+     "aliases": [
+      "National Museum of Anthropology",
+      "Ulusal Antropoloji"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ulusal Arkeoloji Müzesi",
+     "aliases": [
+      "National Archaeological Museum of Athens",
+      "Ulusal Arkeoloji"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ulusal Batı Sanatları Müzesi",
+     "aliases": [
+      "National Museum of Western Art",
+      "Ulusal Batı Sanatları"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ulusal Denizcilik Müzesi",
+     "aliases": [
+      "National Maritime Museum",
+      "Ulusal Denizcilik",
+      "National Maritime"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ulusal Doğa Tarihi Müzesi",
+     "aliases": [
+      "National Museum of Natural History",
+      "Ulusal Doğa Tarihi"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ulusal Hava ve Uzay Müzesi",
+     "aliases": [
+      "National Air and Space Museum",
+      "Ulusal Hava ve Uzay",
+      "National Air and Space"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ulusal Modern ve Çağdaş Sanat Müzesi",
+     "aliases": [
+      "National Museum of Modern and Contemporary Art, South Korea",
+      "Ulusal Modern ve Çağdaş Sanat"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ulusal Portre Galerisi",
+     "aliases": [
+      "National Portrait Gallery"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "USS Missouri",
+     "aliases": [
+      "Missouri Zırhlısı"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Vasa",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Vasa Müzesi",
+     "aliases": [
+      "Vasa Museum"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Verona Arenası",
+     "aliases": [
+      "Verona Arena"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Villa d'Este",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Villa Romana del Casale",
+     "aliases": [
+      "Villa del Casale"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Viyana Doğa Tarihi Müzesi",
+     "aliases": [
+      "Natural History Museum, Vienna",
+      "Viyana Doğa Tarihi"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Viyana Sanat Tarihi Müzesi",
+     "aliases": [
+      "Kunsthistorisches Museum",
+      "Viyana Sanat Tarihi",
+      "Kunsthistorisches"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Wartburg Kalesi",
+     "aliases": [
+      "Wartburg"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Würzburg Rezidansı",
+     "aliases": [
+      "Rezidenz Würzburg",
+      "Würzburg Residence"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Yasnaya Polyana",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Yeni İskenderiye Kütüphanesi",
+     "aliases": [
+      "Bibliotheca Alexandrina"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Antiquarium in Pompeii",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "archaeological excavations of Pompeii",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Artis",
+     "aliases": [
+      "Natura Artis Magistra"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Auschwitz-Birkenau State Museum",
+     "aliases": [
+      "Auschwitz-Birkenau State"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Autostadt",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Bavarian State Painting Collections",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Canadian Museum of History",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "CosmoCaixa Barcelona",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Country Music Hall of Fame and Museum",
+     "aliases": [
+      "Country Music Hall of Fame and"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Creation Museum",
+     "aliases": [
+      "Creation"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Erotic Art Museum",
+     "aliases": [
+      "Erotic Art"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Field Museum of Natural History",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Fine Arts Museums of San Francisco",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Gallerie degli Uffizi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Guggenheim Hermitage Museum",
+     "aliases": [
+      "Guggenheim Hermitage"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Hong Kong Science Museum",
+     "aliases": [
+      "Hong Kong Science"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Houston Museum of Natural Science",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Hubei Provincial Museum",
+     "aliases": [
+      "Hubei Provincial"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Independence National Historical Park",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Jurassic Museum of Asturias",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Moskova Kremlini Müzeleri",
+     "aliases": [
+      "Moscow Kremlin Museums"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Multimedia Art Museum, Moscow",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Musée de l'Histoire de France",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Museo Centrale del Risorgimento",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Museo nazionale di Castel Sant'Angelo",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Museu de les Ciències Príncipe Felipe",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Museu do Ipiranga",
+     "aliases": [
+      "Ipiranga Museum",
+      "Ipiranga"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Museum of Musical Instruments",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Museum of Science",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Museum of Science and Industry",
+     "aliases": [
+      "Kenneth C. Griffin Museum of Science and Industry"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Museum of the World Ocean",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "National Museum of India",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "National Museum of Natural Science",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "National Museum of the American Indian",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "National Science and Technology Museum",
+     "aliases": [
+      "National Science and Technology"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Naxos",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "New Mexico Museum of Space History",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "New Taipei City Yingge Ceramics Museum",
+     "aliases": [
+      "New Taipei City Yingge Ceramics"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Perot Museum of Nature and Science",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Roman Forum and the Palatine",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Royal Park of Capodimonte",
+     "aliases": [
+      "Capodimonte park"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Saint-Joseph du Mont-Royal Müzesi",
+     "aliases": [
+      "oratoire Saint-Joseph du Mont-Royal",
+      "Saint Joseph's Oratory",
+      "Saint-Joseph du Mont-Royal"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Salar Jung Museum",
+     "aliases": [
+      "Salar Jung"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "San Francisco Ulusal Denizcilik Tarihi Parkı",
+     "aliases": [
+      "San Francisco Maritime National Historical Park"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Shanghai Urban Planning Exhibition Center",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Steven F. Udvar-Hazy Center",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "The Henry Ford",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Tokyo Metropoliten Sanat Müzesi",
+     "aliases": [
+      "Tokyo Metropolitan Art Museum",
+      "Tokyo Metropoliten Sanat",
+      "Tokyo Metropolitan Art"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Treasury of San Marco",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "U.S. Space & Rocket Center",
+     "aliases": [
+      "Space & Rocket Center"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Uffizi Gallery",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Visvesvaraya Industrial and Technological Museum",
+     "aliases": [
+      "Visvesvaraya Industrial and Technological"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Wallaceburg and District Museum",
+     "aliases": [
+      "Wallaceburg and District"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Yeni Güney Galler Sanat Galerisi",
+     "aliases": [
+      "Art Gallery of New South Wales"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dunya-para-birimi",
+   "prompt": "Bir para birimi söyle.",
+   "setType": "curated",
+   "pattern": "currency",
+   "popSource": "estimate",
+   "meta": {
+    "contentScope": "everyday",
+    "category": "dunya",
+    "subcategory": "ekonomi",
+    "questionType": "knowledge",
+    "timeSensitivity": {
+     "kind": "changes",
+     "cutoff": "2026-12-20",
+     "note": "para birimi değişebilir"
+    },
+    "verificationStatus": "source-verified",
+    "sourceReferences": [
+     "Wikidata: bir egemen devletin (Q3624078) para birimi (P38)",
+     "Wikidata: para birimi (Q8142), en az 40 Vikipedi dilinde maddesi olan (tarihî para birimleri dahil: Drahmi, Mark, Frank)"
+    ],
+    "lastVerified": "2026-12-20",
+    "relatedTopics": [
+     "gun-banka"
+    ]
+   },
+   "answers": [
+    {
+     "text": "Afgani",
+     "aliases": [
+      "afghani"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Alman markı",
+     "aliases": [
+      "Deutsche Mark"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Amerikan doları",
+     "aliases": [
+      "ABD doları",
+      "U.S.$",
+      "USD",
+      "United States dollar",
+      "Dolar"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Angola kwanzası",
+     "aliases": [
+      "kwanza"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Arjantin pesosu",
+     "aliases": [
+      "Argentine convertible peso"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Arnavut leki",
+     "aliases": [
+      "Arnavutluk leki",
+      "Albanian lek"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Avustralya doları",
+     "aliases": [
+      "Australian dollar"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Azerbaycan manatı",
+     "aliases": [
+      "Azerbaycan Yeni Manatı",
+      "Yeni Manat",
+      "Azerbaijani manat"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Bangladeş takası",
+     "aliases": [
+      "Bangladeshi taka"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Batı Afrika CFA frangı",
+     "aliases": [
+      "Batı Afrika CFA frankı",
+      "West African CFA franc"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Belarus rublesi",
+     "aliases": [
+      "Belarusian ruble"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Birleşik Arap Emirlikleri dirhemi",
+     "aliases": [
+      "United Arab Emirates dirham"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Birr",
+     "aliases": [
+      "bir"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Bitcoin",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Bosna-Hersek değiştirilebilir markı",
+     "aliases": [
+      "Konvertibıl mark",
+      "convertible mark"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Botsvana pulası",
+     "aliases": [
+      "Botswana pula"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Brezilya reali",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Brunei doları",
+     "aliases": [
+      "Bruney doları",
+      "Brunei dollar"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Bulgar levası",
+     "aliases": [
+      "lev",
+      "leva",
+      "Bulgarian lev"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Cedi",
+     "aliases": [
+      "Ghana cedi"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Cezayir dinarı",
+     "aliases": [
+      "Algerian dinar"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "CFA frangı",
+     "aliases": [
+      "CFA frankı",
+      "CFA franc"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Çek korunası",
+     "aliases": [
+      "Czech koruna"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Danimarka kronu",
+     "aliases": [
+      "Danish krone"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Dinar",
+     "aliases": [
+      "Kuveyt Dinarı",
+      "Tunus Dinarı"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Dirhem",
+     "aliases": [
+      "dirham"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Dogecoin",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Doğu Karayip doları",
+     "aliases": [
+      "Eastern Caribbean dollar"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Đồng",
+     "aliases": [
+      "Vietnamese đồng"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Drahmi",
+     "aliases": [
+      "Drahma",
+      "modern Greek drachma"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Endonezya rupiahı",
+     "aliases": [
+      "Rupiah"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ermeni dramı",
+     "aliases": [
+      "Dram",
+      "Ermenistan Dramı",
+      "Armenian dram"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Eston kronu",
+     "aliases": [
+      "Estonya kronu",
+      "kron",
+      "Estonian kroon"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ethereum",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Euro",
+     "aliases": [
+      "Avro"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Fas dirhemi",
+     "aliases": [
+      "Moroccan dirham"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Filipinler pesosu",
+     "aliases": [
+      "Philippine peso"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Fransız frangı",
+     "aliases": [
+      "FF",
+      "Fransız frankı",
+      "French franc"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Güney Afrika randı",
+     "aliases": [
+      "rand"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Güney Kore wonu",
+     "aliases": [
+      "won"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Gürcü larisi",
+     "aliases": [
+      "Gürcistan larisi",
+      "lari",
+      "Georgian lari"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hırvat kunası",
+     "aliases": [
+      "Kuna",
+      "Croatian kuna"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hindistan rupisi",
+     "aliases": [
+      "Indian rupee"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hong Kong doları",
+     "aliases": [
+      "Hong Kong dollar"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Irak dinarı",
+     "aliases": [
+      "Iraqi dinar"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "İngiliz sterlini",
+     "aliases": [
+      "GBP",
+      "Sterlin",
+      "pound sterling"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "İran riyali",
+     "aliases": [
+      "İran para birimi",
+      "İran parası",
+      "Iranian rial"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "İspanyol pesetası",
+     "aliases": [
+      "peseta"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "İsveç kronu",
+     "aliases": [
+      "Swedish krona"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "İsviçre frangı",
+     "aliases": [
+      "İsviçre frankı",
+      "Swiss franc"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "İzlanda kronası",
+     "aliases": [
+      "Icelandic króna"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Japon yeni",
+     "aliases": [
+      "yen"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kanada doları",
+     "aliases": [
+      "CAD",
+      "Canadian dollar"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kırgızistan somu",
+     "aliases": [
+      "Kyrgyz som"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kuzey Kore wonu",
+     "aliases": [
+      "North Korean won"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Laos kipi",
+     "aliases": [
+      "Kip",
+      "Lao kip"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Leton latsı",
+     "aliases": [
+      "Letonya latsı",
+      "lats",
+      "Latvian lats"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Litecoin",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Litvan litası",
+     "aliases": [
+      "Litvanya litası",
+      "litas",
+      "Lithuanian litas"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Macar forinti",
+     "aliases": [
+      "forint"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Makedon dinarı",
+     "aliases": [
+      "Denar",
+      "Macedonian denar"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Meksika pesosu",
+     "aliases": [
+      "peso"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Mısır lirası",
+     "aliases": [
+      "Mısır paundu",
+      "Egyptian pound"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Moldova leyi",
+     "aliases": [
+      "Moldovan leu"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Monero",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Nepal rupisi",
+     "aliases": [
+      "Nepalese rupee"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ngultrum",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Nijerya nairası",
+     "aliases": [
+      "naira"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Norveç kronu",
+     "aliases": [
+      "Norwegian krone"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Orta Afrika CFA frangı",
+     "aliases": [
+      "Orta Afrika CFA frankı",
+      "Central African CFA franc"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Özbekistan somu",
+     "aliases": [
+      "Uzbek som"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Pakistan rupisi",
+     "aliases": [
+      "Pakistani rupee"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Polonya zlotisi",
+     "aliases": [
+      "Zloty",
+      "złoty"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Renminbi",
+     "aliases": [
+      "Renminbi Yuan",
+      "Yuan"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ringgit",
+     "aliases": [
+      "Malaysian ringgit"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ruble",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Rumen leyi",
+     "aliases": [
+      "Romanian leu"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Rus rublesi",
+     "aliases": [
+      "Russian ruble"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sırp dinarı",
+     "aliases": [
+      "Serbian dinar"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Singapur doları",
+     "aliases": [
+      "Singapore dollar"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Somoni",
+     "aliases": [
+      "Tajikistani somoni"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sovyet rublesi",
+     "aliases": [
+      "Soviet ruble"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sri Lanka rupisi",
+     "aliases": [
+      "Sri Lankan rupee"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Suudi Arabistan riyali",
+     "aliases": [
+      "Suudi riyali",
+      "Saudi riyal"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Şili pesosu",
+     "aliases": [
+      "Chilean peso"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tayland bahtı",
+     "aliases": [
+      "Tayland'ın Para birimi",
+      "baht"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tenge",
+     "aliases": [
+      "Kazakhstani tenge"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tögrög",
+     "aliases": [
+      "Tugrik",
+      "Mongolian tögrög"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Türk lirası",
+     "aliases": [
+      "Turkish lira"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Türkmenistan manatı",
+     "aliases": [
+      "Turkmenistan new manat"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ukrayna grivnası",
+     "aliases": [
+      "hryvnia"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ürdün dinarı",
+     "aliases": [
+      "Jordanian dinar"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Yeni İsrail şekeli",
+     "aliases": [
+      "Agorot",
+      "İsrail Yeni Şekeli",
+      "İsrail Şekeli",
+      "Şekel",
+      "new shekel"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Yeni Tayvan doları",
+     "aliases": [
+      "Tayvan doları",
+      "New Taiwan dollar"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Yeni Zelanda doları",
+     "aliases": [
+      "New Zealand dollar"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Yugoslav dinarı",
+     "aliases": [
+      "Yugoslav dinar"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Akçe",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ariary",
+     "aliases": [
+      "Madagaskar ariarysi",
+      "Malgaş ariarysi"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Aruba florini",
+     "aliases": [
+      "Aruban florin"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "As",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Assignat",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Aureus",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Avrupa Para Birimi",
+     "aliases": [
+      "Ekü",
+      "European Currency Unit"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Avusturya şilini",
+     "aliases": [
+      "Avusturya Schillingi",
+      "Schilling",
+      "Austrian schilling"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Avusturya-Macaristan kronu",
+     "aliases": [
+      "Austro-Hungarian krone"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Bahama doları",
+     "aliases": [
+      "Bahamian dollar"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Bahreyn dinarı",
+     "aliases": [
+      "Bahraini dinar"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Barbados doları",
+     "aliases": [
+      "Barbadian dollar"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Belçika frangı",
+     "aliases": [
+      "Belçika frankı",
+      "Belgian franc"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Belize doları",
+     "aliases": [
+      "Belize dollar"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Bermuda doları",
+     "aliases": [
+      "Bermudian dollar"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Bimetalizm",
+     "aliases": [
+      "bimetallism"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Binance",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Bitcoin Cash",
+     "aliases": [
+      "BCH",
+      "Bcash"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Bolivya bolivyanosu",
+     "aliases": [
+      "Bolivya bolivianosu",
+      "boliviano"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Burundi frangı",
+     "aliases": [
+      "Burundian franc"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Cardano",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Cayman Adaları doları",
+     "aliases": [
+      "Cayman Islands dollar"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Cebelitarık sterlini",
+     "aliases": [
+      "Gibraltar pound"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Cent",
+     "aliases": [
+      "sent"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "CFP frangı",
+     "aliases": [
+      "CFP Franc"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Cibuti frangı",
+     "aliases": [
+      "Cibuti Frankı",
+      "Djiboutian franc"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Coinbase",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Czechoslovak koruna",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Dalasi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Denarius",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Doğu Alman markı",
+     "aliases": [
+      "East German mark"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Dominik pesosu",
+     "aliases": [
+      "Dominican peso"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Düka",
+     "aliases": [
+      "ducat"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Eritre nakfası",
+     "aliases": [
+      "nakfa"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ermeni rublesi",
+     "aliases": [
+      "Armenian rouble"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Falkland Adaları poundu",
+     "aliases": [
+      "Falkland Islands pound"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Faroe kronu",
+     "aliases": [
+      "Faroese króna"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Fiji doları",
+     "aliases": [
+      "Fijian dollar"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Fin markkası",
+     "aliases": [
+      "Finnish markka"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Florin",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Gine frangı",
+     "aliases": [
+      "Guinean franc"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Goldmark",
+     "aliases": [
+      "German mark"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Gourde",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Groschen",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Guatemala quetzalı",
+     "aliases": [
+      "quetzal"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Guernsey sterlini",
+     "aliases": [
+      "Guernsey pound"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Guyana doları",
+     "aliases": [
+      "Guyanese dollar"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Güney Sudan sterlini",
+     "aliases": [
+      "South Sudanese pound"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hollanda guldeni",
+     "aliases": [
+      "Dutch guilder"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Honduras lempirası",
+     "aliases": [
+      "Honduran lempira"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hungarian pengő",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "İrlanda sterlini",
+     "aliases": [
+      "Irish pound"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "İtalyan lirası",
+     "aliases": [
+      "İtalyan lireti",
+      "Italian lira"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Jamaika doları",
+     "aliases": [
+      "Jamaican dollar"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Jersey sterlini",
+     "aliases": [
+      "Jersey pound"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Katar riyali",
+     "aliases": [
+      "Qatari riyal"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kenya şilini",
+     "aliases": [
+      "Kenyan shilling"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kıbrıs lirası",
+     "aliases": [
+      "Kıbrıs poundu",
+      "Cypriot pound"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kolombiya pesosu",
+     "aliases": [
+      "Colombian peso"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Komor frangı",
+     "aliases": [
+      "Comorian franc"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kongo frangı",
+     "aliases": [
+      "Kongo frankı",
+      "Congolese franc"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kordoba",
+     "aliases": [
+      "Nikaragua Kordobası",
+      "Nicaraguan córdoba"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kosta Rika colónu",
+     "aliases": [
+      "Costa Rican colón"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Küba pesosu",
+     "aliases": [
+      "Küba Pezosu",
+      "Cuban peso"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kyat",
+     "aliases": [
+      "Myanmar kyatı"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Liberya doları",
+     "aliases": [
+      "Liberian dollar"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Libya dinarı",
+     "aliases": [
+      "Libyan dinar"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Lilangeni",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Loti",
+     "aliases": [
+      "Lesoto lotisi"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Lübnan lirası",
+     "aliases": [
+      "Lebanese pound"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Lüksemburg frangı",
+     "aliases": [
+      "Lüksemburg frankı",
+      "Luxembourg franc"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Makao patakası",
+     "aliases": [
+      "Macanese pataca"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Malavi kvaçası",
+     "aliases": [
+      "Malawian kwacha"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Malta lirası",
+     "aliases": [
+      "Maltese lira"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Man Adası sterlini",
+     "aliases": [
+      "Manx pound"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Mauritius rupisi",
+     "aliases": [
+      "Mauritian rupee"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Metical",
+     "aliases": [
+      "Mozambican metical"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Namibya doları",
+     "aliases": [
+      "Namibian dollar"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Nuevo Sol",
+     "aliases": [
+      "Peru Nueva Solü"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Obolos",
+     "aliases": [
+      "obol"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Özel çekme hakları",
+     "aliases": [
+      "SDR",
+      "special drawing rights"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Pa'anga",
+     "aliases": [
+      "Tongan paʻanga"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Panama balboası",
+     "aliases": [
+      "Panamanian balboa"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Papua Yeni Gine kinası",
+     "aliases": [
+      "kina"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Paraguay guaranísi",
+     "aliases": [
+      "Paraguayan guaraní"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Peni",
+     "aliases": [
+      "Pence",
+      "Penny",
+      "Pens"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Pfennig",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Portekiz esküdosu",
+     "aliases": [
+      "Portekiz Escudo",
+      "Portuguese escudo"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Reichsmark",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Riel",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ruanda frangı",
+     "aliases": [
+      "Rwandan franc"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Rufiyaa",
+     "aliases": [
+      "Maldiv rufiyaası",
+      "Maldivian rufiyaa"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Samoa talası",
+     "aliases": [
+      "Samoan tālā"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "São Tomé ve Príncipe dobrası",
+     "aliases": [
+      "São Tomé and Príncipe dobra"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sestertius",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Seyşeller rupisi",
+     "aliases": [
+      "Seychellois rupee"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sierra Leone leonesi",
+     "aliases": [
+      "leone"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Slovak korunası",
+     "aliases": [
+      "Slovak koruna"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sloven toları",
+     "aliases": [
+      "Slovenya toları",
+      "tolar",
+      "Slovenian tolar"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Solidus",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Solomon Adaları doları",
+     "aliases": [
+      "Solomon Islands dollar"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Somali şilini",
+     "aliases": [
+      "Somali shilling"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Somaliland şilini",
+     "aliases": [
+      "Somaliland shilling"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sudan sterlini",
+     "aliases": [
+      "Sudanese pound"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Surinam doları",
+     "aliases": [
+      "Surinamese dollar"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Suriye lirası",
+     "aliases": [
+      "Syrian pound"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tanzanya şilini",
+     "aliases": [
+      "Tanzanian shilling"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Thaler",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Transdinyester rublesi",
+     "aliases": [
+      "Transnistrian ruble"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tremissis",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Trinidad ve Tobago doları",
+     "aliases": [
+      "Trinidad and Tobago dollar"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tuvalu doları",
+     "aliases": [
+      "Tuvaluan dollar"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Uganda şilini",
+     "aliases": [
+      "Ugandan shilling"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ugiya",
+     "aliases": [
+      "Moritanya ouguiyası",
+      "Moritanya ugiyası",
+      "Ougiya",
+      "Ouguiya",
+      "Mauritanian ouguiya"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Umman riyali",
+     "aliases": [
+      "Omani rial"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Uruguay pesosu",
+     "aliases": [
+      "Uruguayan peso"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Vatu",
+     "aliases": [
+      "Vanuatu vatus"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Venezuela bolivarı",
+     "aliases": [
+      "bolívar"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Yemen riyali",
+     "aliases": [
+      "Yemeni rial"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Yeşil Burun Adaları eskudosu",
+     "aliases": [
+      "Cape Verdean escudo"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Zambiya kvaçası",
+     "aliases": [
+      "Zambian Kwacha"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Zimbabve altını",
+     "aliases": [
+      "ZiG",
+      "Zimbabwe ZiG"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Zimbabve doları",
+     "aliases": [
+      "Zimbabwe doları",
+      "Zimbabwean dollar"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "All-Russian Classifier of Currencies",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Ancient Chinese coinage",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Arnavut frangı",
+     "aliases": [
+      "franga"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Avusturya kronu",
+     "aliases": [
+      "Austrian krone"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Barcelonian pound",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Brazilian cruzeiro",
+     "aliases": [
+      "cruzeiro"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Brazilian real",
+     "aliases": [
+      "Brazilian réis"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Caribbean guilder",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Carlino",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Catalan coin",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Central American Republic real",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Chinese cash",
+     "aliases": [
+      "cash"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Chinese yuan",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Colombian real",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Croat",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Dutch rijksdaalder",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "East African rupee",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "East African shilling",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Écu",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "French livre",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Genoese lira",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Genovino",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Georgian maneti",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Ghana Pesewa",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "gold rouble",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Hanoverian thaler",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Hawaiian dollar",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Hungarian adópengő",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Irish euro coins",
+     "aliases": [
+      "Irish euro coin"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Jiaochao",
+     "aliases": [
+      "Chao"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Karbovanets",
+     "aliases": [
+      "Ukrainian karbovanets"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Kerenka",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Kiribati dollar",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Korean mun",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Kuzey Yemen riyali",
+     "aliases": [
+      "North Yemeni rial"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Lithuanian talonas",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Livre parisis",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Livre tournois",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Louis d'or",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Malayan dollar",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Maravedí",
+     "aliases": [
+      "Spanish maravedí"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Neapolitan piastra",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Netherlands Indies guilder",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Orange Free State pound",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Papiermark",
+     "aliases": [
+      "Alman Papiermarkı"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Piastre",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Polish rubel",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Polish złoty",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Portuguese real",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Pound Scots",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Prussian thaler",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Reichsthaler",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Riffan",
+     "aliases": [
+      "riffan mamoun"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Serbian perper",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Sicilian piastra",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Som",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "South African pound",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "South German gulden",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "SOV",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Sovereign Bolivar",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Spanish dollar",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Spanish real",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "tael",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Tarì",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Texas dollar",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Timor-Leste centavo coins",
+     "aliases": [
+      "East Timor centavo coins"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Tornesel",
+     "aliases": [
+      "Tournois"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Transcaucasian ruble",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Ukrainian People's Republic currency 1918–1924",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Unidad de Fomento",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Venezuelan digital bolívar",
+     "aliases": [
+      "digital bolívar"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Württemberg gulden",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Yugoslav krone",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Zaire",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "zlatnik",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    }
+   ]
+  }
+ ]
+}

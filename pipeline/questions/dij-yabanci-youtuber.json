@@ -1,0 +1,68 @@
+{
+  "id": "dij-yabanci-youtuber",
+  "bankQuestionId": null,
+  "newQuestion": true,
+  "batch": "intl-v1",
+  "prompt": "Yabancı bir YouTuber söyle.",
+  "category": "dijital",
+  "origin": "intl",
+  "setType": "curated",
+  "pattern": "occupation-person",
+  "profile": "person",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-youtuber-trwiki",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: mesleği YouTuber (P106 = Q17125263) (Türkçe Vikipedi maddesi olanlar)",
+      "match": [
+        {
+          "p": "P106",
+          "v": "Q17125263"
+        }
+      ],
+      "requireArticle": "trwiki"
+    },
+    {
+      "id": "wd-youtuber-sl20",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: mesleği YouTuber (P106 = Q17125263) (en az 20 Vikipedi dilinde maddesi olanlar)",
+      "match": [
+        {
+          "p": "P106",
+          "v": "Q17125263"
+        }
+      ],
+      "minSitelinks": 20
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": [
+    {
+      "id": "not-turkish",
+      "rule": "isa",
+      "path": "facts.citizenship",
+      "none": [
+        "Q43"
+      ],
+      "onFail": "reject",
+      "onMissing": "ignore",
+      "label": "Türk değil (Türk olanlar ayrı bir soruda)"
+    }
+  ]
+}

@@ -1,7 +1,9 @@
 # Nadir V0.2: cevap bankası genişletme (staging)
 
-Durum: staging bankası oynanabilir ve incelemeye hazır. Üretim bankası (`data/`) değişmedi. Hiçbir şey commit edilmedi.
+Durum: staging bankası oynanabilir ve incelemeye hazır. Üretim bankası (`data/`) değişmedi. Görev 6A staging kontrol noktası olarak commit edildi; üretim için onaylı değil.
 
+> **Görev 6A güncellemesi:** staging bankasına 70 yeni uluslararası ve popüler kültür sorusu (14.275 cevap) eklendi; mevcut 8.099 cevap korundu. Ayrıntılar: `staging/RAPOR-6A.md`.
+>
 > **Görev 5.1 güncellemesi:** yeni cevapların kademe kuralı, eşleştirme kalite kontrolü ve kurtarılan cevaplar değişti. Bu rapordaki nadirlik dağılımları ve bekleyen sayıları Görev 5 durumudur. Güncel durum için `staging/RAPOR-5.1.md` dosyasına bakın.
 
 ## Nasıl denenir

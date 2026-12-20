@@ -1,0 +1,66 @@
+{
+  "id": "spor-dk-ulke",
+  "bankQuestionId": null,
+  "newQuestion": true,
+  "batch": "intl-v1",
+  "prompt": "Erkekler Dünya Kupası’nda (final turnuvasında) oynamış bir ülke söyle.",
+  "category": "spor",
+  "origin": "intl",
+  "setType": "closed",
+  "pattern": "participant-country",
+  "profile": "concept",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-wc-country",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: bir FIFA Dünya Kupası turnuvasının (P3450 = Q19317) katılımcı takımının (P1923) ülkesi (P17)",
+      "match": [
+        {
+          "reverse": "P17",
+          "from": [
+            {
+              "reverse": "P1923",
+              "from": [
+                {
+                  "p": "P3450",
+                  "v": "Q19317"
+                }
+              ],
+              "capture": "teams"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ed-wc-other-nations",
+      "adapter": "editorial",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Editör listesi: Dünya Kupası’nda oynamış ama Wikidata’da ülke olarak bağlanmayan futbol ülkeleri (İngiltere, İskoçya, Galler, Kuzey İrlanda, SSCB, Yugoslavya …)",
+      "file": "content/editorial/wc-other-nations.json"
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": [],
+  "names": {
+    "aliases": [
+      "tr-aliases",
+      "editorial"
+    ]
+  }
+}

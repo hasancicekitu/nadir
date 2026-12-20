@@ -1,0 +1,25 @@
+{
+  "id": "character",
+  "description": "A fictional character or mythological figure: film, series, comic, book and video game characters, Pokémon, mobs and gods. Real people are never characters.",
+  "kinds": {
+    "fictionalCharacter": "Q95074", "fictionalEntity": "Q14897293", "mythicalCharacter": "Q4271324", "deity": "Q178885",
+    "videoGameCharacter": "Q1569167", "fictionalHuman": "Q15632617",
+    "list": "Q13406463", "disambiguation": "Q4167410", "human": "Q5", "film": "Q11424", "series": "Q5398426", "videoGame": "Q7889"
+  },
+  "types": [{ "kind": "human", "type": "person" }],
+  "defaultType": "character",
+  "edType": "character",
+  "lookupRoots": ["Q95074", "Q14897293"],
+  "facts": [
+    { "name": "fromWork", "p": "P1441", "type": "item", "multi": true },
+    { "name": "universe", "p": "P1080", "type": "item", "multi": true },
+    { "name": "creator", "p": "P170", "type": "item", "multi": true },
+    { "name": "performer", "p": "P175", "type": "item", "multi": true },
+    { "name": "inception", "p": "P571", "type": "year" }
+  ],
+  "closures": [],
+  "names": { "display": ["trwiki", "tr", "enwiki", "en"], "aliases": ["en", "enwiki", "tr-aliases"], "singleTokenAliases": "allow", "dropLeadingArticle": true, "aliasChecks": { "fragments": true } },
+  "rules": [
+    { "id": "not-real-or-list", "rule": "isa", "none": ["list", "disambiguation", "human", "film", "series", "videoGame"], "onFail": "reject", "onMissing": "ignore", "label": "Liste, anlam ayrımı, gerçek kişi ya da eser değil" }
+  ]
+}

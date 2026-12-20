@@ -1,0 +1,49 @@
+{
+  "id": "dunya-harika",
+  "bankQuestionId": null,
+  "newQuestion": true,
+  "batch": "intl-v1",
+  "prompt": "Dünyanın Yedi Harikası’ndan birini söyle (antik ya da yeni yedi harika).",
+  "category": "dunya",
+  "origin": "intl",
+  "setType": "closed",
+  "pattern": "wonder",
+  "profile": "place",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-ancient-wonder",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: parçası olduğu (P361) Antik Dünyanın Yedi Harikası (Q489772)",
+      "match": [
+        {
+          "p": "P361",
+          "v": "Q489772"
+        }
+      ]
+    },
+    {
+      "id": "ed-new7",
+      "adapter": "editorial",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "New7Wonders Vakfı’nın 2007’de açıkladığı Yeni Yedi Harika (editör listesi, Wikidata kimlikleriyle)",
+      "file": "content/editorial/new7wonders.json"
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": []
+}

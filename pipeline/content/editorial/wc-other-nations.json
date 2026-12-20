@@ -1,0 +1,14 @@
+{
+  "source": "FIFA Dünya Kupası final turnuvasında kendi adıyla oynamış, bugün egemen devlet olmayan ya da başka adla anılan futbol ülkeleri (İngiltere, İskoçya, Galler, Kuzey İrlanda; SSCB, Yugoslavya, Sırbistan-Karadağ, Hollanda Doğu Hint Adaları). Katılımları FIFA turnuva kayıtlarından; Wikidata kimlikleri 2026-12-20'de etiketle doğrulandı.",
+  "retrievedAt": "2026-12-20",
+  "entries": [
+    { "qid": "Q21", "name": "İngiltere" },
+    { "qid": "Q22", "name": "İskoçya" },
+    { "qid": "Q25", "name": "Galler" },
+    { "qid": "Q26", "name": "Kuzey İrlanda" },
+    { "qid": "Q15180", "name": "Sovyetler Birliği", "aliases": ["SSCB"] },
+    { "qid": "Q83286", "name": "Yugoslavya" },
+    { "qid": "Q37024", "name": "Sırbistan ve Karadağ" },
+    { "qid": "Q188161", "name": "Hollanda Doğu Hint Adaları" }
+  ]
+}

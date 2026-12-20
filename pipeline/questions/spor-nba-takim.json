@@ -1,0 +1,50 @@
+{
+  "id": "spor-nba-takim",
+  "bankQuestionId": null,
+  "newQuestion": true,
+  "batch": "intl-v1",
+  "prompt": "Bir NBA takımı söyle.",
+  "category": "spor",
+  "origin": "intl",
+  "setType": "closed",
+  "pattern": "league-team",
+  "profile": "organization",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-nba-team",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: basketbol kulübü (Q13393265), ligi NBA (P118 = Q155223), feshedilmemiş",
+      "match": [
+        {
+          "p": "P118",
+          "v": "Q155223"
+        },
+        {
+          "p": "P31",
+          "v": "Q13393265"
+        }
+      ],
+      "notMatch": [
+        {
+          "p": "P576"
+        }
+      ]
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": []
+}

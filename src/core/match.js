@@ -116,12 +116,15 @@ function formsOf(text, q) {
 
 /**
  * Matcher settings for a bank: the game's CONFIG plus the options the bank's manifest may
- * set. Only `matcher.relaxNear` is honoured (the staging bank sets it); anything else in
- * the manifest is ignored, so a bank file cannot loosen the other fuzzy limits.
+ * set. Only `matcher.relaxNear` and `matcher.guardScope: "category"` are honoured (the staging
+ * bank sets them); anything else in the manifest is ignored, so a bank file cannot loosen the
+ * other fuzzy limits.
  */
 export function matcherConfig(manifest, base = CONFIG) {
   const relax = manifest?.matcher?.relaxNear === true;
-  return relax === Boolean(base.fuzzy.relaxNear) ? base : { ...base, fuzzy: { ...base.fuzzy, relaxNear: relax } };
+  const scope = manifest?.matcher?.guardScope === 'category' ? 'category' : 'all';
+  if (relax === Boolean(base.fuzzy.relaxNear) && scope === (base.fuzzy.guardScope ?? 'all')) return base;
+  return { ...base, fuzzy: { ...base.fuzzy, relaxNear: relax, guardScope: scope } };
 }
 
 /**
@@ -134,17 +137,19 @@ export function createMatcher({ questions, gazetteer = [], config = CONFIG } = {
   // Every known entity in the world of the game, keyed by folded form. The first source
   // wins, so a place that is both in the gazetteer and an answer keeps its description.
   const known = new Map();
-  const addKnown = (text, info, source, questionId) => {
+  const addKnown = (text, info, source, questionId, category) => {
     const k = keysOf(text).folded;
     if (!k) return;
-    if (!known.has(k)) known.set(k, { text: info.text, desc: info.desc || null, source, questions: [] });
-    if (questionId && !known.get(k).questions.includes(questionId)) known.get(k).questions.push(questionId);
+    if (!known.has(k)) known.set(k, { text: info.text, desc: info.desc || null, source, questions: [], categories: [] });
+    const e = known.get(k);
+    if (questionId && !e.questions.includes(questionId)) e.questions.push(questionId);
+    if (category && !e.categories.includes(category)) e.categories.push(category);
   };
   for (const g of gazetteer) {
     for (const t of [g.text, ...(g.aliases || [])]) addKnown(t, g, 'gazetteer');
   }
   for (const q of questions) {
-    for (const a of q.answers) addKnown(a.text, { text: a.text }, 'answer', q.id);
+    for (const a of q.answers) addKnown(a.text, { text: a.text }, 'answer', q.id, q.category);
   }
   const knownList = [...known.entries()].map(([key, info]) => ({ key, ...info }));
 
@@ -166,11 +171,24 @@ export function createMatcher({ questions, gazetteer = [], config = CONFIG } = {
       }
     });
     // Answers that sit within distance 2 of a different answer never take a fuzzy match.
+    // Keys are compared in length order: two keys whose lengths differ by more than 2 cannot be
+    // within distance 2, so each key only meets the next few lengths (same result as all pairs,
+    // without the quadratic cost on large lists).
+    // A letter-count filter skips most pairs first: every edit changes the larger one-sided
+    // difference of the two letter multisets by at most one (a transposition by none), so a
+    // difference above 2 already means a distance above 2. Counting letters in 32 buckets
+    // (code % 32) can only shrink that difference, so the filter never skips a near pair.
     const near = new Set();
-    for (let x = 0; x < fuzzyKeys.length; x++) {
-      for (let y = x + 1; y < fuzzyKeys.length; y++) {
-        const A = fuzzyKeys[x], B = fuzzyKeys[y];
-        if (A.answer === B.answer) continue;
+    const byLen = fuzzyKeys.slice().sort((A, B) => A.key.length - B.key.length);
+    const hist = byLen.map(({ key }) => { const h = new Int8Array(32); for (let i = 0; i < key.length; i++) h[key.charCodeAt(i) & 31]++; return h; });
+    const bagOver2 = (a, b) => { let p = 0, m = 0; for (let i = 0; i < 32; i++) { const d = a[i] - b[i]; if (d > 0) p += d; else m -= d; } return p > 2 || m > 2; };
+    for (let x = 0; x < byLen.length; x++) {
+      const A = byLen[x];
+      for (let y = x + 1; y < byLen.length; y++) {
+        const B = byLen[y];
+        if (B.key.length - A.key.length > 2) break;
+        if (A.answer === B.answer || (near.has(A.answer) && near.has(B.answer))) continue;
+        if (bagOver2(hist[x], hist[y])) continue;
         if (editDistance(A.key, B.key, 2) <= 2) { near.add(A.answer); near.add(B.answer); }
       }
     }
@@ -250,9 +268,14 @@ export function createMatcher({ questions, gazetteer = [], config = CONFIG } = {
     if (!bestKeys.some((k) => k[0] === key[0])) return { status: 'miss' };
 
     // A different real entity just as close (or closer) means we cannot be sure.
+    // guardScope "category" (staging): only gazetteer places and answers of the same category
+    // count; a basketball player's name does not make a typo of a Turkish city ambiguous. An
+    // exact name of any known entity is still refused above, before any fuzzy match.
     const own = new Set(idx.fuzzyKeys.map((f) => f.key));
+    const scoped = fz.guardScope === 'category' && q.category;
     for (const k of knownList) {
       if (own.has(k.key)) continue;
+      if (scoped && k.source !== 'gazetteer' && !k.categories.includes(q.category)) continue;
       if (editDistance(key, k.key, best + fz.gap - 1) < best + fz.gap) return ambiguous();
     }
     return ok(q, bestAnswer, 'fuzzy');

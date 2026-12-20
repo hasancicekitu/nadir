@@ -5,6 +5,8 @@
 //   node tools/stage-bank.mjs [--out=staging] [--k=7] [--min-refs=5] [--relax-near=0]
 //
 //   --relax-near=0  build without Fix C (near answers take no fuzzy match), for comparison
+//   --new=0         build without the new questions (Task 5.1 staging bank)
+//   --guard-scope=all  keep the typo guard over every category (default with new questions: category)
 //   --shuffle=SEED  (independence check) process the candidates in a different order
 //   --drop=K        (independence check) leave out every K-th candidate
 //
@@ -48,15 +50,17 @@
 import { mkdir, readFile, writeFile, readdir, rm } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import path from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 import { loadBank, checkBank } from './check-bank.mjs';
 import { createMatcher, editDistance, fold, normalize, matcherConfig } from '../src/core/match.js';
 import { tierFor } from '../src/core/scoring.js';
 import { TIERS, RARITY } from '../src/config.js';
 import { DEFAULT_POLICY } from '../src/data/experimentalRarity.js';
-import { loadModel, assess, assessWithSignals } from '../rarity/core/engine.mjs';
+import { loadModel, assess, assessWithSignals, tierFromIndex } from '../rarity/core/engine.mjs';
 import { defaultProviders } from '../rarity/providers/index.mjs';
 import { readSnapshot } from '../rarity/runtime/build.mjs';
+import { newQuestionTier, deriveAliases, referenceCheck, namesOf, questionMeta } from './stage-new.mjs';
+import { RULES as BANK_RULES } from './check-bank.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const arg = (k, d) => process.argv.find((a) => a.startsWith(`--${k}=`))?.slice(k.length + 3) ?? d;
@@ -174,6 +178,9 @@ async function main() {
   const K = Number(arg('k', 7)), MIN_REFS = Number(arg('min-refs', 5));
   // the staging bank's matcher settings (written to its manifest; the game reads only these)
   const matcherOptions = { relaxNear: arg('relax-near', '1') !== '0' };
+  // with new questions (Task 6A) the typo guard is scoped to the question's category:
+  // thousands of international names would otherwise make Turkish typos ambiguous
+  if (arg('new', 'intl-v1') !== '0' && arg('guard-scope', 'category') === 'category') matcherOptions.guardScope = 'category';
   const mcfg = matcherConfig({ matcher: matcherOptions });
   const policy = { ...DEFAULT_POLICY, ...(RARITY.policy ?? {}) };
   if (path.resolve(OUT) === path.join(ROOT, 'data')) throw new Error('refusing to write into the production bank');
@@ -232,7 +239,7 @@ async function main() {
 
   // ------------------------------------------------ candidates from the pipeline
   const stageDir = path.join(ROOT, 'pipeline/out/staging');
-  const pending = [], additions = new Map(), discovered = {}, review = [];
+  const pending = [], additions = new Map(), discovered = {}, review = [], newCategories = [];
   // independence check only: reorder / thin out the candidates (a tier must not depend on them)
   const SHUFFLE = arg('shuffle', null), DROP = Number(arg('drop', 0));
   let rng = Number(SHUFFLE ?? 0) >>> 0 || 1;
@@ -297,6 +304,91 @@ async function main() {
     }
   }
 
+  // ------------------------------------------------ NEW questions (Task 6A: pipeline/batches/<batch>.mjs, newQuestions)
+  // Each definition carries prompt, set type, metadata, the question's rarity profile, and for a
+  // closed question a reference list. No reference answers exist: tiers come from the engine
+  // with the question's own profile and a bounded context salience (tools/stage-new.mjs).
+  const NEW_BATCHES = arg('new', 'intl-v1') === '0' ? [] : arg('new', 'intl-v1').split(',');
+  const newDefs = [], newPendingQuestions = [], newInfo = new Map(), isNew = new Set();
+  for (const b of NEW_BATCHES) {
+    const batch = (await import(pathToFileURL(path.join(ROOT, 'pipeline/batches', `${b}.mjs`)))).default;
+    if (!batch.newQuestions) throw new Error(`${b}: not a new-question batch`);
+    for (const c of batch.categories ?? []) if (!prod.manifest.categories.some((x) => x.id === c.id) && !newCategories.some((x) => x.id === c.id)) newCategories.push(c);
+    for (const d of batch.questions) {
+      if (byId.has(d.id)) throw new Error(`${d.id}: a new question id that is already in the bank`);
+      if (d.status === 'pending') { newPendingQuestions.push({ id: d.id, prompt: d.prompt, category: d.category, reason: 'no-reliable-source', detail: d.pendingReason, meta: d.meta }); continue; }
+      newDefs.push({ ...d, batch: b });
+    }
+  }
+  for (const d of newDefs) {
+    const f = path.join(stageDir, `${d.id}.json`);
+    if (!existsSync(f)) { newPendingQuestions.push({ id: d.id, prompt: d.prompt, category: d.category, reason: 'not-run', detail: 'no pipeline output' }); continue; }
+    const s = await readJson(f);
+    const cfg = await readJson(path.join(ROOT, 'pipeline/questions', `${d.id}.json`));
+    const memFile = path.join(ROOT, 'pipeline/content/memberships', `${d.id}.jsonl`);
+    const mem = new Map();
+    if (existsSync(memFile)) for (const l of (await readFile(memFile, 'utf8')).split('\n').slice(1)) { if (l.trim()) { const r = JSON.parse(l); mem.set(r.entityId, r); } }
+    const excl = s.excluded ?? {};
+    const closed = d.setType === 'closed';
+    const info = { def: d, cfg, discovered: { validated: s.additions.length, uncertain: excl.uncertain ?? 0, rejected: (excl.rejected ?? 0) + (excl.editorRejected ?? 0), deferred: excl.deferred ?? 0 },
+      setType: d.setType, questionType: d.meta.questionType, status: 'source-verified', reference: null, noEvidence: 0 };
+    newInfo.set(d.id, info);
+    discovered[d.id] = info.discovered;
+    const rv = path.join(ROOT, 'pipeline/out/review', `${d.id}.json`);
+    if (existsSync(rv)) for (const r of await readJson(rv)) if (r.status === 'uncertain') pending.push({ questionId: d.id, text: r.display, entityId: r.entityId, reason: 'pipeline-uncertain', detail: r.issues });
+    let cands = order(s.additions).filter(() => !(DROP > 0 && ++seenCandidates % DROP === 0));
+    // closed questions: completeness against the reference list
+    if (closed && d.reference) {
+      const rc = referenceCheck(cands.map((a) => ({ text: a.text, names: namesOf({ ...a, ...(mem.get(a.meta.entityId) ?? {}), text: a.text, aliases: a.aliases }) })), d.reference.names);
+      const extrasKept = d.reference.extras === 'keep';
+      for (const t of rc.extra) {
+        const a = cands.find((x) => x.text === t);
+        if (extrasKept) review.push({ questionId: d.id, text: t, entityId: a.meta.entityId, flag: 'not-in-reference', detail: `${d.reference.source} (${d.reference.asOf}) listesinde yok; Wikidata kaydıyla tutuldu` });
+        else pending.push({ questionId: d.id, text: t, entityId: a.meta.entityId, reason: 'not-in-reference', detail: `${d.reference.source} (${d.reference.asOf})`, review: 'ambiguous' });
+      }
+      if (!extrasKept) cands = cands.filter((a) => !rc.extra.includes(a.text));
+      info.reference = { source: d.reference.source, asOf: d.reference.asOf, size: new Set(d.reference.names).size, matched: rc.matched.length, missing: rc.missing, extra: rc.extra, extras: extrasKept ? 'kept-flagged' : 'pending' };
+      if (rc.missing.length) {
+        // an incomplete closed list would call a valid answer wrong: it becomes a curated list
+        info.setType = 'curated'; info.questionType = 'knowledge'; info.status = 'reference-incomplete';
+      } else info.status = 'reference-verified';
+    } else if (closed) { info.setType = 'curated'; info.questionType = 'knowledge'; info.status = 'no-reference'; }
+    const answers = [];
+    for (const a of cands) {
+      const item = { origin: 'pipeline', category: d.category, questionId: d.id, profile: d.rarityProfile, text: a.text, pop: null, entityId: a.meta.entityId,
+        qid: a.meta.entityId?.startsWith('wd:') ? a.meta.entityId.slice(3) : null, visibility: a.meta.visibility ?? null,
+        validity: { status: a.meta.status, source: 'pipeline' } };
+      const r = assess(item, providers, model);
+      const rec = mem.get(a.meta.entityId);
+      const count = d.salience ? Math.max(0, ...Object.values(rec?.sources ?? {}).map((x) => (Array.isArray(x.facts?.[d.salience.fact]) ? x.facts[d.salience.fact].length : 0))) : null;
+      // narrow (Wikipedia-only) evidence: the engine's own conservative index, used towards "common" only
+      const tg = r.recognition?.target;
+      const th = model.tiers.indexThresholds[d.id] ?? model.tiers.indexThresholds[d.rarityProfile] ?? model.tiers.indexThresholds.default;
+      const narrowTier = r.confidence.level === 'insufficient' && tg?.index != null && r.confidence.families.length >= 1
+        ? tierFromIndex(tg.index, th) : null;
+      const dec = newQuestionTier({ modelTier: r.estimate.tier, uncappedTier: r.estimate.uncappedTier ?? null, confidence: r.confidence.level, count, salience: d.salience ?? null, closed: info.setType === 'closed', narrowTier });
+      const base = { questionId: d.id, text: a.text, entityId: a.meta.entityId };
+      if (!dec) { pending.push({ ...base, reason: 'insufficient-evidence', detail: `confidence ${r.confidence.level}` }); continue; }
+      if (dec.basis === 'no-evidence-default') { info.noEvidence++; review.push({ ...base, flag: 'no-evidence-tier', detail: `kapalı liste: kanıt yetersiz (${r.confidence.level}), geçici kademe ${dec.tier}` }); }
+      answers.push({
+        answer: { text: a.text, aliases: a.aliases ?? [], pop: null, estimate: { tier: dec.tier, basis: { 'no-evidence-default': 'no-evidence-default', 'narrow-evidence': 'narrow-evidence' }[dec.basis] ?? 'question-model' } },
+        meta: { isNew: true, entityId: a.meta.entityId, status: a.meta.status, ...(a.meta.editorApproved ? { editorApproved: true, decision: a.meta.decision } : {}), confidence: a.meta.confidence, evidence: a.meta.evidence.map((e) => e.source),
+          visibility: a.meta.visibility, rarity: { tier: dec.tier, basis: dec.basis, profile: d.rarityProfile, modelConfidence: r.confidence.level,
+            rawModelTier: r.estimate.tier, uncappedModelTier: r.estimate.uncappedTier ?? null, cappedByConfidence: dec.cappedByConfidence,
+            recognitionIndex: tg?.index ?? null, narrowTier, families: r.confidence.families, salience: dec.salience, salienceCount: count } },
+      });
+    }
+    // common answers first, then by name (display order only: never a rarity input)
+    answers.sort((x, y) => x.answer.estimate.tier - y.answer.estimate.tier || x.answer.text.localeCompare(y.answer.text, 'tr'));
+    // short forms players actually type (FC Barcelona → Barcelona, Lionel Messi → Messi), unique within the question
+    const derived = deriveAliases(answers.map((x) => ({ text: x.answer.text, aliases: x.answer.aliases, tier: x.answer.estimate.tier, en: mem.get(x.meta.entityId)?.labels?.en ?? mem.get(x.meta.entityId)?.titles?.enwiki ?? null })), d.profile);
+    answers.forEach((x, i) => { if (derived[i].length) { x.answer.aliases = [...x.answer.aliases, ...derived[i]]; x.meta.derivedAliases = derived[i]; } });
+    info.derivedAliases = derived.reduce((n, l) => n + l.length, 0);
+    additions.set(d.id, answers);
+    info.initialCount = answers.length;
+    isNew.add(d.id);
+  }
+
   // ------------------------------------------------ staging QC decisions (tools/bank-src/staging-qc.json)
   const qcFile = path.join(ROOT, 'tools/bank-src/staging-qc.json');
   const qc = existsSync(qcFile) ? await readJson(qcFile) : { incorrect: [], ambiguous: [], display: [] };
@@ -316,6 +408,17 @@ async function main() {
     l[i].meta.displayFrom = d.text;
     review.push({ questionId: d.questionId, text: d.display, entityId: l[i].meta.entityId, flag: 'display-changed', detail: `was “${d.text}”: ${d.reason}` });
     qcApplied.display++;
+  }
+  // editor-added spellings for new answers (Task 6A): common short names no source carries (PSG, GTA, Dolar)
+  qcApplied.aliases = 0;
+  for (const d of qc.aliases ?? []) {
+    const { l, i } = findNew(d.questionId, d.text);
+    if (i < 0) { qcApplied.notFound.push(`aliases ${d.questionId}: ${d.text}`); continue; }
+    const ans = l[i].answer;
+    const add = d.add.filter((x) => ![ans.text, ...ans.aliases].includes(x));
+    l[i].answer = { ...ans, aliases: [...ans.aliases, ...add] };
+    l[i].meta.editorAliases = add;
+    qcApplied.aliases += add.length;
   }
   for (const d of qc.ambiguous ?? []) {
     const { l, i } = findNew(d.questionId, d.text);
@@ -351,7 +454,7 @@ async function main() {
   const baseline = new Map(); // qid -> probes with production results
   for (const q of prod.questions) baseline.set(q.id, probesOf(q, q.answers.length).map((p) => ({ ...p, before: prodMatcher.check(q, p.input) })));
 
-  const assemble = () => prod.questions.map((q) => {
+  const assembleExisting = () => prod.questions.map((q) => {
     const extra = additions.get(q.id) ?? [];
     const al = aliasAdds.get(q.id) ?? [];
     if (!extra.length && !al.length) return q;
@@ -361,6 +464,30 @@ async function main() {
     });
     return { ...q, answers: [...answers, ...extra.map((x) => x.answer)] };
   });
+  // new questions: a set below the bank's minimum (closed 8 / curated 20 answers) is not playable
+  // as a list: the question waits (pending) with its candidates
+  const dropSmallNew = () => {
+    for (const id of [...isNew]) {
+      const info = newInfo.get(id), n = (additions.get(id) ?? []).length;
+      const min = info.setType === 'closed' ? BANK_RULES.minClosed : BANK_RULES.minCurated;
+      if (n >= min) continue;
+      newPendingQuestions.push({ id, prompt: info.def.prompt, category: info.def.category, reason: 'too-few-answers', detail: `${n} doğrulanmış cevap (${info.setType} için en az ${min})`, meta: info.def.meta });
+      for (const x of additions.get(id) ?? []) pending.push({ questionId: id, text: x.answer.text, entityId: x.meta.entityId, reason: 'question-pending' });
+      additions.delete(id); isNew.delete(id);
+    }
+  };
+  const newQuestion = (id) => {
+    const info = newInfo.get(id), d = info.def;
+    // a closed list that lost an answer in the matcher QC is no longer complete
+    if (info.setType === 'closed' && (additions.get(id)?.length ?? 0) < info.initialCount) { info.setType = 'curated'; info.questionType = 'knowledge'; info.status = 'reference-verified-qc-removed'; }
+    return { id, prompt: d.prompt, setType: info.setType, pattern: d.pattern, popSource: 'estimate', category: d.category,
+      meta: questionMeta({ ...d, meta: { ...d.meta, questionType: info.questionType } }, { status: info.status, sources: (info.cfg.sources ?? []).map((x) => x.claim).filter(Boolean),
+        reference: info.reference ? { source: info.reference.source, asOf: info.reference.asOf, size: info.reference.size, missing: info.reference.missing.length } : null }),
+      answers: (additions.get(id) ?? []).map((x) => x.answer) };
+  };
+  const assemble = () => { dropSmallNew(); return [...assembleExisting(), ...[...isNew].map(newQuestion)]; };
+  // production view of a new question: it has no answers there
+  for (const id of isNew) byId.set(id, { id, answers: [], setType: 'new', isNew: true });
 
   const rounds = [];
   let questions, matcher, homonyms = [];
@@ -385,7 +512,7 @@ async function main() {
     for (const q of questions) {
       const n0 = byId.get(q.id).answers.length;
       const idx = matcher.indexOf(q);
-      for (const p of baseline.get(q.id)) {
+      for (const p of baseline.get(q.id) ?? []) {
         const after = matcher.check(q, p.input);
         if (!regressed(p.before, after)) continue;
         const kind = regressionKind(p, after, n0);
@@ -437,6 +564,12 @@ async function main() {
           if (al.some((x) => x.index === after.answerIndex && x.text === took)) removeAlias.add(`${q.id}\u0000${after.answerIndex}\u0000${took}`);
           continue;
         }
+        // a NEW question has no earlier behaviour: an exact/folded hit on one of its own answers'
+        // spellings is that answer (a country is also a gazetteer country); only fuzzy clashes count
+        if (isNew.has(q.id) && after.via !== 'fuzzy') {
+          homonyms.push({ questionId: q.id, text: target.text, input: k.input, from: k.from, owner: k.owner, form: took && took !== target.text ? 'alias' : keyOf(k.input) === keyOf(target.text) ? 'full' : 'short' });
+          continue;
+        }
         if (took && took !== target.text) { collisions++; dropNewAlias.push({ qid: q.id, text: target.text, alias: took, detail }); continue; }
         // the new answer's own name: exact/folded on the full name or on its suffix short form
         const form = keyOf(k.input) === keyOf(target.text) ? 'full' : 'short';
@@ -479,7 +612,7 @@ async function main() {
   const probeCost = { probes: 0, unchanged: 0, gained: 0, lost: { spelling: 0, typo: 0 }, toNewExact: 0, redirectedFuzzy: 0, lostSamples: [] };
   for (const q of questions) {
     const n0 = byId.get(q.id).answers.length;
-    for (const p of baseline.get(q.id)) {
+    for (const p of baseline.get(q.id) ?? []) {
       probeCost.probes++;
       const after = matcher.check(q, p.input);
       if (same(p.before, after)) { probeCost.unchanged++; continue; }
@@ -512,6 +645,7 @@ async function main() {
   const newAccept = { exactOnNew: 0, fuzzyOnNew: 0, onExisting: 0, samples: [] };
   const others = [...prod.gazetteer.flatMap((g) => [g.text]), ...prod.questions.flatMap((q) => q.answers.map((a) => a.text))];
   for (const q of questions) {
+    if (isNew.has(q.id)) continue; // a new question had no production behaviour to compare with
     if (!(additions.get(q.id)?.length) && !(aliasAdds.get(q.id)?.length)) continue;
     const pq = byId.get(q.id), n0 = pq.answers.length;
     for (const input of others) {
@@ -524,13 +658,17 @@ async function main() {
   }
 
   // ------------------------------------------------ write
+  const categories = [...prod.manifest.categories, ...newCategories]
+    .map((c) => ({ ...c, count: questions.filter((q) => q.category === c.id).length })).filter((c) => c.count > 0);
   const staged = { manifest: { ...prod.manifest, version: `${prod.manifest.version}-staging`, staging: true, matcher: matcherOptions,
+    ...(isNew.size ? { newQuestions: { batches: NEW_BATCHES, count: isNew.size, note: 'Task 6A: uluslararası ve popüler kültür soruları (staging)' } } : {}),
+    categories,
     note: prod.manifest.note + ' Staging: yeni cevaplar yüzde taşımaz, kanıta dayalı kademe tahmini taşır.' }, questions, gazetteer: prod.gazetteer };
   const check = checkBank(staged);
   await rm(path.join(OUT, 'bank'), { recursive: true, force: true });
   await mkdir(path.join(OUT, 'bank/questions'), { recursive: true });
   await mkdir(path.join(OUT, 'meta'), { recursive: true });
-  for (const c of prod.manifest.categories) {
+  for (const c of categories) {
     const qs = questions.filter((q) => q.category === c.id).map(({ category, ...q }) => q);
     await writeFile(path.join(OUT, 'bank/questions', c.file), JSON.stringify({ category: c.id, questions: qs }, null, 1) + '\n');
   }
@@ -538,14 +676,39 @@ async function main() {
   await writeFile(path.join(OUT, 'bank/gazetteer.json'), await readFile(path.join(ROOT, 'data/gazetteer.json')));
 
   const tierDist = (qs, sel) => { const d = Object.fromEntries(TIERS.map((t) => [t.id, 0])); for (const q of qs) for (const a of sel(q)) d[a.pop != null ? tierFor(a.pop).id : a.estimate.tier]++; return d; };
+  /** ≥90% of a question's (≥20) answers in one tier: the estimate cannot tell its answers apart. */
+  function flatOf(q) {
+    const t = {}; for (const a of q.answers) t[a.estimate.tier] = (t[a.estimate.tier] ?? 0) + 1;
+    const [tier, n] = Object.entries(t).sort((x, y) => y[1] - x[1])[0] ?? [null, 0];
+    return q.answers.length >= 20 && n / q.answers.length >= 0.9 ? { rarityReview: 'flat-estimate', dominantTier: +tier, dominantShare: Math.round((100 * n) / q.answers.length) / 100 } : {};
+  }
   const perQuestion = {};
   for (const q of questions) {
+    if (isNew.has(q.id)) continue; // reported under newQuestions
     const n0 = byId.get(q.id).answers.length, added = q.answers.length - n0;
     if (!added && !discovered[q.id] && !(aliasAdds.get(q.id)?.length)) continue;
     perQuestion[q.id] = { category: q.category, before: n0, after: q.answers.length, added, aliasesAdded: aliasAdds.get(q.id)?.length ?? 0,
       tiers: tierDist([q], (x) => x.answers.slice(n0)), discovered: discovered[q.id] ?? null,
       pending: pending.filter((p) => p.questionId === q.id).length };
   }
+  const existingAdds = () => [...additions].filter(([id]) => !isNew.has(id)).flatMap(([, l]) => l);
+  const newSummary = () => {
+    const qs = questions.filter((q) => isNew.has(q.id));
+    const count = (sel) => qs.reduce((m, q) => ((m[sel(q)] = (m[sel(q)] ?? 0) + 1), m), {});
+    const conf = {}, basis = {};
+    for (const id of isNew) for (const x of additions.get(id) ?? []) { conf[x.meta.rarity.modelConfidence] = (conf[x.meta.rarity.modelConfidence] ?? 0) + 1; basis[x.meta.rarity.basis] = (basis[x.meta.rarity.basis] ?? 0) + 1; }
+    return {
+      batches: NEW_BATCHES, questions: qs.length, answers: qs.reduce((s, q) => s + q.answers.length, 0),
+      byCategory: count((q) => q.category), byScope: count((q) => q.meta.contentScope), byType: count((q) => q.meta.questionType), bySetType: count((q) => q.setType),
+      byVerification: count((q) => q.meta.verificationStatus), tiers: tierDist(qs, (q) => q.answers), modelConfidence: conf, tierBasis: basis,
+      pendingQuestions: newPendingQuestions.map(({ meta, ...p }) => ({ ...p, contentScope: meta?.contentScope ?? null })),
+      perQuestion: Object.fromEntries(qs.map((q) => { const i = newInfo.get(q.id); return [q.id, { category: q.category, scope: q.meta.contentScope, setType: q.setType, answers: q.answers.length,
+        discovered: i.discovered, status: i.status, reference: i.reference, noEvidence: i.noEvidence, tiers: tierDist([q], (x) => x.answers),
+        pending: pending.filter((p) => p.questionId === q.id).length, ...flatOf(q) }]; })),
+      // a question whose estimates hardly differ cannot reward rare answers yet: flagged for review, never re-spread
+      rarityReview: qs.filter((q) => flatOf(q).rarityReview).map((q) => ({ id: q.id, ...flatOf(q) })),
+    };
+  };
   const reasons = {};
   for (const p of pending) reasons[p.reason] = (reasons[p.reason] ?? 0) + 1;
   const sum = (k) => Object.values(discovered).reduce((s, d) => s + d[k], 0);
@@ -555,10 +718,11 @@ async function main() {
     candidates: { validatedByPipeline: sum('validated'), uncertainInPipeline: sum('uncertain'), rejectedByPipeline: sum('rejected'),
       added: [...additions.values()].reduce((s, l) => s + l.length, 0), pending: pending.length, pendingByReason: reasons },
     aliases: { addedToExisting: [...aliasAdds.values()].reduce((s, l) => s + l.length, 0), conflicts: reasons['alias-matcher-conflict'] ?? 0 },
-    tiers: { existing: tierDist(prod.questions, (q) => q.answers), added: tierDist(questions, (q) => q.answers.slice(byId.get(q.id).answers.length)),
-      addedRange: [...additions.values()].flat().reduce((m, x) => ((m[x.meta.rarity.range] = (m[x.meta.rarity.range] ?? 0) + 1), m), {}) },
+    tiers: { existing: tierDist(prod.questions, (q) => q.answers), added: tierDist(questions.filter((q) => !isNew.has(q.id)), (q) => q.answers.slice(byId.get(q.id).answers.length)),
+      addedRange: existingAdds().reduce((m, x) => ((m[x.meta.rarity.range] = (m[x.meta.rarity.range] ?? 0) + 1), m), {}) },
     tierBasis: { rule: 'min(clamp(model, reference ± window), ceiling)', policy, ceilings: model.confidence.maxTierByLevel,
-      previousNeighbourBasis: [...additions.values()].flat().reduce((m, x) => ((m[x.meta.rarity.neighbourTier] = (m[x.meta.rarity.neighbourTier] ?? 0) + 1), m), {}) },
+      previousNeighbourBasis: existingAdds().reduce((m, x) => ((m[x.meta.rarity.neighbourTier] = (m[x.meta.rarity.neighbourTier] ?? 0) + 1), m), {}) },
+    newQuestions: newSummary(),
     qc: qcApplied,
     preserved, matcherQC: { options: matcherOptions, rounds, probes: [...baseline.values()].reduce((s, l) => s + l.length, 0),
       probeCost: { ...probeCost, lostSamples: probeCost.lostSamples.length }, homonymsAllowed: homonyms.length, newAcceptances: newAccept },

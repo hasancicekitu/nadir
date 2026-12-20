@@ -1,0 +1,49 @@
+{
+  "id": "sin-harry-potter",
+  "bankQuestionId": null,
+  "newQuestion": true,
+  "batch": "intl-v1",
+  "prompt": "Harry Potter dünyasından bir karakter söyle.",
+  "category": "sinema",
+  "origin": "intl",
+  "setType": "curated",
+  "pattern": "universe-character",
+  "profile": "character",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-hp",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: kurgu evreni (P1080) Harry Potter evreni (Q5410773)",
+      "match": [
+        {
+          "p": "P1080",
+          "v": "Q5410773"
+        },
+        {
+          "p": "P31",
+          "via": {
+            "p": "P279*",
+            "v": "Q95074"
+          }
+        }
+      ],
+      "minSitelinks": 3
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": []
+}

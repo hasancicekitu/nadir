@@ -1,0 +1,61 @@
+{
+  "id": "marka-enerji-icecegi",
+  "bankQuestionId": null,
+  "newQuestion": true,
+  "batch": "intl-v1",
+  "prompt": "Bir enerji içeceği markası söyle.",
+  "category": "marka",
+  "origin": "intl",
+  "setType": "curated",
+  "pattern": "brand",
+  "profile": "product",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-energy-drink",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: enerji içeceği (Q215754) örneği (marka)",
+      "match": [
+        {
+          "p": "P31",
+          "via": {
+            "p": "P279*",
+            "v": "Q215754"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wd-energy-drink-brand",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: enerji içeceğinin (Q215754) alt türü olarak kayıtlı marka (Red Bull, Burn, Rockstar)",
+      "match": [
+        {
+          "p": "P279",
+          "via": {
+            "p": "P279*",
+            "v": "Q215754"
+          }
+        }
+      ],
+      "minSitelinks": 3
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": []
+}

@@ -1977,7 +1977,10 @@
    "answers": [
     {
      "text": "Orhan Pamuk",
-     "aliases": [],
+     "aliases": [
+      "Ferit Orhan Pamuk",
+      "Orhan Ferit Pamuk"
+     ],
      "pop": 28.32
     },
     {
@@ -1989,7 +1992,11 @@
     },
     {
      "text": "Yaşar Kemal",
-     "aliases": [],
+     "aliases": [
+      "Kemal Sadık Gökçeli",
+      "Kemal Sadık Göğceli",
+      "Kemal Sağdık Göğçeli"
+     ],
      "pop": 8
     },
     {

@@ -1,0 +1,150 @@
+{
+  "id": "marka-cikolata",
+  "bankQuestionId": null,
+  "newQuestion": true,
+  "batch": "intl-v1",
+  "prompt": "Bir çikolata markası ya da çikolata ürünü söyle.",
+  "category": "marka",
+  "origin": "intl",
+  "setType": "curated",
+  "pattern": "brand",
+  "profile": "product",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-chocolate-brand",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: çikolata markası (Q131620254)",
+      "match": [
+        {
+          "p": "P31",
+          "via": {
+            "p": "P279*",
+            "v": "Q131620254"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wd-chocolate-bar",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: çikolata bar (Q1361086) markası",
+      "match": [
+        {
+          "p": "P31",
+          "via": {
+            "p": "P279*",
+            "v": "Q1361086"
+          }
+        }
+      ],
+      "minSitelinks": 3
+    },
+    {
+      "id": "wd-chocolate-product",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: ürettiği ürün (P1056) çikolata (Q195) olan marka ya da şirket",
+      "match": [
+        {
+          "p": "P1056",
+          "via": {
+            "p": "P279*",
+            "v": "Q195"
+          }
+        }
+      ],
+      "minSitelinks": 5
+    },
+    {
+      "id": "wd-chocolate-brand-sub",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: çikolatanın (Q195) alt türü olarak kayıtlı marka (Q431289) (Milka, Toblerone, Snickers, Kit Kat)",
+      "match": [
+        {
+          "p": "P31",
+          "via": {
+            "p": "P279*",
+            "v": "Q431289"
+          }
+        },
+        {
+          "p": "P279",
+          "via": {
+            "p": "P279*",
+            "v": "Q195"
+          }
+        }
+      ],
+      "minSitelinks": 5
+    },
+    {
+      "id": "wd-chocolate-bar-brand",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: çikolata barın (Q1361086) alt türü olarak kayıtlı marka (Snickers, Toblerone, Kit Kat, Twix)",
+      "match": [
+        {
+          "p": "P31",
+          "via": {
+            "p": "P279*",
+            "v": "Q431289"
+          }
+        },
+        {
+          "p": "P279",
+          "via": {
+            "p": "P279*",
+            "v": "Q1361086"
+          }
+        }
+      ],
+      "minSitelinks": 5
+    },
+    {
+      "id": "wd-chocolate-spread-brand",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: çikolatalı ezmenin (Q1754566) alt türü olarak kayıtlı marka (Nutella)",
+      "match": [
+        {
+          "p": "P31",
+          "via": {
+            "p": "P279*",
+            "v": "Q431289"
+          }
+        },
+        {
+          "p": "P279",
+          "via": {
+            "p": "P279*",
+            "v": "Q1754566"
+          }
+        }
+      ],
+      "minSitelinks": 5
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": []
+}

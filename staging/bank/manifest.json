@@ -29,7 +29,7 @@
    "name": "Mutfak",
    "icon": "🍲",
    "file": "mutfak.json",
-   "count": 13
+   "count": 19
   },
   {
    "id": "tarih",
@@ -50,21 +50,21 @@
    "name": "Sinema & TV",
    "icon": "🎬",
    "file": "sinema.json",
-   "count": 10
+   "count": 23
   },
   {
    "id": "muzik",
    "name": "Müzik",
    "icon": "🎵",
    "file": "muzik.json",
-   "count": 11
+   "count": 18
   },
   {
    "id": "spor",
    "name": "Spor",
    "icon": "⚽",
    "file": "spor.json",
-   "count": 10
+   "count": 21
   },
   {
    "id": "gundelik",
@@ -72,10 +72,46 @@
    "icon": "☕",
    "file": "gundelik.json",
    "count": 12
+  },
+  {
+   "id": "oyun",
+   "name": "Video Oyunları",
+   "icon": "🎮",
+   "file": "oyun.json",
+   "count": 8
+  },
+  {
+   "id": "dijital",
+   "name": "İnternet & Dijital",
+   "icon": "📱",
+   "file": "dijital.json",
+   "count": 8
+  },
+  {
+   "id": "marka",
+   "name": "Markalar",
+   "icon": "🏷️",
+   "file": "marka.json",
+   "count": 10
+  },
+  {
+   "id": "dunya",
+   "name": "Dünya Kültürü",
+   "icon": "🌍",
+   "file": "dunya.json",
+   "count": 7
   }
  ],
  "staging": true,
  "matcher": {
-  "relaxNear": true
+  "relaxNear": true,
+  "guardScope": "category"
+ },
+ "newQuestions": {
+  "batches": [
+   "intl-v1"
+  ],
+  "count": 70,
+  "note": "Task 6A: uluslararası ve popüler kültür soruları (staging)"
  }
 }

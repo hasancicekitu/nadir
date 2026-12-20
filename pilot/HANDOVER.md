@@ -24,10 +24,17 @@ Written 2026-12-18 at the end of the session.
 ## Decisions to respect (details in `product-decisions.md`)
 
 1. Nadir is a fun, social, Turkish-language rarity-trivia game for friends.
-2. Target mix is 55% Turkish / 45% international across rounds; 50/50 may be tried later.
+2. Target mix is now **35% Turkish / 35% international / 30% everyday-life and association** across rounds (D8, 2026-12-20; replaces 55/45).
 3. Keep Turkish football, music, Yeşilçam, Ottoman history and literature. Significantly expand international pop culture, sports, gaming, internet culture and everyday life.
 4. Avoid back-to-back questions from the same category.
 5. The 750-person survey is optional future research, not a prerequisite.
+
+**Task 6A status (2026-12-20):**
+
+- The staging bank has 181 questions and 22,374 answers, including 70 new international and pop-culture questions; see `staging/RAPOR-6A.md`.
+- It was committed as a staging checkpoint. It is not approved for production.
+- Next task: the rarity quality of the new questions (RAPOR-6A Ek A lists 17 flat questions; Ek B lists 57 common-answer gaps).
+- After that: Task 6B (everyday-life and association questions), then Task 7 (the 35/35/30 scheduler).
 6. **The next priority is the reusable automated content pipeline** (Wikidata, Wikipedia, domain-specific sources).
 7. Keep the rarity principles: anchored values, youth recognition, media visibility, question-specific parameters.
 

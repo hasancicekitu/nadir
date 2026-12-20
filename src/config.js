@@ -39,6 +39,7 @@ export const CONFIG = {
     longLength: 10,    // from this length, distance 2 is allowed
     gap: 2,            // runner-up must be at least this much further than the best
     relaxNear: false,  // true: near answers still take a 1-edit typo (Fix C; staging bank only)
+    guardScope: 'all', // 'category': only same-category answers (and the gazetteer) make a typo ambiguous (staging bank only)
   },
 };
 

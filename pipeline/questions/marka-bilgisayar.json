@@ -1,0 +1,64 @@
+{
+  "id": "marka-bilgisayar",
+  "bankQuestionId": null,
+  "newQuestion": true,
+  "batch": "intl-v1",
+  "prompt": "Bir bilgisayar markası söyle.",
+  "category": "marka",
+  "origin": "intl",
+  "setType": "curated",
+  "pattern": "brand",
+  "profile": "product",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-computer-maker",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: bir kişisel bilgisayar ya da dizüstü modelinin (Q16338 / Q3962 alt sınıfı) üreticisi (P176)",
+      "match": [
+        {
+          "reverse": "P176",
+          "from": [
+            {
+              "p": "P31",
+              "via": {
+                "p": "P279*",
+                "v": "Q16338"
+              }
+            }
+          ],
+          "capture": "models"
+        }
+      ],
+      "minSitelinks": 10
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": [
+    {
+      "id": "is-company",
+      "rule": "isa",
+      "any": [
+        "company",
+        "business",
+        "brand"
+      ],
+      "onFail": "review",
+      "onMissing": "review",
+      "label": "Şirket ya da marka"
+    }
+  ]
+}

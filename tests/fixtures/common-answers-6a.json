@@ -1,0 +1,821 @@
+{
+ "note": "Spellings players commonly type for the 70 Task 6A questions (editorial list; coverage regression only, never a rarity input). accept: must stay accepted (tested). knownGaps: not accepted in the current staging bank (outside the prompt, or missing from the sources); documented in staging/RAPOR-6A.md, Ek B. History: first evaluation 602 probes (incl. 9 for the replaced sin-mcu) -> 593 after sin-mcu was replaced by sin-marvel -> +13 sin-marvel and +10 marka-gazli-icecek probes = 616.",
+ "accept": {
+  "spor-ucl-kulup": [
+   "Real Madrid",
+   "Barcelona",
+   "Bayern Münih",
+   "Liverpool",
+   "Milan",
+   "Manchester United",
+   "Chelsea",
+   "Inter",
+   "Juventus",
+   "PSG"
+  ],
+  "spor-dk-ulke": [
+   "Brezilya",
+   "Almanya",
+   "Arjantin",
+   "Fransa",
+   "İtalya",
+   "Türkiye",
+   "İngiltere",
+   "Hollanda",
+   "Japonya",
+   "Fas"
+  ],
+  "spor-premier-turk": [
+   "Emre Belözoğlu",
+   "Cenk Tosun",
+   "Ferdi Kadıoğlu",
+   "Altay Bayındır"
+  ],
+  "spor-avrupa-kulup": [
+   "Real Madrid",
+   "Barcelona",
+   "Bayern Münih",
+   "Liverpool",
+   "Marsilya"
+  ],
+  "spor-nba-takim": [
+   "Lakers",
+   "Chicago Bulls",
+   "Boston Celtics",
+   "Golden State Warriors",
+   "Miami Heat",
+   "Knicks"
+  ],
+  "spor-nba-oyuncu": [
+   "Michael Jordan",
+   "LeBron James",
+   "Kobe Bryant",
+   "Stephen Curry",
+   "Hidayet Türkoğlu",
+   "Cedi Osman",
+   "Alperen Şengün",
+   "Shaquille O'Neal",
+   "Giannis Antetokounmpo",
+   "Nikola Jokić"
+  ],
+  "spor-f1-pilot": [
+   "Michael Schumacher",
+   "Lewis Hamilton",
+   "Max Verstappen",
+   "Ayrton Senna",
+   "Fernando Alonso",
+   "Charles Leclerc",
+   "Sebastian Vettel"
+  ],
+  "spor-f1-sampiyon": [
+   "Michael Schumacher",
+   "Lewis Hamilton",
+   "Max Verstappen",
+   "Ayrton Senna",
+   "Fernando Alonso",
+   "Sebastian Vettel",
+   "Kimi Räikkönen"
+  ],
+  "spor-ballon-dor": [
+   "Messi",
+   "Cristiano Ronaldo",
+   "Kaka",
+   "Ronaldinho",
+   "Zidane",
+   "Modric",
+   "Benzema",
+   "Rodri",
+   "Dembele"
+  ],
+  "spor-grand-slam": [
+   "Nadal",
+   "Federer",
+   "Djokovic",
+   "Serena Williams",
+   "Alcaraz",
+   "Sinner",
+   "Sharapova"
+  ],
+  "spor-kis-sporu": [
+   "Kayak",
+   "Snowboard",
+   "Buz hokeyi",
+   "Curling",
+   "Buz pateni",
+   "Biatlon",
+   "Kızak"
+  ],
+  "muz-grammy": [
+   "Beyoncé",
+   "Taylor Swift",
+   "Adele",
+   "Michael Jackson",
+   "Billie Eilish",
+   "Bruno Mars",
+   "Eminem"
+  ],
+  "muz-eurovision-kazanan": [
+   "ABBA",
+   "Sertab Erener",
+   "Lordi",
+   "Måns Zelmerlöw",
+   "Loreen",
+   "Måneskin",
+   "Conchita Wurst",
+   "Céline Dion"
+  ],
+  "muz-ingiliz-rock": [
+   "The Beatles",
+   "Queen",
+   "Pink Floyd",
+   "Rolling Stones",
+   "Led Zeppelin",
+   "Oasis",
+   "Radiohead",
+   "Coldplay",
+   "Muse",
+   "Arctic Monkeys"
+  ],
+  "muz-abd-rapci": [
+   "Eminem",
+   "Tupac",
+   "Snoop Dogg",
+   "Kanye West",
+   "Drake",
+   "Jay-Z",
+   "50 Cent",
+   "Kendrick Lamar",
+   "Travis Scott"
+  ],
+  "muz-kpop": [
+   "BTS",
+   "Blackpink",
+   "Twice",
+   "EXO",
+   "Stray Kids",
+   "Big Bang",
+   "NewJeans"
+  ],
+  "muz-dj": [
+   "David Guetta",
+   "Avicii",
+   "Calvin Harris",
+   "Martin Garrix",
+   "Tiësto",
+   "Armin van Buuren",
+   "Burak Yeter",
+   "Alan Walker"
+  ],
+  "muz-yabanci-pop": [
+   "Michael Jackson",
+   "Madonna",
+   "Taylor Swift",
+   "Britney Spears",
+   "Lady Gaga",
+   "Rihanna",
+   "Shakira",
+   "Dua Lipa",
+   "The Weeknd"
+  ],
+  "sin-pixar": [
+   "Oyuncak Hikayesi",
+   "Toy Story",
+   "Arabalar",
+   "Kayıp Balık Nemo",
+   "Ters Yüz",
+   "Coco",
+   "Wall-E",
+   "Ratatouille"
+  ],
+  "sin-nolan": [
+   "Inception",
+   "Interstellar",
+   "Kara Şövalye",
+   "Oppenheimer",
+   "Memento",
+   "Prestij",
+   "Tenet",
+   "Dunkirk"
+  ],
+  "sin-oscar-oyuncu": [
+   "Leonardo DiCaprio",
+   "Meryl Streep",
+   "Tom Hanks",
+   "Anthony Hopkins",
+   "Al Pacino",
+   "Denzel Washington",
+   "Emma Stone"
+  ],
+  "sin-dc": [
+   "Batman",
+   "Superman",
+   "Joker",
+   "Wonder Woman",
+   "Flash",
+   "Aquaman",
+   "Harley Quinn"
+  ],
+  "sin-harry-potter": [
+   "Harry Potter",
+   "Hermione",
+   "Ron Weasley",
+   "Dumbledore",
+   "Voldemort",
+   "Snape",
+   "Hagrid",
+   "Draco Malfoy"
+  ],
+  "sin-got": [
+   "Jon Snow",
+   "Daenerys",
+   "Tyrion Lannister",
+   "Arya Stark",
+   "Cersei",
+   "Ned Stark",
+   "Khal Drogo"
+  ],
+  "sin-friends": [
+   "Ross",
+   "Rachel",
+   "Monica",
+   "Chandler",
+   "Joey",
+   "Phoebe",
+   "Gunther",
+   "Janice"
+  ],
+  "sin-netflix": [
+   "Stranger Things",
+   "La Casa de Papel",
+   "Squid Game",
+   "Dark",
+   "Wednesday",
+   "The Crown",
+   "Bridgerton",
+   "Narcos"
+  ],
+  "sin-disney": [
+   "Aslan Kral",
+   "Karlar Ülkesi",
+   "Frozen",
+   "Pamuk Prenses",
+   "Alaaddin",
+   "Güzel ve Çirkin",
+   "Zootropolis",
+   "Moana"
+  ],
+  "sin-anime": [
+   "Naruto",
+   "One Piece",
+   "Death Note",
+   "Dragon Ball",
+   "Attack on Titan",
+   "Pokémon",
+   "Sailor Moon",
+   "Demon Slayer"
+  ],
+  "sin-star-wars": [
+   "Darth Vader",
+   "Luke Skywalker",
+   "Yoda",
+   "Han Solo",
+   "Chewbacca",
+   "R2-D2",
+   "Obi-Wan Kenobi",
+   "Leia"
+  ],
+  "sin-tr-dijital": [
+   "Bir Başkadır",
+   "Atiye",
+   "Hakan: Muhafız",
+   "Kulüp",
+   "Yakamoz S-245"
+  ],
+  "oyun-lol": [
+   "Ahri",
+   "Yasuo",
+   "Lux",
+   "Teemo",
+   "Jinx",
+   "Zed",
+   "Garen",
+   "Ezreal"
+  ],
+  "oyun-valorant": [
+   "Jett",
+   "Reyna",
+   "Sage",
+   "Phoenix",
+   "Omen",
+   "Sova",
+   "Killjoy",
+   "Raze"
+  ],
+  "oyun-minecraft": [
+   "Creeper",
+   "Zombi",
+   "Enderman",
+   "İskelet",
+   "Örümcek",
+   "Ender Ejderhası",
+   "Wither",
+   "Köylü",
+   "İnek",
+   "Domuz"
+  ],
+  "oyun-gta": [
+   "CJ",
+   "Carl Johnson",
+   "Tommy Vercetti",
+   "Niko Bellic",
+   "Trevor",
+   "Franklin",
+   "Michael De Santa",
+   "Big Smoke",
+   "Lucia"
+  ],
+  "oyun-pokemon": [
+   "Pikachu",
+   "Charizard",
+   "Bulbasaur",
+   "Mewtwo",
+   "Eevee",
+   "Snorlax",
+   "Jigglypuff",
+   "Squirtle",
+   "Charmander"
+  ],
+  "oyun-konsol": [
+   "PlayStation",
+   "PlayStation 5",
+   "Xbox",
+   "Nintendo Switch",
+   "Game Boy",
+   "Sega Mega Drive",
+   "Wii",
+   "Nintendo 64"
+  ],
+  "oyun-mk": [
+   "Scorpion",
+   "Sub-Zero",
+   "Raiden",
+   "Liu Kang",
+   "Sonya Blade",
+   "Johnny Cage",
+   "Shao Kahn",
+   "Goro"
+  ],
+  "oyun-seri": [
+   "Call of Duty",
+   "FIFA",
+   "GTA",
+   "Grand Theft Auto",
+   "Assassin's Creed",
+   "Need for Speed",
+   "Super Mario",
+   "The Sims",
+   "Counter-Strike",
+   "Mortal Kombat"
+  ],
+  "dij-tr-youtuber": [
+   "Orkun Işıtmak",
+   "Danla Bilic",
+   "Ruhi Çenet",
+   "Barış Özcan"
+  ],
+  "dij-yabanci-youtuber": [
+   "MrBeast",
+   "PewDiePie",
+   "Markiplier",
+   "Logan Paul",
+   "KSI",
+   "Jacksepticeye",
+   "Mark Rober"
+  ],
+  "dij-yayinci": [
+   "Jahrein",
+   "xQc",
+   "Ninja",
+   "Kai Cenat",
+   "IShowSpeed",
+   "Pqueen",
+   "Shroud"
+  ],
+  "dij-sosyal-medya": [
+   "Instagram",
+   "Facebook",
+   "Twitter",
+   "TikTok",
+   "Snapchat",
+   "LinkedIn",
+   "Reddit",
+   "Pinterest",
+   "Ekşi Sözlük"
+  ],
+  "dij-tarayici": [
+   "Google Chrome",
+   "Chrome",
+   "Firefox",
+   "Safari",
+   "Opera",
+   "Microsoft Edge",
+   "Internet Explorer",
+   "Yandex Browser",
+   "Brave"
+  ],
+  "dij-mesajlasma": [
+   "WhatsApp",
+   "Telegram",
+   "Signal",
+   "Messenger",
+   "BiP",
+   "Viber",
+   "Discord",
+   "Skype",
+   "MSN",
+   "iMessage",
+   "WeChat"
+  ],
+  "dij-platform": [
+   "Netflix",
+   "Disney+",
+   "Amazon Prime Video",
+   "Exxen",
+   "HBO Max",
+   "Gain",
+   "Tabii",
+   "MUBI",
+   "YouTube"
+  ],
+  "dij-mobil-oyun": [
+   "Candy Crush",
+   "Clash of Clans",
+   "Subway Surfers",
+   "Angry Birds",
+   "PUBG Mobile",
+   "Brawl Stars",
+   "Among Us",
+   "Clash Royale",
+   "Pokémon Go"
+  ],
+  "marka-otomobil": [
+   "BMW",
+   "Mercedes",
+   "Toyota",
+   "Ford",
+   "Fiat",
+   "Renault",
+   "Ferrari",
+   "Togg",
+   "Volkswagen"
+  ],
+  "marka-spor-giyim": [
+   "Nike",
+   "Adidas",
+   "Puma",
+   "Reebok",
+   "New Balance",
+   "Skechers",
+   "Hummel"
+  ],
+  "marka-telefon": [
+   "Apple",
+   "Samsung",
+   "Xiaomi",
+   "Huawei",
+   "Nokia",
+   "Oppo",
+   "Sony",
+   "Motorola"
+  ],
+  "marka-bilgisayar": [
+   "Apple",
+   "HP",
+   "Lenovo",
+   "Dell",
+   "Asus",
+   "Acer",
+   "Toshiba"
+  ],
+  "marka-enerji-icecegi": [
+   "Red Bull",
+   "Monster",
+   "Burn",
+   "Rockstar"
+  ],
+  "marka-fast-food": [
+   "McDonald's",
+   "Burger King",
+   "KFC",
+   "Subway",
+   "Domino's",
+   "Pizza Hut",
+   "Popeyes",
+   "Little Caesars"
+  ],
+  "marka-cikolata": [
+   "Milka",
+   "Toblerone",
+   "Snickers",
+   "Lindt",
+   "Nutella",
+   "Twix",
+   "KitKat",
+   "Ülker",
+   "Cadbury"
+  ],
+  "marka-saat": [
+   "Rolex",
+   "Casio",
+   "Swatch",
+   "Omega",
+   "Tissot",
+   "Patek Philippe",
+   "Seiko",
+   "Cartier"
+  ],
+  "marka-luks": [
+   "Louis Vuitton",
+   "Gucci",
+   "Prada",
+   "Chanel",
+   "Hermès",
+   "Versace",
+   "Armani",
+   "Burberry"
+  ],
+  "mutfak-italyan": [
+   "Pizza",
+   "Lazanya",
+   "Risotto",
+   "Tiramisu",
+   "Carbonara",
+   "Bruschetta",
+   "Panna cotta"
+  ],
+  "mutfak-makarna": [
+   "Spagetti",
+   "Penne",
+   "Fettuccine",
+   "Ravioli",
+   "Fusilli",
+   "Farfalle",
+   "Mantı"
+  ],
+  "mutfak-japon": [
+   "Suşi",
+   "Sushi",
+   "Ramen",
+   "Miso çorbası",
+   "Udon",
+   "Sashimi",
+   "Onigiri"
+  ],
+  "mutfak-kahve": [
+   "Türk kahvesi",
+   "Espresso",
+   "Latte",
+   "Cappuccino",
+   "Americano",
+   "Filtre kahve",
+   "Frappe"
+  ],
+  "mutfak-dunya-tatli": [
+   "Tiramisu",
+   "Brownie",
+   "Profiterol",
+   "Creme brulee",
+   "Donut",
+   "Makaron",
+   "Panna cotta"
+  ],
+  "mutfak-dunya-peynir": [
+   "Cheddar",
+   "Parmesan",
+   "Mozzarella",
+   "Rokfor",
+   "Brie",
+   "Camembert",
+   "Gouda",
+   "Feta",
+   "Emmental",
+   "Mascarpone"
+  ],
+  "dunya-avrupa-baskent": [
+   "Paris",
+   "Londra",
+   "Berlin",
+   "Roma",
+   "Madrid",
+   "Ankara",
+   "Atina",
+   "Viyana"
+  ],
+  "dunya-asya-ulke": [
+   "Japonya",
+   "Çin",
+   "Hindistan",
+   "Türkiye",
+   "Güney Kore",
+   "Tayland",
+   "Filistin",
+   "İran"
+  ],
+  "dunya-afrika-ulke": [
+   "Mısır",
+   "Fas",
+   "Nijerya",
+   "Güney Afrika",
+   "Kenya",
+   "Cezayir",
+   "Tunus",
+   "Etiyopya"
+  ],
+  "dunya-harika": [
+   "Çin Seddi",
+   "Keops Piramidi",
+   "Mısır piramitleri",
+   "Tac Mahal",
+   "Petra",
+   "Kolezyum",
+   "Machu Picchu",
+   "Artemis Tapınağı",
+   "Rodos Heykeli"
+  ],
+  "dunya-yunan-tanri": [
+   "Zeus",
+   "Hera",
+   "Poseidon",
+   "Athena",
+   "Afrodit",
+   "Apollon",
+   "Ares",
+   "Hades",
+   "Hermes",
+   "Artemis"
+  ],
+  "dunya-muze": [
+   "Louvre",
+   "British Museum",
+   "Metropolitan",
+   "Topkapı Sarayı",
+   "Ermitaj",
+   "Prado",
+   "Vatikan Müzeleri",
+   "Ayasofya",
+   "Uffizi",
+   "MoMA"
+  ],
+  "dunya-para-birimi": [
+   "Dolar",
+   "Euro",
+   "Türk lirası",
+   "Sterlin",
+   "Yen",
+   "Ruble",
+   "Yuan"
+  ],
+  "sin-marvel": [
+   "Iron Man",
+   "Örümcek Adam",
+   "Spider-Man",
+   "Hulk",
+   "Thor",
+   "Kaptan Amerika",
+   "Thanos",
+   "Loki",
+   "Black Widow",
+   "Wolverine",
+   "Deadpool",
+   "Doctor Strange",
+   "Tony Stark"
+  ],
+  "marka-gazli-icecek": [
+   "Coca-Cola",
+   "Pepsi",
+   "Fanta",
+   "Sprite",
+   "7Up",
+   "Schweppes",
+   "Dr Pepper",
+   "Mountain Dew"
+  ]
+ },
+ "knownGaps": {
+  "spor-premier-turk": [
+   "Tugay Kerimoğlu",
+   "Çağlar Söyüncü"
+  ],
+  "spor-avrupa-kulup": [
+   "Ajax",
+   "Porto",
+   "Benfica"
+  ],
+  "sin-netflix": [
+   "Diriliş"
+  ],
+  "sin-tr-dijital": [
+   "Erşan Kuneri",
+   "Şahsiyet",
+   "Gibi"
+  ],
+  "oyun-konsol": [
+   "Atari"
+  ],
+  "oyun-mk": [
+   "Kitana"
+  ],
+  "dij-tr-youtuber": [
+   "Enes Batur",
+   "Reynmen",
+   "Murat Soner",
+   "Kafalar"
+  ],
+  "dij-yabanci-youtuber": [
+   "Dude Perfect"
+  ],
+  "dij-yayinci": [
+   "Elraenn",
+   "wtcN",
+   "Unlost"
+  ],
+  "dij-sosyal-medya": [
+   "X",
+   "YouTube"
+  ],
+  "dij-platform": [
+   "BluTV",
+   "TOD"
+  ],
+  "dij-mobil-oyun": [
+   "Okey"
+  ],
+  "marka-otomobil": [
+   "Tesla"
+  ],
+  "marka-spor-giyim": [
+   "Under Armour",
+   "Kappa",
+   "Lescon"
+  ],
+  "marka-telefon": [
+   "Casper",
+   "Reeder"
+  ],
+  "marka-bilgisayar": [
+   "MSI",
+   "Monster",
+   "Casper"
+  ],
+  "marka-enerji-icecegi": [
+   "Prime",
+   "Powerade"
+  ],
+  "marka-fast-food": [
+   "Starbucks"
+  ],
+  "marka-cikolata": [
+   "Kinder",
+   "Ferrero Rocher"
+  ],
+  "marka-saat": [
+   "Apple Watch"
+  ],
+  "marka-luks": [
+   "Dior"
+  ],
+  "mutfak-italyan": [
+   "Ravioli"
+  ],
+  "mutfak-makarna": [
+   "Lazanya",
+   "Erişte"
+  ],
+  "mutfak-japon": [
+   "Tempura",
+   "Mochi",
+   "Teriyaki"
+  ],
+  "mutfak-kahve": [
+   "Mocha",
+   "Macchiato"
+  ],
+  "mutfak-dunya-tatli": [
+   "Cheesecake",
+   "Sufle",
+   "Waffle",
+   "Krep"
+  ],
+  "dunya-asya-ulke": [
+   "Kore"
+  ],
+  "dunya-para-birimi": [
+   "Frank",
+   "Rupi"
+  ],
+  "marka-gazli-icecek": [
+   "Uludağ Gazoz",
+   "Cola Turka"
+  ]
+ }
+}

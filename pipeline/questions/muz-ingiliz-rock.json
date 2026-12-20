@@ -1,0 +1,140 @@
+{
+  "id": "muz-ingiliz-rock",
+  "bankQuestionId": null,
+  "newQuestion": true,
+  "batch": "intl-v1",
+  "prompt": "Bir İngiliz rock grubu söyle.",
+  "category": "muzik",
+  "origin": "intl",
+  "setType": "curated",
+  "pattern": "nation-group",
+  "profile": "musical-artist",
+  "ruleVersion": 1,
+  "sources": [
+    {
+      "id": "wd-uk-rock-trwiki",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: müzik grubu (Q215380), menşei Birleşik Krallık (P495 = Q145), türü rock (P136 → Q11399) (Türkçe Vikipedi maddesi olanlar)",
+      "match": [
+        {
+          "p": "P31",
+          "via": {
+            "p": "P279*",
+            "v": "Q215380"
+          }
+        },
+        {
+          "p": "P495",
+          "v": "Q145"
+        },
+        {
+          "p": "P136",
+          "via": {
+            "p": "P279*",
+            "v": "Q11399"
+          }
+        }
+      ],
+      "requireArticle": "trwiki"
+    },
+    {
+      "id": "wd-uk-rock-sl25",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: müzik grubu (Q215380), menşei Birleşik Krallık (P495 = Q145), türü rock (P136 → Q11399) (en az 25 Vikipedi dilinde maddesi olanlar)",
+      "match": [
+        {
+          "p": "P31",
+          "via": {
+            "p": "P279*",
+            "v": "Q215380"
+          }
+        },
+        {
+          "p": "P495",
+          "v": "Q145"
+        },
+        {
+          "p": "P136",
+          "via": {
+            "p": "P279*",
+            "v": "Q11399"
+          }
+        }
+      ],
+      "minSitelinks": 25
+    },
+    {
+      "id": "wd-england-rock-trwiki",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: müzik grubu (Q215380), menşei İngiltere (P495 = Q21; Led Zeppelin böyle kayıtlı), türü rock (P136 → Q11399) (Türkçe Vikipedi maddesi olanlar)",
+      "match": [
+        {
+          "p": "P31",
+          "via": {
+            "p": "P279*",
+            "v": "Q215380"
+          }
+        },
+        {
+          "p": "P495",
+          "v": "Q21"
+        },
+        {
+          "p": "P136",
+          "via": {
+            "p": "P279*",
+            "v": "Q11399"
+          }
+        }
+      ],
+      "requireArticle": "trwiki"
+    },
+    {
+      "id": "wd-england-rock-sl25",
+      "adapter": "wikidata",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Wikidata: müzik grubu (Q215380), menşei İngiltere (P495 = Q21; Led Zeppelin böyle kayıtlı), türü rock (P136 → Q11399) (en az 25 Vikipedi dilinde maddesi olanlar)",
+      "match": [
+        {
+          "p": "P31",
+          "via": {
+            "p": "P279*",
+            "v": "Q215380"
+          }
+        },
+        {
+          "p": "P495",
+          "v": "Q21"
+        },
+        {
+          "p": "P136",
+          "via": {
+            "p": "P279*",
+            "v": "Q11399"
+          }
+        }
+      ],
+      "minSitelinks": 25
+    }
+  ],
+  "support": [
+    {
+      "path": "titles.trwiki",
+      "weight": 0.05,
+      "detail": "Türkçe Vikipedi maddesi var"
+    },
+    {
+      "path": "labels.tr",
+      "weight": 0.05,
+      "detail": "Türkçe etiket var"
+    }
+  ],
+  "rules": []
+}
