@@ -74,5 +74,8 @@
    "count": 12
   }
  ],
- "staging": true
+ "staging": true,
+ "matcher": {
+  "relaxNear": true
+ }
 }

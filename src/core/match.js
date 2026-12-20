@@ -115,6 +115,16 @@ function formsOf(text, q) {
 }
 
 /**
+ * Matcher settings for a bank: the game's CONFIG plus the options the bank's manifest may
+ * set. Only `matcher.relaxNear` is honoured (the staging bank sets it); anything else in
+ * the manifest is ignored, so a bank file cannot loosen the other fuzzy limits.
+ */
+export function matcherConfig(manifest, base = CONFIG) {
+  const relax = manifest?.matcher?.relaxNear === true;
+  return relax === Boolean(base.fuzzy.relaxNear) ? base : { ...base, fuzzy: { ...base.fuzzy, relaxNear: relax } };
+}
+
+/**
  * Build a matcher for a whole bank.
  * @param {{questions: object[], gazetteer?: {text:string, aliases?:string[], desc?:string}[], config?: object}} opts
  */
@@ -232,7 +242,10 @@ export function createMatcher({ questions, gazetteer = [], config = CONFIG } = {
 
     const ambiguous = () => ({ status: 'ambiguous' });
     if (ranked.length > 1 && ranked[1][1] < best + fz.gap) return ambiguous();
-    if (idx.near.has(bestAnswer)) return ambiguous();
+    // Near answers (two answers within distance 2) take no fuzzy match, unless relaxNear is on
+    // (staging only): then a single-edit typo may still reach one of them, because the
+    // runner-up gap above has already required every other answer to be `gap` edits further.
+    if (idx.near.has(bestAnswer) && !(fz.relaxNear && best <= 1)) return ambiguous();
     const bestKeys = idx.fuzzyKeys.filter((f) => f.answer === bestAnswer).map((f) => f.key);
     if (!bestKeys.some((k) => k[0] === key[0])) return { status: 'miss' };
 

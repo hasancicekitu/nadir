@@ -710,8 +710,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -719,8 +719,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -731,7 +731,16 @@
      "pop": null,
      "estimate": {
       "tier": 5,
-      "basis": "recognition-neighbours"
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Bayındırbank",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -742,8 +751,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -751,8 +760,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -763,8 +772,64 @@
      ],
      "pop": null,
      "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Efesbank",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "İnterbank",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Kentbank",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
       "tier": 5,
-      "basis": "recognition-neighbours"
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Koçbank",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Marmarabank",
+     "aliases": [
+      "Netbank"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Niğde Bankası",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -772,8 +837,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -783,8 +848,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -794,8 +859,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -805,8 +870,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -817,7 +882,7 @@
      "pop": null,
      "estimate": {
       "tier": 5,
-      "basis": "recognition-neighbours"
+      "basis": "recognition-policy"
      }
     },
     {
@@ -825,8 +890,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -838,8 +903,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -847,8 +912,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -856,8 +921,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -865,8 +930,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -874,8 +939,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -883,8 +948,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     }
    ]
@@ -1167,7 +1232,16 @@
      "pop": null,
      "estimate": {
       "tier": 5,
-      "basis": "recognition-neighbours"
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "BBN Türk",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1189,8 +1263,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1201,7 +1275,7 @@
      "pop": null,
      "estimate": {
       "tier": 5,
-      "basis": "recognition-neighbours"
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1211,8 +1285,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1222,8 +1296,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1231,8 +1305,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 3,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1245,7 +1319,7 @@
      "pop": null,
      "estimate": {
       "tier": 5,
-      "basis": "recognition-neighbours"
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1253,8 +1327,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1262,8 +1336,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1271,8 +1345,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1280,8 +1354,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1290,7 +1364,7 @@
      "pop": null,
      "estimate": {
       "tier": 5,
-      "basis": "recognition-neighbours"
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1301,7 +1375,7 @@
      "pop": null,
      "estimate": {
       "tier": 5,
-      "basis": "recognition-neighbours"
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1311,8 +1385,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1321,7 +1395,7 @@
      "pop": null,
      "estimate": {
       "tier": 5,
-      "basis": "recognition-neighbours"
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1332,7 +1406,7 @@
      "pop": null,
      "estimate": {
       "tier": 5,
-      "basis": "recognition-neighbours"
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1346,7 +1420,18 @@
      "pop": null,
      "estimate": {
       "tier": 5,
-      "basis": "recognition-neighbours"
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Kontv",
+     "aliases": [
+      "Kontv Televizyon Yayıncılığı A.Ş."
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1354,8 +1439,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1366,8 +1451,19 @@
      ],
      "pop": null,
      "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Number One TV",
+     "aliases": [
+      "Number 1 TV"
+     ],
+     "pop": null,
+     "estimate": {
       "tier": 5,
-      "basis": "recognition-neighbours"
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1375,8 +1471,17 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "S Sport",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1385,7 +1490,19 @@
      "pop": null,
      "estimate": {
       "tier": 5,
-      "basis": "recognition-neighbours"
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "TRT Türk",
+     "aliases": [
+      "TRT INT",
+      "TRT INT-TÜRK"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1393,8 +1510,17 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Yol TV",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1403,7 +1529,7 @@
      "pop": null,
      "estimate": {
       "tier": 5,
-      "basis": "recognition-neighbours"
+      "basis": "recognition-policy"
      }
     }
    ]
@@ -1666,7 +1792,7 @@
      "pop": null,
      "estimate": {
       "tier": 5,
-      "basis": "recognition-neighbours"
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1674,8 +1800,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1683,8 +1809,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1693,7 +1819,7 @@
      "pop": null,
      "estimate": {
       "tier": 5,
-      "basis": "recognition-neighbours"
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1702,7 +1828,7 @@
      "pop": null,
      "estimate": {
       "tier": 5,
-      "basis": "recognition-neighbours"
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1711,7 +1837,7 @@
      "pop": null,
      "estimate": {
       "tier": 5,
-      "basis": "recognition-neighbours"
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1719,8 +1845,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1728,8 +1854,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1738,7 +1864,7 @@
      "pop": null,
      "estimate": {
       "tier": 5,
-      "basis": "recognition-neighbours"
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1746,8 +1872,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 4,
-      "basis": "recognition-neighbours"
+      "tier": 3,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1755,8 +1881,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1764,8 +1890,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1776,7 +1902,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "recognition-neighbours"
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1786,8 +1912,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 4,
-      "basis": "recognition-neighbours"
+      "tier": 3,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1795,8 +1921,17 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Tanin",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1804,8 +1939,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1813,8 +1948,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1822,8 +1957,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1835,8 +1970,17 @@
      ],
      "pop": null,
      "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Zafer",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
       "tier": 5,
-      "basis": "recognition-neighbours"
+      "basis": "recognition-policy"
      }
     }
    ]
@@ -2994,7 +3138,8 @@
     {
      "text": "Bilgi",
      "aliases": [
-      "İstanbul Bilgi"
+      "İstanbul Bilgi",
+      "Bilgi Üniversitesi"
      ],
      "pop": 0.43
     },
@@ -3027,7 +3172,9 @@
     },
     {
      "text": "Ondokuz Mayıs",
-     "aliases": [],
+     "aliases": [
+      "Samsun On Dokuz Mayıs Üniversitesi"
+     ],
      "pop": 0.35
     },
     {
@@ -3090,12 +3237,21 @@
      "pop": 0.24
     },
     {
+     "text": "Abdullah Gül Üniversitesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
+     }
+    },
+    {
      "text": "Acıbadem Üniversitesi",
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3107,8 +3263,17 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Adıyaman Üniversitesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3119,8 +3284,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3130,8 +3295,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3142,8 +3307,17 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Aksaray Üniversitesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3151,8 +3325,24 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Alanya Üniversitesi",
+     "aliases": [
+      "AHEP",
+      "Alanya HEP Üniversitesi",
+      "Alanya Hamdullah Emin Paşa Üniversitesi",
+      "HEP",
+      "HEP Üniversitesi",
+      "Hamdullah Emin Paşa Üniversitesi"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3162,8 +3352,17 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Amasya Üniversitesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3171,8 +3370,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3182,8 +3381,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3191,8 +3390,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3200,8 +3399,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3211,19 +3410,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
-     }
-    },
-    {
-     "text": "Ankara Sosyal Bilimler Üniversitesi Kuzey Kıbrıs Kampüsü",
-     "aliases": [
-      "KISBU"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3234,8 +3422,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3246,8 +3434,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3257,8 +3445,17 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Ardahan Üniversitesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3268,8 +3465,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3277,8 +3474,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3286,8 +3483,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3297,8 +3494,17 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Balıkesir Üniversitesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3309,8 +3515,71 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Bartın Üniversitesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Batman Üniversitesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Bayburt Üniversitesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Beykoz Üniversitesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Bilecik Şeyh Edebali Üniversitesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Bingöl Üniversitesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Biruni Üniversitesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3320,8 +3589,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3331,8 +3600,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3342,8 +3611,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3351,8 +3620,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3362,8 +3631,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3371,8 +3640,17 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Çağ Üniversitesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3385,8 +3663,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3394,8 +3672,19 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Demiroğlu Bilim Üniversitesi",
+     "aliases": [
+      "İstanbul Bilim Üniversitesi"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3403,8 +3692,17 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Düzce Üniversitesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3413,7 +3711,7 @@
      "pop": null,
      "estimate": {
       "tier": 5,
-      "basis": "recognition-neighbours"
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3423,8 +3721,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3432,8 +3730,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3444,8 +3742,28 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Fatih Üniversitesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Fenerbahçe Üniversitesi",
+     "aliases": [
+      "FBÜ"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3455,8 +3773,20 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Gaziantep Üniversitesi",
+     "aliases": [
+      "GAÜN",
+      "Gazü"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3469,8 +3799,44 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Gediz Üniversitesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Giresun Üniversitesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Gümüşhane Üniversitesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Hakkari Üniversitesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3480,8 +3846,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3491,8 +3857,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3502,8 +3868,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3511,8 +3877,17 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Iğdır Üniversitesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3520,8 +3895,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3529,8 +3904,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3538,8 +3913,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3547,8 +3922,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3556,8 +3931,20 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "İstanbul 29 Mayıs Üniversitesi",
+     "aliases": [
+      "29 Mayıs Üniversitesi",
+      "Yirmi dokuz Mayıs Üniversitesi"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3567,8 +3954,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3578,8 +3965,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3590,7 +3977,7 @@
      "pop": null,
      "estimate": {
       "tier": 5,
-      "basis": "recognition-neighbours"
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3598,8 +3985,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3607,8 +3994,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3618,8 +4005,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3627,8 +4014,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3638,8 +4025,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3649,8 +4036,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3658,8 +4045,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3667,8 +4054,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3676,8 +4063,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3687,8 +4074,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3698,8 +4085,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3709,8 +4096,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3720,8 +4107,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3731,8 +4118,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3742,21 +4129,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
-     }
-    },
-    {
-     "text": "İstanbul Üniversitesi Devlet Konservatuvarı",
-     "aliases": [
-      "İstanbul Belediye Konservatuvarı",
-      "İstanbul Konservatuvarı",
-      "İÜ Devlet Konservatuarı"
-     ],
-     "pop": null,
-     "estimate": {
       "tier": 5,
-      "basis": "recognition-neighbours"
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3764,8 +4138,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3775,8 +4149,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3784,8 +4158,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3793,8 +4167,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3802,8 +4176,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3813,8 +4187,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3822,8 +4196,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3831,8 +4205,17 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "İzmir Üniversitesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3843,8 +4226,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3852,8 +4235,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3863,8 +4246,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3874,8 +4257,37 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Kanuni Üniversitesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Kapadokya Üniversitesi",
+     "aliases": [
+      "Kapadokya Meslek Yüksekokulu"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Karabük Üniversitesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3883,8 +4295,44 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Kastamonu Üniversitesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Kayseri Üniversitesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Kırıkkale Üniversitesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Kırklareli Üniversitesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3892,8 +4340,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3904,8 +4352,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3915,8 +4363,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3924,8 +4372,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3933,8 +4381,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3942,8 +4390,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3951,8 +4399,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3960,8 +4408,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3969,8 +4417,17 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Maltepe Üniversitesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3981,8 +4438,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3990,17 +4447,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
-     }
-    },
-    {
-     "text": "Marmara Üniversitesi İktisadi ve İdari Bilimler Fakültesi",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4008,8 +4456,26 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Melikşah Üniversitesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Mersin Üniversitesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4017,8 +4483,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4029,8 +4495,17 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Munzur Üniversitesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4038,8 +4513,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4047,8 +4522,19 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Necmettin Erbakan Üniversitesi",
+     "aliases": [
+      "neü"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4058,8 +4544,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4069,8 +4555,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4078,8 +4564,19 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Ordu Üniversitesi",
+     "aliases": [
+      "T.C. Ordu Üniversitesi"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4087,8 +4584,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4096,8 +4593,26 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Piri Reis Üniversitesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Recep Tayyip Erdoğan Üniversitesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4105,8 +4620,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4114,8 +4629,17 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Samsun Üniversitesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4123,8 +4647,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4132,8 +4656,28 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Siirt Üniversitesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Sinop Üniversitesi",
+     "aliases": [
+      "SNÜ"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4141,8 +4685,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4150,8 +4694,28 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Süleyman Demirel Üniversitesi",
+     "aliases": [
+      "sdu"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Şırnak Üniversitesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4159,8 +4723,17 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Tarsus Üniversitesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4168,8 +4741,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4180,8 +4753,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4191,8 +4764,35 @@
      ],
      "pop": null,
      "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Toros Üniversitesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
       "tier": 5,
-      "basis": "recognition-neighbours"
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Trabzon Üniversitesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Turgut Özal Üniversitesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4202,8 +4802,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4213,8 +4813,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4222,8 +4822,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4231,8 +4831,26 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Uşak Üniversitesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Üsküdar Üniversitesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4242,8 +4860,26 @@
      ],
      "pop": null,
      "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Yalova Üniversitesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
       "tier": 5,
-      "basis": "recognition-neighbours"
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Yaşar Üniversitesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4251,8 +4887,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4262,8 +4898,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4271,8 +4907,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4283,8 +4919,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 5,
+      "basis": "recognition-policy"
      }
     }
    ]

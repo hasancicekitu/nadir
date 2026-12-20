@@ -1743,8 +1743,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1752,8 +1752,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1764,8 +1764,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1773,8 +1773,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1782,8 +1782,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1791,8 +1791,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1800,8 +1800,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1809,8 +1809,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1818,8 +1818,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1827,8 +1827,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1836,8 +1836,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1845,8 +1845,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1854,8 +1854,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1863,8 +1863,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1872,8 +1872,17 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Ardahan Muharebesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1881,8 +1890,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1890,8 +1899,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1899,8 +1908,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1908,8 +1917,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1922,8 +1931,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1931,8 +1940,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1940,8 +1949,17 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Basra Muharebesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1949,8 +1967,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1958,8 +1976,17 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Bayburt Kuşatması",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1967,8 +1994,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1978,8 +2005,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1987,8 +2014,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -1996,8 +2023,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2007,8 +2034,17 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Bileća Muharebesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2016,8 +2052,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2025,8 +2061,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2036,8 +2072,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2045,8 +2081,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2054,8 +2090,19 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Bitlis Muharebesi",
+     "aliases": [
+      "Bitlis İşgali"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2063,8 +2110,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2072,8 +2119,19 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Boze Muharebesi",
+     "aliases": [
+      "Boze Savaşı"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2081,8 +2139,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2090,8 +2148,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2099,8 +2157,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2108,8 +2166,17 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Bursa Kuşatması",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2117,8 +2184,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2126,8 +2193,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2135,8 +2202,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2144,8 +2211,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2153,8 +2220,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2164,8 +2231,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2173,8 +2240,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2184,8 +2251,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2195,8 +2262,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2204,8 +2271,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2217,8 +2284,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2226,8 +2293,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2235,8 +2302,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2244,8 +2311,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2256,8 +2323,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2265,8 +2332,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2276,8 +2343,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2285,8 +2352,28 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Çuçoro Muharebesi",
+     "aliases": [
+      "Cecora Muharebesi"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Deligrad Muharebesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2294,8 +2381,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2303,8 +2390,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2312,8 +2399,17 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Diyarbakır Kuşatması",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2321,8 +2417,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2332,8 +2428,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2343,8 +2439,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2352,8 +2448,17 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Edirne Kuşatması",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2363,8 +2468,37 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Elena Muharebesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Erzincan Muharebesi",
+     "aliases": [
+      "Erzincan Savaşı"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Erzurum Muharebesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2372,8 +2506,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2383,8 +2517,17 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Eyüp Muharebesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2392,8 +2535,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2401,8 +2544,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2410,8 +2553,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2421,8 +2564,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2430,8 +2573,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2439,8 +2582,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2448,8 +2591,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2457,8 +2600,17 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Gelibolu Muharebesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2466,8 +2618,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2475,8 +2627,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2484,8 +2636,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2495,8 +2647,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2504,8 +2656,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2513,8 +2665,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2522,8 +2674,20 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Güns Kuşatması",
+     "aliases": [
+      "Kőszeg Kuşatması",
+      "Kőszeg savaşı"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2531,8 +2695,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2540,8 +2704,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2549,8 +2713,19 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Hantepesi Muharebesi",
+     "aliases": [
+      "Larga Savaşı"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2558,8 +2733,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2567,8 +2742,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2579,8 +2754,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2588,8 +2763,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2597,8 +2772,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2606,8 +2781,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2617,8 +2792,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2626,8 +2801,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2639,8 +2814,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2648,8 +2823,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2657,8 +2832,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2666,8 +2841,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2675,8 +2850,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2684,8 +2859,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2698,8 +2873,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2707,8 +2882,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2718,8 +2893,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2727,8 +2902,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2738,8 +2913,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2747,8 +2922,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2758,8 +2933,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2769,8 +2944,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2778,8 +2953,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2787,8 +2962,17 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Kars Kuşatması",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2799,8 +2983,17 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Katya Muharebesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2808,8 +3001,17 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Kerh Muharebesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2817,8 +3019,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2826,8 +3028,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2835,8 +3037,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2844,8 +3046,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2853,8 +3055,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2864,8 +3066,19 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Kızıltepe Muharebesi",
+     "aliases": [
+      "Kızıltepe Savaşı"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2873,8 +3086,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2882,8 +3095,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2891,8 +3104,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2900,8 +3113,17 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Konya Muharebesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2909,8 +3131,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2918,8 +3140,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2927,8 +3149,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2936,8 +3158,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2945,8 +3167,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2954,8 +3176,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2963,8 +3185,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2972,8 +3194,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2981,8 +3203,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2992,8 +3214,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3003,8 +3225,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3012,8 +3234,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3021,8 +3243,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3030,8 +3252,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3039,8 +3261,17 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Ladjin Muharebesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3048,8 +3279,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3057,8 +3288,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3066,8 +3297,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3075,8 +3306,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3084,8 +3315,26 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Lüleburgaz Muharebesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Maçin Muharebesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3093,8 +3342,17 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Malatya Muharebesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3104,8 +3362,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3113,8 +3371,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3122,8 +3380,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3131,8 +3389,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3140,8 +3398,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3149,8 +3407,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3160,8 +3418,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3173,8 +3431,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3182,8 +3440,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3191,8 +3449,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3202,8 +3460,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3211,8 +3469,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3222,8 +3480,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3233,8 +3491,17 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Mokra Muharebesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3242,8 +3509,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3251,8 +3518,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3260,8 +3527,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3269,8 +3536,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3280,8 +3547,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3289,8 +3556,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3298,8 +3565,19 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Nizip Muharebesi",
+     "aliases": [
+      "Nizip Savaşı"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3307,8 +3585,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3316,8 +3594,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3325,8 +3603,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3334,8 +3612,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3343,8 +3621,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3352,8 +3630,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3361,8 +3639,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3370,8 +3648,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3379,8 +3657,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3391,8 +3669,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3403,8 +3681,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3412,8 +3690,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3421,8 +3699,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3430,8 +3708,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3439,8 +3717,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3448,8 +3726,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3457,8 +3735,20 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Racova Muharebesi",
+     "aliases": [
+      "Racova Savaşı",
+      "Vaslui Savaşı"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3466,8 +3756,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3475,8 +3765,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3484,8 +3774,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3493,8 +3783,17 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Ruhi Muharebesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3502,8 +3801,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3511,8 +3810,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3533,8 +3832,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3542,8 +3841,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3553,8 +3852,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3565,8 +3864,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3577,8 +3876,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3586,8 +3885,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3595,8 +3894,17 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Savra Muharebesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3604,8 +3912,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3613,8 +3921,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3622,8 +3930,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3631,8 +3939,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3640,8 +3948,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3649,8 +3957,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3658,8 +3966,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3667,8 +3975,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3678,8 +3986,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3687,8 +3995,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3696,8 +4004,37 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Şarkat Muharebesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Şarköy Çıkarması",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Şaron Muharebesi",
+     "aliases": [
+      "Battle of Sharon"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3708,8 +4045,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3717,8 +4054,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3726,8 +4063,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3735,8 +4072,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3744,8 +4081,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3753,8 +4090,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3764,8 +4101,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3773,8 +4110,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3782,8 +4119,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3791,8 +4128,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3800,8 +4137,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3809,8 +4146,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3820,8 +4157,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3829,8 +4166,19 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Trabzon Harekâtı",
+     "aliases": [
+      "Trabzon harekâtları"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3838,8 +4186,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3847,8 +4195,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3856,8 +4204,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3865,8 +4213,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3874,8 +4222,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3883,8 +4231,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3892,8 +4240,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3901,8 +4249,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3910,8 +4258,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3919,8 +4267,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3928,8 +4276,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3937,8 +4285,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3946,8 +4294,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3955,8 +4303,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3964,8 +4312,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3973,8 +4321,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3984,8 +4332,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -3993,8 +4341,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4002,8 +4350,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4013,8 +4361,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4024,8 +4372,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4035,8 +4383,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4044,8 +4392,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4053,8 +4401,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4064,8 +4412,20 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Zeytin Dalı Harekâtı",
+     "aliases": [
+      "Afrin Harekâtı",
+      "Afrin Operasyonu"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4073,8 +4433,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4082,8 +4442,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4093,8 +4453,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     }
    ]
@@ -4326,8 +4686,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4338,17 +4698,19 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
-     "text": "Apostille Convention",
-     "aliases": [],
+     "text": "Yabancı Resmî Belgelerin Tasdiki Mecburiyetinin Kaldırılması Sözleşmesi",
+     "aliases": [
+      "Apostille Convention"
+     ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4356,8 +4718,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4367,8 +4729,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4376,8 +4738,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 4,
-      "basis": "recognition-neighbours"
+      "tier": 2,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4385,8 +4747,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4394,8 +4756,17 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Erzincan Mütarekesi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4403,8 +4774,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4414,8 +4785,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4423,8 +4794,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4432,8 +4803,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4441,8 +4812,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4452,8 +4823,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4461,8 +4832,17 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "MARPOL",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4470,8 +4850,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4479,8 +4859,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4488,8 +4868,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4497,8 +4877,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4506,17 +4886,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
-     }
-    },
-    {
-     "text": "Tophane Elçiler Konferansı",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4524,8 +4895,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4533,8 +4904,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 6,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4545,8 +4916,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -4557,8 +4928,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     }
    ]

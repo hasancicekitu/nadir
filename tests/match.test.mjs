@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { createMatcher, normalize, fold, editDistance, wordBudget, tokenPlausible } from '../src/core/match.js';
+import { createMatcher, normalize, fold, editDistance, wordBudget, tokenPlausible, matcherConfig } from '../src/core/match.js';
+import { CONFIG } from '../src/config.js';
 
 const ans = (text, aliases = []) => ({ text, aliases, pop: 1 });
 
@@ -236,4 +237,32 @@ test('known-elsewhere is never fuzzed into an answer of this question', () => {
   const other = { id: 't-o', answers: [ans('Kartalkoy')] };
   const mm = createMatcher({ questions: [q, other] });
   assert.equal(mm.check(q, 'Kartalkoy').status, 'known-elsewhere');
+});
+
+// ── relaxNear (Fix C): off by default; the staging bank turns it on through its manifest ──
+const topal = { id: 't-topal', answers: [ans('Mehmet Topal'), ans('Mehmet Topuz'), ans('Arda Turan')] };
+test('near answers: no typo by default; with relaxNear a 1-edit typo with a clear runner-up gap', () => {
+  const off = createMatcher({ questions: [topal] });
+  const on = createMatcher({ questions: [topal], config: matcherConfig({ matcher: { relaxNear: true } }) });
+  for (const s of ['Mehmet Topall', 'Mehmed Topal', 'Mehmet Topuzz']) assert.equal(off.check(topal, s).status, 'ambiguous', s);
+  assert.equal(on.check(topal, 'Mehmet Topall').matched, 'Mehmet Topal');
+  assert.equal(on.check(topal, 'Mehmed Topal').matched, 'Mehmet Topal');
+  assert.equal(on.check(topal, 'Mehmet Topuzz').matched, 'Mehmet Topuz');
+  // one edit from both: still ambiguous; exact spellings always win
+  assert.equal(on.check(topal, 'Mehmet Topaz').status, 'ambiguous');
+  // "Topa" is word-by-word plausible only for Topal (as in production)
+  assert.equal(on.check(topal, 'Mehmet Topa').matched, 'Mehmet Topal');
+  assert.equal(on.check(topal, 'Mehmet Topuz').matched, 'Mehmet Topuz');
+  // two-edit typos of a near answer stay refused
+  assert.notEqual(on.check(topal, 'Mehmet Topalll').status, 'ok');
+  const q = { id: 'near', answers: [ans('Kartalkaya'), ans('Kartalkayo'), ans('Uludağ')] };
+  assert.equal(createMatcher({ questions: [q], config: matcherConfig({ matcher: { relaxNear: true } }) }).check(q, 'Kartalkayaa').status, 'ambiguous');
+});
+
+test('matcherConfig: only matcher.relaxNear is read from a manifest; production config is unchanged', () => {
+  assert.equal(CONFIG.fuzzy.relaxNear, false);
+  assert.equal(matcherConfig({}), CONFIG);
+  assert.equal(matcherConfig({ matcher: { relaxNear: 'yes' } }), CONFIG);
+  const c = matcherConfig({ matcher: { relaxNear: true, gap: 0, minLength: 1 }, fuzzy: { gap: 0 } });
+  assert.deepEqual(c.fuzzy, { ...CONFIG.fuzzy, relaxNear: true });
 });

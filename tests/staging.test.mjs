@@ -5,12 +5,13 @@ import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { loadBank, checkBank } from '../tools/check-bank.mjs';
-import { typoProbes } from '../tools/stage-bank.mjs';
-import { createMatcher } from '../src/core/match.js';
+import { typoProbes, newAnswerTier } from '../tools/stage-bank.mjs';
+import { createMatcher, matcherConfig } from '../src/core/match.js';
+import { DEFAULT_POLICY } from '../src/data/experimentalRarity.js';
 import { createGame } from '../src/core/engine.js';
 import { EstimateProvider } from '../src/data/popularity.js';
 import { ExperimentalProvider } from '../src/data/experimentalRarity.js';
-import { TIERS } from '../src/config.js';
+import { TIERS, CONFIG } from '../src/config.js';
 
 const STAGING = fileURLToPath(new URL('../staging/bank/', import.meta.url));
 const skip = !existsSync(STAGING) && 'no staging bank (node tools/stage-bank.mjs)';
@@ -21,6 +22,8 @@ const byId = (b) => new Map(b.questions.map((q) => [q.id, q]));
 const P = byId(prod), S = stage ? byId(stage) : new Map();
 const dataset = JSON.parse(readFileSync(new URL('../data/rarity/experimental.json', import.meta.url), 'utf8'));
 const meta = skip ? null : JSON.parse(readFileSync(new URL('../staging/meta/additions.json', import.meta.url), 'utf8'));
+const metaFile = (f) => JSON.parse(readFileSync(new URL(`../staging/meta/${f}`, import.meta.url), 'utf8'));
+const stageCfg = skip ? null : matcherConfig(stage.manifest);
 
 test('staging: same questions, prompts and settings; production files untouched by the build', { skip }, () => {
   assert.deepEqual([...S.keys()].sort(), [...P.keys()].sort());
@@ -54,11 +57,18 @@ test('staging: new answers carry a tier estimate and no percentage, with recorde
       n++;
       assert.equal(a.pop, null);
       assert.ok(TIERS.some((t) => t.id === a.estimate.tier), `${id}: ${a.text}`);
-      assert.equal(a.estimate.basis, 'recognition-neighbours');
+      assert.equal(a.estimate.basis, 'recognition-policy');
       assert.equal(m[j].text, a.text);
       assert.ok(m[j].entityId && m[j].evidence.length, `${a.text}: provenance`);
-      assert.ok(m[j].rarity.neighbours.length >= 5, `${a.text}: reference answers`);
-      assert.notEqual(m[j].rarity.modelConfidence, 'insufficient');
+      const r = m[j].rarity;
+      assert.ok(r.neighbours.length >= 5, `${a.text}: reference answers`);
+      assert.notEqual(r.modelConfidence, 'insufficient');
+      // the recorded inputs reproduce the tier under the Experimental policy and the confidence ceilings
+      const d = newAnswerTier({ modelTier: r.rawModelTier, reference: r.referenceTier, confidence: r.modelConfidence, policy: DEFAULT_POLICY, ceilings: { high: 6, medium: 5, low: 4 } });
+      assert.equal(a.estimate.tier, d.tier, `${id}: ${a.text}`);
+      assert.equal(r.tier, d.tier);
+      assert.ok(a.estimate.tier <= r.ceiling, `${a.text}: ceiling`);
+      if (a.estimate.tier === 6) assert.ok(r.modelConfidence === 'high' && r.rawModelTier === 6, `${a.text}: Hadal needs a high-confidence model`);
     });
   }
   assert.ok(n > 0);
@@ -86,11 +96,18 @@ test('staging: Classic and Experimental scores of every existing answer are unch
   assert.equal(n, 2 * prod.questions.reduce((x, q) => x + q.answers.length, 0));
 });
 
-test('staging: the real matcher treats every existing spelling and its typos as before, in every question', { skip }, () => {
+test('staging: matcher options come from the staging manifest (relaxNear only); production stays default', { skip }, () => {
+  assert.deepEqual(stage.manifest.matcher, { relaxNear: true });
+  assert.equal(prod.manifest.matcher, undefined);
+  assert.equal(matcherConfig(prod.manifest), CONFIG);
+  assert.equal(stageCfg.fuzzy.relaxNear, true);
+});
+
+test('staging: existing spellings keep their result; no typo is fuzzy-redirected; lost typos are few and counted', { skip }, () => {
   const mp = createMatcher({ questions: prod.questions, gazetteer: prod.gazetteer });
-  const ms = createMatcher({ questions: stage.questions, gazetteer: stage.gazetteer });
-  const lost = [];
-  let probes = 0;
+  const ms = createMatcher({ questions: stage.questions, gazetteer: stage.gazetteer, config: stageCfg });
+  const lost = [], redirected = [];
+  let probes = 0, lostTypos = 0;
   for (const [id, p] of P) {
     const s = S.get(id);
     p.answers.forEach((a, i) => {
@@ -100,17 +117,50 @@ test('staging: the real matcher treats every existing spelling and its typos as 
           const before = mp.check(p, input);
           if (before.status !== 'ok') continue;
           const after = ms.check(s, input);
-          if (!(after.status === 'ok' && after.answerIndex === before.answerIndex)) lost.push(`${id}: “${input}” ${before.matched} -> ${after.status}`);
+          if (after.status === 'ok' && after.answerIndex === before.answerIndex) continue;
+          if (input === sp) lost.push(`${id}: “${input}” ${before.matched} -> ${after.status}`);
+          else if (after.status === 'ok') redirected.push(`${id}: “${input}” ${before.matched} -> ${after.via} ${after.matched}`);
+          else lostTypos++;
         }
       }
     });
   }
-  assert.deepEqual(lost.slice(0, 10), []);
+  assert.deepEqual(lost.slice(0, 10), [], 'existing spellings');
+  assert.deepEqual(redirected.slice(0, 10), [], 'typos moved to another answer');
   assert.ok(probes > 20000);
+  const summary = metaFile('summary.json');
+  assert.equal(lostTypos, summary.matcherQC.probeCost.lost.typo);
+  assert.ok(lostTypos / probes < 0.02, `lost typos ${lostTypos}/${probes}`);
+});
+
+test('staging: a valid exact answer beats another question\'s answer with the same name (homonyms)', { skip }, () => {
+  const ms = createMatcher({ questions: stage.questions, gazetteer: stage.gazetteer, config: stageCfg });
+  const homonyms = metaFile('review.json').inBank.filter((x) => x.flag.startsWith('homonym-'));
+  assert.ok(homonyms.length > 0);
+  for (const h of homonyms) {
+    const input = /^“(.*)” is also/.exec(h.detail)[1];
+    const r = ms.check(S.get(h.questionId), input);
+    assert.ok(r.status === 'ok' && r.matched === h.text, `${h.questionId}: ${input} -> ${r.status} ${r.matched ?? ''}`);
+  }
+});
+
+test('staging: QC decisions are applied (incorrect out, ambiguous in and listed, display fixed)', { skip }, () => {
+  const qc = JSON.parse(readFileSync(new URL('../tools/bank-src/staging-qc.json', import.meta.url), 'utf8'));
+  const has = (qid, text) => S.get(qid).answers.slice(P.get(qid).answers.length).some((a) => a.text === text);
+  const review = metaFile('review.json').inBank;
+  for (const d of qc.incorrect) assert.ok(!has(d.questionId, d.text), `incorrect still in: ${d.text}`);
+  for (const d of qc.ambiguous) {
+    assert.ok(has(d.questionId, d.text), `ambiguous missing: ${d.text}`);
+    assert.ok(review.some((x) => x.questionId === d.questionId && x.text === d.text && x.flag === 'qc-ambiguous'), d.text);
+  }
+  for (const d of qc.display) {
+    assert.ok(has(d.questionId, d.display) && !has(d.questionId, d.text), d.display);
+    assert.ok(S.get(d.questionId).answers.find((a) => a.text === d.display).aliases.includes(d.text));
+  }
 });
 
 test('staging: every new spelling reaches its own answer', { skip }, () => {
-  const ms = createMatcher({ questions: stage.questions, gazetteer: stage.gazetteer });
+  const ms = createMatcher({ questions: stage.questions, gazetteer: stage.gazetteer, config: stageCfg });
   for (const [id, p] of P) {
     const s = S.get(id);
     for (let i = p.answers.length; i < s.answers.length; i++) {

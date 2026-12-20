@@ -2,6 +2,8 @@
 
 Durum: staging bankası oynanabilir ve incelemeye hazır. Üretim bankası (`data/`) değişmedi. Hiçbir şey commit edilmedi.
 
+> **Görev 5.1 güncellemesi:** yeni cevapların kademe kuralı, eşleştirme kalite kontrolü ve kurtarılan cevaplar değişti. Bu rapordaki nadirlik dağılımları ve bekleyen sayıları Görev 5 durumudur. Güncel durum için `staging/RAPOR-5.1.md` dosyasına bakın.
+
 ## Nasıl denenir
 
 ```bash

@@ -206,6 +206,18 @@
       "Kemik kebabı"
      ],
      "pop": 0.36
+    },
+    {
+     "text": "Urfa haşhaş kebabı",
+     "aliases": [
+      "haşhaş kebabı",
+      "Şanlıurfa haşhaş kebabı"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
     }
    ]
   },
@@ -444,7 +456,10 @@
     },
     {
      "text": "Halka tatlı",
-     "aliases": [],
+     "aliases": [
+      "Halka tatlısı",
+      "Kıvrım tatlı"
+     ],
      "pop": 0.36
     },
     {
@@ -464,8 +479,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -473,8 +488,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -482,8 +497,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -493,8 +508,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -502,8 +517,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -511,8 +526,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -522,8 +537,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -531,8 +546,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -542,8 +557,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -551,8 +566,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -560,8 +575,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -571,8 +586,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -585,7 +600,7 @@
      "pop": null,
      "estimate": {
       "tier": 4,
-      "basis": "recognition-neighbours"
+      "basis": "recognition-policy"
      }
     },
     {
@@ -593,8 +608,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -602,8 +617,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -614,8 +629,30 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Şıllık",
+     "aliases": [
+      "Urfa Şıllık Tatlısı",
+      "Şanlıurfa Şıllık Tatlısı",
+      "şıllık tatlısı"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Torpil",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -625,8 +662,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -634,8 +671,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     }
    ]
@@ -852,12 +889,57 @@
      "pop": 0.32
     },
     {
+     "text": "Aş",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Badem çorbası",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Cacık",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
      "text": "Harput köftesi",
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Haşıl",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Keledoş",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -867,8 +949,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     }
    ]
@@ -1058,8 +1140,17 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Bükme",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     }
    ]
@@ -2328,8 +2419,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2337,8 +2428,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2347,7 +2438,25 @@
      "pop": null,
      "estimate": {
       "tier": 4,
-      "basis": "recognition-neighbours"
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Keş",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
+     }
+    },
+    {
+     "text": "Kolot peyniri",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2356,7 +2465,7 @@
      "pop": null,
      "estimate": {
       "tier": 4,
-      "basis": "recognition-neighbours"
+      "basis": "recognition-policy"
      }
     },
     {
@@ -2364,8 +2473,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 5,
-      "basis": "recognition-neighbours"
+      "tier": 4,
+      "basis": "recognition-policy"
      }
     }
    ]

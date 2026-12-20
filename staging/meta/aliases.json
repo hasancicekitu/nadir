@@ -7,6 +7,24 @@
    "entityId": "wd:Q152405"
   },
   {
+   "index": 2,
+   "text": "Bergama Antik Kenti",
+   "from": "tr-aliases",
+   "entityId": "wd:Q18986"
+  },
+  {
+   "index": 1,
+   "text": "Truva antik kenti",
+   "from": "tr-aliases",
+   "entityId": "wd:Q22647"
+  },
+  {
+   "index": 1,
+   "text": "Truva antik şehri",
+   "from": "tr-aliases",
+   "entityId": "wd:Q22647"
+  },
+  {
    "index": 0,
    "text": "Efes Antik Kenti",
    "from": "tr-aliases",
@@ -51,10 +69,94 @@
  ],
  "yer-cami": [
   {
+   "index": 21,
+   "text": "Küçük Ayasofya Cami",
+   "from": "tr-aliases",
+   "entityId": "wd:Q1144576"
+  },
+  {
+   "index": 21,
+   "text": "Küçük Ayasofya Camisi",
+   "from": "tr-aliases",
+   "entityId": "wd:Q1144576"
+  },
+  {
+   "index": 2,
+   "text": "Ayasofya Bazilikası",
+   "from": "tr-aliases",
+   "entityId": "wd:Q12506"
+  },
+  {
+   "index": 2,
+   "text": "Ayasofya Camii",
+   "from": "tr-aliases",
+   "entityId": "wd:Q12506"
+  },
+  {
+   "index": 2,
+   "text": "Ayasofya Katedrali",
+   "from": "tr-aliases",
+   "entityId": "wd:Q12506"
+  },
+  {
+   "index": 2,
+   "text": "Ayasofya Kilisesi",
+   "from": "tr-aliases",
+   "entityId": "wd:Q12506"
+  },
+  {
+   "index": 2,
+   "text": "Ayasofya Müzesi",
+   "from": "tr-aliases",
+   "entityId": "wd:Q12506"
+  },
+  {
+   "index": 2,
+   "text": "Ayasofya-i Kebir Camii",
+   "from": "tr-aliases",
+   "entityId": "wd:Q12506"
+  },
+  {
+   "index": 2,
+   "text": "Ayasofya-i Kebîr Câmi-i Şerîfi",
+   "from": "tr-aliases",
+   "entityId": "wd:Q12506"
+  },
+  {
+   "index": 2,
+   "text": "Büyük Ayasofya Camii",
+   "from": "tr-aliases",
+   "entityId": "wd:Q12506"
+  },
+  {
    "index": 23,
    "text": "Şemsi Ahmet Paşa Camii",
    "from": "tr-aliases",
    "entityId": "wd:Q1572431"
+  },
+  {
+   "index": 15,
+   "text": "Sokollu Mehmed Paşa Camii",
+   "from": "tr-aliases",
+   "entityId": "wd:Q1572472"
+  },
+  {
+   "index": 15,
+   "text": "Sokollu Mehmet Paşa Külliyesi",
+   "from": "tr-aliases",
+   "entityId": "wd:Q1572472"
+  },
+  {
+   "index": 15,
+   "text": "Sokollu Şehit Mehmet Paşa Camii",
+   "from": "tr-aliases",
+   "entityId": "wd:Q1572472"
+  },
+  {
+   "index": 15,
+   "text": "Şehit Mehmet Paşa Camii",
+   "from": "tr-aliases",
+   "entityId": "wd:Q1572472"
   },
   {
    "index": 22,
@@ -207,6 +309,12 @@
    "text": "Ulubat Gölü",
    "from": "tr-aliases",
    "entityId": "wd:Q4809067"
+  },
+  {
+   "index": 12,
+   "text": "Çamiçi Gölü",
+   "from": "tr-aliases",
+   "entityId": "wd:Q799781"
   }
  ],
  "doga-dag": [
@@ -227,6 +335,24 @@
    "text": "Tahtalı Dağları",
    "from": "tr-aliases",
    "entityId": "wd:Q2388359"
+  },
+  {
+   "index": 0,
+   "text": "Ararat Dağı",
+   "from": "tr-aliases",
+   "entityId": "wd:Q72303"
+  },
+  {
+   "index": 0,
+   "text": "Büyük Ağrı",
+   "from": "tr-aliases",
+   "entityId": "wd:Q72303"
+  },
+  {
+   "index": 0,
+   "text": "Büyük Ağrı Dağı",
+   "from": "tr-aliases",
+   "entityId": "wd:Q72303"
   }
  ],
  "doga-ada": [
@@ -396,6 +522,18 @@
   }
  ],
  "mutfak-tatli": [
+  {
+   "index": 43,
+   "text": "Halka tatlısı",
+   "from": "tr-aliases",
+   "entityId": "wd:Q109391479"
+  },
+  {
+   "index": 43,
+   "text": "Kıvrım tatlı",
+   "from": "tr-aliases",
+   "entityId": "wd:Q109391479"
+  },
   {
    "index": 13,
    "text": "irmik helva",
@@ -739,6 +877,12 @@
    "text": "Mehmet Rıfat Ilgaz",
    "from": "tr-aliases",
    "entityId": "wd:Q982414"
+  },
+  {
+   "index": 52,
+   "text": "S. Ali",
+   "from": "tr-aliases",
+   "entityId": "wd:Q982838"
   }
  ],
  "edb-romanci": [
@@ -909,6 +1053,12 @@
  ],
  "sin-film": [
   {
+   "index": 6,
+   "text": "Recep İvedik 1",
+   "from": "tr-aliases",
+   "entityId": "wd:Q1518391"
+  },
+  {
    "index": 20,
    "text": "3 maymun",
    "from": "tr-aliases",
@@ -925,6 +1075,12 @@
    "text": "Ayla: The Daughter of War",
    "from": "en",
    "entityId": "wd:Q31193403"
+  },
+  {
+   "index": 34,
+   "text": "Eyvah Eyvah",
+   "from": "tr-aliases",
+   "entityId": "wd:Q5423075"
   },
   {
    "index": 53,
@@ -1033,6 +1189,12 @@
    "entityId": "wd:Q1347777"
   },
   {
+   "index": 29,
+   "text": "Göksel Demirpençe",
+   "from": "tr-aliases",
+   "entityId": "wd:Q182948"
+  },
+  {
    "index": 4,
    "text": "Sertap Erener",
    "from": "tr-aliases",
@@ -1103,6 +1265,12 @@
    "text": "Yaşar Günaçgün",
    "from": "tr-aliases",
    "entityId": "wd:Q6099015"
+  },
+  {
+   "index": 28,
+   "text": "Hüseyin Yalın",
+   "from": "tr-aliases",
+   "entityId": "wd:Q740976"
   }
  ],
  "muz-rock": [
@@ -1123,6 +1291,18 @@
    "text": "Mehmet Barış Manço",
    "from": "tr-aliases",
    "entityId": "wd:Q442656"
+  },
+  {
+   "index": 5,
+   "text": "Fazlı Teoman Yakupoğlu",
+   "from": "tr-aliases",
+   "entityId": "wd:Q982765"
+  },
+  {
+   "index": 5,
+   "text": "Teoman Yakupoğlu",
+   "from": "tr-aliases",
+   "entityId": "wd:Q982765"
   }
  ],
  "muz-rap": [
@@ -1693,6 +1873,12 @@
    "entityId": "wd:Q3306835"
   },
   {
+   "index": 28,
+   "text": "Bilgi Üniversitesi",
+   "from": "tr-aliases",
+   "entityId": "wd:Q344262"
+  },
+  {
    "index": 17,
    "text": "Trabzon Teknik Üniversitesi",
    "from": "tr-aliases",
@@ -1715,6 +1901,12 @@
    "text": "Bezmiâlem Üniversitesi",
    "from": "tr-aliases",
    "entityId": "wd:Q6082806"
+  },
+  {
+   "index": 33,
+   "text": "Samsun On Dokuz Mayıs Üniversitesi",
+   "from": "tr-aliases",
+   "entityId": "wd:Q7092215"
   },
   {
    "index": 6,

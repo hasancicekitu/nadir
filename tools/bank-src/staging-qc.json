@@ -1,0 +1,34 @@
+{
+ "note": "Staging QC decisions (Task 5.1). Owner review 2026-12-20: the five removals are approved for the staging bank; the flagged (ambiguous) entries stay in staging with their review flags; nothing here approves production publication. incorrect: kept out of the staging bank (pending, reason qc-incorrect). ambiguous: stays in the staging bank, listed in staging/meta/review.json. display: the staging answer shows the Turkish title; the old display stays an alias. Production data/ is not affected.",
+ "incorrect": [
+  { "questionId": "gun-universite", "text": "Ankara Sosyal Bilimler Üniversitesi Kuzey Kıbrıs Kampüsü", "reason": "a campus, not a university; and it is in Northern Cyprus, not in Türkiye" },
+  { "questionId": "gun-universite", "text": "Marmara Üniversitesi İktisadi ve İdari Bilimler Fakültesi", "reason": "a faculty of Marmara Üniversitesi, not a separate university" },
+  { "questionId": "gun-universite", "text": "İstanbul Üniversitesi Devlet Konservatuvarı", "reason": "a unit of İstanbul Üniversitesi, not a separate university" },
+  { "questionId": "muz-rock", "text": "Ahmet Ertegün", "reason": "record company founder and producer (Atlantic Records), not a rock band or rock musician" },
+  { "questionId": "tarih-antlasma", "text": "Tophane Elçiler Konferansı", "reason": "a conference (1876–77) that produced no treaty" }
+ ],
+ "ambiguous": [
+  { "questionId": "gun-kanal", "text": "Cartoon Network", "reason": "international channel with a Turkish feed: is it a Turkish channel?" },
+  { "questionId": "gun-kanal", "text": "Disney Channel", "reason": "international channel with a Turkish feed" },
+  { "questionId": "gun-kanal", "text": "Disney Jr.", "reason": "international channel with a Turkish feed" },
+  { "questionId": "gun-kanal", "text": "Eurosport 1", "reason": "international channel with a Turkish feed" },
+  { "questionId": "gun-kanal", "text": "Eurosport 2", "reason": "international channel" },
+  { "questionId": "gun-kanal", "text": "Eurosport News", "reason": "international channel" },
+  { "questionId": "gun-kanal", "text": "FX", "reason": "international brand; the Turkish FX channel has closed" },
+  { "questionId": "spor-hoca", "text": "Murat Yakın", "reason": "Swiss coach of Turkish origin (dual citizenship in Wikidata)" },
+  { "questionId": "spor-hoca", "text": "Eren Derdiyok", "reason": "known as a player; coaching career unclear" },
+  { "questionId": "spor-hoca", "text": "Didier Six", "reason": "French; Wikidata lists only French citizenship (Turkish name Dündar Siz)" },
+  { "questionId": "muz-pop", "text": "Emina Jahović", "reason": "Serbian singer living in Türkiye (dual citizenship in Wikidata)" },
+  { "questionId": "muz-rock", "text": "Nilüfer Yanya", "reason": "British musician of Turkish descent" },
+  { "questionId": "muz-rock", "text": "Altın Gün", "reason": "band from the Netherlands that plays Turkish psychedelic rock" },
+  { "questionId": "tarih-antlasma", "text": "Règlement Organique", "reason": "Mount Lebanon statute (1861); French name, no Turkish title" },
+  { "questionId": "tarih-antlasma", "text": "Karadeniz Tahıl Girişimi", "reason": "an initiative/agreement, not a classic treaty" },
+  { "questionId": "tarih-antlasma", "text": "MARPOL", "reason": "multilateral convention known by its acronym" },
+  { "questionId": "tarih-savas", "text": "Sakız Adası açıklarında Osmanlı amiral gemisinin yakılması", "reason": "a naval incident, not a battle; very long name" },
+  { "questionId": "tarih-savas", "text": "Köprü Faciası", "reason": "a disaster rather than a battle?" },
+  { "questionId": "tarih-savas", "text": "İpsara'nın İmha Edilmesi", "reason": "a destruction/massacre rather than a battle?" }
+ ],
+ "display": [
+  { "questionId": "tarih-antlasma", "text": "Apostille Convention", "display": "Yabancı Resmî Belgelerin Tasdiki Mecburiyetinin Kaldırılması Sözleşmesi", "reason": "English display while Wikidata and Turkish Wikipedia have the Turkish title" }
+ ]
+}

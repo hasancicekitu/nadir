@@ -4,7 +4,7 @@
 import { CONFIG, RARITY } from './config.js';
 import { createGame } from './core/engine.js';
 import { createDeck } from './core/selector.js';
-import { createMatcher } from './core/match.js';
+import { createMatcher, matcherConfig } from './core/match.js';
 import { mulberry32, randomSeed } from './core/rng.js';
 import { LocalJsonRepository } from './data/questionRepo.js';
 import { EstimateProvider } from './data/popularity.js';
@@ -219,16 +219,17 @@ function showDevBadge() {
   el.className = 'dev-badge';
   el.innerHTML = devBadgeHTML(rarity.mode, providers.experimental?.version ?? null, bankSource.name);
   document.body.appendChild(el);
-  window.nadirDev = { rarity, providers, bank: bankSource, get scoring() { return scoring === providers.classic ? 'classic' : 'experimental'; } };
+  window.nadirDev = { rarity, providers, bank: bankSource, get scoring() { return scoring === providers.classic ? 'classic' : 'experimental'; },
+    get matcher() { return bank?.matcher ?? null; }, get questions() { return bank?.questions ?? null; } };
 }
 
 // ── Load the bank ─────────────────────────────────────────────────────────
 async function boot() {
   try {
     const repo = new LocalJsonRepository({ baseUrl: bankSource.baseUrl });
-    const [categories, questions, gazetteer] = await Promise.all([repo.getCategories(), repo.getQuestions(), repo.getGazetteer(), loadExperimental()]);
+    const [categories, questions, gazetteer, manifest] = await Promise.all([repo.getCategories(), repo.getQuestions(), repo.getGazetteer(), repo.manifest(), loadExperimental()]);
     showDevBadge();
-    const matcher = createMatcher({ questions, gazetteer });
+    const matcher = createMatcher({ questions, gazetteer, config: matcherConfig(manifest) });
     bank = { questions, matcher, categories };
     question.setCategories(categories);
     menu.ready(questions.length);
