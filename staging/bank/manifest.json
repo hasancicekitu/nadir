@@ -105,7 +105,8 @@
  "staging": true,
  "matcher": {
   "relaxNear": true,
-  "guardScope": "category"
+  "guardScope": "category",
+  "oneCharExact": true
  },
  "newQuestions": {
   "batches": [

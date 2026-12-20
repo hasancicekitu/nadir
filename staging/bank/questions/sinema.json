@@ -18523,9 +18523,151 @@
    },
    "answers": [
     {
+     "text": "Arabalar",
+     "aliases": [
+      "Cars"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Coco",
+     "aliases": [
+      "Koko"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
      "text": "Elemental: Doğanın Güçleri",
      "aliases": [
       "Elemental"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Elio",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hadi Gidelim",
+     "aliases": [
+      "Onward"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Işıkyılı",
+     "aliases": [
+      "Lightyear"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "İnanılmaz Aile",
+     "aliases": [
+      "The Incredibles",
+      "Incredibles"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kayıp Balık Dori",
+     "aliases": [
+      "Finding Dory"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kayıp Balık Nemo",
+     "aliases": [
+      "Finding Nemo"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kırmızı",
+     "aliases": [
+      "Turning Red"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Luka",
+     "aliases": [
+      "Luca"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Oyuncak Hikâyesi 2",
+     "aliases": [
+      "Toy Story 2"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Oyuncak Hikâyesi 3",
+     "aliases": [
+      "Toy Story 3"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Oyuncak Hikâyesi 4",
+     "aliases": [
+      "Toy Story 4"
      ],
      "pop": null,
      "estimate": {
@@ -18545,13 +18687,77 @@
      }
     },
     {
-     "text": "Arabalar",
+     "text": "Ratatuy",
      "aliases": [
-      "Cars"
+      "Ratatouille"
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sevimli Canavarlar",
+     "aliases": [
+      "Monsters, Inc."
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Soul",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ters Yüz",
+     "aliases": [
+      "Inside Out"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ters Yüz 2",
+     "aliases": [
+      "Inside Out 2"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "VOL-İ",
+     "aliases": [
+      "WALL-E"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Yukarı Bak",
+     "aliases": [
+      "Up"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
       "basis": "question-model"
      }
     },
@@ -18600,63 +18806,9 @@
      }
     },
     {
-     "text": "Coco",
-     "aliases": [
-      "Koko"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Elio",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Hadi Gidelim",
-     "aliases": [
-      "Onward"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "question-model"
-     }
-    },
-    {
      "text": "Hoplayanlar",
      "aliases": [
       "Hoppers"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Işıkyılı",
-     "aliases": [
-      "Lightyear"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "İnanılmaz Aile",
-     "aliases": [
-      "The Incredibles",
-      "Incredibles"
      ],
      "pop": null,
      "estimate": {
@@ -18688,97 +18840,9 @@
      }
     },
     {
-     "text": "Kayıp Balık Dori",
-     "aliases": [
-      "Finding Dory"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Kayıp Balık Nemo",
-     "aliases": [
-      "Finding Nemo"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Kırmızı",
-     "aliases": [
-      "Turning Red"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "question-model"
-     }
-    },
-    {
      "text": "Oyuncak Hikâyesi",
      "aliases": [
       "Toy Story"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Oyuncak Hikâyesi 2",
-     "aliases": [
-      "Toy Story 2"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Oyuncak Hikâyesi 3",
-     "aliases": [
-      "Toy Story 3"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Oyuncak Hikâyesi 4",
-     "aliases": [
-      "Toy Story 4"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Ratatuy",
-     "aliases": [
-      "Ratatouille"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Sevimli Canavarlar",
-     "aliases": [
-      "Monsters, Inc."
      ],
      "pop": null,
      "estimate": {
@@ -18796,72 +18860,11 @@
       "tier": 3,
       "basis": "question-model"
      }
-    },
-    {
-     "text": "Soul",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Ters Yüz",
-     "aliases": [
-      "Inside Out"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Ters Yüz 2",
-     "aliases": [
-      "Inside Out 2"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "VOL-İ",
-     "aliases": [
-      "WALL-E"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Yukarı Bak",
-     "aliases": [
-      "Up"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Luka",
-     "aliases": [
-      "Luca"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 4,
-      "basis": "question-model"
-     }
     }
-   ]
+   ],
+   "hints": {
+    "Monsters": "Birden fazla cevaba uyuyor: tam adını yaz."
+   }
   },
   {
    "id": "sin-nolan",
@@ -19269,9 +19272,7 @@
     },
     {
      "text": "Jane Fonda",
-     "aliases": [
-      "Fonda"
-     ],
+     "aliases": [],
      "pop": null,
      "estimate": {
       "tier": 1,
@@ -19413,8 +19414,7 @@
      "text": "Penélope Cruz",
      "aliases": [
       "Penélope Cruz Sánchez",
-      "Cruz",
-      "Sánchez"
+      "Cruz"
      ],
      "pop": null,
      "estimate": {
@@ -19437,7 +19437,9 @@
     },
     {
      "text": "Robert Downey Jr.",
-     "aliases": [],
+     "aliases": [
+      "Downey"
+     ],
      "pop": null,
      "estimate": {
       "tier": 1,
@@ -19574,9 +19576,7 @@
     },
     {
      "text": "Anjelica Huston",
-     "aliases": [
-      "Huston"
-     ],
+     "aliases": [],
      "pop": null,
      "estimate": {
       "tier": 2,
@@ -19698,9 +19698,7 @@
     },
     {
      "text": "Chris Cooper",
-     "aliases": [
-      "Cooper"
-     ],
+     "aliases": [],
      "pop": null,
      "estimate": {
       "tier": 2,
@@ -19787,7 +19785,9 @@
     },
     {
      "text": "Cuba Gooding Jr.",
-     "aliases": [],
+     "aliases": [
+      "Gooding"
+     ],
      "pop": null,
      "estimate": {
       "tier": 2,
@@ -20052,9 +20052,7 @@
     },
     {
      "text": "Holly Hunter",
-     "aliases": [
-      "Hunter"
-     ],
+     "aliases": [],
      "pop": null,
      "estimate": {
       "tier": 2,
@@ -20356,8 +20354,7 @@
     {
      "text": "Katharine Hepburn",
      "aliases": [
-      "Katharine Houghton Hepburn",
-      "Hepburn"
+      "Katharine Houghton Hepburn"
      ],
      "pop": null,
      "estimate": {
@@ -20476,7 +20473,9 @@
     },
     {
      "text": "Louis Gossett Jr.",
-     "aliases": [],
+     "aliases": [
+      "Gossett"
+     ],
      "pop": null,
      "estimate": {
       "tier": 2,
@@ -20660,8 +20659,7 @@
     {
      "text": "Michael Douglas",
      "aliases": [
-      "Michael Kirk Douglas",
-      "Douglas"
+      "Michael Kirk Douglas"
      ],
      "pop": null,
      "estimate": {
@@ -20728,8 +20726,7 @@
     {
      "text": "Olivia Colman",
      "aliases": [
-      "Sarah Caroline Colman",
-      "Colman"
+      "Sarah Caroline Colman"
      ],
      "pop": null,
      "estimate": {
@@ -22682,7 +22679,30 @@
       "basis": "question-model"
      }
     }
-   ]
+   ],
+   "hints": {
+    "Fonda": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Smith": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Sánchez": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Huston": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Davis": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Jones": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Cooper": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Hoffman": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Hunt": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Hunter": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Hepburn": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Douglas": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Spencer": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Colman": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Baxter": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Crawford": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Coburn": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Barrymore": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Young": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Russell": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Olivier": "Birden fazla cevaba uyuyor: tam adını yaz."
+   }
   },
   {
    "id": "sin-marvel",
@@ -23021,8 +23041,7 @@
     {
      "text": "Cyclops",
      "aliases": [
-      "Scott Summers",
-      "Summers"
+      "Scott Summers"
      ],
      "pop": null,
      "estimate": {
@@ -23069,8 +23088,7 @@
     {
      "text": "Doktor Strange",
      "aliases": [
-      "Doctor Strange",
-      "Strange"
+      "Doctor Strange"
      ],
      "pop": null,
      "estimate": {
@@ -23172,7 +23190,6 @@
      "text": "Görünmez Kadın",
      "aliases": [
       "Invisible Woman",
-      "Kadın",
       "Görünmez",
       "Woman",
       "Invisible"
@@ -23220,7 +23237,6 @@
     {
      "text": "Gwen Stacy",
      "aliases": [
-      "Stacy",
       "Gwen"
      ],
      "pop": null,
@@ -23286,9 +23302,7 @@
     },
     {
      "text": "Howard Stark",
-     "aliases": [
-      "Stark"
-     ],
+     "aliases": [],
      "pop": null,
      "estimate": {
       "tier": 2,
@@ -23315,9 +23329,7 @@
     },
     {
      "text": "J. Jonah Jameson",
-     "aliases": [
-      "Jameson"
-     ],
+     "aliases": [],
      "pop": null,
      "estimate": {
       "tier": 2,
@@ -23568,7 +23580,6 @@
     {
      "text": "Moon Knight",
      "aliases": [
-      "Knight",
       "Moon"
      ],
      "pop": null,
@@ -23588,9 +23599,7 @@
     },
     {
      "text": "Ms. Marvel",
-     "aliases": [
-      "Marvel"
-     ],
+     "aliases": [],
      "pop": null,
      "estimate": {
       "tier": 2,
@@ -23671,7 +23680,6 @@
     {
      "text": "Peggy Carter",
      "aliases": [
-      "Carter",
       "Peggy"
      ],
      "pop": null,
@@ -23904,7 +23912,6 @@
     {
      "text": "Thunderbolt Ross",
      "aliases": [
-      "Ross",
       "Thunderbolt"
      ],
      "pop": null,
@@ -26130,6 +26137,7 @@
     {
      "text": "Warren Worthington III",
      "aliases": [
+      "Worthington",
       "Warren"
      ],
      "pop": null,
@@ -26303,7 +26311,43 @@
       "basis": "question-model"
      }
     }
-   ]
+   ],
+   "hints": {
+    "Adam": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Iron": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Captain": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Spider": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Baron": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Parker": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Black": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Summers": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Scott": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Doktor": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Doctor": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Strange": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Kadın": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Goblin": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Silver": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Stacy": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Stark": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Howard": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Jameson": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Kara": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Scarlet": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Maria": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Mary": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Mister": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Knight": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Marvel": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Osborn": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Carter": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Ross": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Smythe": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Lang": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Betty": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Cassandra": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Jessica": "Birden fazla cevaba uyuyor: tam adını yaz."
+   }
   },
   {
    "id": "sin-dc",
@@ -26366,7 +26410,6 @@
       "Arthur",
       "Napier",
       "Jack",
-      "White",
       "Prensi",
       "Suçun"
      ],
@@ -26510,10 +26553,7 @@
     },
     {
      "text": "Captain Marvel",
-     "aliases": [
-      "Shazam",
-      "Marvel"
-     ],
+     "aliases": [],
      "pop": null,
      "estimate": {
       "tier": 2,
@@ -28479,7 +28519,30 @@
       "basis": "question-model"
      }
     }
-   ]
+   ],
+   "hints": {
+    "White": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Wonder": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Gordon": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Allen": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Black": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Shazam": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Marvel": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Captain": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Harvey": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "John": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Killer": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Strange": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Adam": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Kent": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "King": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Wayne": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Doctor": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "West": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Mister": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Girl": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Wally": "Birden fazla cevaba uyuyor: tam adını yaz."
+   }
   },
   {
    "id": "sin-harry-potter",
@@ -28505,9 +28568,7 @@
    "answers": [
     {
      "text": "Albus Dumbledore",
-     "aliases": [
-      "Dumbledore"
-     ],
+     "aliases": [],
      "pop": null,
      "estimate": {
       "tier": 1,
@@ -28517,7 +28578,6 @@
     {
      "text": "Draco Malfoy",
      "aliases": [
-      "Malfoy",
       "Draco"
      ],
      "pop": null,
@@ -28529,7 +28589,6 @@
     {
      "text": "Harry Potter",
      "aliases": [
-      "Potter",
       "Harry"
      ],
      "pop": null,
@@ -28563,9 +28622,7 @@
       "Lord",
       "Karanlık",
       "Voldemot",
-      "Gaunt",
       "Marvolo",
-      "Riddle",
       "Mary"
      ],
      "pop": null,
@@ -28592,7 +28649,6 @@
      "aliases": [
       "Ron",
       "Ronıld vizli",
-      "Weasley",
       "Ronıld"
      ],
      "pop": null,
@@ -28616,7 +28672,6 @@
     {
      "text": "Severus Snape",
      "aliases": [
-      "Snape",
       "Severus"
      ],
      "pop": null,
@@ -28749,8 +28804,7 @@
      "text": "Barty Crouch Sr",
      "aliases": [
       "Barty Crouch Senior",
-      "Senior",
-      "Crouch"
+      "Barty Crouch"
      ],
      "pop": null,
      "estimate": {
@@ -28773,7 +28827,6 @@
     {
      "text": "Bellatrix Lestrange",
      "aliases": [
-      "Lestrange",
       "Bellatrix"
      ],
      "pop": null,
@@ -28796,7 +28849,6 @@
     {
      "text": "Cedric Diggory",
      "aliases": [
-      "Diggory",
       "Cedric"
      ],
      "pop": null,
@@ -28830,7 +28882,6 @@
     {
      "text": "Colin Creevey",
      "aliases": [
-      "Creevey",
       "Colin"
      ],
      "pop": null,
@@ -28946,7 +28997,6 @@
     {
      "text": "Gabrielle Delacour",
      "aliases": [
-      "Delacour",
       "Gabrielle"
      ],
      "pop": null,
@@ -29252,7 +29302,6 @@
     {
      "text": "Nymphadora Tonks",
      "aliases": [
-      "Tonks",
       "Nymphadora"
      ],
      "pop": null,
@@ -29372,7 +29421,6 @@
     {
      "text": "Remus Lupin",
      "aliases": [
-      "Lupin",
       "Remus"
      ],
      "pop": null,
@@ -29467,7 +29515,6 @@
     {
      "text": "Susan Bones",
      "aliases": [
-      "Bones",
       "Susan"
      ],
      "pop": null,
@@ -29728,8 +29775,7 @@
     {
      "text": "Barty Crouch Junior",
      "aliases": [
-      "Barty Crouch Jr.",
-      "Junior"
+      "Barty Crouch Jr."
      ],
      "pop": null,
      "estimate": {
@@ -31237,7 +31283,47 @@
       "basis": "question-model"
      }
     }
-   ]
+   ],
+   "hints": {
+    "Dumbledore": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Albus": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Malfoy": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Potter": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Gaunt": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Riddle": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Thomas": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Profesör": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Weasley": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Snape": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Carrow": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Longbottom": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Crouch": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Barty": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Lestrange": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Diggory": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Creevey": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Ernie": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Frank": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Delacour": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Goyle": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Ravenclaw": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "James": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Lily": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Lovegood": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Madam": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Tonks": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Patil": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Lupin": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Bones": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Goldstein": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Peverell": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Greengrass": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Fortescue": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Dursley": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Smith": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Granger-Weasley": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Marcus": "Birden fazla cevaba uyuyor: tam adını yaz."
+   }
   },
   {
    "id": "sin-got",
@@ -31296,7 +31382,6 @@
       "Leydi Taşyürek",
       "Catelyn",
       "Stark-Tully",
-      "Tully",
       "Tully-Stark",
       "Taşyürek",
       "Leydi"
@@ -31321,7 +31406,6 @@
     {
      "text": "Daenerys Targaryen",
      "aliases": [
-      "Targaryen",
       "Daenerys"
      ],
      "pop": null,
@@ -31360,7 +31444,6 @@
       "Genç Kurt",
       "Jon Kar",
       "Lord Snow",
-      "Snow",
       "Kurt",
       "Genç",
       "Lord"
@@ -31438,7 +31521,6 @@
     {
      "text": "Sandor Clegane",
      "aliases": [
-      "Clegane",
       "Sandor"
      ],
      "pop": null,
@@ -32782,7 +32864,34 @@
       "basis": "narrow-evidence"
      }
     }
-   ]
+   ],
+   "hints": {
+    "Stark": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Tully": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Lannister": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Targaryen": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Baratheon": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Snow": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Robert": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Clegane": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Greyjoy": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Florent": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Tarly": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Martell": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Sand": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Umber": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "High": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Reed": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Mormont": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Arryn": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Cassel": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Khal": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Tyrell": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Bolton": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Rickard": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Frey": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Walder": "Birden fazla cevaba uyuyor: tam adını yaz."
+   }
   },
   {
    "id": "sin-friends",
@@ -32809,8 +32918,7 @@
     {
      "text": "Chandler Bing",
      "aliases": [
-      "Chandler",
-      "Bing"
+      "Chandler"
      ],
      "pop": null,
      "estimate": {
@@ -32846,7 +32954,6 @@
     {
      "text": "Phoebe Buffay",
      "aliases": [
-      "Buffay",
       "Phoebe"
      ],
      "pop": null,
@@ -32858,7 +32965,6 @@
     {
      "text": "Rachel Green",
      "aliases": [
-      "Green",
       "Rachel"
      ],
      "pop": null,
@@ -33167,7 +33273,16 @@
       "basis": "narrow-evidence"
      }
     }
-   ]
+   ],
+   "hints": {
+    "Bing": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Geller": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Buffay": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Green": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Stevens": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Leonard": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Frank": "Birden fazla cevaba uyuyor: tam adını yaz."
+   }
   },
   {
    "id": "sin-netflix",
@@ -35676,7 +35791,10 @@
       "basis": "question-model"
      }
     }
-   ]
+   ],
+   "hints": {
+    "The Club": "Birden fazla cevaba uyuyor: tam adını yaz."
+   }
   },
   {
    "id": "sin-disney",
@@ -36386,39 +36504,155 @@
    },
    "answers": [
     {
+     "text": "Attack on Titan",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Büyücü Kız Madoka Magica",
+     "aliases": [
+      "Puella Magi Madoka Magica"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Cardcaptor Sakura",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Cowboy Bebop",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
      "text": "Death Note",
      "aliases": [],
      "pop": null,
      "estimate": {
       "tier": 1,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
-     "text": "Doraemon",
+     "text": "Dragon Ball Super",
      "aliases": [],
      "pop": null,
      "estimate": {
       "tier": 1,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
-     "text": "Naruto",
+     "text": "Dragon Ball Z",
      "aliases": [],
      "pop": null,
      "estimate": {
       "tier": 1,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
-     "text": "One Piece",
+     "text": "Heidi, Alpler'deki Kız",
+     "aliases": [
+      "Alps no Shoujo Heidi",
+      "Heidi, Girl of the Alps"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "İblis Keser",
+     "aliases": [
+      "Demon Slayer",
+      "Kimetsu no Yaiba",
+      "Demon Slayer: Kimetsu no Yaiba"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kill la Kill",
      "aliases": [],
      "pop": null,
      "estimate": {
       "tier": 1,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Mavi Suyun Esrarı",
+     "aliases": [
+      "Fushigi no Umi no Nadia",
+      "Nadia The Secret Of Blue Water",
+      "Nadia"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Neon Genesis Evangelion",
+     "aliases": [
+      "Evangelion",
+      "NGE",
+      "Shin Seiki Evangelion"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Pokémon",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Serial Experiments Lain",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sonic X",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
      }
     },
     {
@@ -36427,7 +36661,200 @@
      "pop": null,
      "estimate": {
       "tier": 1,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": ".hack//Sign",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "07-Ghost",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "91 Days",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ah! Tanrıçam",
+     "aliases": [
+      "AA! Megami-sama!",
+      "Ah! My Goddess",
+      "Oh My Goddess!"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ajin: Yarı İnsan",
+     "aliases": [
+      "Ajin"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Akame, Keser!",
+     "aliases": [
+      "Akame ga Kill!"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Akira",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Akudama Drive",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Alps Monogatari Watashi no Annette",
+     "aliases": [
+      "Story of the Alps: My Annette"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Andersen Masalları",
+     "aliases": [
+      "Andersen Monogatari"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Angel Beats!",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Angelic Layer",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ano Hi Mita Hana no Namae o Bokutachi wa Mada Shiranai.",
+     "aliases": [
+      "Anohana"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ao no Exorcist",
+     "aliases": [
+      "Ao no Futsumashi",
+      "Blue Exorcist"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Aoi Bungaku",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Appare-Ranman!",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Arı Maya",
+     "aliases": [
+      "Maya the Honey Bee"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Aria",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Arrow Emblem: Grand Prix no Taka",
+     "aliases": [
+      "Arrow Emblem",
+      "Arrow Emblem: Hawk of the Grand Prix"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -36436,7 +36863,7 @@
      "pop": null,
      "estimate": {
       "tier": 2,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -36447,7 +36874,7 @@
      "pop": null,
      "estimate": {
       "tier": 2,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -36458,7 +36885,118 @@
      "pop": null,
      "estimate": {
       "tier": 2,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Baby Felix",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Baki the Grappler",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Bakugan",
+     "aliases": [
+      "Bakugan: Nev Vestroia",
+      "Bakugan: New Vestoria",
+      "Bakugan Battle Brawlers"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Bakugan: Battle Planet",
+     "aliases": [
+      "Bakugan: Savaş Gezegeni"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Bakugan: Yeni Vestroia",
+     "aliases": [
+      "Bakugan Battle Brawlers: New Vestroia"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Bakuman",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Balarısı Tombik",
+     "aliases": [
+      "The Adventures of Hutch the Honeybee"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Banana Fish",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Battle B-Daman!",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Beastars",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Beni Aya Götür",
+     "aliases": [
+      "Fly Me to the Moon"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -36467,27 +37005,130 @@
      "pop": null,
      "estimate": {
       "tier": 2,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
-     "text": "Büyücü Kız Madoka Magica",
-     "aliases": [
-      "Puella Magi Madoka Magica"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Cardcaptor Sakura",
+     "text": "Beyblade Burst",
      "aliases": [],
      "pop": null,
      "estimate": {
       "tier": 2,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Birdie Wing: Golf Girls' Story",
+     "aliases": [
+      "Birdie Wing"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Black Cat",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Black Clover",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Black Lagoon",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Blend S",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Blood+",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Blue Lock",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Blue Period",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "BNA: Brand New Animal",
+     "aliases": [
+      "BNA"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Boççi the Rock!",
+     "aliases": [
+      "Bocchi the Rock!"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Calimero",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Canaan",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -36496,16 +37137,61 @@
      "pop": null,
      "estimate": {
       "tier": 2,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
-     "text": "Cowboy Bebop",
+     "text": "Charlotte",
      "aliases": [],
      "pop": null,
      "estimate": {
       "tier": 2,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Chibi Maruko-chan",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Chihayafuru",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Chobits",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Chōdenji Robo Combattler V",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Claymore",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -36514,7 +37200,36 @@
      "pop": null,
      "estimate": {
       "tier": 2,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Cross Ange",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Cyber Team in Akihabara",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Çay Kaşığı Cincin Hanım",
+     "aliases": [
+      "Mrs. Pepper Pot"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -36530,7 +37245,83 @@
      "pop": null,
      "estimate": {
       "tier": 2,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Çiçek Kız",
+     "aliases": [
+      "Hana no Ko Lunlun"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "D.Gray-man",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Dandadan",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Darker than Black",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Darling in the Franxx",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Dartanyan ve Üç Havhavlar",
+     "aliases": [
+      "Dogtanian and the Three Muskehounds"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Deadman Wonderland",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Death Parade",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -36541,1398 +37332,7 @@
      "pop": null,
      "estimate": {
       "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Digimon Adventure",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Dragon Ball GT",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Dragon Ball Super",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Dragon Ball Z",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Elfen Lied",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Fairy Tail",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Fruits Basket",
-     "aliases": [
-      "Furuba",
-      "Meyve Sepeti"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Gin Tama",
-     "aliases": [
-      "Gümüş Ruh",
-      "Silver Soul"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Great Teacher Onizuka",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Haikyū!!",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Hellsing",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Hetalia: Axis Powers",
-     "aliases": [
-      "Hetalia"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Hunter × Hunter",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "InuYasha",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "İblis Keser",
-     "aliases": [
-      "Demon Slayer",
-      "Kimetsu no Yaiba",
-      "Demon Slayer: Kimetsu no Yaiba"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "JoJo's Bizarre Adventure",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Jujutsu Kaisen",
-     "aliases": [
-      "JJK"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Kahramanlık Akademim",
-     "aliases": [
-      "My Hero Academia"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Kaptan Tsubasa",
-     "aliases": [
-      "Captain tsubasa",
-      "Kojiro Hyuga",
-      "Küçük golcü"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Kill la Kill",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Kuzey Yıldızı’nın Yumruğu",
-     "aliases": [
-      "Fist of the North Star"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Love Hina",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Monster",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Nana",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Neon Genesis Evangelion",
-     "aliases": [
-      "Evangelion",
-      "NGE",
-      "Shin Seiki Evangelion"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Nisan Yalanı",
-     "aliases": [
-      "Your Lie in April"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Oruchuban Ebichu",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Pokémon",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Ranma ½",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Rurouni Kenshin",
-     "aliases": [
-      "Kenshin",
-      "Rurouni Kenşin",
-      "Samurai X"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Saint Seiya",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Serial Experiments Lain",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Shaman King",
-     "aliases": [
-      "Şaman Kral"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Slam Dunk",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Sonic X",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Soul Eater",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Spy × Family",
-     "aliases": [
-      "Spy x Family",
-      "SxF",
-      "S×F"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Tokyo Gûl",
-     "aliases": [
-      "Tokyo Ghoul"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Tokyo Mew Mew",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Vampire Knight",
-     "aliases": [
-      "Vampir Şövalye"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Yu Yu Hakusho",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": ".hack//Sign",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "07-Ghost",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "3×3 Eyes",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "91 Days",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Ace o Nerae!",
-     "aliases": [
-      "Aim for the Ace!"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Adolf ni Tsugu",
-     "aliases": [
-      "Message to Adolf"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Afghanis-tan",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Afro Samuray",
-     "aliases": [
-      "Afro Samurai"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Ah! Tanrıçam",
-     "aliases": [
-      "AA! Megami-sama!",
-      "Ah! My Goddess",
-      "Oh My Goddess!"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Ai Yori Aoshi",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Air Gear",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Ajin: Yarı İnsan",
-     "aliases": [
-      "Ajin"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Akame, Keser!",
-     "aliases": [
-      "Akame ga Kill!"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Akira",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Akudama Drive",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Alps Monogatari Watashi no Annette",
-     "aliases": [
-      "Story of the Alps: My Annette"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Andersen Masalları",
-     "aliases": [
-      "Andersen Monogatari"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Angel Beats!",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Angelic Layer",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Ano Hi Mita Hana no Namae o Bokutachi wa Mada Shiranai.",
-     "aliases": [
-      "Anohana"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Ao no Exorcist",
-     "aliases": [
-      "Ao no Futsumashi",
-      "Blue Exorcist"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Aoi Bungaku",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Appare-Ranman!",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Appleseed",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Arakawa Under the Bridge",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Arı Maya",
-     "aliases": [
-      "Maya the Honey Bee"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Aria",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Arrow Emblem: Grand Prix no Taka",
-     "aliases": [
-      "Arrow Emblem",
-      "Arrow Emblem: Hawk of the Grand Prix"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Astra: Uzak Gezegenlerde",
-     "aliases": [
-      "Astra",
-      "Astra Lost in Space"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Ateş Böceklerinin Işıldayan Ormanlarına",
-     "aliases": [
-      "Hotarubi no Mori e"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Attack on Titan",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Baby Felix",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Baki the Grappler",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Bakugan",
-     "aliases": [
-      "Bakugan: Nev Vestroia",
-      "Bakugan: New Vestoria",
-      "Bakugan Battle Brawlers"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Bakugan: Battle Planet",
-     "aliases": [
-      "Bakugan: Savaş Gezegeni"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Bakugan: Gandelyalı İstilacılar",
-     "aliases": [
-      "Bakugan: Gundalian Invaders"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Bakugan: Yeni Vestroia",
-     "aliases": [
-      "Bakugan Battle Brawlers: New Vestroia"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Bakuman",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Balarısı Tombik",
-     "aliases": [
-      "The Adventures of Hutch the Honeybee"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Banana Fish",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Barakamon",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Basilisk",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Battle B-Daman!",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Beastars",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Beck",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Beelzebub",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Beni Aya Götür",
-     "aliases": [
-      "Fly Me to the Moon"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Beyblade",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Beyblade Burst",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Beyblade: Metal Fusion",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Big Order",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Birdie Wing: Golf Girls' Story",
-     "aliases": [
-      "Birdie Wing"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Black Cat",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Black Clover",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Black Lagoon",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Blame!",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Blend S",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Blood+",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Blue Lock",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Blue Period",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "BNA: Brand New Animal",
-     "aliases": [
-      "BNA"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Boççi the Rock!",
-     "aliases": [
-      "Bocchi the Rock!"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Boku dake ga Inai Machi",
-     "aliases": [
-      "Erased"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Bokura ga Ita",
-     "aliases": [
-      "We Were There"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Bokutachi wa Benkyō ga Dekinai",
-     "aliases": [
-      "We Never Learn"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Boruto: Naruto Next Generations",
-     "aliases": [
-      "Boruto"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Btooom!",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Burn the Witch",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Busō Renkin",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Calimero",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Canaan",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Charlotte",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Chi's Sweet Home",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Chibi Maruko-chan",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Chihayafuru",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Chobits",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Chōdenji Robo Combattler V",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Chrono Crusade",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Citrus",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "City Hunter",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Claymore",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Cobra",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Code:Breaker",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Coppelion",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Cross Ange",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Cutie Honey",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Cyber Team in Akihabara",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Cyborg 009",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Çavuş Keroro",
-     "aliases": [
-      "Sgt. Frog"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Çay Kaşığı Cincin Hanım",
-     "aliases": [
-      "Mrs. Pepper Pot"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Çiçek Kız",
-     "aliases": [
-      "Hana no Ko Lunlun"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "D.Gray-man",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "D.N.Angel",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Dandadan",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Danshi Kōkōsei no Nichijō",
-     "aliases": [
-      "Daily Lives of High School Boys"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Darker than Black",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Darling in the Franxx",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Dartanyan ve Üç Havhavlar",
-     "aliases": [
-      "Dogtanian and the Three Muskehounds"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Darwin's Game",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Deadman Wonderland",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Death Parade",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -37942,8 +37342,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -37951,8 +37351,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -37962,8 +37362,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -37971,17 +37371,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Devichil",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -37991,8 +37382,17 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Digimon Adventure",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38000,8 +37400,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38009,8 +37409,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38018,8 +37418,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38027,8 +37427,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38036,8 +37436,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38048,17 +37448,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "DNA²",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38066,19 +37457,17 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
-     "text": "Doraemon Uzun Hikayeler",
-     "aliases": [
-      "Doraemon Long Stories"
-     ],
+     "text": "Doraemon",
+     "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38088,8 +37477,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38097,8 +37486,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38106,8 +37495,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38115,8 +37504,17 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Dragon Ball GT",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38124,16 +37522,7 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Drifters",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
+      "tier": 2,
       "basis": "narrow-evidence"
      }
     },
@@ -38142,19 +37531,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Dumbbell Nan-Kilo Moteru?",
-     "aliases": [
-      "How Heavy Are the Dumbbells You Lift?"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38164,8 +37542,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38175,8 +37553,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38186,8 +37564,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38195,17 +37573,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Edens Zero",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38213,8 +37582,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38224,28 +37593,17 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
-     "text": "Emma",
+     "text": "Elfen Lied",
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Erementar Gerad",
-     "aliases": [
-      "Elemental Gelade"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38253,8 +37611,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38264,8 +37622,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38273,8 +37631,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38284,17 +37642,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Excel Saga",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38302,17 +37651,17 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
-     "text": "Fairy Tail Zero",
+     "text": "Fairy Tail",
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38322,8 +37671,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38335,8 +37684,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38344,8 +37693,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38355,8 +37704,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38364,8 +37713,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38373,8 +37722,20 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Fruits Basket",
+     "aliases": [
+      "Furuba",
+      "Meyve Sepeti"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38385,17 +37746,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Fūka",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38408,8 +37760,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38419,30 +37771,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Fumikiri Jikan",
-     "aliases": [
-      "Crossing Time"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Fushigi Yûgi",
-     "aliases": [
-      "Fushigi Yuugi"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38450,8 +37780,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38461,28 +37791,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Gakkō Gurashi!",
-     "aliases": [
-      "School-Live!"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Gakuen Alice",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38490,37 +37800,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Gals!",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Gamba'nın Maceraları",
-     "aliases": [
-      "Gamba no Bōken"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Gangsta.",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38530,8 +37811,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38539,8 +37820,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38550,8 +37831,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38561,8 +37842,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38572,19 +37853,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Gençlik Yolculuğu",
-     "aliases": [
-      "Ao Haru Ride"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38594,8 +37864,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38605,19 +37875,20 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
-     "text": "Gin no Saji",
+     "text": "Gin Tama",
      "aliases": [
-      "Silver Spoon"
+      "Gümüş Ruh",
+      "Silver Soul"
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38625,8 +37896,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38634,19 +37905,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Glass no Kamen",
-     "aliases": [
-      "Glass Mask"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38656,8 +37916,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38665,26 +37925,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Gokusen",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Golden Boy",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38692,17 +37934,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Gon",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38712,17 +37945,17 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
-     "text": "Gravitation",
+     "text": "Great Teacher Onizuka",
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38730,8 +37963,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38739,8 +37972,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38748,8 +37981,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38759,8 +37992,17 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Haikyū!!",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38768,40 +38010,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Hajimete no Gal",
-     "aliases": [
-      "My First Girlfriend Is a Gal"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Hakozume: Kōban Joshi no Gyakushū",
-     "aliases": [
-      "Hakozume",
-      "Police in a Pod"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Hamtaro",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38811,8 +38021,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38820,19 +38030,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Hanazakari no Kimitachi e",
-     "aliases": [
-      "Hana-Kimi"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38840,17 +38039,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Hanebado!",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38860,17 +38050,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Hantsu × Trash",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38878,17 +38059,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Harukana Receive",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38898,8 +38070,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38909,8 +38081,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38918,8 +38090,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38927,42 +38099,28 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
-     "text": "Heidi, Alpler'deki Kız",
-     "aliases": [
-      "Alps no Shoujo Heidi",
-      "Heidi, Girl of the Alps"
-     ],
+     "text": "Hellsing",
+     "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
-     "text": "Hızlı Polisler",
+     "text": "Hetalia: Axis Powers",
      "aliases": [
-      "You're Under Arrest!"
+      "Hetalia"
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Hızlı Yarışçı",
-     "aliases": [
-      "Speed Racer"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38972,8 +38130,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -38981,22 +38139,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Highschool of the Dead",
-     "aliases": [
-      "Apocalyptic Academy: Highschool of the Dead",
-      "Apocalyptic Academy",
-      "Gakuen Mokushiroku",
-      "H.O.T.D"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39004,8 +38148,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39013,8 +38157,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39024,8 +38168,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39035,28 +38179,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Honey and Clover",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Horisan ile Miyamurakun",
-     "aliases": [
-      "Hori-san to Miyamura-kun"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39066,8 +38190,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39077,8 +38201,17 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hunter × Hunter",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39090,28 +38223,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Ichigo 100%",
-     "aliases": [
-      "Strawberry 100%"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Igano Kabamaru",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39122,8 +38235,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39133,8 +38246,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39144,28 +38257,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Inazuma Eleven",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Inazuma Eleven: Ares no Tenbin",
-     "aliases": [
-      "Inazuma Eleven: Ares"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39173,8 +38266,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39182,26 +38275,17 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
-     "text": "Inu × Boku SS",
+     "text": "InuYasha",
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Inuyashiki",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39211,8 +38295,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39220,37 +38304,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Isshūkan Friends",
-     "aliases": [
-      "One Week Friends"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Itazura na Kiss",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Iwa-Kakeru! Climbing Girls",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39260,48 +38315,17 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
-     "text": "Jōkamachi no Dandelion",
-     "aliases": [
-      "Castle Town Dandelion"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Jormungand",
+     "text": "JoJo's Bizarre Adventure",
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Joshi Kōsei no Mudazukai",
-     "aliases": [
-      "Wasteful Days of High School Girls"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Joshiraku",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39311,8 +38335,19 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Jujutsu Kaisen",
+     "aliases": [
+      "JJK"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39322,8 +38357,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39331,8 +38366,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39340,17 +38375,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Kagurabachi",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39362,19 +38388,19 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
-     "text": "Kaichō wa Maid-sama!",
+     "text": "Kahramanlık Akademim",
      "aliases": [
-      "Maid Sama!"
+      "My Hero Academia"
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39382,8 +38408,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39391,8 +38417,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39402,8 +38428,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39413,8 +38439,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39424,8 +38450,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39435,8 +38461,21 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kaptan Tsubasa",
+     "aliases": [
+      "Captain tsubasa",
+      "Kojiro Hyuga",
+      "Küçük golcü"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39447,8 +38486,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39456,17 +38495,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Kare Kano",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39476,67 +38506,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Kaze Hikaru",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Keijo!!!!!!!!",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Kekkai Sensen",
-     "aliases": [
-      "Blood Blockade Battlefront"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Kekkaishi",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Kengan Ashura",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Keppeki Danshi! Aoyama-kun",
-     "aliases": [
-      "Clean Freak! Aoyama kun",
-      "Cleanliness Boy! Aoyama-kun"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39546,19 +38517,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Kızılırmak'ın Kıyısında",
-     "aliases": [
-      "Red River"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39568,8 +38528,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39577,39 +38537,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Kimi ni Todoke",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Kimi no Iru Machi",
-     "aliases": [
-      "A Town Where You Live"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Kimi wa Hōkago Insomnia",
-     "aliases": [
-      "Insomniacs After School"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39617,8 +38546,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39628,8 +38557,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39637,8 +38566,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39646,17 +38575,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Kobato.",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39666,30 +38586,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Kochira Katsushika-ku Kameari Kōen Mae Hashutsujo",
-     "aliases": [
-      "KochiKame: Tokyo Beat Cops"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Koi wa Ameagari no Yō ni",
-     "aliases": [
-      "After the Rain"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39704,19 +38602,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Kono Oto Tomare!",
-     "aliases": [
-      "Kono Oto Tomare! Sounds of Life"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39726,8 +38613,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39735,17 +38622,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Kurokishi Monogatari",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39755,8 +38633,19 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kuzey Yıldızı’nın Yumruğu",
+     "aliases": [
+      "Fist of the North Star"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39766,8 +38655,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39777,8 +38666,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39788,28 +38677,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Kyōkai no Rinne",
-     "aliases": [
-      "Rin-ne"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "La Blue Girl",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39817,8 +38686,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39826,17 +38695,17 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
-     "text": "Limit",
+     "text": "Love Hina",
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39844,37 +38713,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Love Stage!!",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Loveless",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Lovely Complex",
-     "aliases": [
-      "Love com"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39882,8 +38722,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39891,8 +38731,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39900,8 +38740,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39909,8 +38749,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39920,8 +38760,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39929,8 +38769,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39938,8 +38778,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39947,8 +38787,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39956,19 +38796,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Mahō Sensei Negima!",
-     "aliases": [
-      "Negima! Magister Negi Magi"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39978,8 +38807,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -39989,8 +38818,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40000,8 +38829,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40011,8 +38840,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40020,17 +38849,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Major",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40040,8 +38860,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40049,17 +38869,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "MÄR",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40069,28 +38880,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Marvel Anime",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Masamune-kun no Revenge",
-     "aliases": [
-      "Masamune-kun's Revenge"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40100,21 +38891,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Mavi Suyun Esrarı",
-     "aliases": [
-      "Fushigi no Umi no Nadia",
-      "Nadia The Secret Of Blue Water",
-      "Nadia"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40122,17 +38900,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "MF Ghost",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40142,19 +38911,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Midori no Hibi",
-     "aliases": [
-      "Midori Days"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40162,17 +38920,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Minami-ke",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40182,8 +38931,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40191,8 +38940,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40200,8 +38949,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40209,8 +38958,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40221,8 +38970,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40230,8 +38979,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40239,8 +38988,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40248,8 +38997,17 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Monster",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40257,19 +39015,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Mugen no Jūnin",
-     "aliases": [
-      "Blade of the Immortal"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40277,8 +39024,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40288,19 +39035,26 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
-     "text": "Narue no Sekai",
-     "aliases": [
-      "The World of Narue"
-     ],
+     "text": "Nana",
+     "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Naruto",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40310,28 +39064,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "New Game!",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Nichijō",
-     "aliases": [
-      "Nichijou"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40341,8 +39075,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40352,8 +39086,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40363,26 +39097,19 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
-     "text": "Ninja Hattori-kun",
-     "aliases": [],
+     "text": "Nisan Yalanı",
+     "aliases": [
+      "Your Lie in April"
+     ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Nisekoi",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40390,8 +39117,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40399,8 +39126,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40408,17 +39135,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Nono-chan",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40426,17 +39144,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Nyanpire",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40447,30 +39156,17 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
-     "text": "Ojisan to Marshmallow",
-     "aliases": [
-      "Ojisan and Marshmallow"
-     ],
+     "text": "One Piece",
+     "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Ōkami Shōjo to Kuro Ōji",
-     "aliases": [
-      "Wolf Girl and Black Prince"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40480,19 +39176,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Ooku: The Inner Chambers",
-     "aliases": [
-      "Ooku"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40500,8 +39185,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40512,8 +39197,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40523,8 +39208,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40536,8 +39221,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40547,8 +39232,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40559,8 +39244,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40570,8 +39255,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40579,8 +39264,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40588,17 +39273,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Paradise Kiss",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40606,8 +39282,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40617,17 +39293,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Peacemaker Kurogane",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40637,8 +39304,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40648,8 +39315,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40659,8 +39326,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40668,8 +39335,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40677,8 +39344,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40686,8 +39353,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40695,8 +39362,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40706,19 +39373,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Portakal Yolu",
-     "aliases": [
-      "Kimagure Orange Road"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40726,8 +39382,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40735,8 +39391,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40744,28 +39400,17 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
-     "text": "Ragnarok",
+     "text": "Ranma ½",
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Rave",
-     "aliases": [
-      "Rave Master"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40773,8 +39418,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40782,8 +39427,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40793,8 +39438,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40802,8 +39447,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40811,19 +39456,21 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
-     "text": "Runway de Waratte",
+     "text": "Rurouni Kenshin",
      "aliases": [
-      "Smile Down the Runway"
+      "Kenshin",
+      "Rurouni Kenşin",
+      "Samurai X"
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40833,8 +39480,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40845,28 +39492,17 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
-     "text": "Sakamichi no Apollon",
-     "aliases": [
-      "Kids on the Slope"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Saki",
+     "text": "Saint Seiya",
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40874,8 +39510,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40883,8 +39519,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40892,17 +39528,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Samurai Deeper Kyo",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40912,19 +39539,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Sapık Çiko",
-     "aliases": [
-      "Dash Kappei"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40934,30 +39550,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Sayonara Watashi no Cramer",
-     "aliases": [
-      "Farewell, My Dear Cramer"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Sayonara Zetsubō Sensei",
-     "aliases": [
-      "Sayonara, Zetsubou-Sensei"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40965,8 +39559,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40974,8 +39568,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -40983,28 +39577,8 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Seikon no Qwaser",
-     "aliases": [
-      "The Qwaser of Stigmata"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Seitokai Yakuindomo",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -41014,8 +39588,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -41025,19 +39599,19 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
-     "text": "Sevimli Hırsız",
+     "text": "Shaman King",
      "aliases": [
-      "Phantom Thief Jeanne"
+      "Şaman Kral"
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -41047,19 +39621,8 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Shijō Saikyō no Deshi Ken'ichi",
-     "aliases": [
-      "Kenichi: The Mightiest Disciple"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -41070,8 +39633,2277 @@
      ],
      "pop": null,
      "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Shirobako",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Shiroi Suna no Aquatope",
+     "aliases": [
+      "The Aquatope on White Sand"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Shōjo Kakumei Utena",
+     "aliases": [
+      "Revolutionary Girl Utena"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sihirli Notalar",
+     "aliases": [
+      "Ojamajo Doremi"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sihirli Şövalyeler",
+     "aliases": [
+      "Magic Knight Rayearth"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sinbad",
+     "aliases": [
+      "Arabian Nights: Sinbad's Adventures"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sindirella'nın Hikâyesi",
+     "aliases": [
+      "Cinderella"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "SK8 the Infinity",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Slam Dunk",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Smile PreCure!",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sōkō Kihei Votoms",
+     "aliases": [
+      "Armored Trooper VOTOMS"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sora yori mo Tōi Basho",
+     "aliases": [
+      "A Place Further Than The Universe"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Soul Eater",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Spy × Family",
+     "aliases": [
+      "Spy x Family",
+      "SxF",
+      "S×F"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "SSSS.Gridman",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Steins;Gate",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Stitch!",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sugar Sugar Rune",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Suikast Sınıfı",
+     "aliases": [
+      "Assassination Classroom"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Suisei no Gargantia",
+     "aliases": [
+      "Gargantia on the Verdurous Planet"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Summer Time Rendering",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Superbook",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Şafağın Kızı Yona",
+     "aliases": [
+      "Yona of the Dawn"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tamako Market",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tari Tari",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tenkai Şövalyeleri",
+     "aliases": [
+      "Tenkai Knights"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tenkū no Escaflowne",
+     "aliases": [
+      "The Vision of Escaflowne"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "To Aru Kagaku no Railgun",
+     "aliases": [
+      "A Certain Scientific Railgun"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "To Love-Ru",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tokyo Gûl",
+     "aliases": [
+      "Tokyo Ghoul"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tokyo Magnitude 8.0",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tokyo Mew Mew",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tokyo Revengers",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tom Sawyer'ın Maceraları",
+     "aliases": [
+      "The Adventures of Tom Sawyer"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tomo-chan wa Onnanoko!",
+     "aliases": [
+      "Tomo-chan Is a Girl!"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Touch",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Transformers Armada",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tsubasa: Reservoir Chronicle",
+     "aliases": [
+      "Tsubasa chronicle"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tuvalet Hayaleti Hanako-kun",
+     "aliases": [
+      "Jibaku Shōnen Hanako-kun",
+      "Toilet-Bound Hanako-kun"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Two Car",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Uchū Kyōdai",
+     "aliases": [
+      "Space Brothers"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Uchū Patrol Luluco",
+     "aliases": [
+      "Space Patrol Luluco"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ulysses 31",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Urusei Yatsura",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Üç Silahşorlar",
+     "aliases": [
+      "The Three Musketeers"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Vadedilmiş Yokyer",
+     "aliases": [
+      "Yakusoku no Neverland",
+      "The Promised Neverland"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Vampire Knight",
+     "aliases": [
+      "Vampir Şövalye"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Vandread",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Versay'ın Gülü",
+     "aliases": [
+      "The Rose of Versailles"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Victory Kickoff!!",
+     "aliases": [
+      "Ginga e Kickoff!!",
+      "Galaxy Kickoff!!"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Vikingler",
+     "aliases": [
+      "Vicky the Viking"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Vinland Saga",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Wake Up, Girls!",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Watashi ga Motenai no wa Dō Kangaetemo Omaera ga Warui!",
+     "aliases": [
+      "No Matter How I Look at It, It's You Guys' Fault I'm Not Popular!"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Witch Hunter Robin",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Wolf's Rain",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Wotakoi: Otakular İçin Aşk Zordur",
+     "aliases": [
+      "Wotakoi",
+      "Wotakoi: Love is Hard for Otaku"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "XxxHolic",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Yami Shibai",
+     "aliases": [
+      "Yamishibai: Japanese Ghost Stories"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Yaramaz Beşizler",
+     "aliases": [
+      "Let’s Go Quintuplets!"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Yashahime: Princess Half-Demon",
+     "aliases": [
+      "Yashahime"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Yedi Ölümcül Günah",
+     "aliases": [
+      "Nanatsu no Taizai",
+      "The Seven Deadly Sins"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Yeşilin Kızı Anne",
+     "aliases": [
+      "Anne of Green Gables"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Yotsuba&!",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Yu Yu Hakusho",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Yu-Gi-Oh! 5D's",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Yu-Gi-Oh! Arc-V",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Yu-Gi-Oh! GX",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Yu-Gi-Oh! Sevens",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Yu-Gi-Oh! VRAINS",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Yu-Gi-Oh! Zexal",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Yūki Yūna wa Yūsha de Aru",
+     "aliases": [
+      "Yuki Yuna is a Hero"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Yuri!!! on Ice",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "YuruYuri",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Zankyō no Terror",
+     "aliases": [
+      "Terror in Resonance"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Zatch Bell!",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Zombie Land Saga",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Zorro Efsanesi",
+     "aliases": [
+      "The Legend of Zorro"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "3×3 Eyes",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ace o Nerae!",
+     "aliases": [
+      "Aim for the Ace!"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Adolf ni Tsugu",
+     "aliases": [
+      "Message to Adolf"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Afghanis-tan",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Afro Samuray",
+     "aliases": [
+      "Afro Samurai"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ai Yori Aoshi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Air Gear",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Appleseed",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Arakawa Under the Bridge",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Astra: Uzak Gezegenlerde",
+     "aliases": [
+      "Astra",
+      "Astra Lost in Space"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ateş Böceklerinin Işıldayan Ormanlarına",
+     "aliases": [
+      "Hotarubi no Mori e"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Bakugan: Gandelyalı İstilacılar",
+     "aliases": [
+      "Bakugan: Gundalian Invaders"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Barakamon",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Basilisk",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Beck",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Beelzebub",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Beyblade",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Beyblade: Metal Fusion",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Big Order",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Blame!",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Boku dake ga Inai Machi",
+     "aliases": [
+      "Erased"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Bokura ga Ita",
+     "aliases": [
+      "We Were There"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Bokutachi wa Benkyō ga Dekinai",
+     "aliases": [
+      "We Never Learn"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Boruto: Naruto Next Generations",
+     "aliases": [
+      "Boruto"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Btooom!",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Burn the Witch",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Busō Renkin",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Chi's Sweet Home",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Chrono Crusade",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Citrus",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "City Hunter",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Cobra",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Code:Breaker",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Coppelion",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Cutie Honey",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Cyborg 009",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Çavuş Keroro",
+     "aliases": [
+      "Sgt. Frog"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "D.N.Angel",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Danshi Kōkōsei no Nichijō",
+     "aliases": [
+      "Daily Lives of High School Boys"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Darwin's Game",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Devichil",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "DNA²",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Doraemon Uzun Hikayeler",
+     "aliases": [
+      "Doraemon Long Stories"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Drifters",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Dumbbell Nan-Kilo Moteru?",
+     "aliases": [
+      "How Heavy Are the Dumbbells You Lift?"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Edens Zero",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Emma",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Erementar Gerad",
+     "aliases": [
+      "Elemental Gelade"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Excel Saga",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Fairy Tail Zero",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Fūka",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Fumikiri Jikan",
+     "aliases": [
+      "Crossing Time"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Fushigi Yûgi",
+     "aliases": [
+      "Fushigi Yuugi"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Gakkō Gurashi!",
+     "aliases": [
+      "School-Live!"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Gakuen Alice",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Gals!",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Gamba'nın Maceraları",
+     "aliases": [
+      "Gamba no Bōken"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Gangsta.",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Gençlik Yolculuğu",
+     "aliases": [
+      "Ao Haru Ride"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Gin no Saji",
+     "aliases": [
+      "Silver Spoon"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Glass no Kamen",
+     "aliases": [
+      "Glass Mask"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Gokusen",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Golden Boy",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Gon",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Gravitation",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hajimete no Gal",
+     "aliases": [
+      "My First Girlfriend Is a Gal"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hakozume: Kōban Joshi no Gyakushū",
+     "aliases": [
+      "Hakozume",
+      "Police in a Pod"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hamtaro",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hanazakari no Kimitachi e",
+     "aliases": [
+      "Hana-Kimi"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hanebado!",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hantsu × Trash",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Harukana Receive",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hızlı Polisler",
+     "aliases": [
+      "You're Under Arrest!"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hızlı Yarışçı",
+     "aliases": [
+      "Speed Racer"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Highschool of the Dead",
+     "aliases": [
+      "Apocalyptic Academy: Highschool of the Dead",
+      "Apocalyptic Academy",
+      "Gakuen Mokushiroku",
+      "H.O.T.D"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Honey and Clover",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Horisan ile Miyamurakun",
+     "aliases": [
+      "Hori-san to Miyamura-kun"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ichigo 100%",
+     "aliases": [
+      "Strawberry 100%"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Igano Kabamaru",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Inazuma Eleven",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Inazuma Eleven: Ares no Tenbin",
+     "aliases": [
+      "Inazuma Eleven: Ares"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Inu × Boku SS",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Inuyashiki",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Isshūkan Friends",
+     "aliases": [
+      "One Week Friends"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Itazura na Kiss",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Iwa-Kakeru! Climbing Girls",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Jōkamachi no Dandelion",
+     "aliases": [
+      "Castle Town Dandelion"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Jormungand",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Joshi Kōsei no Mudazukai",
+     "aliases": [
+      "Wasteful Days of High School Girls"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Joshiraku",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kagurabachi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kaichō wa Maid-sama!",
+     "aliases": [
+      "Maid Sama!"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kare Kano",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kaze Hikaru",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Keijo!!!!!!!!",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kekkai Sensen",
+     "aliases": [
+      "Blood Blockade Battlefront"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kekkaishi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kengan Ashura",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Keppeki Danshi! Aoyama-kun",
+     "aliases": [
+      "Clean Freak! Aoyama kun",
+      "Cleanliness Boy! Aoyama-kun"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kızılırmak'ın Kıyısında",
+     "aliases": [
+      "Red River"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kimi ni Todoke",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kimi no Iru Machi",
+     "aliases": [
+      "A Town Where You Live"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kimi wa Hōkago Insomnia",
+     "aliases": [
+      "Insomniacs After School"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kobato.",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kochira Katsushika-ku Kameari Kōen Mae Hashutsujo",
+     "aliases": [
+      "KochiKame: Tokyo Beat Cops"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Koi wa Ameagari no Yō ni",
+     "aliases": [
+      "After the Rain"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kono Oto Tomare!",
+     "aliases": [
+      "Kono Oto Tomare! Sounds of Life"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kurokishi Monogatari",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kyōkai no Rinne",
+     "aliases": [
+      "Rin-ne"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "La Blue Girl",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Limit",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Love Stage!!",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Loveless",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Lovely Complex",
+     "aliases": [
+      "Love com"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Mahō Sensei Negima!",
+     "aliases": [
+      "Negima! Magister Negi Magi"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Major",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "MÄR",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Marvel Anime",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Masamune-kun no Revenge",
+     "aliases": [
+      "Masamune-kun's Revenge"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "MF Ghost",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Midori no Hibi",
+     "aliases": [
+      "Midori Days"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Minami-ke",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Mugen no Jūnin",
+     "aliases": [
+      "Blade of the Immortal"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Narue no Sekai",
+     "aliases": [
+      "The World of Narue"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "New Game!",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Nichijō",
+     "aliases": [
+      "Nichijou"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ninja Hattori-kun",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Nisekoi",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Nono-chan",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Nyanpire",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ojisan to Marshmallow",
+     "aliases": [
+      "Ojisan and Marshmallow"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ōkami Shōjo to Kuro Ōji",
+     "aliases": [
+      "Wolf Girl and Black Prince"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ooku: The Inner Chambers",
+     "aliases": [
+      "Ooku"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Oruchuban Ebichu",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Paradise Kiss",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Peacemaker Kurogane",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Portakal Yolu",
+     "aliases": [
+      "Kimagure Orange Road"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ragnarok",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Rave",
+     "aliases": [
+      "Rave Master"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Runway de Waratte",
+     "aliases": [
+      "Smile Down the Runway"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sakamichi no Apollon",
+     "aliases": [
+      "Kids on the Slope"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Saki",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Samurai Deeper Kyo",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sapık Çiko",
+     "aliases": [
+      "Dash Kappei"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sayonara Watashi no Cramer",
+     "aliases": [
+      "Farewell, My Dear Cramer"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sayonara Zetsubō Sensei",
+     "aliases": [
+      "Sayonara, Zetsubou-Sensei"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Seikon no Qwaser",
+     "aliases": [
+      "The Qwaser of Stigmata"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Seitokai Yakuindomo",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sevimli Hırsız",
+     "aliases": [
+      "Phantom Thief Jeanne"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Shijō Saikyō no Deshi Ken'ichi",
+     "aliases": [
+      "Kenichi: The Mightiest Disciple"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
      }
     },
     {
@@ -41082,38 +41914,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Shirobako",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Shiroi Suna no Aquatope",
-     "aliases": [
-      "The Aquatope on White Sand"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Shōjo Kakumei Utena",
-     "aliases": [
-      "Revolutionary Girl Utena"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -41124,7 +41925,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -41133,7 +41934,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -41146,60 +41947,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Sihirli Notalar",
-     "aliases": [
-      "Ojamajo Doremi"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Sihirli Şövalyeler",
-     "aliases": [
-      "Magic Knight Rayearth"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Sinbad",
-     "aliases": [
-      "Arabian Nights: Sinbad's Adventures"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Sindirella'nın Hikâyesi",
-     "aliases": [
-      "Cinderella"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "SK8 the Infinity",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -41208,7 +41956,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -41217,7 +41965,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -41228,27 +41976,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Smile PreCure!",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Sōkō Kihei Votoms",
-     "aliases": [
-      "Armored Trooper VOTOMS"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -41259,18 +41987,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Sora yori mo Tōi Basho",
-     "aliases": [
-      "A Place Further Than The Universe"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -41279,65 +41996,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "SSSS.Gridman",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Steins;Gate",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Stitch!",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Sugar Sugar Rune",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Suikast Sınıfı",
-     "aliases": [
-      "Assassination Classroom"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Suisei no Gargantia",
-     "aliases": [
-      "Gargantia on the Verdurous Planet"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -41348,25 +42007,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Summer Time Rendering",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Superbook",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -41375,18 +42016,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Şafağın Kızı Yona",
-     "aliases": [
-      "Yona of the Dawn"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -41397,7 +42027,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -41408,7 +42038,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -41417,16 +42047,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Tamako Market",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -41435,16 +42056,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Tari Tari",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -41453,7 +42065,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -41464,7 +42076,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -41475,29 +42087,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Tenkai Şövalyeleri",
-     "aliases": [
-      "Tenkai Knights"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Tenkū no Escaflowne",
-     "aliases": [
-      "The Vision of Escaflowne"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -41510,7 +42100,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -41522,7 +42112,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -41531,7 +42121,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -41542,7 +42132,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -41553,27 +42143,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "To Aru Kagaku no Railgun",
-     "aliases": [
-      "A Certain Scientific Railgun"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "To Love-Ru",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -41584,7 +42154,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -41593,47 +42163,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Tokyo Magnitude 8.0",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Tokyo Revengers",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Tom Sawyer'ın Maceraları",
-     "aliases": [
-      "The Adventures of Tom Sawyer"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Tomo-chan wa Onnanoko!",
-     "aliases": [
-      "Tomo-chan Is a Girl!"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -41644,7 +42174,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -41655,7 +42185,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -41664,79 +42194,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Touch",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Transformers Armada",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Tsubasa: Reservoir Chronicle",
-     "aliases": [
-      "Tsubasa chronicle"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Tuvalet Hayaleti Hanako-kun",
-     "aliases": [
-      "Jibaku Shōnen Hanako-kun",
-      "Toilet-Bound Hanako-kun"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Two Car",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Uchū Kyōdai",
-     "aliases": [
-      "Space Brothers"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Uchū Patrol Luluco",
-     "aliases": [
-      "Space Patrol Luluco"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -41747,7 +42205,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -41758,16 +42216,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Ulysses 31",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -41776,16 +42225,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Urusei Yatsura",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -41796,7 +42236,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -41807,7 +42247,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -41818,7 +42258,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -41829,7 +42269,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -41838,30 +42278,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Üç Silahşorlar",
-     "aliases": [
-      "The Three Musketeers"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Vadedilmiş Yokyer",
-     "aliases": [
-      "Yakusoku no Neverland",
-      "The Promised Neverland"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -41870,7 +42287,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -41881,68 +42298,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Vandread",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Versay'ın Gülü",
-     "aliases": [
-      "The Rose of Versailles"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Victory Kickoff!!",
-     "aliases": [
-      "Ginga e Kickoff!!",
-      "Galaxy Kickoff!!"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Vikingler",
-     "aliases": [
-      "Vicky the Viking"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Vinland Saga",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Wake Up, Girls!",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -41951,36 +42307,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Watashi ga Motenai no wa Dō Kangaetemo Omaera ga Warui!",
-     "aliases": [
-      "No Matter How I Look at It, It's You Guys' Fault I'm Not Popular!"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Witch Hunter Robin",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Wolf's Rain",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -41998,28 +42325,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Wotakoi: Otakular İçin Aşk Zordur",
-     "aliases": [
-      "Wotakoi",
-      "Wotakoi: Love is Hard for Otaku"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "XxxHolic",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -42028,7 +42334,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -42037,7 +42343,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -42048,7 +42354,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -42059,7 +42365,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -42070,72 +42376,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Yami Shibai",
-     "aliases": [
-      "Yamishibai: Japanese Ghost Stories"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Yaramaz Beşizler",
-     "aliases": [
-      "Let’s Go Quintuplets!"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Yashahime: Princess Half-Demon",
-     "aliases": [
-      "Yashahime"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Yedi Ölümcül Günah",
-     "aliases": [
-      "Nanatsu no Taizai",
-      "The Seven Deadly Sins"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Yeşilin Kızı Anne",
-     "aliases": [
-      "Anne of Green Gables"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Yotsuba&!",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -42144,72 +42385,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Yu-Gi-Oh! 5D's",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Yu-Gi-Oh! Arc-V",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Yu-Gi-Oh! GX",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Yu-Gi-Oh! Sevens",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Yu-Gi-Oh! VRAINS",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Yu-Gi-Oh! Zexal",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Yūki Yūna wa Yūsha de Aru",
-     "aliases": [
-      "Yuki Yuna is a Hero"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -42218,25 +42394,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Yuri!!! on Ice",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "YuruYuri",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -42245,27 +42403,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Zankyō no Terror",
-     "aliases": [
-      "Terror in Resonance"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Zatch Bell!",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -42276,7 +42414,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -42285,16 +42423,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Zombie Land Saga",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -42303,18 +42432,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Zorro Efsanesi",
-     "aliases": [
-      "The Legend of Zorro"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     }
    ]
@@ -42368,7 +42486,6 @@
      "text": "Leia Organa",
      "aliases": [
       "Princess Leia",
-      "Organa",
       "Leia",
       "Princess"
      ],
@@ -42381,7 +42498,6 @@
     {
      "text": "Luke Skywalker",
      "aliases": [
-      "Skywalker",
       "Luke"
      ],
      "pop": null,
@@ -43089,7 +43205,19 @@
       "basis": "question-model"
      }
     }
-   ]
+   ],
+   "hints": {
+    "Darth": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Organa": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Skywalker": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Fett": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Grand": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "General": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Lars": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Captain": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Kumandan": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Commander": "Birden fazla cevaba uyuyor: tam adını yaz."
+   }
   },
   {
    "id": "sin-tr-dijital",
@@ -43108,7 +43236,8 @@
     },
     "verificationStatus": "source-verified",
     "sourceReferences": [
-     "Wikidata: televizyon dizisi, menşei Türkiye (P495 = Q43), ilk yayın platformu (P449) BluTV, Exxen, puhutv, Netflix, Disney+ ya da Prime Video"
+     "Wikidata: televizyon dizisi, menşei Türkiye (P495 = Q43), ilk yayın platformu (P449) BluTV, Exxen, puhutv, Netflix, Disney+ ya da Prime Video",
+     "Editör listesi (Task 6A.1): kaynak sorgusunun kaçırdığı yaygın cevaplar, Wikidata kimlikleriyle"
     ],
     "lastVerified": "2026-12-20",
     "relatedTopics": [
@@ -43199,6 +43328,15 @@
      "aliases": [
       "Letters from the Past"
      ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Gibi",
+     "aliases": [],
      "pop": null,
      "estimate": {
       "tier": 3,
@@ -43377,6 +43515,17 @@
      }
     },
     {
+     "text": "Erşan Kuneri",
+     "aliases": [
+      "The Life and Movies of Erşan Kuneri"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "question-model"
+     }
+    },
+    {
      "text": "Fatma",
      "aliases": [],
      "pop": null,
@@ -43400,6 +43549,19 @@
       "Hot Skull",
       "Sıcak Kafa dizi",
       "Sıcak Kafa dizisi"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Şahsiyet",
+     "aliases": [
+      "Şahsiyet dizi",
+      "Şahsiyet dizisi",
+      "Personality"
      ],
      "pop": null,
      "estimate": {

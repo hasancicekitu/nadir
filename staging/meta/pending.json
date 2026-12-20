@@ -4403,7 +4403,6 @@
  {"questionId":"sin-film","text":"Sivas","entityId":"wd:Q17560788","reason":"known-entity-collision","detail":"“Sivas” (gazetteer) -> Sivas (exact, full)","review":"ambiguous"},
  {"questionId":"sin-film","text":"Ayas","entityId":"wd:Q17351940","reason":"known-entity-collision","detail":"“Ayaş” (gazetteer) -> Ayas (folded, full)","review":"ambiguous"},
  {"questionId":"sin-film","text":"Gelibolu","entityId":"wd:Q5519097","reason":"known-entity-collision","detail":"“Gelibolu” (gazetteer) -> Gelibolu (exact, full)","review":"ambiguous"},
- {"questionId":"mutfak-japon","text":"Tempura","entityId":"wd:Q328709","reason":"known-entity-collision","detail":"“Tempra” (answer gun-otomobil) -> Tempura (fuzzy, short)","review":"ambiguous"},
  {"questionId":"doga-park","text":"Beydaglari milli parki","reason":"alias-matcher-conflict","detail":"alias for answer #7"},
  {"questionId":"doga-park","text":"Beydağları Milli Parkı","reason":"alias-matcher-conflict","detail":"alias for answer #7"},
  {"questionId":"doga-park","text":"Beydağları Olympos Milli Parkı","reason":"alias-matcher-conflict","detail":"alias for answer #7"},

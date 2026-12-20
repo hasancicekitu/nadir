@@ -1,0 +1,183 @@
+{
+ "note": "Task 6A.1: question-context rarity signals for NEW staging questions only (never production, never the 111 existing questions). A question is mapped to an entity kind; the kind names recorded Wikidata counts (pipeline/tools/context-signals.mjs) and the frozen absolute scale each is read on. They enter the engine as one extra parameter (domain, its own input family) with the kind's weight; the question's rarity profile is otherwise unchanged. Scales are set per entity kind (a sovereign state is catalogued by far more databases than a game character), never from a question's answer pool. See tools/stage-new.mjs.",
+ "version": "6A.1-1",
+ "batch": "intl-v1",
+ "kinds": {
+  "team": {
+   "label": "spor kulübü/takımı",
+   "domainWeight": 0.35,
+   "components": {
+    "identifiers": {
+     "kind": "log",
+     "lo": 5,
+     "hi": 150
+    },
+    "seasonsWon": {
+     "kind": "log",
+     "lo": 1,
+     "hi": 60
+    }
+   }
+  },
+  "state": {
+   "label": "ülke/başkent",
+   "domainWeight": 0.35,
+   "components": {
+    "identifiers": {
+     "kind": "log",
+     "lo": 20,
+     "hi": 400
+    }
+   }
+  },
+  "player": {
+   "label": "sporcu",
+   "domainWeight": 0.25,
+   "components": {
+    "identifiers": {
+     "kind": "log",
+     "lo": 5,
+     "hi": 200
+    },
+    "awards": {
+     "kind": "log",
+     "lo": 1,
+     "hi": 40
+    }
+   }
+  },
+  "character": {
+   "label": "kurgusal/oyun karakteri",
+   "domainWeight": 0.35,
+   "components": {
+    "identifiers": {
+     "kind": "log",
+     "lo": 2,
+     "hi": 80
+    }
+   }
+  },
+  "work": {
+   "label": "film/dizi/anime",
+   "domainWeight": 0.3,
+   "components": {
+    "identifiers": {
+     "kind": "log",
+     "lo": 5,
+     "hi": 150
+    }
+   }
+  },
+  "creator": {
+   "label": "içerik üreticisi/yayıncı (uluslararası)",
+   "domainWeight": 0.25,
+   "components": {
+    "identifiers": {
+     "kind": "log",
+     "lo": 2,
+     "hi": 60
+    }
+   }
+  },
+  "creator-tr": {
+   "label": "Türk içerik üreticisi",
+   "domainWeight": 0.25,
+   "followers": true,
+   "note": "Wikidata'da kayıtlı takipçi sayıları (P8687) yalnızca Türkiye kapsamlı soruda: küresel takipçi sayısı yabancı içerik üreticileri için Türk oyuncunun hatırlamasını ölçmez.",
+   "components": {
+    "identifiers": {
+     "kind": "log",
+     "lo": 2,
+     "hi": 60
+    }
+   }
+  }
+ },
+ "questions": {
+  "spor-ucl-kulup": "team",
+  "spor-avrupa-kulup": "team",
+  "spor-nba-takim": "team",
+  "spor-dk-ulke": "state",
+  "dunya-asya-ulke": "state",
+  "dunya-afrika-ulke": "state",
+  "dunya-avrupa-baskent": "state",
+  "spor-ballon-dor": "player",
+  "oyun-lol": "character",
+  "oyun-valorant": "character",
+  "oyun-minecraft": "character",
+  "oyun-gta": "character",
+  "oyun-pokemon": "character",
+  "sin-anime": "work",
+  "sin-pixar": "work",
+  "dij-tr-youtuber": "creator-tr",
+  "dij-yayinci": "creator"
+ },
+ "narrow": {
+  "ceiling": 3,
+  "corroboratedCeiling": 4,
+  "corroboratingFamilies": 2,
+  "note": "Wikipedia-only evidence stays capped at Alacakaranlık (3). For a question with a context kind, when the narrow index is backed by at least two independent evidence ecosystems (Wikipedia/Wikidata presence counts as one; the question-context catalogue count is another), each with a value above its scale floor, the cap is Gece Yarısı (4). A floor value (e.g. 0 language editions for a game character) cannot tell 'obscure' from 'not covered' and corroborates nothing. Abis/Hadal (5-6) always need the engine's own confidence."
+ },
+ "unsuitableForRotation": {
+  "maxDominantShare": 0.9,
+  "minAnswers": 20
+ },
+ "scope": "Only the 17 questions Task 6A flagged as flat (staging/RAPOR-6A.md, Ek A). Questions whose estimates already differed keep their Task 6A tiers: on a franchise whose characters Wikidata catalogues poorly (Friends: main characters 0-11 identifiers) the catalogue count would pull its best-known answers down.",
+ "crossoverFame": {
+  "note": "Task 6A.1: eligibility for a creator/streamer question comes from the question's own criteria (Wikidata occupation YouTuber / online streamer / Twitch streamer, editor lists); nobody is excluded for another occupation. An answer that also holds one of these occupations may be recognised for that other fame, so its recognition estimate is flagged for review (staging/meta/review.json, flag crossover-fame). The flag changes no tier.",
+  "questions": [
+   "dij-yayinci",
+   "dij-tr-youtuber",
+   "dij-yabanci-youtuber"
+  ],
+  "groups": {
+   "music": [
+    "Q177220",
+    "Q639669",
+    "Q2252262",
+    "Q488205",
+    "Q183945",
+    "Q36834",
+    "Q130857",
+    "Q855091",
+    "Q486748",
+    "Q55960555"
+   ],
+   "screen": [
+    "Q33999",
+    "Q10800557",
+    "Q10798782",
+    "Q2259451",
+    "Q970153",
+    "Q2526255",
+    "Q947873",
+    "Q4610556"
+   ],
+   "sport": [
+    "Q937857",
+    "Q13474373",
+    "Q11338576",
+    "Q6665249",
+    "Q3665646",
+    "Q11607585",
+    "Q2066131",
+    "Q10833314"
+   ],
+   "adult-film": [
+    "Q488111",
+    "Q3286043"
+   ],
+   "politics-media": [
+    "Q82955",
+    "Q1930187",
+    "Q11499163",
+    "Q1642960",
+    "Q11499147"
+   ],
+   "chess-poker": [
+    "Q10873124",
+    "Q15295720"
+   ]
+  }
+ }
+}

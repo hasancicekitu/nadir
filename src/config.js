@@ -40,6 +40,7 @@ export const CONFIG = {
     gap: 2,            // runner-up must be at least this much further than the best
     relaxNear: false,  // true: near answers still take a 1-edit typo (Fix C; staging bank only)
     guardScope: 'all', // 'category': only same-category answers (and the gazetteer) make a typo ambiguous (staging bank only)
+    oneCharExact: false, // true: a one-letter input is matched when an answer has exactly that one-letter spelling ("X"); never fuzzy (staging bank only)
   },
 };
 

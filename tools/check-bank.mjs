@@ -3,7 +3,7 @@
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { answerKeys, createMatcher, editDistance } from '../src/core/match.js';
+import { answerKeys, createMatcher, editDistance, matcherConfig } from '../src/core/match.js';
 import { tierFor } from '../src/core/scoring.js';
 import { TIERS } from '../src/config.js';
 import { checkQuestionMeta } from './stage-new.mjs';
@@ -102,7 +102,8 @@ export function checkBank({ manifest, questions, gazetteer }) {
   for (const [id, n] of tierCount) if (!n) err(null, `no answer lands in tier ${id}`);
 
   // Every spelling must match its own answer through the real matcher.
-  const matcher = createMatcher({ questions, gazetteer });
+  // the bank's own matcher options (staging: oneCharExact etc.; production has none -> CONFIG)
+  const matcher = createMatcher({ questions, gazetteer, config: matcherConfig(manifest) });
   for (const q of questions) {
     for (const k of answerKeys(q)) {
       const r = matcher.check(q, k.spelling);

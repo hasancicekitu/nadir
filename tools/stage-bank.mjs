@@ -52,14 +52,16 @@ import { existsSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { loadBank, checkBank } from './check-bank.mjs';
-import { createMatcher, editDistance, fold, normalize, matcherConfig } from '../src/core/match.js';
+import { createMatcher, editDistance, fold, normalize, matcherConfig, answerKeys } from '../src/core/match.js';
+
+const AMBIGUITY_HINT = 'Birden fazla cevaba uyuyor: tam adını yaz.';
 import { tierFor } from '../src/core/scoring.js';
 import { TIERS, RARITY } from '../src/config.js';
 import { DEFAULT_POLICY } from '../src/data/experimentalRarity.js';
 import { loadModel, assess, assessWithSignals, tierFromIndex } from '../rarity/core/engine.mjs';
 import { defaultProviders } from '../rarity/providers/index.mjs';
 import { readSnapshot } from '../rarity/runtime/build.mjs';
-import { newQuestionTier, deriveAliases, referenceCheck, namesOf, questionMeta } from './stage-new.mjs';
+import { newQuestionTier, deriveAliases, referenceCheck, namesOf, questionMeta, contextModel, contextOf, contextProfileKey, evidenceEcosystems, rotationOf, crossoverOf } from './stage-new.mjs';
 import { RULES as BANK_RULES } from './check-bank.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -181,6 +183,8 @@ async function main() {
   // with new questions (Task 6A) the typo guard is scoped to the question's category:
   // thousands of international names would otherwise make Turkish typos ambiguous
   if (arg('new', 'intl-v1') !== '0' && arg('guard-scope', 'category') === 'category') matcherOptions.guardScope = 'category';
+  // Task 6A.1: a one-letter answer spelling ("X" for X/Twitter) is accepted on an exact hit (staging only)
+  if (arg('new', 'intl-v1') !== '0' && arg('one-char', '1') !== '0') matcherOptions.oneCharExact = true;
   const mcfg = matcherConfig({ matcher: matcherOptions });
   const policy = { ...DEFAULT_POLICY, ...(RARITY.policy ?? {}) };
   if (path.resolve(OUT) === path.join(ROOT, 'data')) throw new Error('refusing to write into the production bank');
@@ -214,6 +218,7 @@ async function main() {
     const e = linkOf.get(`${q.id}#${i}`);
     if (e) categoriesOf.set(e, new Set([...(categoriesOf.get(e) ?? []), q.category]));
   });
+  const catOf = new Map(prod.questions.map((q) => [q.id, q.category]));
   // every input the production game already knows as a specific thing: gazetteer entries and
   // existing answers (with their identity where linked)
   const knownInputs = [
@@ -309,7 +314,7 @@ async function main() {
   // closed question a reference list. No reference answers exist: tiers come from the engine
   // with the question's own profile and a bounded context salience (tools/stage-new.mjs).
   const NEW_BATCHES = arg('new', 'intl-v1') === '0' ? [] : arg('new', 'intl-v1').split(',');
-  const newDefs = [], newPendingQuestions = [], newInfo = new Map(), isNew = new Set();
+  const newDefs = [], newPendingQuestions = [], newInfo = new Map(), isNew = new Set(), ambiguousShort = new Map();
   for (const b of NEW_BATCHES) {
     const batch = (await import(pathToFileURL(path.join(ROOT, 'pipeline/batches', `${b}.mjs`)))).default;
     if (!batch.newQuestions) throw new Error(`${b}: not a new-question batch`);
@@ -320,6 +325,11 @@ async function main() {
       newDefs.push({ ...d, batch: b });
     }
   }
+  // question-context signals (Task 6A.1): tools/bank-src/new-question-rarity.json + pipeline/tools/context-signals.mjs
+  const ctxFile = path.join(ROOT, 'tools/bank-src/new-question-rarity.json');
+  const ctxCfg = arg('context', '1') !== '0' && existsSync(ctxFile) ? await readJson(ctxFile) : null;
+  const ctxModel = contextModel(model, ctxCfg, newDefs);
+  const ctxUsed = {};
   for (const d of newDefs) {
     const f = path.join(stageDir, `${d.id}.json`);
     if (!existsSync(f)) { newPendingQuestions.push({ id: d.id, prompt: d.prompt, category: d.category, reason: 'not-run', detail: 'no pipeline output' }); continue; }
@@ -354,11 +364,22 @@ async function main() {
       } else info.status = 'reference-verified';
     } else if (closed) { info.setType = 'curated'; info.questionType = 'knowledge'; info.status = 'no-reference'; }
     const answers = [];
+    const kindName = ctxCfg?.questions?.[d.id] ?? null, kind = kindName ? ctxCfg.kinds[kindName] : null;
+    let sig = null;
+    if (kind) {
+      const sf = path.join(ROOT, 'pipeline/content/signals', `${d.id}.json`);
+      if (!existsSync(sf)) throw new Error(`${d.id}: context kind ${kindName} but no ${path.relative(ROOT, sf)} (run pipeline/tools/context-signals.mjs)`);
+      sig = await readJson(sf);
+      ctxUsed[d.id] = { kind: kindName, retrievedAt: sig.retrievedAt, signals: sig.signals };
+    }
+    const profileKey = contextProfileKey(d.rarityProfile, kindName);
     for (const a of cands) {
-      const item = { origin: 'pipeline', category: d.category, questionId: d.id, profile: d.rarityProfile, text: a.text, pop: null, entityId: a.meta.entityId,
-        qid: a.meta.entityId?.startsWith('wd:') ? a.meta.entityId.slice(3) : null, visibility: a.meta.visibility ?? null,
+      const qid = a.meta.entityId?.startsWith('wd:') ? a.meta.entityId.slice(3) : null;
+      const context = kind && qid ? contextOf(kind, sig.entities[qid]) : null;
+      const item = { origin: 'pipeline', category: d.category, questionId: d.id, profile: profileKey, text: a.text, pop: null, entityId: a.meta.entityId,
+        qid, visibility: a.meta.visibility ?? null, ...(context ? { context } : {}),
         validity: { status: a.meta.status, source: 'pipeline' } };
-      const r = assess(item, providers, model);
+      const r = assess(item, providers, ctxModel);
       const rec = mem.get(a.meta.entityId);
       const count = d.salience ? Math.max(0, ...Object.values(rec?.sources ?? {}).map((x) => (Array.isArray(x.facts?.[d.salience.fact]) ? x.facts[d.salience.fact].length : 0))) : null;
       // narrow (Wikipedia-only) evidence: the engine's own conservative index, used towards "common" only
@@ -366,24 +387,39 @@ async function main() {
       const th = model.tiers.indexThresholds[d.id] ?? model.tiers.indexThresholds[d.rarityProfile] ?? model.tiers.indexThresholds.default;
       const narrowTier = r.confidence.level === 'insufficient' && tg?.index != null && r.confidence.families.length >= 1
         ? tierFromIndex(tg.index, th) : null;
-      const dec = newQuestionTier({ modelTier: r.estimate.tier, uncappedTier: r.estimate.uncappedTier ?? null, confidence: r.confidence.level, count, salience: d.salience ?? null, closed: info.setType === 'closed', narrowTier });
+      // corroboration (Task 6A.1): only for a question with a context kind, and only families with a value above their scale floor
+      const above = Object.values(r.recognition?.params ?? {}).filter((p) => p.status === 'measured' && p.weight > 0 && p.value > 0).map((p) => p.family);
+      const ecosystems = evidenceEcosystems(above, model.confidence.wikiOnlyFamilies);
+      const dec = newQuestionTier({ modelTier: r.estimate.tier, uncappedTier: r.estimate.uncappedTier ?? null, confidence: r.confidence.level, count, salience: d.salience ?? null, closed: info.setType === 'closed', narrowTier,
+        narrowFamilies: kind ? ecosystems : 1, narrow: ctxCfg?.narrow ?? null });
       const base = { questionId: d.id, text: a.text, entityId: a.meta.entityId };
       if (!dec) { pending.push({ ...base, reason: 'insufficient-evidence', detail: `confidence ${r.confidence.level}` }); continue; }
+      const crossover = crossoverOf(occupationsOf.get(a.meta.entityId), ctxCfg?.crossoverFame, d.id);
+      if (crossover) review.push({ ...base, flag: 'crossover-fame', detail: `başka alandaki ün tanınırlık tahminini etkileyebilir: ${crossover.join(', ')} (kademe ${dec.tier})` });
       if (dec.basis === 'no-evidence-default') { info.noEvidence++; review.push({ ...base, flag: 'no-evidence-tier', detail: `kapalı liste: kanıt yetersiz (${r.confidence.level}), geçici kademe ${dec.tier}` }); }
       answers.push({
         answer: { text: a.text, aliases: a.aliases ?? [], pop: null, estimate: { tier: dec.tier, basis: { 'no-evidence-default': 'no-evidence-default', 'narrow-evidence': 'narrow-evidence' }[dec.basis] ?? 'question-model' } },
         meta: { isNew: true, entityId: a.meta.entityId, status: a.meta.status, ...(a.meta.editorApproved ? { editorApproved: true, decision: a.meta.decision } : {}), confidence: a.meta.confidence, evidence: a.meta.evidence.map((e) => e.source),
           visibility: a.meta.visibility, rarity: { tier: dec.tier, basis: dec.basis, profile: d.rarityProfile, modelConfidence: r.confidence.level,
             rawModelTier: r.estimate.tier, uncappedModelTier: r.estimate.uncappedTier ?? null, cappedByConfidence: dec.cappedByConfidence,
-            recognitionIndex: tg?.index ?? null, narrowTier, families: r.confidence.families, salience: dec.salience, salienceCount: count } },
+            recognitionIndex: tg?.index ?? null, narrowTier, families: r.confidence.families, salience: dec.salience, salienceCount: count,
+            ...(kind ? { contextKind: kindName, engineProfile: profileKey, context: context ? { ...Object.fromEntries(Object.entries(context.components).map(([k, c]) => [k, c.value])),
+              ...(context.followers ? { followers: context.followers } : {}) } : null, contextValue: r.recognition?.params?.domain?.value ?? null } : {}),
+            ecosystems, ...(dec.ceiling != null ? { narrowCeiling: dec.ceiling } : {}), ...(crossover ? { crossoverFame: crossover } : {}) } },
       });
     }
     // common answers first, then by name (display order only: never a rarity input)
     answers.sort((x, y) => x.answer.estimate.tier - y.answer.estimate.tier || x.answer.text.localeCompare(y.answer.text, 'tr'));
     // short forms players actually type (FC Barcelona → Barcelona, Lionel Messi → Messi), unique within the question
-    const derived = deriveAliases(answers.map((x) => ({ text: x.answer.text, aliases: x.answer.aliases, tier: x.answer.estimate.tier, en: mem.get(x.meta.entityId)?.labels?.en ?? mem.get(x.meta.entityId)?.titles?.enwiki ?? null })), d.profile);
-    answers.forEach((x, i) => { if (derived[i].length) { x.answer.aliases = [...x.answer.aliases, ...derived[i]]; x.meta.derivedAliases = derived[i]; } });
-    info.derivedAliases = derived.reduce((n, l) => n + l.length, 0);
+    // Task 6A.1: alias eligibility is independent of rarity (no tier is passed); a shared short
+    // form goes to nobody and becomes a "type the full name" hint on the question
+    const derived = deriveAliases(answers.map((x) => ({ text: x.answer.text, aliases: x.answer.aliases, en: mem.get(x.meta.entityId)?.labels?.en ?? mem.get(x.meta.entityId)?.titles?.enwiki ?? null })), d.profile);
+    answers.forEach((x, i) => {
+      if (derived.drop[i].length) { x.answer.aliases = x.answer.aliases.filter((s) => !derived.drop[i].includes(s)); x.meta.ambiguousAliasesDropped = derived.drop[i]; }
+      if (derived.aliases[i].length) { x.answer.aliases = [...x.answer.aliases, ...derived.aliases[i]]; x.meta.derivedAliases = derived.aliases[i]; }
+    });
+    info.derivedAliases = derived.aliases.reduce((n, l) => n + l.length, 0);
+    ambiguousShort.set(d.id, derived.ambiguous.map((m) => ({ spelling: m.spelling, answers: m.answers.map((i) => answers[i].answer) })));
     additions.set(d.id, answers);
     info.initialCount = answers.length;
     isNew.add(d.id);
@@ -485,6 +521,8 @@ async function main() {
         reference: info.reference ? { source: info.reference.source, asOf: info.reference.asOf, size: info.reference.size, missing: info.reference.missing.length } : null }),
       answers: (additions.get(id) ?? []).map((x) => x.answer) };
   };
+  // competitive-rotation flag on the final answers (Task 6A.1)
+  const withRotation = (q) => { const r = rotationOf(q.answers, ctxCfg?.unsuitableForRotation); if (r) q.meta = { ...q.meta, competitiveRotation: r }; return q; };
   const assemble = () => { dropSmallNew(); return [...assembleExisting(), ...[...isNew].map(newQuestion)]; };
   // production view of a new question: it has no answers there
   for (const id of isNew) byId.set(id, { id, answers: [], setType: 'new', isNew: true });
@@ -568,6 +606,16 @@ async function main() {
         // spellings is that answer (a country is also a gazetteer country); only fuzzy clashes count
         if (isNew.has(q.id) && after.via !== 'fuzzy') {
           homonyms.push({ questionId: q.id, text: target.text, input: k.input, from: k.from, owner: k.owner, form: took && took !== target.text ? 'alias' : keyOf(k.input) === keyOf(target.text) ? 'full' : 'short' });
+          continue;
+        }
+        // Task 6A.1: a NEW question follows the staging matcher's guard scope ('category'): a fuzzy
+        // clash with another category's answer (a car "Tempra" vs the dish "Tempura") is a typo
+        // the matcher itself would accept there, not a collision. Existing questions keep the
+        // strict rule (their 8,099 staged answers are not re-decided). Only the answer's own name
+        // is freed this way: a clashing alias is still dropped (a short surname alias is the
+        // likeliest to be ambiguous inside its own question too).
+        if (isNew.has(q.id) && mcfg.fuzzy.guardScope === 'category' && k.from === 'answer' && k.owner && catOf.get(k.owner) && catOf.get(k.owner) !== q.category && (!took || took === target.text)) {
+          homonyms.push({ questionId: q.id, text: target.text, input: k.input, from: k.from, owner: k.owner, form: 'cross-category' });
           continue;
         }
         if (took && took !== target.text) { collisions++; dropNewAlias.push({ qid: q.id, text: target.text, alias: took, detail }); continue; }
@@ -658,6 +706,22 @@ async function main() {
   }
 
   // ------------------------------------------------ write
+  for (const q of questions) if (isNew.has(q.id)) withRotation(q);
+  // Task 6A.1: ambiguous short forms answer with a hint (as "Hangi Mehmed?" does in production),
+  // only while at least two of the answers that share it are still in the question and no
+  // answer spelling has taken it (QC aliases are applied after alias derivation)
+  const ambiguityHints = [];
+  for (const q of questions) {
+    if (!isNew.has(q.id)) continue;
+    const keys = new Set(answerKeys(q).map((k) => k.key));
+    for (const m of ambiguousShort.get(q.id) ?? []) {
+      const present = m.answers.filter((a) => q.answers.includes(a));
+      const key = answerKeys({ ...q, answers: [{ text: m.spelling, aliases: [] }] })[0]?.key;
+      if (present.length < 2 || !key || keys.has(key)) continue;
+      q.hints = { ...(q.hints ?? {}), [m.spelling]: AMBIGUITY_HINT };
+      ambiguityHints.push({ questionId: q.id, input: m.spelling, answers: present.map((a) => a.text) });
+    }
+  }
   const categories = [...prod.manifest.categories, ...newCategories]
     .map((c) => ({ ...c, count: questions.filter((q) => q.category === c.id).length })).filter((c) => c.count > 0);
   const staged = { manifest: { ...prod.manifest, version: `${prod.manifest.version}-staging`, staging: true, matcher: matcherOptions,
@@ -707,6 +771,14 @@ async function main() {
         pending: pending.filter((p) => p.questionId === q.id).length, ...flatOf(q) }]; })),
       // a question whose estimates hardly differ cannot reward rare answers yet: flagged for review, never re-spread
       rarityReview: qs.filter((q) => flatOf(q).rarityReview).map((q) => ({ id: q.id, ...flatOf(q) })),
+      // Task 6A.1: question-context signals used, and questions still unsuitable for competitive rotation
+      context: ctxCfg ? { version: ctxCfg.version, questions: ctxUsed } : null,
+      unsuitableForRotation: qs.filter((q) => q.meta.competitiveRotation).map((q) => ({ id: q.id, ...q.meta.competitiveRotation })),
+      // Task 6A.1: short forms shared by several answers (no answer gets them; the question answers with a hint)
+      ambiguityHints,
+      // Task 6A.1: creator/streamer answers also famous for something else (flag only, no tier change)
+      crossoverFame: qs.flatMap((q) => (additions.get(q.id) ?? []).filter((x) => x.meta.rarity?.crossoverFame && q.answers.includes(x.answer))
+        .map((x) => ({ questionId: q.id, text: x.answer.text, tier: x.answer.estimate.tier, groups: x.meta.rarity.crossoverFame }))),
     };
   };
   const reasons = {};

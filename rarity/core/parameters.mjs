@@ -201,6 +201,11 @@ export function computeParameters(s, profile, model) {
       if (comp.portrayals == null) delete comp.portrayals; // no recorded portrayal: unknown, not zero
       break;
     }
+    case 'context':
+      // question-context components: each { value, scale } on its own frozen absolute scale;
+      // a component with no recorded value is unknown, not zero
+      for (const [k, c] of Object.entries(s.context?.components ?? {})) if (c?.value != null && c.scale) comp[k] = logScale(c.value, c.scale);
+      break;
     default: break;
   }
   const cv = Object.values(comp);

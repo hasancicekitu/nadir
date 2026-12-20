@@ -1,0 +1,20 @@
+{
+ "source": "Editör listesi (Task 6A.1): Türk dijital platform dizileri; Wikidata’da ilk yayın platformu (P449) kaydı eksik. Erşan Kuneri: Netflix (2022); Şahsiyet: puhutv (2018); Gibi: Exxen (2021). Wikidata kimlikleri 2026-12-20’de denetlendi.",
+ "retrievedAt": "2026-12-20",
+ "task": "6A.1",
+ "review": "staging-approved 2026-12-20; not approved for production",
+ "entries": [
+  {
+   "qid": "Q108544067",
+   "name": "Erşan Kuneri"
+  },
+  {
+   "qid": "Q52152174",
+   "name": "Şahsiyet"
+  },
+  {
+   "qid": "Q114236564",
+   "name": "Gibi"
+  }
+ ]
+}

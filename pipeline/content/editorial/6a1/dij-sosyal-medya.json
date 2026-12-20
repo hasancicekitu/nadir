@@ -1,0 +1,12 @@
+{
+ "source": "Editör listesi (Task 6A.1): Wikidata’da sosyal ağ hizmeti değil video barındırma/çevrimiçi topluluk olarak sınıflanan ama Türkçede sosyal medya platformu sayılan hizmet (5651 sayılı Kanun’daki sosyal ağ sağlayıcıları arasında). Wikidata kimlikleri 2026-12-20’de denetlendi.",
+ "retrievedAt": "2026-12-20",
+ "task": "6A.1",
+ "review": "staging-approved 2026-12-20; not approved for production",
+ "entries": [
+  {
+   "qid": "Q866",
+   "name": "YouTube"
+  }
+ ]
+}

@@ -19,7 +19,8 @@
     "sourceReferences": [
      "Wikidata: otomobil markası (Q10429667) (Türkçe Vikipedi maddesi olanlar)",
      "Wikidata: otomobil markası (Q10429667) (en az 15 Vikipedi dilinde maddesi olanlar)",
-     "Wikidata: otomobil üreticisi (Q786820), en az 40 Vikipedi dilinde maddesi olan (BMW, Ford, Renault gibi büyük markalar şirket olarak kayıtlı)"
+     "Wikidata: otomobil üreticisi (Q786820), en az 40 Vikipedi dilinde maddesi olan (BMW, Ford, Renault gibi büyük markalar şirket olarak kayıtlı)",
+     "Editör listesi (Task 6A.1): kaynak sorgusunun kaçırdığı yaygın cevaplar, Wikidata kimlikleriyle"
     ],
     "lastVerified": "2026-12-20",
     "relatedTopics": [
@@ -1002,6 +1003,17 @@
      }
     },
     {
+     "text": "Tesla",
+     "aliases": [
+      "Tesla, Inc."
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
      "text": "Toyota",
      "aliases": [],
      "pop": null,
@@ -1640,7 +1652,8 @@
      "Wikidata: ürettiği ürün (P1056) ya da sektörü (P452) spor giyim / spor ayakkabı",
      "Wikidata: ürettiği ürün (P1056) spor ayakkabı (Q815554)",
      "Wikidata: ürettiği ürün (P1056) spor malzemesi (Q768186), en az 15 dilde",
-     "Wikidata: sektörü (P452) giyim sanayii (Q11828862) ve ürettiği ürün ayakkabı (Q161928), en az 15 dilde"
+     "Wikidata: sektörü (P452) giyim sanayii (Q11828862) ve ürettiği ürün ayakkabı (Q161928), en az 15 dilde",
+     "Editör listesi (Task 6A.1): kaynak sorgusunun kaçırdığı yaygın cevaplar, Wikidata kimlikleriyle"
     ],
     "lastVerified": "2026-12-20",
     "relatedTopics": [
@@ -2125,6 +2138,15 @@
      "estimate": {
       "tier": 1,
       "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Kappa",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
      }
     },
     {
@@ -2665,6 +2687,15 @@
      }
     },
     {
+     "text": "Under Armour",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
      "text": "Vans",
      "aliases": [],
      "pop": null,
@@ -2898,6 +2929,15 @@
      "estimate": {
       "tier": 2,
       "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Lescon",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -3257,7 +3297,10 @@
       "basis": "narrow-evidence"
      }
     }
-   ]
+   ],
+   "hints": {
+    "McLaren": "Birden fazla cevaba uyuyor: tam adını yaz."
+   }
   },
   {
    "id": "marka-telefon",
@@ -3275,7 +3318,8 @@
     },
     "verificationStatus": "source-verified",
     "sourceReferences": [
-     "Wikidata: bir cep telefonu modelinin (Q19723444 / Q19723451) üreticisi (P176)"
+     "Wikidata: bir cep telefonu modelinin (Q19723444 / Q19723451) üreticisi (P176)",
+     "Editör listesi (Task 6A.1): kaynak sorgusunun kaçırdığı yaygın cevaplar, Wikidata kimlikleriyle"
     ],
     "lastVerified": "2026-12-20",
     "relatedTopics": [
@@ -3918,7 +3962,9 @@
     },
     {
      "text": "Siemens AG",
-     "aliases": [],
+     "aliases": [
+      "Siemens"
+     ],
      "pop": null,
      "estimate": {
       "tier": 1,
@@ -4079,6 +4125,26 @@
      "text": "Canonical",
      "aliases": [
       "Canonical Ltd."
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Casper",
+     "aliases": [
+      "Casper Computer",
+      "CASPER BİLGİSAYAR SİSTEMLERİ A.Ş.",
+      "Casper A.Ş.",
+      "Casper Bilgisayar",
+      "Casper Bilgisayar Sistemleri",
+      "Casper Computer Systems",
+      "Casper Excalibur",
+      "Casper Nirvana",
+      "Casper Teknoloji",
+      "Casper Türkiye"
      ],
      "pop": null,
      "estimate": {
@@ -4276,7 +4342,8 @@
     },
     "verificationStatus": "source-verified",
     "sourceReferences": [
-     "Wikidata: bir kişisel bilgisayar ya da dizüstü modelinin (Q16338 / Q3962 alt sınıfı) üreticisi (P176)"
+     "Wikidata: bir kişisel bilgisayar ya da dizüstü modelinin (Q16338 / Q3962 alt sınıfı) üreticisi (P176)",
+     "Editör listesi (Task 6A.1): kaynak sorgusunun kaçırdığı yaygın cevaplar, Wikidata kimlikleriyle"
     ],
     "lastVerified": "2026-12-20",
     "relatedTopics": [
@@ -4453,7 +4520,9 @@
     },
     {
      "text": "Micro-Star International",
-     "aliases": [],
+     "aliases": [
+      "MSI"
+     ],
      "pop": null,
      "estimate": {
       "tier": 1,
@@ -4601,6 +4670,26 @@
      }
     },
     {
+     "text": "Casper",
+     "aliases": [
+      "Casper Computer",
+      "CASPER BİLGİSAYAR SİSTEMLERİ A.Ş.",
+      "Casper A.Ş.",
+      "Casper Bilgisayar",
+      "Casper Bilgisayar Sistemleri",
+      "Casper Computer Systems",
+      "Casper Excalibur",
+      "Casper Nirvana",
+      "Casper Teknoloji",
+      "Casper Türkiye"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
      "text": "Data General",
      "aliases": [],
      "pop": null,
@@ -4638,6 +4727,21 @@
      "pop": null,
      "estimate": {
       "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Monster Notebook",
+     "aliases": [
+      "Monster",
+      "Monster bilgisayar",
+      "Monster diz üstü bilgisayar",
+      "Monster laptop",
+      "Monster oyun bilgisayarı"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
       "basis": "question-model"
      }
     },
@@ -5801,7 +5905,8 @@
      "Wikidata: ürettiği ürün (P1056) çikolata (Q195) olan marka ya da şirket",
      "Wikidata: çikolatanın (Q195) alt türü olarak kayıtlı marka (Q431289) (Milka, Toblerone, Snickers, Kit Kat)",
      "Wikidata: çikolata barın (Q1361086) alt türü olarak kayıtlı marka (Snickers, Toblerone, Kit Kat, Twix)",
-     "Wikidata: çikolatalı ezmenin (Q1754566) alt türü olarak kayıtlı marka (Nutella)"
+     "Wikidata: çikolatalı ezmenin (Q1754566) alt türü olarak kayıtlı marka (Nutella)",
+     "Editör listesi (Task 6A.1): kaynak sorgusunun kaçırdığı yaygın cevaplar, Wikidata kimlikleriyle"
     ],
     "lastVerified": "2026-12-20",
     "relatedTopics": [
@@ -5832,6 +5937,15 @@
      "aliases": [
       "Ferrero SpA"
      ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ferrero Rocher",
+     "aliases": [],
      "pop": null,
      "estimate": {
       "tier": 1,
@@ -6202,6 +6316,15 @@
      "estimate": {
       "tier": 2,
       "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Kinder",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
      }
     },
     {
@@ -7685,7 +7808,8 @@
     "sourceReferences": [
      "Wikidata: moda evi (Q1941779) (Türkçe Vikipedi maddesi olanlar)",
      "Wikidata: moda evi (Q1941779) (en az 12 Vikipedi dilinde maddesi olanlar)",
-     "Wikidata: hem giyim (Q11460) hem parfüm (Q131746) üreten marka ya da şirket, en az 25 dilde (Chanel, Dior)"
+     "Wikidata: hem giyim (Q11460) hem parfüm (Q131746) üreten marka ya da şirket, en az 25 dilde (Chanel, Dior)",
+     "Editör listesi (Task 6A.1): kaynak sorgusunun kaçırdığı yaygın cevaplar, Wikidata kimlikleriyle"
     ],
     "lastVerified": "2026-12-20",
     "relatedTopics": [
@@ -7777,6 +7901,17 @@
     {
      "text": "Comme des Garçons",
      "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Dior",
+     "aliases": [
+      "Christian Dior"
+     ],
      "pop": null,
      "estimate": {
       "tier": 1,
@@ -8124,7 +8259,8 @@
     "sourceReferences": [
      "Wikidata: alkolsüz/gazlı içecek (Q147538) markası (örnek) (Türkçe Vikipedi maddesi olanlar)",
      "Wikidata: alkolsüz/gazlı içecek (Q147538) markası (örnek) (en az 4 Vikipedi dilinde maddesi olanlar)",
-     "Wikidata: gazlı içeceğin (Q147538) alt türü olarak kayıtlı marka (Q431289) (Coca-Cola, Fanta, Sprite)"
+     "Wikidata: gazlı içeceğin (Q147538) alt türü olarak kayıtlı marka (Q431289) (Coca-Cola, Fanta, Sprite)",
+     "Editör listesi (Task 6A.1): kaynak sorgusunun kaçırdığı yaygın cevaplar, Wikidata kimlikleriyle"
     ],
     "lastVerified": "2026-12-20",
     "relatedTopics": [
@@ -8468,6 +8604,17 @@
     {
      "text": "Coca-Cola Vanilla",
      "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Cola Turka",
+     "aliases": [
+      "Kola turka"
+     ],
      "pop": null,
      "estimate": {
       "tier": 2,
@@ -9103,6 +9250,18 @@
     {
      "text": "Tarak",
      "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Uludağ Gazoz",
+     "aliases": [
+      "Uludağ",
+      "Uludağ Gazozu"
+     ],
      "pop": null,
      "estimate": {
       "tier": 3,

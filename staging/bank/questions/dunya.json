@@ -35,162 +35,8 @@
    },
    "answers": [
     {
-     "text": "Amsterdam",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Andorra la Vella",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Ankara",
-     "aliases": [
-      "Ankara, Türkiye"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Astana",
-     "aliases": [
-      "Akmola",
-      "Nur-Sultan"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Atina",
-     "aliases": [
-      "Athens"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Bakü",
-     "aliases": [
-      "Rüzgarlar şehri"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Belgrad",
-     "aliases": [
-      "Belgrade"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
      "text": "Berlin",
      "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Bern",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Bratislava",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Brüksel Şehri",
-     "aliases": [
-      "Brussel-stad",
-      "Brüksel",
-      "Stad Brussel",
-      "Stadt Brüssel",
-      "Ville de Bruxelles",
-      "Brussels"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Budapeşte",
-     "aliases": [
-      "Budapest"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Bükreş",
-     "aliases": [
-      "Bükreş, Romanya",
-      "Doğunun Paris'i",
-      "Küçük Paris",
-      "Bucharest"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Dublin",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Erivan",
-     "aliases": [
-      "Revan",
-      "Yerevan"
-     ],
      "pop": null,
      "estimate": {
       "tier": 1,
@@ -207,108 +53,10 @@
      }
     },
     {
-     "text": "Kiev",
-     "aliases": [
-      "Kyiv"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Kişinev",
-     "aliases": [
-      "Chişinău",
-      "Kişineu"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Kopenhag",
-     "aliases": [
-      "Copenhagen"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Lefkoşa",
-     "aliases": [
-      "Nicosia"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Lizbon",
-     "aliases": [
-      "Lisbon"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Ljubljana",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
      "text": "Londra",
      "aliases": [
       "London"
      ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Lüksemburg",
-     "aliases": [
-      "LU0304",
-      "Luxembourg",
-      "Luxemburg",
-      "Lëtzebuerg",
-      "Lüksemburg Şehri"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Madrid",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Minsk",
-     "aliases": [],
      "pop": null,
      "estimate": {
       "tier": 1,
@@ -340,25 +88,7 @@
      }
     },
     {
-     "text": "Oslo",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
      "text": "Paris",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Podgorica",
      "aliases": [],
      "pop": null,
      "estimate": {
@@ -378,161 +108,9 @@
      }
     },
     {
-     "text": "Priştine",
-     "aliases": [
-      "Pazar-ı Priştine",
-      "Piriştina",
-      "Prishtina",
-      "Pristina"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Reykjavík",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Riga",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
      "text": "Roma",
      "aliases": [
       "Rome"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "San Marino",
-     "aliases": [
-      "San Marino Şehri"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Saraybosna",
-     "aliases": [
-      "Sarajevo"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Sofya",
-     "aliases": [
-      "Sofia"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Stockholm",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Tallinn",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Tiflis",
-     "aliases": [
-      "Tbilisi"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Tiran, Arnavutluk",
-     "aliases": [
-      "Tirana"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Üsküp",
-     "aliases": [
-      "Skopje"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Vaduz",
-     "aliases": [
-      "Vaduz, Lihtenştayn"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Valletta",
-     "aliases": [
-      "Città Umilissima",
-      "Il-Belt Valetta",
-      "La Valleta",
-      "Malta'nın başkenti"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Varşova",
-     "aliases": [
-      "Warsaw"
      ],
      "pop": null,
      "estimate": {
@@ -552,15 +130,6 @@
      }
     },
     {
-     "text": "Vilnius",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
      "text": "Viyana",
      "aliases": [
       "Viyana, Avusturya",
@@ -573,13 +142,444 @@
      }
     },
     {
+     "text": "Amsterdam",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Andorra la Vella",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ankara",
+     "aliases": [
+      "Ankara, Türkiye"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Astana",
+     "aliases": [
+      "Akmola",
+      "Nur-Sultan"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Atina",
+     "aliases": [
+      "Athens"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Bakü",
+     "aliases": [
+      "Rüzgarlar şehri"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Belgrad",
+     "aliases": [
+      "Belgrade"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Bern",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Bratislava",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Brüksel Şehri",
+     "aliases": [
+      "Brussel-stad",
+      "Brüksel",
+      "Stad Brussel",
+      "Stadt Brüssel",
+      "Ville de Bruxelles",
+      "Brussels"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Budapeşte",
+     "aliases": [
+      "Budapest"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Bükreş",
+     "aliases": [
+      "Bükreş, Romanya",
+      "Doğunun Paris'i",
+      "Küçük Paris",
+      "Bucharest"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Dublin",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Erivan",
+     "aliases": [
+      "Revan",
+      "Yerevan"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kiev",
+     "aliases": [
+      "Kyiv"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kişinev",
+     "aliases": [
+      "Chişinău",
+      "Kişineu"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kopenhag",
+     "aliases": [
+      "Copenhagen"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Lefkoşa",
+     "aliases": [
+      "Nicosia"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Lizbon",
+     "aliases": [
+      "Lisbon"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ljubljana",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Lüksemburg",
+     "aliases": [
+      "LU0304",
+      "Luxembourg",
+      "Luxemburg",
+      "Lëtzebuerg",
+      "Lüksemburg Şehri"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Madrid",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Minsk",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Oslo",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Podgorica",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Priştine",
+     "aliases": [
+      "Pazar-ı Priştine",
+      "Piriştina",
+      "Prishtina",
+      "Pristina"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Reykjavík",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Riga",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Saraybosna",
+     "aliases": [
+      "Sarajevo"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sofya",
+     "aliases": [
+      "Sofia"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Stockholm",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tallinn",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tiflis",
+     "aliases": [
+      "Tbilisi"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tiran, Arnavutluk",
+     "aliases": [
+      "Tirana"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Üsküp",
+     "aliases": [
+      "Skopje"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Vaduz",
+     "aliases": [
+      "Vaduz, Lihtenştayn"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Valletta",
+     "aliases": [
+      "Città Umilissima",
+      "Il-Belt Valetta",
+      "La Valleta",
+      "Malta'nın başkenti"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Varşova",
+     "aliases": [
+      "Warsaw"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Vilnius",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
      "text": "Zagreb",
      "aliases": [
       "Garabiya"
      ],
      "pop": null,
      "estimate": {
-      "tier": 1,
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "San Marino",
+     "aliases": [
+      "San Marino Şehri"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
       "basis": "question-model"
      }
     }
@@ -652,15 +652,6 @@
      }
     },
     {
-     "text": "Bhutan",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
      "text": "Birleşik Arap Emirlikleri",
      "aliases": [
       "BAE",
@@ -673,29 +664,9 @@
      }
     },
     {
-     "text": "Brunei",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
      "text": "Çin",
      "aliases": [
       "People's Republic of China"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Doğu Timor",
-     "aliases": [
-      "Timor-Leste"
      ],
      "pop": null,
      "estimate": {
@@ -730,18 +701,6 @@
      "text": "Filipinler",
      "aliases": [
       "Philippines"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Filistin",
-     "aliases": [
-      "Filistin Devleti",
-      "Palestine"
      ],
      "pop": null,
      "estimate": {
@@ -918,17 +877,6 @@
      }
     },
     {
-     "text": "Maldivler",
-     "aliases": [
-      "Maldives"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
      "text": "Malezya",
      "aliases": [
       "Malezya Federasyonu",
@@ -1084,17 +1032,6 @@
      }
     },
     {
-     "text": "Umman",
-     "aliases": [
-      "Oman"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
      "text": "Ürdün",
      "aliases": [
       "Jordan"
@@ -1143,6 +1080,47 @@
      }
     },
     {
+     "text": "Bhutan",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Brunei",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Doğu Timor",
+     "aliases": [
+      "Timor-Leste"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Filistin",
+     "aliases": [
+      "Filistin Devleti",
+      "Palestine"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
      "text": "Kazakistan",
      "aliases": [
       "Kazakhstan"
@@ -1165,6 +1143,17 @@
      }
     },
     {
+     "text": "Maldivler",
+     "aliases": [
+      "Maldives"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
      "text": "Özbekistan",
      "aliases": [
       "Uzbekistan"
@@ -1178,6 +1167,17 @@
     {
      "text": "Türkmenistan",
      "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Umman",
+     "aliases": [
+      "Oman"
+     ],
      "pop": null,
      "estimate": {
       "tier": 2,
@@ -1276,33 +1276,10 @@
      }
     },
     {
-     "text": "Cibuti",
-     "aliases": [
-      "Djibouti"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
      "text": "Çad",
      "aliases": [
       "Çad Cumhuriyeti",
       "Chad"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Ekvator Ginesi",
-     "aliases": [
-      "Ekvatoral Gine",
-      "Equatorial Guinea"
      ],
      "pop": null,
      "estimate": {
@@ -1435,17 +1412,6 @@
      }
     },
     {
-     "text": "Güney Sudan",
-     "aliases": [
-      "South Sudan"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
      "text": "Kamerun",
      "aliases": [
       "Cameroon"
@@ -1459,28 +1425,6 @@
     {
      "text": "Kenya",
      "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Komorlar",
-     "aliases": [
-      "Comoros"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Kongo Cumhuriyeti",
-     "aliases": [
-      "Republic of the Congo"
-     ],
      "pop": null,
      "estimate": {
       "tier": 1,
@@ -1563,15 +1507,6 @@
      }
     },
     {
-     "text": "Mauritius",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
      "text": "Mısır",
      "aliases": [
       "Egypt"
@@ -1638,17 +1573,6 @@
      }
     },
     {
-     "text": "Orta Afrika Cumhuriyeti",
-     "aliases": [
-      "Central African Republic"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
      "text": "Ruanda",
      "aliases": [
       "Rwanda"
@@ -1660,31 +1584,8 @@
      }
     },
     {
-     "text": "São Tomé ve Príncipe",
-     "aliases": [
-      "São Tomé and Príncipe"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
      "text": "Senegal",
      "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Seyşeller",
-     "aliases": [
-      "Seyşeller Cumhuriyeti",
-      "Seychelles"
-     ],
      "pop": null,
      "estimate": {
       "tier": 1,
@@ -1761,17 +1662,6 @@
      }
     },
     {
-     "text": "Yeşil Burun Adaları",
-     "aliases": [
-      "Cape Verde"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
      "text": "Zambiya",
      "aliases": [
       "Zambia"
@@ -1791,6 +1681,116 @@
      "pop": null,
      "estimate": {
       "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Cibuti",
+     "aliases": [
+      "Djibouti"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ekvator Ginesi",
+     "aliases": [
+      "Ekvatoral Gine",
+      "Equatorial Guinea"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Güney Sudan",
+     "aliases": [
+      "South Sudan"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Komorlar",
+     "aliases": [
+      "Comoros"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Kongo Cumhuriyeti",
+     "aliases": [
+      "Republic of the Congo"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Mauritius",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Orta Afrika Cumhuriyeti",
+     "aliases": [
+      "Central African Republic"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "São Tomé ve Príncipe",
+     "aliases": [
+      "São Tomé and Príncipe"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Seyşeller",
+     "aliases": [
+      "Seyşeller Cumhuriyeti",
+      "Seychelles"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Yeşil Burun Adaları",
+     "aliases": [
+      "Cape Verde"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
       "basis": "question-model"
      }
     }
@@ -2507,7 +2507,6 @@
      "text": "Kronos",
      "aliases": [
       "Cronus",
-      "Chronos",
       "Kronus"
      ],
      "pop": null,
@@ -4516,7 +4515,10 @@
       "basis": "question-model"
      }
     }
-   ]
+   ],
+   "hints": {
+    "Chronos": "Birden fazla cevaba uyuyor: tam adını yaz."
+   }
   },
   {
    "id": "dunya-muze",
@@ -4559,7 +4561,8 @@
     {
      "text": "Auschwitz-Birkenau",
      "aliases": [
-      "KZ Auschwitz"
+      "KZ Auschwitz",
+      "Auschwitz"
      ],
      "pop": null,
      "estimate": {
@@ -4797,8 +4800,7 @@
      "text": "Kahire Mısır Müzesi",
      "aliases": [
       "Egyptian Museum",
-      "Kahire Mısır",
-      "Egyptian"
+      "Kahire Mısır"
      ],
      "pop": null,
      "estimate": {
@@ -5833,8 +5835,7 @@
      "text": "Doğa Tarihi Müzesi",
      "aliases": [
       "Natural History Museum",
-      "Doğa Tarihi",
-      "Natural History"
+      "Doğa Tarihi"
      ],
      "pop": null,
      "estimate": {
@@ -7617,7 +7618,15 @@
       "basis": "narrow-evidence"
      }
     }
-   ]
+   ],
+   "hints": {
+    "Guggenheim": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Egyptian": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Çağdaş Sanat": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Natural History": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Kore Ulusal": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "National": "Birden fazla cevaba uyuyor: tam adını yaz."
+   }
   },
   {
    "id": "dunya-para-birimi",

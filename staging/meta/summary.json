@@ -8,14 +8,14 @@
  },
  "answers": {
   "before": 3653,
-  "after": 22374
+  "after": 22409
  },
  "candidates": {
-  "validatedByPipeline": 19504,
+  "validatedByPipeline": 19538,
   "uncertainInPipeline": 3563,
   "rejectedByPipeline": 2688,
-  "added": 18721,
-  "pending": 4432,
+  "added": 18756,
+  "pending": 4431,
   "pendingByReason": {
    "pipeline-uncertain": 3563,
    "insufficient-evidence": 564,
@@ -23,7 +23,7 @@
    "not-in-reference": 158,
    "qc-incorrect": 40,
    "alias-known-entity-collision": 66,
-   "known-entity-collision": 10,
+   "known-entity-collision": 9,
    "alias-matcher-conflict": 20
   }
  },
@@ -83,7 +83,7 @@
    "intl-v1"
   ],
   "questions": 70,
-  "answers": 14275,
+  "answers": 14310,
   "byCategory": {
    "spor": 11,
    "muzik": 7,
@@ -113,23 +113,23 @@
    "source-verified": 59
   },
   "tiers": {
-   "1": 1692,
-   "2": 4267,
-   "3": 7979,
-   "4": 304,
-   "5": 32,
+   "1": 1498,
+   "2": 4809,
+   "3": 7054,
+   "4": 915,
+   "5": 33,
    "6": 1
   },
   "modelConfidence": {
-   "medium": 663,
-   "low": 3827,
-   "high": 402,
-   "insufficient": 9383
+   "medium": 1017,
+   "high": 408,
+   "insufficient": 8772,
+   "low": 4113
   },
   "tierBasis": {
    "model+salience": 153,
-   "model": 4739,
-   "narrow-evidence": 9383
+   "model": 5385,
+   "narrow-evidence": 8772
   },
   "pendingQuestions": [
    {
@@ -213,17 +213,14 @@
     },
     "noEvidence": 0,
     "tiers": {
-     "1": 24,
-     "2": 0,
+     "1": 19,
+     "2": 5,
      "3": 0,
      "4": 0,
      "5": 0,
      "6": 0
     },
-    "pending": 1,
-    "rarityReview": "flat-estimate",
-    "dominantTier": 1,
-    "dominantShare": 1
+    "pending": 1
    },
    "spor-dk-ulke": {
     "category": "spor",
@@ -273,9 +270,9 @@
     },
     "noEvidence": 0,
     "tiers": {
-     "1": 87,
-     "2": 1,
-     "3": 0,
+     "1": 82,
+     "2": 5,
+     "3": 1,
      "4": 0,
      "5": 0,
      "6": 0
@@ -283,15 +280,15 @@
     "pending": 24,
     "rarityReview": "flat-estimate",
     "dominantTier": 1,
-    "dominantShare": 0.99
+    "dominantShare": 0.93
    },
    "spor-premier-turk": {
     "category": "spor",
     "scope": "turkey",
     "setType": "curated",
-    "answers": 33,
+    "answers": 35,
     "discovered": {
-     "validated": 33,
+     "validated": 35,
      "uncertain": 0,
      "rejected": 0,
      "deferred": 0
@@ -301,8 +298,8 @@
     "noEvidence": 0,
     "tiers": {
      "1": 4,
-     "2": 12,
-     "3": 15,
+     "2": 13,
+     "3": 16,
      "4": 2,
      "5": 0,
      "6": 0
@@ -324,17 +321,14 @@
     "reference": null,
     "noEvidence": 0,
     "tiers": {
-     "1": 152,
-     "2": 3,
-     "3": 0,
+     "1": 22,
+     "2": 102,
+     "3": 31,
      "4": 0,
      "5": 0,
      "6": 0
     },
-    "pending": 1,
-    "rarityReview": "flat-estimate",
-    "dominantTier": 1,
-    "dominantShare": 0.98
+    "pending": 1
    },
    "spor-nba-takim": {
     "category": "spor",
@@ -359,17 +353,14 @@
     },
     "noEvidence": 0,
     "tiers": {
-     "1": 29,
-     "2": 1,
-     "3": 0,
+     "1": 0,
+     "2": 19,
+     "3": 11,
      "4": 0,
      "5": 0,
      "6": 0
     },
-    "pending": 0,
-    "rarityReview": "flat-estimate",
-    "dominantTier": 1,
-    "dominantShare": 0.97
+    "pending": 0
    },
    "spor-nba-oyuncu": {
     "category": "spor",
@@ -478,17 +469,14 @@
     },
     "noEvidence": 0,
     "tiers": {
-     "1": 3,
-     "2": 44,
-     "3": 0,
+     "1": 7,
+     "2": 29,
+     "3": 11,
      "4": 0,
      "5": 0,
      "6": 0
     },
-    "pending": 1,
-    "rarityReview": "flat-estimate",
-    "dominantTier": 2,
-    "dominantShare": 0.94
+    "pending": 1
    },
    "spor-grand-slam": {
     "category": "spor",
@@ -730,16 +718,13 @@
     "noEvidence": 0,
     "tiers": {
      "1": 0,
-     "2": 2,
-     "3": 28,
-     "4": 1,
+     "2": 22,
+     "3": 9,
+     "4": 0,
      "5": 0,
      "6": 0
     },
-    "pending": 6,
-    "rarityReview": "flat-estimate",
-    "dominantTier": 3,
-    "dominantShare": 0.9
+    "pending": 6
    },
    "sin-nolan": {
     "category": "sinema",
@@ -980,17 +965,14 @@
     "reference": null,
     "noEvidence": 0,
     "tiers": {
-     "1": 5,
-     "2": 52,
-     "3": 534,
+     "1": 16,
+     "2": 374,
+     "3": 201,
      "4": 0,
      "5": 0,
      "6": 0
     },
-    "pending": 4,
-    "rarityReview": "flat-estimate",
-    "dominantTier": 3,
-    "dominantShare": 0.9
+    "pending": 4
    },
    "sin-star-wars": {
     "category": "sinema",
@@ -1020,9 +1002,9 @@
     "category": "sinema",
     "scope": "turkey",
     "setType": "curated",
-    "answers": 29,
+    "answers": 32,
     "discovered": {
-     "validated": 29,
+     "validated": 32,
      "uncertain": 0,
      "rejected": 0,
      "deferred": 0
@@ -1033,8 +1015,8 @@
     "tiers": {
      "1": 0,
      "2": 1,
-     "3": 19,
-     "4": 9,
+     "3": 20,
+     "4": 11,
      "5": 0,
      "6": 0
     },
@@ -1057,15 +1039,15 @@
     "tiers": {
      "1": 0,
      "2": 0,
-     "3": 180,
-     "4": 0,
+     "3": 177,
+     "4": 3,
      "5": 0,
      "6": 0
     },
     "pending": 0,
     "rarityReview": "flat-estimate",
     "dominantTier": 3,
-    "dominantShare": 1
+    "dominantShare": 0.98
    },
    "oyun-valorant": {
     "category": "oyun",
@@ -1109,17 +1091,17 @@
     "reference": null,
     "noEvidence": 0,
     "tiers": {
-     "1": 0,
-     "2": 1,
-     "3": 296,
-     "4": 0,
+     "1": 1,
+     "2": 0,
+     "3": 295,
+     "4": 1,
      "5": 0,
      "6": 0
     },
     "pending": 2,
     "rarityReview": "flat-estimate",
     "dominantTier": 3,
-    "dominantShare": 1
+    "dominantShare": 0.99
    },
    "oyun-gta": {
     "category": "oyun",
@@ -1137,9 +1119,9 @@
     "noEvidence": 0,
     "tiers": {
      "1": 0,
-     "2": 5,
+     "2": 2,
      "3": 182,
-     "4": 2,
+     "4": 5,
      "5": 0,
      "6": 0
     },
@@ -1163,17 +1145,14 @@
     "reference": null,
     "noEvidence": 0,
     "tiers": {
-     "1": 1,
-     "2": 26,
-     "3": 1201,
-     "4": 0,
+     "1": 2,
+     "2": 16,
+     "3": 626,
+     "4": 584,
      "5": 0,
      "6": 0
     },
-    "pending": 6,
-    "rarityReview": "flat-estimate",
-    "dominantTier": 3,
-    "dominantShare": 0.98
+    "pending": 6
    },
    "oyun-konsol": {
     "category": "oyun",
@@ -1203,9 +1182,9 @@
     "category": "oyun",
     "scope": "international",
     "setType": "curated",
-    "answers": 62,
+    "answers": 63,
     "discovered": {
-     "validated": 62,
+     "validated": 63,
      "uncertain": 1,
      "rejected": 0,
      "deferred": 0
@@ -1215,7 +1194,7 @@
     "noEvidence": 0,
     "tiers": {
      "1": 2,
-     "2": 20,
+     "2": 21,
      "3": 40,
      "4": 0,
      "5": 0,
@@ -1251,9 +1230,9 @@
     "category": "dijital",
     "scope": "turkey",
     "setType": "curated",
-    "answers": 82,
+    "answers": 85,
     "discovered": {
-     "validated": 82,
+     "validated": 85,
      "uncertain": 0,
      "rejected": 0,
      "deferred": 0
@@ -1262,25 +1241,22 @@
     "reference": null,
     "noEvidence": 0,
     "tiers": {
-     "1": 1,
-     "2": 0,
-     "3": 78,
-     "4": 3,
-     "5": 0,
+     "1": 2,
+     "2": 13,
+     "3": 60,
+     "4": 9,
+     "5": 1,
      "6": 0
     },
-    "pending": 0,
-    "rarityReview": "flat-estimate",
-    "dominantTier": 3,
-    "dominantShare": 0.95
+    "pending": 0
    },
    "dij-yabanci-youtuber": {
     "category": "dijital",
     "scope": "international",
     "setType": "curated",
-    "answers": 313,
+    "answers": 314,
     "discovered": {
-     "validated": 313,
+     "validated": 314,
      "uncertain": 0,
      "rejected": 20,
      "deferred": 0
@@ -1291,7 +1267,7 @@
     "tiers": {
      "1": 8,
      "2": 68,
-     "3": 237,
+     "3": 238,
      "4": 0,
      "5": 0,
      "6": 0
@@ -1302,9 +1278,9 @@
     "category": "dijital",
     "scope": "international",
     "setType": "curated",
-    "answers": 79,
+    "answers": 81,
     "discovered": {
-     "validated": 79,
+     "validated": 81,
      "uncertain": 0,
      "rejected": 3,
      "deferred": 0
@@ -1313,25 +1289,22 @@
     "reference": null,
     "noEvidence": 0,
     "tiers": {
-     "1": 2,
-     "2": 5,
-     "3": 72,
-     "4": 0,
+     "1": 7,
+     "2": 28,
+     "3": 34,
+     "4": 12,
      "5": 0,
      "6": 0
     },
-    "pending": 0,
-    "rarityReview": "flat-estimate",
-    "dominantTier": 3,
-    "dominantShare": 0.91
+    "pending": 0
    },
    "dij-sosyal-medya": {
     "category": "dijital",
     "scope": "everyday",
     "setType": "curated",
-    "answers": 99,
+    "answers": 100,
     "discovered": {
-     "validated": 111,
+     "validated": 112,
      "uncertain": 0,
      "rejected": 0,
      "deferred": 0
@@ -1340,7 +1313,7 @@
     "reference": null,
     "noEvidence": 0,
     "tiers": {
-     "1": 19,
+     "1": 20,
      "2": 53,
      "3": 27,
      "4": 0,
@@ -1401,9 +1374,9 @@
     "category": "dijital",
     "scope": "everyday",
     "setType": "curated",
-    "answers": 89,
+    "answers": 90,
     "discovered": {
-     "validated": 100,
+     "validated": 101,
      "uncertain": 0,
      "rejected": 0,
      "deferred": 0
@@ -1414,7 +1387,7 @@
     "tiers": {
      "1": 6,
      "2": 45,
-     "3": 38,
+     "3": 39,
      "4": 0,
      "5": 0,
      "6": 0
@@ -1449,9 +1422,9 @@
     "category": "marka",
     "scope": "everyday",
     "setType": "curated",
-    "answers": 164,
+    "answers": 165,
     "discovered": {
-     "validated": 164,
+     "validated": 165,
      "uncertain": 1,
      "rejected": 0,
      "deferred": 0
@@ -1460,7 +1433,7 @@
     "reference": null,
     "noEvidence": 0,
     "tiers": {
-     "1": 114,
+     "1": 115,
      "2": 34,
      "3": 16,
      "4": 0,
@@ -1473,9 +1446,9 @@
     "category": "marka",
     "scope": "everyday",
     "setType": "curated",
-    "answers": 165,
+    "answers": 168,
     "discovered": {
-     "validated": 165,
+     "validated": 168,
      "uncertain": 0,
      "rejected": 0,
      "deferred": 0
@@ -1484,8 +1457,8 @@
     "reference": null,
     "noEvidence": 0,
     "tiers": {
-     "1": 107,
-     "2": 44,
+     "1": 109,
+     "2": 45,
      "3": 14,
      "4": 0,
      "5": 0,
@@ -1497,9 +1470,9 @@
     "category": "marka",
     "scope": "everyday",
     "setType": "curated",
-    "answers": 98,
+    "answers": 99,
     "discovered": {
-     "validated": 98,
+     "validated": 99,
      "uncertain": 2,
      "rejected": 0,
      "deferred": 0
@@ -1509,7 +1482,7 @@
     "noEvidence": 0,
     "tiers": {
      "1": 76,
-     "2": 15,
+     "2": 16,
      "3": 7,
      "4": 0,
      "5": 0,
@@ -1521,9 +1494,9 @@
     "category": "marka",
     "scope": "everyday",
     "setType": "curated",
-    "answers": 36,
+    "answers": 38,
     "discovered": {
-     "validated": 36,
+     "validated": 38,
      "uncertain": 1,
      "rejected": 0,
      "deferred": 0
@@ -1533,8 +1506,8 @@
     "noEvidence": 0,
     "tiers": {
      "1": 31,
-     "2": 4,
-     "3": 1,
+     "2": 5,
+     "3": 2,
      "4": 0,
      "5": 0,
      "6": 0
@@ -1593,9 +1566,9 @@
     "category": "marka",
     "scope": "everyday",
     "setType": "curated",
-    "answers": 89,
+    "answers": 91,
     "discovered": {
-     "validated": 91,
+     "validated": 93,
      "uncertain": 3,
      "rejected": 0,
      "deferred": 0
@@ -1604,8 +1577,8 @@
     "reference": null,
     "noEvidence": 0,
     "tiers": {
-     "1": 18,
-     "2": 50,
+     "1": 19,
+     "2": 51,
      "3": 21,
      "4": 0,
      "5": 0,
@@ -1641,9 +1614,9 @@
     "category": "marka",
     "scope": "everyday",
     "setType": "curated",
-    "answers": 43,
+    "answers": 44,
     "discovered": {
-     "validated": 43,
+     "validated": 44,
      "uncertain": 0,
      "rejected": 0,
      "deferred": 0
@@ -1652,7 +1625,7 @@
     "reference": null,
     "noEvidence": 0,
     "tiers": {
-     "1": 34,
+     "1": 35,
      "2": 8,
      "3": 1,
      "4": 0,
@@ -1665,9 +1638,9 @@
     "category": "marka",
     "scope": "everyday",
     "setType": "curated",
-    "answers": 105,
+    "answers": 107,
     "discovered": {
-     "validated": 105,
+     "validated": 107,
      "uncertain": 1,
      "rejected": 0,
      "deferred": 0
@@ -1677,8 +1650,8 @@
     "noEvidence": 0,
     "tiers": {
      "1": 20,
-     "2": 62,
-     "3": 23,
+     "2": 63,
+     "3": 24,
      "4": 0,
      "5": 0,
      "6": 0
@@ -1713,9 +1686,9 @@
     "category": "mutfak",
     "scope": "international",
     "setType": "curated",
-    "answers": 139,
+    "answers": 141,
     "discovered": {
-     "validated": 139,
+     "validated": 141,
      "uncertain": 0,
      "rejected": 0,
      "deferred": 0
@@ -1724,9 +1697,9 @@
     "reference": null,
     "noEvidence": 0,
     "tiers": {
-     "1": 3,
+     "1": 4,
      "2": 30,
-     "3": 104,
+     "3": 105,
      "4": 2,
      "5": 0,
      "6": 0
@@ -1737,9 +1710,9 @@
     "category": "mutfak",
     "scope": "international",
     "setType": "curated",
-    "answers": 154,
+    "answers": 157,
     "discovered": {
-     "validated": 155,
+     "validated": 157,
      "uncertain": 1,
      "rejected": 4,
      "deferred": 0
@@ -1748,14 +1721,14 @@
     "reference": null,
     "noEvidence": 0,
     "tiers": {
-     "1": 5,
-     "2": 85,
+     "1": 6,
+     "2": 87,
      "3": 63,
      "4": 1,
      "5": 0,
      "6": 0
     },
-    "pending": 2
+    "pending": 1
    },
    "mutfak-kahve": {
     "category": "mutfak",
@@ -1785,9 +1758,9 @@
     "category": "mutfak",
     "scope": "international",
     "setType": "curated",
-    "answers": 202,
+    "answers": 206,
     "discovered": {
-     "validated": 203,
+     "validated": 207,
      "uncertain": 0,
      "rejected": 32,
      "deferred": 0
@@ -1796,10 +1769,10 @@
     "reference": null,
     "noEvidence": 0,
     "tiers": {
-     "1": 10,
-     "2": 94,
+     "1": 11,
+     "2": 96,
      "3": 75,
-     "4": 23,
+     "4": 24,
      "5": 0,
      "6": 0
     },
@@ -1976,17 +1949,14 @@
     },
     "noEvidence": 0,
     "tiers": {
-     "1": 51,
-     "2": 0,
-     "3": 0,
+     "1": 10,
+     "2": 40,
+     "3": 1,
      "4": 0,
      "5": 0,
      "6": 0
     },
-    "pending": 123,
-    "rarityReview": "flat-estimate",
-    "dominantTier": 1,
-    "dominantShare": 1
+    "pending": 123
    },
    "dunya-asya-ulke": {
     "category": "dunya",
@@ -2016,17 +1986,14 @@
     },
     "noEvidence": 0,
     "tiers": {
-     "1": 45,
-     "2": 5,
+     "1": 39,
+     "2": 11,
      "3": 0,
      "4": 0,
      "5": 0,
      "6": 0
     },
-    "pending": 4,
-    "rarityReview": "flat-estimate",
-    "dominantTier": 1,
-    "dominantShare": 0.9
+    "pending": 4
    },
    "dunya-afrika-ulke": {
     "category": "dunya",
@@ -2058,17 +2025,14 @@
     },
     "noEvidence": 0,
     "tiers": {
-     "1": 54,
-     "2": 0,
+     "1": 44,
+     "2": 10,
      "3": 0,
      "4": 0,
      "5": 0,
      "6": 0
     },
-    "pending": 6,
-    "rarityReview": "flat-estimate",
-    "dominantTier": 1,
-    "dominantShare": 1
+    "pending": 6
    },
    "dunya-harika": {
     "category": "dunya",
@@ -2177,52 +2141,16 @@
   },
   "rarityReview": [
    {
-    "id": "spor-ucl-kulup",
-    "rarityReview": "flat-estimate",
-    "dominantTier": 1,
-    "dominantShare": 1
-   },
-   {
     "id": "spor-dk-ulke",
     "rarityReview": "flat-estimate",
     "dominantTier": 1,
-    "dominantShare": 0.99
-   },
-   {
-    "id": "spor-avrupa-kulup",
-    "rarityReview": "flat-estimate",
-    "dominantTier": 1,
-    "dominantShare": 0.98
-   },
-   {
-    "id": "spor-nba-takim",
-    "rarityReview": "flat-estimate",
-    "dominantTier": 1,
-    "dominantShare": 0.97
-   },
-   {
-    "id": "spor-ballon-dor",
-    "rarityReview": "flat-estimate",
-    "dominantTier": 2,
-    "dominantShare": 0.94
-   },
-   {
-    "id": "sin-pixar",
-    "rarityReview": "flat-estimate",
-    "dominantTier": 3,
-    "dominantShare": 0.9
-   },
-   {
-    "id": "sin-anime",
-    "rarityReview": "flat-estimate",
-    "dominantTier": 3,
-    "dominantShare": 0.9
+    "dominantShare": 0.93
    },
    {
     "id": "oyun-lol",
     "rarityReview": "flat-estimate",
     "dominantTier": 3,
-    "dominantShare": 1
+    "dominantShare": 0.98
    },
    {
     "id": "oyun-valorant",
@@ -2234,49 +2162,6735 @@
     "id": "oyun-minecraft",
     "rarityReview": "flat-estimate",
     "dominantTier": 3,
-    "dominantShare": 1
+    "dominantShare": 0.99
    },
    {
     "id": "oyun-gta",
     "rarityReview": "flat-estimate",
     "dominantTier": 3,
     "dominantShare": 0.96
+   }
+  ],
+  "context": {
+   "version": "6A.1-1",
+   "questions": {
+    "spor-ucl-kulup": {
+     "kind": "team",
+     "retrievedAt": "2026-12-20",
+     "signals": [
+      "basic",
+      "seasonsWon"
+     ]
+    },
+    "spor-dk-ulke": {
+     "kind": "state",
+     "retrievedAt": "2026-12-20",
+     "signals": [
+      "basic"
+     ]
+    },
+    "spor-avrupa-kulup": {
+     "kind": "team",
+     "retrievedAt": "2026-12-20",
+     "signals": [
+      "basic",
+      "seasonsWon"
+     ]
+    },
+    "spor-nba-takim": {
+     "kind": "team",
+     "retrievedAt": "2026-12-20",
+     "signals": [
+      "basic",
+      "seasonsWon"
+     ]
+    },
+    "spor-ballon-dor": {
+     "kind": "player",
+     "retrievedAt": "2026-12-20",
+     "signals": [
+      "basic",
+      "awards"
+     ]
+    },
+    "sin-pixar": {
+     "kind": "work",
+     "retrievedAt": "2026-12-20",
+     "signals": [
+      "basic"
+     ]
+    },
+    "sin-anime": {
+     "kind": "work",
+     "retrievedAt": "2026-12-20",
+     "signals": [
+      "basic"
+     ]
+    },
+    "oyun-lol": {
+     "kind": "character",
+     "retrievedAt": "2026-12-20",
+     "signals": [
+      "basic"
+     ]
+    },
+    "oyun-valorant": {
+     "kind": "character",
+     "retrievedAt": "2026-12-20",
+     "signals": [
+      "basic"
+     ]
+    },
+    "oyun-minecraft": {
+     "kind": "character",
+     "retrievedAt": "2026-12-20",
+     "signals": [
+      "basic"
+     ]
+    },
+    "oyun-gta": {
+     "kind": "character",
+     "retrievedAt": "2026-12-20",
+     "signals": [
+      "basic"
+     ]
+    },
+    "oyun-pokemon": {
+     "kind": "character",
+     "retrievedAt": "2026-12-20",
+     "signals": [
+      "basic"
+     ]
+    },
+    "dij-tr-youtuber": {
+     "kind": "creator-tr",
+     "retrievedAt": "2026-12-20",
+     "signals": [
+      "basic",
+      "followers"
+     ]
+    },
+    "dij-yayinci": {
+     "kind": "creator",
+     "retrievedAt": "2026-12-20",
+     "signals": [
+      "basic"
+     ]
+    },
+    "dunya-avrupa-baskent": {
+     "kind": "state",
+     "retrievedAt": "2026-12-20",
+     "signals": [
+      "basic"
+     ]
+    },
+    "dunya-asya-ulke": {
+     "kind": "state",
+     "retrievedAt": "2026-12-20",
+     "signals": [
+      "basic"
+     ]
+    },
+    "dunya-afrika-ulke": {
+     "kind": "state",
+     "retrievedAt": "2026-12-20",
+     "signals": [
+      "basic"
+     ]
+    }
+   }
+  },
+  "unsuitableForRotation": [
+   {
+    "id": "spor-dk-ulke",
+    "suitable": false,
+    "reason": "flat-estimate",
+    "dominantTier": 1,
+    "dominantShare": 0.93
    },
    {
-    "id": "oyun-pokemon",
-    "rarityReview": "flat-estimate",
+    "id": "oyun-lol",
+    "suitable": false,
+    "reason": "flat-estimate",
     "dominantTier": 3,
     "dominantShare": 0.98
    },
    {
-    "id": "dij-tr-youtuber",
-    "rarityReview": "flat-estimate",
+    "id": "oyun-valorant",
+    "suitable": false,
+    "reason": "flat-estimate",
     "dominantTier": 3,
-    "dominantShare": 0.95
-   },
-   {
-    "id": "dij-yayinci",
-    "rarityReview": "flat-estimate",
-    "dominantTier": 3,
-    "dominantShare": 0.91
-   },
-   {
-    "id": "dunya-avrupa-baskent",
-    "rarityReview": "flat-estimate",
-    "dominantTier": 1,
     "dominantShare": 1
    },
    {
-    "id": "dunya-asya-ulke",
-    "rarityReview": "flat-estimate",
-    "dominantTier": 1,
-    "dominantShare": 0.9
+    "id": "oyun-minecraft",
+    "suitable": false,
+    "reason": "flat-estimate",
+    "dominantTier": 3,
+    "dominantShare": 0.99
    },
    {
-    "id": "dunya-afrika-ulke",
-    "rarityReview": "flat-estimate",
-    "dominantTier": 1,
-    "dominantShare": 1
+    "id": "oyun-gta",
+    "suitable": false,
+    "reason": "flat-estimate",
+    "dominantTier": 3,
+    "dominantShare": 0.96
+   }
+  ],
+  "ambiguityHints": [
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Jordan",
+    "answers": [
+     "Michael Jordan",
+     "DeAndre Jordan",
+     "Jerome Jordan",
+     "Jordan Adams",
+     "Jordan Clarkson",
+     "Jordan Farmar",
+     "Jordan Hill",
+     "Jordan Loyd",
+     "Jordan McRae",
+     "Jordan Mickey",
+     "Jordan Poole"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Davis",
+    "answers": [
+     "Anthony Davis",
+     "Antonio Davis",
+     "Baron Davis",
+     "Ed Davis",
+     "Glen Davis",
+     "Paul Davis",
+     "Ricky Davis"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Sabonis",
+    "answers": [
+     "Arvydas Sabonis",
+     "Domantas Sabonis"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Wallace",
+    "answers": [
+     "Ben Wallace",
+     "Rasheed Wallace",
+     "Gerald Wallace",
+     "Tyrone Wallace"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Russell",
+    "answers": [
+     "Bill Russell",
+     "Russell Westbrook",
+     "D'Angelo Russell"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Anthony",
+    "answers": [
+     "Anthony Davis",
+     "Carmelo Anthony",
+     "Anthony Bennett",
+     "Anthony Brown",
+     "Anthony Edwards",
+     "Anthony Mason",
+     "Anthony Morrow",
+     "Anthony Parker",
+     "Joel Anthony",
+     "Spud Webb"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Charles",
+    "answers": [
+     "Charles Barkley",
+     "Charles Smith"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Paul",
+    "answers": [
+     "Chris Paul",
+     "Paul George",
+     "Paul Pierce",
+     "Brandon Paul",
+     "Paul Arizin",
+     "Paul Davis",
+     "Paul Millsap",
+     "Paul Silas"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Robinson",
+    "answers": [
+     "David Robinson",
+     "Nate Robinson",
+     "Glenn Robinson III",
+     "Jerome Robinson",
+     "Thomas Robinson"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Williams",
+    "answers": [
+     "Deron Williams",
+     "Buck Williams",
+     "Derrick Williams",
+     "Jalen Williams",
+     "Jason Williams",
+     "Jawad Williams",
+     "Lou Williams",
+     "Marcus Williams",
+     "Michael Carter-Williams",
+     "Mo Williams",
+     "Pete Williams",
+     "Sam Williams",
+     "Sean Williams",
+     "Shawne Williams",
+     "Shelden Williams",
+     "Terrence Williams"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Rose",
+    "answers": [
+     "Derrick Rose",
+     "Jalen Rose"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Rivers",
+    "answers": [
+     "Doc Rivers",
+     "Austin Rivers"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Wilkins",
+    "answers": [
+     "Dominique Wilkins",
+     "Jeff Wilkins"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Mitchell",
+    "answers": [
+     "Donovan Mitchell",
+     "Mitch McGary",
+     "Mitchell Creek"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Green",
+    "answers": [
+     "Draymond Green",
+     "A. C. Green",
+     "Danny Green",
+     "Erick Green",
+     "Gerald Green",
+     "Jalen Green",
+     "Jeff Green"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Howard",
+    "answers": [
+     "Dwight Howard",
+     "Josh Howard"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Wade",
+    "answers": [
+     "Dwyane Wade",
+     "Wade Baldwin IV"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Okafor",
+    "answers": [
+     "Emeka Okafor",
+     "Jahlil Okafor"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Payton",
+    "answers": [
+     "Gary Payton",
+     "Elfrid Payton"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Dragić",
+    "answers": [
+     "Goran Dragić",
+     "Zoran Dragić"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Hill",
+    "answers": [
+     "Grant Hill",
+     "George Hill",
+     "Jordan Hill",
+     "Solomon Hill"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Thomas",
+    "answers": [
+     "Isiah Thomas",
+     "Isaiah Thomas",
+     "Lance Thomas",
+     "Malcolm Thomas",
+     "Thomas Robinson",
+     "Tom Chambers"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Brown",
+    "answers": [
+     "Jaylen Brown",
+     "Anthony Brown",
+     "Bobby Brown",
+     "Dee Brown",
+     "Derrick Brown",
+     "Kwame Brown",
+     "Lorenzo Brown",
+     "Markel Brown",
+     "Shannon Brown",
+     "Sterling Brown"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Lucas",
+    "answers": [
+     "Jerry Lucas",
+     "John Lucas II",
+     "Kalin Lucas",
+     "Lucas Nogueira"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "West",
+    "answers": [
+     "Jerry West",
+     "David West",
+     "Delonte West"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Butler",
+    "answers": [
+     "Jimmy Butler",
+     "Caron Butler",
+     "Rasual Butler"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Noah",
+    "answers": [
+     "Joakim Noah",
+     "Noah Vonleh"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Johnson",
+    "answers": [
+     "Joe Johnson",
+     "Magic Johnson",
+     "Amir Johnson",
+     "Avery Johnson",
+     "Cameron Johnson",
+     "Dennis Johnson",
+     "JaJuan Johnson",
+     "James Johnson",
+     "Kevin Johnson",
+     "Larry Johnson",
+     "Nick Johnson",
+     "Stanley Johnson",
+     "Tyler Johnson",
+     "Wesley Johnson"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Holiday",
+    "answers": [
+     "Jrue Holiday",
+     "Aaron Holiday",
+     "Justin Holiday"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Malone",
+    "answers": [
+     "Karl Malone",
+     "Moses Malone",
+     "Michael Malone"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Leonard",
+    "answers": [
+     "Kawhi Leonard",
+     "Meyers Leonard"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Garnett",
+    "answers": [
+     "Kevin Garnett",
+     "Bill Garnett"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Thompson",
+    "answers": [
+     "Klay Thompson",
+     "Amen Thompson",
+     "Billy Thompson",
+     "David Thompson",
+     "Hollis Thompson",
+     "Jason Thompson",
+     "Tristan Thompson"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "James",
+    "answers": [
+     "James Harden",
+     "James Worthy",
+     "LeBron James",
+     "Bronny James",
+     "James Anderson",
+     "James Earl Ray",
+     "James Ennis",
+     "James Johnson",
+     "James Jones",
+     "James Michael McAdoo",
+     "James Webb III",
+     "James White",
+     "James Young",
+     "Mike James"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Ball",
+    "answers": [
+     "Lonzo Ball",
+     "LaMelo Ball"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Magic",
+    "answers": [
+     "Luka Dončić",
+     "Magic Johnson"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Gasol",
+    "answers": [
+     "Marc Gasol",
+     "Pau Gasol"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Robertson",
+    "answers": [
+     "Oscar Robertson",
+     "Alvin Robertson"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Ewing",
+    "answers": [
+     "Patrick Ewing",
+     "Daniel Ewing"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "George",
+    "answers": [
+     "George Mikan",
+     "Paul George",
+     "George Gervin",
+     "George Hill",
+     "George Karl"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Jackson",
+    "answers": [
+     "Phil Jackson",
+     "Darnell Jackson",
+     "Jaren Jackson Jr.",
+     "Jim Jackson",
+     "Mark Jackson",
+     "Reggie Jackson"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Allen",
+    "answers": [
+     "Allen Iverson",
+     "Ray Allen",
+     "Allen Crabbe",
+     "Grayson Allen",
+     "Jarrett Allen",
+     "Tony Allen"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Miller",
+    "answers": [
+     "Reggie Miller",
+     "Andre Miller",
+     "Brandon Miller",
+     "Mike Miller"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Hamilton",
+    "answers": [
+     "Richard Hamilton",
+     "Johnny Hamilton"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "O'Neal",
+    "answers": [
+     "Shaquille O'Neal",
+     "Jermaine O'Neal"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Curry",
+    "answers": [
+     "Stephen Curry",
+     "Eddy Curry",
+     "Seth Curry"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Parker",
+    "answers": [
+     "Tony Parker",
+     "Anthony Parker",
+     "Jabari Parker"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Chandler",
+    "answers": [
+     "Tyson Chandler",
+     "Chandler Parsons",
+     "Wilson Chandler"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Adetokunbo",
+    "answers": [
+     "Yannis Adetokunbo",
+     "Kostas Adetokunbo",
+     "Thanasis Adetokunbo"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Antetokounmpo",
+    "answers": [
+     "Yannis Adetokunbo",
+     "Kostas Adetokunbo",
+     "Thanasis Adetokunbo"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Brooks",
+    "answers": [
+     "Aaron Brooks",
+     "Michael Brooks",
+     "Scott Brooks"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Gordon",
+    "answers": [
+     "Aaron Gordon",
+     "Ben Gordon",
+     "Drew Gordon",
+     "Eric Gordon",
+     "Gordon Hayward"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Payne",
+    "answers": [
+     "Adreian Payne",
+     "Cameron Payne"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Smith",
+    "answers": [
+     "Adrian Smith",
+     "Charles Smith",
+     "Dennis Smith Jr.",
+     "Greg Smith",
+     "Ish Smith",
+     "J. R. Smith",
+     "Jason Smith",
+     "Josh Smith",
+     "Kenny Smith",
+     "Nolan Smith",
+     "Randy Smith",
+     "Russ Smith",
+     "Steve Smith"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Jefferson",
+    "answers": [
+     "Al Jefferson",
+     "Cory Jefferson",
+     "Richard Jefferson"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Anderson",
+    "answers": [
+     "Alan Anderson",
+     "Anderson Varejão",
+     "Derek Anderson",
+     "James Anderson",
+     "Justin Anderson",
+     "Kyle Anderson",
+     "Ryan Anderson"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Henderson",
+    "answers": [
+     "Alan Henderson",
+     "Gerald Henderson, Jr.",
+     "Scoot Henderson",
+     "Tom Henderson"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Adams",
+    "answers": [
+     "Alvan Adams",
+     "Jordan Adams",
+     "Steven Adams"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Toney",
+    "answers": [
+     "Andrew Toney",
+     "Toney Douglas"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Phillip",
+    "answers": [
+     "Andy Phillip",
+     "Phil Pressey"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Edwards",
+    "answers": [
+     "Anthony Edwards",
+     "Carsen Edwards",
+     "Corsley Edwards"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Mason",
+    "answers": [
+     "Anthony Mason",
+     "Desmond Mason",
+     "Frank Mason III",
+     "Mason Plumlee"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Reaves",
+    "answers": [
+     "Austin Reaves",
+     "Josh Reaves"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Bradley",
+    "answers": [
+     "Avery Bradley",
+     "Bill Bradley",
+     "Brad Stevens",
+     "Bradley Beal",
+     "Shawn Bradley"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Simmons",
+    "answers": [
+     "Ben Simmons",
+     "Bobby Simmons",
+     "Cedric Simmons"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "McAdoo",
+    "answers": [
+     "Bob McAdoo",
+     "James Michael McAdoo"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Jennings",
+    "answers": [
+     "Brandon Jennings",
+     "Keith Jennings"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Roberts",
+    "answers": [
+     "Brian Roberts",
+     "Lawrence Roberts"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Lopez",
+    "answers": [
+     "Brook Lopez",
+     "Raúl López",
+     "Robin Lopez"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Miles",
+    "answers": [
+     "C. J. Miles",
+     "Miles Bridges",
+     "Miles Plumlee"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Watson",
+    "answers": [
+     "C. J. Watson",
+     "Earl Watson"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Wilcox",
+    "answers": [
+     "C. J. Wilcox",
+     "Chris Wilcox"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Cunningham",
+    "answers": [
+     "Cade Cunningham",
+     "Dante Cunningham",
+     "Jared Cunningham"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Murphy",
+    "answers": [
+     "Calvin Murphy",
+     "Erik Murphy"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Landry",
+    "answers": [
+     "Carl Landry",
+     "Landry Fields",
+     "Landry Shamet"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Walker",
+    "answers": [
+     "Chet Walker",
+     "Kemba Walker",
+     "Walker Kessler"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Andersen",
+    "answers": [
+     "Chris Andersen",
+     "David Andersen"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Wright",
+    "answers": [
+     "Chris Wright",
+     "Delon Wright",
+     "Dorell Wright"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "White",
+    "answers": [
+     "Coby White",
+     "Derrick White",
+     "James White",
+     "Jo Jo White"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Zeller",
+    "answers": [
+     "Cody Zeller",
+     "Tyler Zeller"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Joseph",
+    "answers": [
+     "Cory Joseph",
+     "Joe Fulks"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Jones",
+    "answers": [
+     "Dahntay Jones",
+     "Derrick Jones Jr.",
+     "Edgar Jones",
+     "James Jones",
+     "K. C. Jones",
+     "Perry Jones",
+     "Sam Jones",
+     "Terrence Jones",
+     "Tyus Jones"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Ellis",
+    "answers": [
+     "Dale Ellis",
+     "Monta Ellis"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Washington",
+    "answers": [
+     "Darius Washington",
+     "Eric Washington"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Armstrong",
+    "answers": [
+     "Darrell Armstrong",
+     "Hilton Armstrong"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Collison",
+    "answers": [
+     "Darren Collison",
+     "Nick Collison"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Meyers",
+    "answers": [
+     "Dave Meyers",
+     "Meyers Leonard"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Harris",
+    "answers": [
+     "Devin Harris",
+     "Gary Harris",
+     "Joe Harris",
+     "Tobias Harris"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Nelson",
+    "answers": [
+     "Don Nelson",
+     "Jameer Nelson"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Powell",
+    "answers": [
+     "Dwight Powell",
+     "Josh Powell",
+     "Norman Powell"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Clark",
+    "answers": [
+     "Earl Clark",
+     "Ian Clark"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Monroe",
+    "answers": [
+     "Earl Monroe",
+     "Greg Monroe"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Terry",
+    "answers": [
+     "Emanuel Terry",
+     "Jason Terry",
+     "Terry Cummings",
+     "Terry Dischinger",
+     "Terry Rozier"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Turner",
+    "answers": [
+     "Evan Turner",
+     "Myles Turner"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Martín",
+    "answers": [
+     "Fernando Martín Espina",
+     "Jarell Martin",
+     "Kelan Martin",
+     "Kenyon Martin",
+     "Kevin Martin",
+     "Slater Martin"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Brian",
+    "answers": [
+     "Brian Roberts",
+     "Brian Scalabrine",
+     "Frank Brian"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Wagner",
+    "answers": [
+     "Franz Wagner",
+     "Moritz Wagner"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Karl",
+    "answers": [
+     "Karl Malone",
+     "Karl-Anthony Towns",
+     "George Karl"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Rodríguez",
+    "answers": [
+     "Greivis Vásquez",
+     "Sergio Rodríguez"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Greer",
+    "answers": [
+     "Hal Greer",
+     "Lynn Greer"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Barnes",
+    "answers": [
+     "Harrison Barnes",
+     "Matt Barnes",
+     "Scottie Barnes"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Grant",
+    "answers": [
+     "Grant Hill",
+     "Grant Jerrett",
+     "Horace Grant",
+     "Jerami Grant",
+     "Jerian Grant"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Austin",
+    "answers": [
+     "Austin Daye",
+     "Austin Reaves",
+     "Austin Rivers",
+     "Isaac Austin"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Sampson",
+    "answers": [
+     "JaKarr Sampson",
+     "Ralph Sampson"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Crawford",
+    "answers": [
+     "Jamal Crawford",
+     "Joe Crawford"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Ennis",
+    "answers": [
+     "James Ennis",
+     "Tyler Ennis"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Webb",
+    "answers": [
+     "James Webb III",
+     "Spud Webb"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Young",
+    "answers": [
+     "James Young",
+     "Nick Young",
+     "Thaddeus Young",
+     "Trae Young"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Harper",
+    "answers": [
+     "Jared Harper",
+     "Ron Harper"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Jack",
+    "answers": [
+     "Jack Sikma",
+     "Jarrett Jack"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Richardson",
+    "answers": [
+     "Jason Richardson",
+     "Josh Richardson"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Taylor",
+    "answers": [
+     "Jeffery Taylor",
+     "Tyshawn Taylor"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Alexander",
+    "answers": [
+     "Alex English",
+     "Joe Alexander",
+     "Kyle Alexander"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Drew",
+    "answers": [
+     "Drew Gooden",
+     "Drew Gordon",
+     "John Drew"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Hernangómez",
+    "answers": [
+     "Juancho Hernangómez",
+     "Willy Hernangómez"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Winslow",
+    "answers": [
+     "Justise Winslow",
+     "Ricky Winslow"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Langford",
+    "answers": [
+     "Keith Langford",
+     "Romeo Langford"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Porter",
+    "answers": [
+     "Kevin Porter Jr.",
+     "Otto Porter"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Willis",
+    "answers": [
+     "Willis Reed",
+     "Kevin Willis"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Patterson",
+    "answers": [
+     "Lamar Patterson",
+     "Patrick Patterson"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Beasley",
+    "answers": [
+     "Malik Beasley",
+     "Michael Beasley"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Hairston",
+    "answers": [
+     "Malik Hairston",
+     "P. J. Hairston"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Morris",
+    "answers": [
+     "Marcus Morris",
+     "Markieff Morris"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Plumlee",
+    "answers": [
+     "Mason Plumlee",
+     "Miles Plumlee"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Bridges",
+    "answers": [
+     "Mikal Bridges",
+     "Miles Bridges"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Scott",
+    "answers": [
+     "Mike Scott",
+     "Scott Brooks",
+     "Scott Skiles"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Archibald",
+    "answers": [
+     "Nate Archibald",
+     "Robert Archibald"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Cole",
+    "answers": [
+     "Cole Aldrich",
+     "Norris Cole"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Cook",
+    "answers": [
+     "Omar Cook",
+     "Tyler Cook"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Silas",
+    "answers": [
+     "Paul Silas",
+     "Stephen Silas"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Hardaway",
+    "answers": [
+     "Penny Hardaway",
+     "Tim Hardaway",
+     "Tim Hardaway, Jr."
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Baker",
+    "answers": [
+     "Ron Baker",
+     "Vin Baker"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Kelly",
+    "answers": [
+     "Kelly Olynyk",
+     "Kelly Oubre Jr.",
+     "Ryan Kelly"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Blake",
+    "answers": [
+     "Blake Griffin",
+     "Steve Blake"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Francis",
+    "answers": [
+     "Frank Kaminsky",
+     "Steve Francis"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Bill",
+    "answers": [
+     "Bill Russell",
+     "Bill Walton",
+     "Bill Bradley",
+     "Bill Garnett",
+     "Bill Laimbeer",
+     "Bill Sharman",
+     "Vasilis Spanulis"
+    ]
+   },
+   {
+    "questionId": "spor-nba-oyuncu",
+    "input": "Solomon",
+    "answers": [
+     "Solomon Hill",
+     "Willie Solomon"
+    ]
+   },
+   {
+    "questionId": "spor-f1-pilot",
+    "input": "Schumacher",
+    "answers": [
+     "Michael Schumacher",
+     "Mick Schumacher",
+     "Ralf Schumacher"
+    ]
+   },
+   {
+    "questionId": "spor-f1-pilot",
+    "input": "Senna",
+    "answers": [
+     "Ayrton Senna",
+     "Bruno Senna"
+    ]
+   },
+   {
+    "questionId": "spor-f1-pilot",
+    "input": "Hill",
+    "answers": [
+     "Damon Hill",
+     "Graham Hill",
+     "Phil Hill"
+    ]
+   },
+   {
+    "questionId": "spor-f1-pilot",
+    "input": "Fittipaldi",
+    "answers": [
+     "Emerson Fittipaldi",
+     "Christian Fittipaldi",
+     "Pietro Fittipaldi"
+    ]
+   },
+   {
+    "questionId": "spor-f1-pilot",
+    "input": "Villeneuve",
+    "answers": [
+     "Gilles Villeneuve",
+     "Jacques Villeneuve"
+    ]
+   },
+   {
+    "questionId": "spor-f1-pilot",
+    "input": "Brabham",
+    "answers": [
+     "Jack Brabham",
+     "David Brabham"
+    ]
+   },
+   {
+    "questionId": "spor-f1-pilot",
+    "input": "Verstappen",
+    "answers": [
+     "Jos Verstappen",
+     "Max Verstappen"
+    ]
+   },
+   {
+    "questionId": "spor-f1-pilot",
+    "input": "Nakajima",
+    "answers": [
+     "Kazuki Nakajima",
+     "Satoru Nakajima"
+    ]
+   },
+   {
+    "questionId": "spor-f1-pilot",
+    "input": "Rosberg",
+    "answers": [
+     "Keke Rosberg",
+     "Nico Rosberg"
+    ]
+   },
+   {
+    "questionId": "spor-f1-pilot",
+    "input": "Magnussen",
+    "answers": [
+     "Kevin Magnussen",
+     "Jan Magnussen"
+    ]
+   },
+   {
+    "questionId": "spor-f1-pilot",
+    "input": "Piquet",
+    "answers": [
+     "Nelson Piquet",
+     "Nelson Piquet Jr."
+    ]
+   },
+   {
+    "questionId": "spor-f1-pilot",
+    "input": "Bernard",
+    "answers": [
+     "Bernie Ecclestone",
+     "Bernard de Dryver",
+     "Éric Bernard"
+    ]
+   },
+   {
+    "questionId": "spor-f1-pilot",
+    "input": "Palmer",
+    "answers": [
+     "Jolyon Palmer",
+     "Jonathan Palmer"
+    ]
+   },
+   {
+    "questionId": "spor-f1-sampiyon",
+    "input": "Hill",
+    "answers": [
+     "Damon Hill",
+     "Graham Hill",
+     "Phil Hill"
+    ]
+   },
+   {
+    "questionId": "spor-f1-sampiyon",
+    "input": "Rosberg",
+    "answers": [
+     "Keke Rosberg",
+     "Nico Rosberg"
+    ]
+   },
+   {
+    "questionId": "spor-ballon-dor",
+    "input": "Ferreira",
+    "answers": [
+     "Eusébio",
+     "Rivaldo"
+    ]
+   },
+   {
+    "questionId": "spor-grand-slam",
+    "input": "Murray",
+    "answers": [
+     "Andy Murray",
+     "Robert Lindley Murray"
+    ]
+   },
+   {
+    "questionId": "spor-grand-slam",
+    "input": "Bartoli",
+    "answers": [
+     "Andy Murray",
+     "Marion Bartoli"
+    ]
+   },
+   {
+    "questionId": "spor-grand-slam",
+    "input": "Cooper",
+    "answers": [
+     "Charlotte Cooper",
+     "Ashley Cooper"
+    ]
+   },
+   {
+    "questionId": "spor-grand-slam",
+    "input": "Budge",
+    "answers": [
+     "Don Budge",
+     "Budge Patty"
+    ]
+   },
+   {
+    "questionId": "spor-grand-slam",
+    "input": "Williams",
+    "answers": [
+     "Serena Williams",
+     "Venus Williams",
+     "R. Norris Williams"
+    ]
+   },
+   {
+    "questionId": "spor-grand-slam",
+    "input": "Wood",
+    "answers": [
+     "Arthur O'Hara Wood",
+     "Pat O'Hara Wood",
+     "Sidney Wood"
+    ]
+   },
+   {
+    "questionId": "spor-grand-slam",
+    "input": "Bowrey",
+    "answers": [
+     "Bill Bowrey",
+     "Lesley Turner Bowrey"
+    ]
+   },
+   {
+    "questionId": "spor-grand-slam",
+    "input": "Parker",
+    "answers": [
+     "Ernie Parker",
+     "Frank Parker"
+    ]
+   },
+   {
+    "questionId": "spor-grand-slam",
+    "input": "Rice",
+    "answers": [
+     "Horace Rice",
+     "Rice Gemmell"
+    ]
+   },
+   {
+    "questionId": "spor-grand-slam",
+    "input": "Anderson",
+    "answers": [
+     "James Anderson",
+     "Mal Anderson"
+    ]
+   },
+   {
+    "questionId": "spor-grand-slam",
+    "input": "Doherty",
+    "answers": [
+     "Laurence Doherty",
+     "Reginald Doherty"
+    ]
+   },
+   {
+    "questionId": "spor-grand-slam",
+    "input": "Petra",
+    "answers": [
+     "Petra Kvitová",
+     "Yvon Petra"
+    ]
+   },
+   {
+    "questionId": "spor-kis-sporu",
+    "input": "cross-country skiing",
+    "answers": [
+     "Kayaklı koşu",
+     "Kır kayağı"
+    ]
+   },
+   {
+    "questionId": "sin-pixar",
+    "input": "Monsters",
+    "answers": [
+     "Sevimli Canavarlar",
+     "Sevimli Canavarlar Üniversitesi"
+    ]
+   },
+   {
+    "questionId": "sin-oscar-oyuncu",
+    "input": "Fonda",
+    "answers": [
+     "Jane Fonda",
+     "Henry Fonda"
+    ]
+   },
+   {
+    "questionId": "sin-oscar-oyuncu",
+    "input": "Smith",
+    "answers": [
+     "Maggie Smith",
+     "Will Smith"
+    ]
+   },
+   {
+    "questionId": "sin-oscar-oyuncu",
+    "input": "Sánchez",
+    "answers": [
+     "Penélope Cruz",
+     "Benicio del Toro"
+    ]
+   },
+   {
+    "questionId": "sin-oscar-oyuncu",
+    "input": "Huston",
+    "answers": [
+     "Anjelica Huston",
+     "Walter Huston"
+    ]
+   },
+   {
+    "questionId": "sin-oscar-oyuncu",
+    "input": "Davis",
+    "answers": [
+     "Bette Davis",
+     "Geena Davis",
+     "Viola Davis"
+    ]
+   },
+   {
+    "questionId": "sin-oscar-oyuncu",
+    "input": "Jones",
+    "answers": [
+     "Catherine Zeta-Jones",
+     "Shirley Jones",
+     "Tommy Lee Jones",
+     "Jennifer Jones"
+    ]
+   },
+   {
+    "questionId": "sin-oscar-oyuncu",
+    "input": "Cooper",
+    "answers": [
+     "Chris Cooper",
+     "Gary Cooper"
+    ]
+   },
+   {
+    "questionId": "sin-oscar-oyuncu",
+    "input": "Hoffman",
+    "answers": [
+     "Dustin Hoffman",
+     "Philip Seymour Hoffman"
+    ]
+   },
+   {
+    "questionId": "sin-oscar-oyuncu",
+    "input": "Hunt",
+    "answers": [
+     "Helen Hunt",
+     "Linda Hunt"
+    ]
+   },
+   {
+    "questionId": "sin-oscar-oyuncu",
+    "input": "Hunter",
+    "answers": [
+     "Holly Hunter",
+     "Kim Hunter"
+    ]
+   },
+   {
+    "questionId": "sin-oscar-oyuncu",
+    "input": "Hepburn",
+    "answers": [
+     "Katharine Hepburn",
+     "Audrey Hepburn"
+    ]
+   },
+   {
+    "questionId": "sin-oscar-oyuncu",
+    "input": "Douglas",
+    "answers": [
+     "Michael Douglas",
+     "Melvyn Douglas"
+    ]
+   },
+   {
+    "questionId": "sin-oscar-oyuncu",
+    "input": "Spencer",
+    "answers": [
+     "Octavia Spencer",
+     "Spencer Tracy"
+    ]
+   },
+   {
+    "questionId": "sin-oscar-oyuncu",
+    "input": "Colman",
+    "answers": [
+     "Olivia Colman",
+     "Ronald Colman"
+    ]
+   },
+   {
+    "questionId": "sin-oscar-oyuncu",
+    "input": "Baxter",
+    "answers": [
+     "Anne Baxter",
+     "Warner Baxter"
+    ]
+   },
+   {
+    "questionId": "sin-oscar-oyuncu",
+    "input": "Crawford",
+    "answers": [
+     "Broderick Crawford",
+     "Joan Crawford"
+    ]
+   },
+   {
+    "questionId": "sin-oscar-oyuncu",
+    "input": "Coburn",
+    "answers": [
+     "Charles Coburn",
+     "James Coburn"
+    ]
+   },
+   {
+    "questionId": "sin-oscar-oyuncu",
+    "input": "Barrymore",
+    "answers": [
+     "Ethel Barrymore",
+     "Lionel Barrymore"
+    ]
+   },
+   {
+    "questionId": "sin-oscar-oyuncu",
+    "input": "Young",
+    "answers": [
+     "Gig Young",
+     "Loretta Young"
+    ]
+   },
+   {
+    "questionId": "sin-oscar-oyuncu",
+    "input": "Russell",
+    "answers": [
+     "Russell Crowe",
+     "Harold Russell"
+    ]
+   },
+   {
+    "questionId": "sin-oscar-oyuncu",
+    "input": "Olivier",
+    "answers": [
+     "Laurence Olivier",
+     "Vivien Leigh"
+    ]
+   },
+   {
+    "questionId": "sin-marvel",
+    "input": "Adam",
+    "answers": [
+     "Adam Warlock",
+     "Alev Adam",
+     "Kum Adam",
+     "Molekül Adam"
+    ]
+   },
+   {
+    "questionId": "sin-marvel",
+    "input": "Iron",
+    "answers": [
+     "Iron Fist",
+     "Iron Monger",
+     "Demir Adam 2020"
+    ]
+   },
+   {
+    "questionId": "sin-marvel",
+    "input": "Captain",
+    "answers": [
+     "Captain Britain",
+     "Captain Marvel"
+    ]
+   },
+   {
+    "questionId": "sin-marvel",
+    "input": "Spider",
+    "answers": [
+     "Spider-Man 2099",
+     "Mayday Parker",
+     "Örümcek Kadın",
+     "Scarlet Spider",
+     "Spider-Man Noir"
+    ]
+   },
+   {
+    "questionId": "sin-marvel",
+    "input": "Baron",
+    "answers": [
+     "Baron Mordo",
+     "Baron Strucker"
+    ]
+   },
+   {
+    "questionId": "sin-marvel",
+    "input": "Parker",
+    "answers": [
+     "Ben Parker",
+     "May Parker",
+     "Kaine",
+     "Mayday Parker"
+    ]
+   },
+   {
+    "questionId": "sin-marvel",
+    "input": "Black",
+    "answers": [
+     "Black Bolt",
+     "Black Widow",
+     "Kara Kedi",
+     "Kara Panter",
+     "Black Knight"
+    ]
+   },
+   {
+    "questionId": "sin-marvel",
+    "input": "Summers",
+    "answers": [
+     "Cyclops",
+     "Rachel Summers"
+    ]
+   },
+   {
+    "questionId": "sin-marvel",
+    "input": "Scott",
+    "answers": [
+     "Cyclops",
+     "Ant-Man"
+    ]
+   },
+   {
+    "questionId": "sin-marvel",
+    "input": "Doktor",
+    "answers": [
+     "Doktor Doom",
+     "Doktor Octopus",
+     "Doktor Strange"
+    ]
+   },
+   {
+    "questionId": "sin-marvel",
+    "input": "Doctor",
+    "answers": [
+     "Doktor Doom",
+     "Doktor Octopus",
+     "Doktor Strange"
+    ]
+   },
+   {
+    "questionId": "sin-marvel",
+    "input": "Strange",
+    "answers": [
+     "Doktor Strange",
+     "Clea Strange"
+    ]
+   },
+   {
+    "questionId": "sin-marvel",
+    "input": "Kadın",
+    "answers": [
+     "Görünmez Kadın",
+     "Örümcek Kadın"
+    ]
+   },
+   {
+    "questionId": "sin-marvel",
+    "input": "Goblin",
+    "answers": [
+     "Green Goblin",
+     "New Goblin"
+    ]
+   },
+   {
+    "questionId": "sin-marvel",
+    "input": "Silver",
+    "answers": [
+     "Gümüş Sörfçü",
+     "Silver Sable",
+     "Silver Samurai"
+    ]
+   },
+   {
+    "questionId": "sin-marvel",
+    "input": "Stacy",
+    "answers": [
+     "Gwen Stacy",
+     "George Stacy"
+    ]
+   },
+   {
+    "questionId": "sin-marvel",
+    "input": "Stark",
+    "answers": [
+     "Howard Stark",
+     "Maria Stark"
+    ]
+   },
+   {
+    "questionId": "sin-marvel",
+    "input": "Howard",
+    "answers": [
+     "Howard Stark",
+     "Howard the Duck"
+    ]
+   },
+   {
+    "questionId": "sin-marvel",
+    "input": "Jameson",
+    "answers": [
+     "J. Jonah Jameson",
+     "John Jameson"
+    ]
+   },
+   {
+    "questionId": "sin-marvel",
+    "input": "Kara",
+    "answers": [
+     "Kara Kedi",
+     "Kara Panter"
+    ]
+   },
+   {
+    "questionId": "sin-marvel",
+    "input": "Scarlet",
+    "answers": [
+     "Kızıl Cadı",
+     "Scarlet Spider"
+    ]
+   },
+   {
+    "questionId": "sin-marvel",
+    "input": "Maria",
+    "answers": [
+     "Maria Hill",
+     "Maria Stark"
+    ]
+   },
+   {
+    "questionId": "sin-marvel",
+    "input": "Mary",
+    "answers": [
+     "Mary Jane Watson",
+     "Typhoid Mary"
+    ]
+   },
+   {
+    "questionId": "sin-marvel",
+    "input": "Mister",
+    "answers": [
+     "Mister Fantastic",
+     "Mister Hyde",
+     "Mister Negative",
+     "Mister Sinister"
+    ]
+   },
+   {
+    "questionId": "sin-marvel",
+    "input": "Knight",
+    "answers": [
+     "Moon Knight",
+     "Black Knight",
+     "Misty Knight",
+     "Uzay Şövalyesi Rom"
+    ]
+   },
+   {
+    "questionId": "sin-marvel",
+    "input": "Marvel",
+    "answers": [
+     "Ms. Marvel",
+     "Captain Marvel"
+    ]
+   },
+   {
+    "questionId": "sin-marvel",
+    "input": "Osborn",
+    "answers": [
+     "New Goblin",
+     "Norman Osborn"
+    ]
+   },
+   {
+    "questionId": "sin-marvel",
+    "input": "Carter",
+    "answers": [
+     "Peggy Carter",
+     "Sharon Carter"
+    ]
+   },
+   {
+    "questionId": "sin-marvel",
+    "input": "Ross",
+    "answers": [
+     "Thunderbolt Ross",
+     "Betty Ross"
+    ]
+   },
+   {
+    "questionId": "sin-marvel",
+    "input": "Smythe",
+    "answers": [
+     "Alistair Smythe",
+     "Spencer Smythe"
+    ]
+   },
+   {
+    "questionId": "sin-marvel",
+    "input": "Lang",
+    "answers": [
+     "Ant-Man",
+     "Cassie Lang"
+    ]
+   },
+   {
+    "questionId": "sin-marvel",
+    "input": "Betty",
+    "answers": [
+     "Betty Brant",
+     "Betty Ross"
+    ]
+   },
+   {
+    "questionId": "sin-marvel",
+    "input": "Cassandra",
+    "answers": [
+     "Cassandra Nova",
+     "Cassie Lang"
+    ]
+   },
+   {
+    "questionId": "sin-marvel",
+    "input": "Jessica",
+    "answers": [
+     "Jessica Drew",
+     "Jessica Jones"
+    ]
+   },
+   {
+    "questionId": "sin-dc",
+    "input": "White",
+    "answers": [
+     "Joker",
+     "Perry White"
+    ]
+   },
+   {
+    "questionId": "sin-dc",
+    "input": "Wonder",
+    "answers": [
+     "Wonder Woman",
+     "Wonder Girl"
+    ]
+   },
+   {
+    "questionId": "sin-dc",
+    "input": "Gordon",
+    "answers": [
+     "Barbara Gordon",
+     "James Gordon"
+    ]
+   },
+   {
+    "questionId": "sin-dc",
+    "input": "Allen",
+    "answers": [
+     "Barry Allen",
+     "Bart Allen"
+    ]
+   },
+   {
+    "questionId": "sin-dc",
+    "input": "Black",
+    "answers": [
+     "Black Canary",
+     "Black Adam",
+     "Black Lightning",
+     "Black Manta",
+     "Kara Maske"
+    ]
+   },
+   {
+    "questionId": "sin-dc",
+    "input": "Shazam",
+    "answers": [
+     "Captain Marvel",
+     "Wizard Shazam"
+    ]
+   },
+   {
+    "questionId": "sin-dc",
+    "input": "Marvel",
+    "answers": [
+     "Captain Marvel",
+     "Captain Marvel Jr.",
+     "Mary Marvel"
+    ]
+   },
+   {
+    "questionId": "sin-dc",
+    "input": "Captain",
+    "answers": [
+     "Captain Marvel",
+     "Captain Atom",
+     "Captain Boomerang",
+     "Captain Cold",
+     "Captain Marvel Jr."
+    ]
+   },
+   {
+    "questionId": "sin-dc",
+    "input": "Harvey",
+    "answers": [
+     "İki Yüz",
+     "Harvey Bullock"
+    ]
+   },
+   {
+    "questionId": "sin-dc",
+    "input": "John",
+    "answers": [
+     "John Constantine",
+     "John Stewart"
+    ]
+   },
+   {
+    "questionId": "sin-dc",
+    "input": "Killer",
+    "answers": [
+     "Killer Croc",
+     "Killer Frost",
+     "Killer Moth"
+    ]
+   },
+   {
+    "questionId": "sin-dc",
+    "input": "Strange",
+    "answers": [
+     "Adam Strange",
+     "Hugo Strange"
+    ]
+   },
+   {
+    "questionId": "sin-dc",
+    "input": "Adam",
+    "answers": [
+     "Adam Strange",
+     "Black Adam"
+    ]
+   },
+   {
+    "questionId": "sin-dc",
+    "input": "Kent",
+    "answers": [
+     "Clark Kent",
+     "Conner Kent"
+    ]
+   },
+   {
+    "questionId": "sin-dc",
+    "input": "King",
+    "answers": [
+     "Clock King",
+     "King Shark"
+    ]
+   },
+   {
+    "questionId": "sin-dc",
+    "input": "Wayne",
+    "answers": [
+     "Damian Wayne",
+     "Martha Wayne",
+     "Thomas Wayne"
+    ]
+   },
+   {
+    "questionId": "sin-dc",
+    "input": "Doctor",
+    "answers": [
+     "Doctor Fate",
+     "Doctor Sivana"
+    ]
+   },
+   {
+    "questionId": "sin-dc",
+    "input": "West",
+    "answers": [
+     "Iris West",
+     "Wally West",
+     "Wally West II"
+    ]
+   },
+   {
+    "questionId": "sin-dc",
+    "input": "Mister",
+    "answers": [
+     "Mister Mxyzptlk",
+     "Mister Terrific"
+    ]
+   },
+   {
+    "questionId": "sin-dc",
+    "input": "Girl",
+    "answers": [
+     "Power Girl",
+     "Wonder Girl"
+    ]
+   },
+   {
+    "questionId": "sin-dc",
+    "input": "Wally",
+    "answers": [
+     "Wally West",
+     "Wally West II"
+    ]
+   },
+   {
+    "questionId": "sin-harry-potter",
+    "input": "Dumbledore",
+    "answers": [
+     "Albus Dumbledore",
+     "Aberforth Dumbledore",
+     "Ariana Dumbledore",
+     "Kendra Dumbledore",
+     "Percival Dumbledore"
+    ]
+   },
+   {
+    "questionId": "sin-harry-potter",
+    "input": "Albus",
+    "answers": [
+     "Albus Dumbledore",
+     "Albus Severus Potter"
+    ]
+   },
+   {
+    "questionId": "sin-harry-potter",
+    "input": "Malfoy",
+    "answers": [
+     "Draco Malfoy",
+     "Lucius Malfoy",
+     "Abraxas Malfoy",
+     "Narcissa Malfoy",
+     "Scorpius Malfoy"
+    ]
+   },
+   {
+    "questionId": "sin-harry-potter",
+    "input": "Potter",
+    "answers": [
+     "Harry Potter",
+     "Albus Severus Potter",
+     "Ginny Weasley",
+     "James Potter",
+     "Lily Luna Potter",
+     "Lily Potter",
+     "James Sirius Potter"
+    ]
+   },
+   {
+    "questionId": "sin-harry-potter",
+    "input": "Gaunt",
+    "answers": [
+     "Lord Voldemort",
+     "Merope Gaunt",
+     "Morfin Gaunt"
+    ]
+   },
+   {
+    "questionId": "sin-harry-potter",
+    "input": "Riddle",
+    "answers": [
+     "Lord Voldemort",
+     "Delphini",
+     "Tom Riddle Sr"
+    ]
+   },
+   {
+    "questionId": "sin-harry-potter",
+    "input": "Thomas",
+    "answers": [
+     "Lord Voldemort",
+     "Dean Thomas"
+    ]
+   },
+   {
+    "questionId": "sin-harry-potter",
+    "input": "Profesör",
+    "answers": [
+     "Minerva McGonagall",
+     "Filius Flitwick",
+     "Profesör Slughorn",
+     "Profesör Trelawney",
+     "Quirinus Quirrell"
+    ]
+   },
+   {
+    "questionId": "sin-harry-potter",
+    "input": "Weasley",
+    "answers": [
+     "Ron Weasley",
+     "Arthur Weasley",
+     "Bill Weasley",
+     "Charlie Weasley",
+     "Ginny Weasley",
+     "Molly Weasley",
+     "Percy Weasley",
+     "Bilius Weasley",
+     "Fred Weasley",
+     "George Weasley",
+     "Hugo Weasley",
+     "Rose Weasley",
+     "Victoire Weasley"
+    ]
+   },
+   {
+    "questionId": "sin-harry-potter",
+    "input": "Snape",
+    "answers": [
+     "Severus Snape",
+     "Tobias Snape"
+    ]
+   },
+   {
+    "questionId": "sin-harry-potter",
+    "input": "Carrow",
+    "answers": [
+     "Alecto Carrow",
+     "Amycus Carrow"
+    ]
+   },
+   {
+    "questionId": "sin-harry-potter",
+    "input": "Longbottom",
+    "answers": [
+     "Alice Longbottom",
+     "Frank Longbottom",
+     "Neville Longbottom",
+     "Augusta Longbottom"
+    ]
+   },
+   {
+    "questionId": "sin-harry-potter",
+    "input": "Crouch",
+    "answers": [
+     "Barty Crouch Sr",
+     "Barty Crouch Junior"
+    ]
+   },
+   {
+    "questionId": "sin-harry-potter",
+    "input": "Barty",
+    "answers": [
+     "Barty Crouch Sr",
+     "Barty Crouch Junior"
+    ]
+   },
+   {
+    "questionId": "sin-harry-potter",
+    "input": "Lestrange",
+    "answers": [
+     "Bellatrix Lestrange",
+     "Leta Lestrange",
+     "Rabastan Lestrange",
+     "Rodolphus Lestrange"
+    ]
+   },
+   {
+    "questionId": "sin-harry-potter",
+    "input": "Diggory",
+    "answers": [
+     "Cedric Diggory",
+     "Amos Diggory"
+    ]
+   },
+   {
+    "questionId": "sin-harry-potter",
+    "input": "Creevey",
+    "answers": [
+     "Colin Creevey",
+     "Dennis Creevey"
+    ]
+   },
+   {
+    "questionId": "sin-harry-potter",
+    "input": "Ernie",
+    "answers": [
+     "Ernie Macmillan",
+     "Ernie Prang"
+    ]
+   },
+   {
+    "questionId": "sin-harry-potter",
+    "input": "Frank",
+    "answers": [
+     "Frank Bryce",
+     "Frank Longbottom"
+    ]
+   },
+   {
+    "questionId": "sin-harry-potter",
+    "input": "Delacour",
+    "answers": [
+     "Gabrielle Delacour",
+     "Fleur Delacour"
+    ]
+   },
+   {
+    "questionId": "sin-harry-potter",
+    "input": "Goyle",
+    "answers": [
+     "Gregory Goyle",
+     "Goyle Sr"
+    ]
+   },
+   {
+    "questionId": "sin-harry-potter",
+    "input": "Ravenclaw",
+    "answers": [
+     "Gri Leydi",
+     "Rowena Ravenclaw"
+    ]
+   },
+   {
+    "questionId": "sin-harry-potter",
+    "input": "James",
+    "answers": [
+     "James Potter",
+     "James Sirius Potter"
+    ]
+   },
+   {
+    "questionId": "sin-harry-potter",
+    "input": "Lily",
+    "answers": [
+     "Lily Luna Potter",
+     "Lily Potter"
+    ]
+   },
+   {
+    "questionId": "sin-harry-potter",
+    "input": "Lovegood",
+    "answers": [
+     "Luna Lovegood",
+     "Xenophilius Lovegood"
+    ]
+   },
+   {
+    "questionId": "sin-harry-potter",
+    "input": "Madam",
+    "answers": [
+     "Madam Hooch",
+     "Madam Rosmerta"
+    ]
+   },
+   {
+    "questionId": "sin-harry-potter",
+    "input": "Tonks",
+    "answers": [
+     "Nymphadora Tonks",
+     "Andromeda Tonks",
+     "Ted Tonks"
+    ]
+   },
+   {
+    "questionId": "sin-harry-potter",
+    "input": "Patil",
+    "answers": [
+     "Padma Patil",
+     "Parvati Patil"
+    ]
+   },
+   {
+    "questionId": "sin-harry-potter",
+    "input": "Lupin",
+    "answers": [
+     "Remus Lupin",
+     "Teddy Lupin"
+    ]
+   },
+   {
+    "questionId": "sin-harry-potter",
+    "input": "Bones",
+    "answers": [
+     "Susan Bones",
+     "Amelia Bones",
+     "Edgar Bones"
+    ]
+   },
+   {
+    "questionId": "sin-harry-potter",
+    "input": "Goldstein",
+    "answers": [
+     "Anthony Goldstein",
+     "Tina Goldstein"
+    ]
+   },
+   {
+    "questionId": "sin-harry-potter",
+    "input": "Peverell",
+    "answers": [
+     "Antioch Peverell",
+     "Cadmus Peverell",
+     "Ignatius Perevell"
+    ]
+   },
+   {
+    "questionId": "sin-harry-potter",
+    "input": "Greengrass",
+    "answers": [
+     "Astoria Greengrass",
+     "Daphne Greengrass"
+    ]
+   },
+   {
+    "questionId": "sin-harry-potter",
+    "input": "Fortescue",
+    "answers": [
+     "Dexter Fortescue",
+     "Florean Fortescue"
+    ]
+   },
+   {
+    "questionId": "sin-harry-potter",
+    "input": "Dursley",
+    "answers": [
+     "Dudley Dursley",
+     "Marge Dursley",
+     "Petunia Dursley",
+     "Vernon Dursley"
+    ]
+   },
+   {
+    "questionId": "sin-harry-potter",
+    "input": "Smith",
+    "answers": [
+     "Hepzibah Smith",
+     "Zacharias Smith"
+    ]
+   },
+   {
+    "questionId": "sin-harry-potter",
+    "input": "Granger-Weasley",
+    "answers": [
+     "Hugo Weasley",
+     "Rose Weasley"
+    ]
+   },
+   {
+    "questionId": "sin-harry-potter",
+    "input": "Marcus",
+    "answers": [
+     "Marcus Belby",
+     "Marcus Flint"
+    ]
+   },
+   {
+    "questionId": "sin-got",
+    "input": "Stark",
+    "answers": [
+     "Arya Stark",
+     "Bran Stark",
+     "Catelyn Stark",
+     "Ned Stark",
+     "Robb Stark",
+     "Sansa Stark",
+     "Benjen Stark",
+     "Lyanna Stark",
+     "Rickard Stark",
+     "Rickon Stark",
+     "Talisa Stark"
+    ]
+   },
+   {
+    "questionId": "sin-got",
+    "input": "Tully",
+    "answers": [
+     "Catelyn Stark",
+     "Brynden Tully",
+     "Edmure Tully",
+     "Hoster Tully"
+    ]
+   },
+   {
+    "questionId": "sin-got",
+    "input": "Lannister",
+    "answers": [
+     "Cersei Lannister",
+     "Jaime Lannister",
+     "Sansa Stark",
+     "Tyrion Lannister",
+     "Tywin Lannister",
+     "Kevan Lannister",
+     "Lancel Lannister"
+    ]
+   },
+   {
+    "questionId": "sin-got",
+    "input": "Targaryen",
+    "answers": [
+     "Daenerys Targaryen",
+     "Aemon Targaryen",
+     "Aerys II Targaryen",
+     "Rhaegar Targaryen",
+     "Viserys III Targaryen"
+    ]
+   },
+   {
+    "questionId": "sin-got",
+    "input": "Baratheon",
+    "answers": [
+     "Joffrey Baratheon",
+     "Renly Baratheon",
+     "Robert Baratheon",
+     "Stannis Baratheon",
+     "Myrcella Baratheon",
+     "Selyse Baratheon",
+     "Shireen Baratheon",
+     "Tommen Baratheon"
+    ]
+   },
+   {
+    "questionId": "sin-got",
+    "input": "Snow",
+    "answers": [
+     "Jon Snow",
+     "Ramsay Bolton"
+    ]
+   },
+   {
+    "questionId": "sin-got",
+    "input": "Robert",
+    "answers": [
+     "Robert Baratheon",
+     "Robert Arryn"
+    ]
+   },
+   {
+    "questionId": "sin-got",
+    "input": "Clegane",
+    "answers": [
+     "Sandor Clegane",
+     "Gregor Clegane"
+    ]
+   },
+   {
+    "questionId": "sin-got",
+    "input": "Greyjoy",
+    "answers": [
+     "Aeron Greyjoy",
+     "Asha Greyjoy",
+     "Balon Greyjoy",
+     "Euron Greyjoy",
+     "Theon Greyjoy"
+    ]
+   },
+   {
+    "questionId": "sin-got",
+    "input": "Florent",
+    "answers": [
+     "Axell Florent",
+     "Imry Florent"
+    ]
+   },
+   {
+    "questionId": "sin-got",
+    "input": "Tarly",
+    "answers": [
+     "Dickon Tarly",
+     "Melessa Tarly",
+     "Randyll Tarly",
+     "Samwell Tarly",
+     "Talla Tarly"
+    ]
+   },
+   {
+    "questionId": "sin-got",
+    "input": "Martell",
+    "answers": [
+     "Doran Martell",
+     "Oberyn Martell",
+     "Trystane Martell"
+    ]
+   },
+   {
+    "questionId": "sin-got",
+    "input": "Sand",
+    "answers": [
+     "Ellaria Sand",
+     "Nymeria Sand",
+     "Obara Sand",
+     "Tyene Sand"
+    ]
+   },
+   {
+    "questionId": "sin-got",
+    "input": "Umber",
+    "answers": [
+     "Greatjon Umber",
+     "Smalljon Umber"
+    ]
+   },
+   {
+    "questionId": "sin-got",
+    "input": "High",
+    "answers": [
+     "High Priestess",
+     "High Sparrow"
+    ]
+   },
+   {
+    "questionId": "sin-got",
+    "input": "Reed",
+    "answers": [
+     "Howland Reed",
+     "Jojen Reed",
+     "Meera Reed"
+    ]
+   },
+   {
+    "questionId": "sin-got",
+    "input": "Mormont",
+    "answers": [
+     "Jeor Mormont",
+     "Jorah Mormont"
+    ]
+   },
+   {
+    "questionId": "sin-got",
+    "input": "Arryn",
+    "answers": [
+     "Jon Arryn",
+     "Lysa Arryn",
+     "Robert Arryn"
+    ]
+   },
+   {
+    "questionId": "sin-got",
+    "input": "Cassel",
+    "answers": [
+     "Jory Cassel",
+     "Rodrik Cassel"
+    ]
+   },
+   {
+    "questionId": "sin-got",
+    "input": "Khal",
+    "answers": [
+     "Khal Drogo",
+     "Khal Moro"
+    ]
+   },
+   {
+    "questionId": "sin-got",
+    "input": "Tyrell",
+    "answers": [
+     "Loras Tyrell",
+     "Mace Tyrell",
+     "Margaery Tyrell",
+     "Olenna Tyrell"
+    ]
+   },
+   {
+    "questionId": "sin-got",
+    "input": "Bolton",
+    "answers": [
+     "Ramsay Bolton",
+     "Roose Bolton"
+    ]
+   },
+   {
+    "questionId": "sin-got",
+    "input": "Rickard",
+    "answers": [
+     "Rickard Karstark",
+     "Rickard Stark"
+    ]
+   },
+   {
+    "questionId": "sin-got",
+    "input": "Frey",
+    "answers": [
+     "Walda Frey",
+     "Walder Frey"
+    ]
+   },
+   {
+    "questionId": "sin-got",
+    "input": "Walder",
+    "answers": [
+     "Walder Frey",
+     "Walder Rivers"
+    ]
+   },
+   {
+    "questionId": "sin-friends",
+    "input": "Bing",
+    "answers": [
+     "Chandler Bing",
+     "Charles Bing",
+     "Nora Tyler Bing"
+    ]
+   },
+   {
+    "questionId": "sin-friends",
+    "input": "Geller",
+    "answers": [
+     "Monica Geller",
+     "Ross Geller",
+     "Ben Geller",
+     "Jack Geller",
+     "Judy Geller"
+    ]
+   },
+   {
+    "questionId": "sin-friends",
+    "input": "Buffay",
+    "answers": [
+     "Phoebe Buffay",
+     "Frank Buffay, Jr.",
+     "Frank Buffay, Sr.",
+     "Ursula Buffay"
+    ]
+   },
+   {
+    "questionId": "sin-friends",
+    "input": "Green",
+    "answers": [
+     "Rachel Green",
+     "Amy Green",
+     "Jill Green",
+     "Leonard Green",
+     "Sandra Green"
+    ]
+   },
+   {
+    "questionId": "sin-friends",
+    "input": "Stevens",
+    "answers": [
+     "Elizabeth Stevens",
+     "Paul Stevens"
+    ]
+   },
+   {
+    "questionId": "sin-friends",
+    "input": "Leonard",
+    "answers": [
+     "Estelle Leonard",
+     "Leonard Green"
+    ]
+   },
+   {
+    "questionId": "sin-friends",
+    "input": "Frank",
+    "answers": [
+     "Frank Buffay, Jr.",
+     "Frank Buffay, Sr."
+    ]
+   },
+   {
+    "questionId": "sin-netflix",
+    "input": "The Club",
+    "answers": [
+     "Club de Cuervos",
+     "Kulüp"
+    ]
+   },
+   {
+    "questionId": "sin-star-wars",
+    "input": "Darth",
+    "answers": [
+     "Darth Vader",
+     "Palpatine",
+     "Darth Maul"
+    ]
+   },
+   {
+    "questionId": "sin-star-wars",
+    "input": "Organa",
+    "answers": [
+     "Leia Organa",
+     "Bail Organa"
+    ]
+   },
+   {
+    "questionId": "sin-star-wars",
+    "input": "Skywalker",
+    "answers": [
+     "Luke Skywalker",
+     "Anakin Skywalker",
+     "Shmi Skywalker"
+    ]
+   },
+   {
+    "questionId": "sin-star-wars",
+    "input": "Fett",
+    "answers": [
+     "Boba Fett",
+     "Jango Fett"
+    ]
+   },
+   {
+    "questionId": "sin-star-wars",
+    "input": "Grand",
+    "answers": [
+     "Büyük Amiral Thrawn",
+     "Grand Moff Tarkin"
+    ]
+   },
+   {
+    "questionId": "sin-star-wars",
+    "input": "General",
+    "answers": [
+     "General Grievous",
+     "General Hux"
+    ]
+   },
+   {
+    "questionId": "sin-star-wars",
+    "input": "Lars",
+    "answers": [
+     "Beru Whitesun",
+     "Owen Lars"
+    ]
+   },
+   {
+    "questionId": "sin-star-wars",
+    "input": "Captain",
+    "answers": [
+     "Captain Rex",
+     "Phasma"
+    ]
+   },
+   {
+    "questionId": "sin-star-wars",
+    "input": "Kumandan",
+    "answers": [
+     "Kumandan Cody",
+     "Kumandan Bacara"
+    ]
+   },
+   {
+    "questionId": "sin-star-wars",
+    "input": "Commander",
+    "answers": [
+     "Kumandan Cody",
+     "Kumandan Bacara"
+    ]
+   },
+   {
+    "questionId": "oyun-minecraft",
+    "input": "Baby",
+    "answers": [
+     "Baby Goat",
+     "Baby Turtle",
+     "Baby Zombie"
+    ]
+   },
+   {
+    "questionId": "oyun-minecraft",
+    "input": "Golem",
+    "answers": [
+     "Bakır Golem",
+     "Demir Golem",
+     "Giant Magma Golem",
+     "Kar Golemi",
+     "Larger Icy Golem",
+     "Love Golem",
+     "Redstone Golem",
+     "Tempest Golem",
+     "Tuff Golem"
+    ]
+   },
+   {
+    "questionId": "oyun-minecraft",
+    "input": "Beast",
+    "answers": [
+     "Beast Boy",
+     "The Beast"
+    ]
+   },
+   {
+    "questionId": "oyun-minecraft",
+    "input": "Black",
+    "answers": [
+     "Black Steve",
+     "Siyah Cerrahbalığı"
+    ]
+   },
+   {
+    "questionId": "oyun-minecraft",
+    "input": "Tower",
+    "answers": [
+     "Chicken Jockey Tower",
+     "Tower Guard",
+     "Tower Wraith"
+    ]
+   },
+   {
+    "questionId": "oyun-minecraft",
+    "input": "Elder",
+    "answers": [
+     "Elder Guardian Ghost",
+     "Yaşlı Gardiyan"
+    ]
+   },
+   {
+    "questionId": "oyun-minecraft",
+    "input": "Fish",
+    "answers": [
+     "Fish in Chaps",
+     "Tropikal Balık"
+    ]
+   },
+   {
+    "questionId": "oyun-minecraft",
+    "input": "Ender",
+    "answers": [
+     "Heart of Ender",
+     "Vengeful Heart of Ender",
+     "Ender Ejderhası"
+    ]
+   },
+   {
+    "questionId": "oyun-minecraft",
+    "input": "Snapper",
+    "answers": [
+     "İmparator Kırmızı Levrek",
+     "Kırmızı Kapanlevrek"
+    ]
+   },
+   {
+    "questionId": "oyun-minecraft",
+    "input": "Jungle",
+    "answers": [
+     "Jungle Abomination",
+     "Jungle Zombie"
+    ]
+   },
+   {
+    "questionId": "oyun-minecraft",
+    "input": "Balığı",
+    "answers": [
+     "Kavgacı Siyam Balığı",
+     "Keçi Balığı",
+     "Kırlangıç Balığı",
+     "Kirpi Balığı",
+     "Kraliçe Melek Balığı",
+     "Mürekkep Balığı",
+     "Palyaço Balığı",
+     "Parlayan Mürekkep Balığı",
+     "Sarı Cerrah Balığı",
+     "Sarı Kuyruklu Papağan Balığı",
+     "Süslü Kırlangıç Balığı",
+     "Tetik Balığı"
+    ]
+   },
+   {
+    "questionId": "oyun-minecraft",
+    "input": "Kırmızı",
+    "answers": [
+     "Kırmızı Çiklit",
+     "Kırmızı Dudaklı Horozbina",
+     "Kırmızı Kapanlevrek"
+    ]
+   },
+   {
+    "questionId": "oyun-minecraft",
+    "input": "Magma",
+    "answers": [
+     "Magma Cow",
+     "Magma Küpü"
+    ]
+   },
+   {
+    "questionId": "oyun-minecraft",
+    "input": "Küpü",
+    "answers": [
+     "Magma Küpü",
+     "Sülfür Küpü"
+    ]
+   },
+   {
+    "questionId": "oyun-minecraft",
+    "input": "Cube",
+    "answers": [
+     "Magma Küpü",
+     "Sülfür Küpü"
+    ]
+   },
+   {
+    "questionId": "oyun-minecraft",
+    "input": "Cerrahbalığı",
+    "answers": [
+     "Mavi Cerrahbalığı",
+     "Siyah Cerrahbalığı"
+    ]
+   },
+   {
+    "questionId": "oyun-minecraft",
+    "input": "Tang",
+    "answers": [
+     "Mavi Cerrahbalığı",
+     "Sarı Cerrah Balığı",
+     "Siyah Cerrahbalığı"
+    ]
+   },
+   {
+    "questionId": "oyun-minecraft",
+    "input": "Monstrosity",
+    "answers": [
+     "Mooshroom Monstrosity",
+     "Redstone Monstrosity"
+    ]
+   },
+   {
+    "questionId": "oyun-minecraft",
+    "input": "Mossy",
+    "answers": [
+     "Mossy Sheep",
+     "Mossy Skeleton"
+    ]
+   },
+   {
+    "questionId": "oyun-minecraft",
+    "input": "Muddy",
+    "answers": [
+     "Muddy Foot Rabbit",
+     "Muddy Pig"
+    ]
+   },
+   {
+    "questionId": "oyun-minecraft",
+    "input": "Pink",
+    "answers": [
+     "Pink Footed Pig",
+     "Pink Moobloom",
+     "Pink Wither"
+    ]
+   },
+   {
+    "questionId": "oyun-minecraft",
+    "input": "Slab",
+    "answers": [
+     "Plaguewhale Slab",
+     "Toxifin Slab"
+    ]
+   },
+   {
+    "questionId": "oyun-minecraft",
+    "input": "Redstone",
+    "answers": [
+     "Redstone Bug",
+     "Redstone Golem",
+     "Redstone Monstrosity"
+    ]
+   },
+   {
+    "questionId": "oyun-minecraft",
+    "input": "Guard",
+    "answers": [
+     "Royal Guard",
+     "Tower Guard"
+    ]
+   },
+   {
+    "questionId": "oyun-minecraft",
+    "input": "Balık",
+    "answers": [
+     "Sakallı Balık",
+     "Tropikal Balık"
+    ]
+   },
+   {
+    "questionId": "oyun-minecraft",
+    "input": "Sarı",
+    "answers": [
+     "Sarı Cerrah Balığı",
+     "Sarı Kuyruklu Papağan Balığı"
+    ]
+   },
+   {
+    "questionId": "oyun-minecraft",
+    "input": "Tüccar",
+    "answers": [
+     "Seyyar Tüccar",
+     "Tüccar Laması"
+    ]
+   },
+   {
+    "questionId": "oyun-minecraft",
+    "input": "Trader",
+    "answers": [
+     "Seyyar Tüccar",
+     "Tüccar Laması"
+    ]
+   },
+   {
+    "questionId": "oyun-minecraft",
+    "input": "Tough",
+    "answers": [
+     "Tough Husk",
+     "Tough Mountaineer",
+     "Tough Pillager",
+     "Tough Skeleton",
+     "Tough Vindicator",
+     "Tough Zombie",
+     "Tough Zombified Piglin",
+     "Tough Zombified Piglin Hunter"
+    ]
+   },
+   {
+    "questionId": "oyun-minecraft",
+    "input": "Hunter",
+    "answers": [
+     "Tough Zombified Piglin Hunter",
+     "Zombified Piglin Hunter"
+    ]
+   },
+   {
+    "questionId": "oyun-minecraft",
+    "input": "Tropical",
+    "answers": [
+     "Tropical Slime",
+     "Tropikal Balık"
+    ]
+   },
+   {
+    "questionId": "oyun-minecraft",
+    "input": "Zombified",
+    "answers": [
+     "Zombified Baby Pig",
+     "Zombified Fungus Thrower",
+     "Zombified Piglin Hunter",
+     "Zombileşmiş Piglin"
+    ]
+   },
+   {
+    "questionId": "oyun-gta",
+    "input": "Johnson",
+    "answers": [
+     "Beverly Johnson",
+     "Brian Johnson",
+     "Kendl Johnson",
+     "Sean Johnson"
+    ]
+   },
+   {
+    "questionId": "oyun-gta",
+    "input": "Carl",
+    "answers": [
+     "Carl Bradshaw",
+     "Carl Johnson's father"
+    ]
+   },
+   {
+    "questionId": "oyun-gta",
+    "input": "Kasen",
+    "answers": [
+     "Asuka Kasen",
+     "Kazuki Kasen",
+     "Toshiko Kasen"
+    ]
+   },
+   {
+    "questionId": "oyun-gta",
+    "input": "Heder",
+    "answers": [
+     "Brian Heder",
+     "Lori Heder"
+    ]
+   },
+   {
+    "questionId": "oyun-gta",
+    "input": "Brian",
+    "answers": [
+     "Brian Heder",
+     "Brian Johnson"
+    ]
+   },
+   {
+    "questionId": "oyun-gta",
+    "input": "Navarro",
+    "answers": [
+     "César Navarro",
+     "Petra Navarro"
+    ]
+   },
+   {
+    "questionId": "oyun-gta",
+    "input": "César",
+    "answers": [
+     "César Navarro",
+     "Cesar Vialpando"
+    ]
+   },
+   {
+    "questionId": "oyun-gta",
+    "input": "Jaoming",
+    "answers": [
+     "Chan Jaoming",
+     "Hsin Jaoming"
+    ]
+   },
+   {
+    "questionId": "oyun-gta",
+    "input": "Paul",
+    "answers": [
+     "DJ Paul",
+     "Kent Paul",
+     "Paulie Sindacco"
+    ]
+   },
+   {
+    "questionId": "oyun-gta",
+    "input": "Lawton",
+    "answers": [
+     "George Lawton",
+     "Joe Lawton"
+    ]
+   },
+   {
+    "questionId": "oyun-gta",
+    "input": "Johnny",
+    "answers": [
+     "Johnny Hawthorn",
+     "Johnny Hawtorn",
+     "Johnny Klebitz"
+    ]
+   },
+   {
+    "questionId": "oyun-gta",
+    "input": "Lance",
+    "answers": [
+     "Lance ''Ryder'' Wilson",
+     "Lance Vance"
+    ]
+   },
+   {
+    "questionId": "oyun-gta",
+    "input": "Cipriani",
+    "answers": [
+     "Ma Cipriani",
+     "Toni Cipriani"
+    ]
+   },
+   {
+    "questionId": "oyun-gta",
+    "input": "Michael",
+    "answers": [
+     "Michael De Santa",
+     "Michael Hunt",
+     "Michael Toreno"
+    ]
+   },
+   {
+    "questionId": "oyun-gta",
+    "input": "Bellic",
+    "answers": [
+     "Milica Bellic",
+     "Niko Bellic",
+     "Roman Bellic"
+    ]
+   },
+   {
+    "questionId": "oyun-gta",
+    "input": "Vance",
+    "answers": [
+     "Lance Vance",
+     "Victor Vance"
+    ]
+   },
+   {
+    "questionId": "oyun-pokemon",
+    "input": "Alolan",
+    "answers": [
+     "Alolan Diglett",
+     "Alolan Dugtrio",
+     "Alolan Exeggutor",
+     "Alolan Geodude",
+     "Alolan Golem",
+     "Alolan Graveler",
+     "Alolan Grimer",
+     "Alolan Marowak",
+     "Alolan Meowth",
+     "Alolan Muk",
+     "Alolan Ninetales",
+     "Alolan Persian",
+     "Alolan Raticate",
+     "Alolan Rattata",
+     "Alolan Sandshrew",
+     "Alolan Sandslash",
+     "Alolan Vulpix"
+    ]
+   },
+   {
+    "questionId": "oyun-pokemon",
+    "input": "Form",
+    "answers": [
+     "Basculin Blue-Striped Form",
+     "Basculin Red-Striped Form",
+     "Basculin White-Striped Form",
+     "Gimmighoul Chest Form",
+     "Gimmighoul Roaming Form",
+     "Lycanroc Dusk Form",
+     "Lycanroc Midday Form",
+     "Lycanroc Midnight Form",
+     "Terapagos Normal Form",
+     "Terapagos Stellar Form",
+     "Terapagos Terastal Form",
+     "Toxtricity Amped Form",
+     "Toxtricity Low Key Form"
+    ]
+   },
+   {
+    "questionId": "oyun-pokemon",
+    "input": "Crowned",
+    "answers": [
+     "Crowned Shield Zamazenta",
+     "Crowned Sword Zacian"
+    ]
+   },
+   {
+    "questionId": "oyun-pokemon",
+    "input": "Mode",
+    "answers": [
+     "Darmanitan Zen Mode",
+     "Galarian Darmanitan Zen Mode"
+    ]
+   },
+   {
+    "questionId": "oyun-pokemon",
+    "input": "Forme",
+    "answers": [
+     "Deoxys Attack Forme",
+     "Deoxys Defense Forme",
+     "Deoxys Speed Forme",
+     "Giratina Altered Forme",
+     "Giratina Origin Forme",
+     "Shaymin Land Forme",
+     "Shaymin Sky Forme",
+     "Zygarde 10% Forme",
+     "Zygarde 50% Forme",
+     "Zygarde Complete Forme"
+    ]
+   },
+   {
+    "questionId": "oyun-pokemon",
+    "input": "Galarian",
+    "answers": [
+     "Galarian Articuno",
+     "Galarian Corsola",
+     "Galarian Darmanitan",
+     "Galarian Darmanitan Zen Mode",
+     "Galarian Darumaka",
+     "Galarian Farfetch'd",
+     "Galarian Linoone",
+     "Galarian Meowth",
+     "Galarian Moltres",
+     "Galarian Mr. Mime",
+     "Galarian Ponyta",
+     "Galarian Rapidash",
+     "Galarian Slowbro",
+     "Galarian Slowking",
+     "Galarian Slowpoke",
+     "Galarian Stunfisk",
+     "Galarian Weezing",
+     "Galarian Yamask",
+     "Galarian Zapdos",
+     "Galarian Zigzagoon"
+    ]
+   },
+   {
+    "questionId": "oyun-pokemon",
+    "input": "Mime",
+    "answers": [
+     "Galarian Mr. Mime",
+     "Mime Jr.",
+     "Mr. Mime"
+    ]
+   },
+   {
+    "questionId": "oyun-pokemon",
+    "input": "Hisuian",
+    "answers": [
+     "Hisuian Arcanine",
+     "Hisuian Avalugg",
+     "Hisuian Braviary",
+     "Hisuian Decidueye",
+     "Hisuian Electrode",
+     "Hisuian Goodra",
+     "Hisuian Growlithe",
+     "Hisuian Lilligant",
+     "Hisuian Qwilfish",
+     "Hisuian Samurott",
+     "Hisuian Sliggoo",
+     "Hisuian Sneasel",
+     "Hisuian Typhlosion",
+     "Hisuian Voltorb",
+     "Hisuian Zoroark",
+     "Hisuian Zorua"
+    ]
+   },
+   {
+    "questionId": "oyun-pokemon",
+    "input": "Iron",
+    "answers": [
+     "Iron Boulder",
+     "Iron Bundle",
+     "Iron Crown",
+     "Iron Hands",
+     "Iron Jugulis",
+     "Iron Leaves",
+     "Iron Moth",
+     "Iron Thorns",
+     "Iron Treads",
+     "Iron Valiant"
+    ]
+   },
+   {
+    "questionId": "oyun-pokemon",
+    "input": "Mega",
+    "answers": [
+     "Mega Abomasnow",
+     "Mega Absol",
+     "Mega Absol Z",
+     "Mega Aerodactyl",
+     "Mega Aggron",
+     "Mega Alakazam",
+     "Mega Altaria",
+     "Mega Audino",
+     "Mega Banette",
+     "Mega Barbaracle",
+     "Mega Baxcalibur",
+     "Mega Beedrill",
+     "Mega Blastoise",
+     "Mega Blaziken",
+     "Mega Camerupt",
+     "Mega Chandelure",
+     "Mega Chesnaught",
+     "Mega Chimecho",
+     "Mega Crabominable",
+     "Mega Darkrai",
+     "Mega Delphox",
+     "Mega Diancie",
+     "Mega Dragalge",
+     "Mega Dragonite",
+     "Mega Drampa",
+     "Mega Eelektross",
+     "Mega Emboar",
+     "Mega Excadrill",
+     "Mega Falinks",
+     "Mega Feraligatr",
+     "Mega Floette",
+     "Mega Froslass",
+     "Mega Gallade",
+     "Mega Garchomp",
+     "Mega Garchomp Z",
+     "Mega Gardevoir",
+     "Mega Gengar",
+     "Mega Glalie",
+     "Mega Glimmora",
+     "Mega Golisopod",
+     "Mega Golurk",
+     "Mega Greninja",
+     "Mega Gyarados",
+     "Mega Hawlucha",
+     "Mega Heatran",
+     "Mega Heracross",
+     "Mega Houndoom",
+     "Mega Kangaskhan",
+     "Mega Latias",
+     "Mega Latios",
+     "Mega Lopunny",
+     "Mega Lucario",
+     "Mega Lucario Z",
+     "Mega Magearna",
+     "Mega Malamar",
+     "Mega Manectric",
+     "Mega Mawile",
+     "Mega Medicham",
+     "Mega Meganium",
+     "Mega Meowstic",
+     "Mega Metagross",
+     "Mega Mewtwo X",
+     "Mega Mewtwo Y",
+     "Mega Pidgeot",
+     "Mega Pinsir",
+     "Mega Pyroar",
+     "Mega Raichu X",
+     "Mega Raichu Y",
+     "Mega Rayquaza",
+     "Mega Sableye",
+     "Mega Salamence",
+     "Mega Sceptile",
+     "Mega Scizor",
+     "Mega Scolipede",
+     "Mega Scovillain",
+     "Mega Scrafty",
+     "Mega Sharpedo",
+     "Mega Skarmory",
+     "Mega Slowbro",
+     "Mega Staraptor",
+     "Mega Starmie",
+     "Mega Steelix",
+     "Mega Swampert",
+     "Mega Tatsugiri",
+     "Mega Tyranitar",
+     "Mega Venusaur",
+     "Mega Victreebel",
+     "Mega Zeraora",
+     "Mega Zygarde",
+     "Mega Ampharos",
+     "Mega Charizard X",
+     "Mega Charizard Y"
+    ]
+   },
+   {
+    "questionId": "oyun-pokemon",
+    "input": "Mask",
+    "answers": [
+     "Ogerpon Cornerstone Mask",
+     "Ogerpon Hearthflame Mask",
+     "Ogerpon Teal Mask",
+     "Ogerpon Wellspring Mask"
+    ]
+   },
+   {
+    "questionId": "oyun-pokemon",
+    "input": "Paldean",
+    "answers": [
+     "Paldean Tauros",
+     "Paldean Wooper"
+    ]
+   },
+   {
+    "questionId": "oyun-pokemon",
+    "input": "Primal",
+    "answers": [
+     "Primal Groudon",
+     "Primal Kyogre"
+    ]
+   },
+   {
+    "questionId": "oyun-pokemon",
+    "input": "Plumage",
+    "answers": [
+     "Squawkabilly Blue Plumage",
+     "Squawkabilly Green Plumage",
+     "Squawkabilly White Plumage",
+     "Squawkabilly Yellow Plumage"
+    ]
+   },
+   {
+    "questionId": "oyun-pokemon",
+    "input": "Tapu",
+    "answers": [
+     "Tapu Fini",
+     "Tapu Lele",
+     "Tapu Bulu",
+     "Tapu Koko"
+    ]
+   },
+   {
+    "questionId": "oyun-mk",
+    "input": "Cage",
+    "answers": [
+     "Johnny Cage",
+     "Cassie Cage"
+    ]
+   },
+   {
+    "questionId": "oyun-mk",
+    "input": "Kahn",
+    "answers": [
+     "Shao Kahn",
+     "Dark Kahn",
+     "Kotal Kahn"
+    ]
+   },
+   {
+    "questionId": "dij-tr-youtuber",
+    "input": "Kocabıyık",
+    "answers": [
+     "Arif Kocabıyık",
+     "Burhan Kocabıyık"
+    ]
+   },
+   {
+    "questionId": "dij-tr-youtuber",
+    "input": "Yılmaz",
+    "answers": [
+     "Demet Işıl Yılmaz",
+     "Erhan Yılmaz",
+     "Oğuz Yılmaz"
+    ]
+   },
+   {
+    "questionId": "dij-tr-youtuber",
+    "input": "Dereli",
+    "answers": [
+     "Gökmen Dereli",
+     "Merve Çolak Dereli"
+    ]
+   },
+   {
+    "questionId": "dij-tr-youtuber",
+    "input": "Deniz",
+    "answers": [
+     "Deniz Bağdaş",
+     "Hazar Deniz",
+     "Deniz Dülgeroğlu"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "input": "Cara",
+    "answers": [
+     "Alessia Cara",
+     "Cara Cunningham"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "input": "Paul",
+    "answers": [
+     "Ron Paul",
+     "Jake Paul",
+     "Logan Paul",
+     "Paul Joseph Watson"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "input": "Kane",
+    "answers": [
+     "Adelaide Kane",
+     "Kane Parsons"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "input": "Gray",
+    "answers": [
+     "Conan Gray",
+     "Loren Gray"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "input": "Black",
+    "answers": [
+     "Jack Black",
+     "Rebecca Black",
+     "Rae Lil Black"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "input": "Green",
+    "answers": [
+     "John Green",
+     "Hank Green"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "input": "Kjellberg",
+    "answers": [
+     "PewDiePie",
+     "Marzia Kjellberg"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "input": "Jordan",
+    "answers": [
+     "Jordan Peterson",
+     "Alexis Jordan"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "input": "Gordon",
+    "answers": [
+     "Gordon Ramsay",
+     "Dmitry Gordon"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "input": "Oakley",
+    "answers": [
+     "Geriatric1927",
+     "Tyler Oakley"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "input": "Sugg",
+    "answers": [
+     "Joe Sugg",
+     "Zoe Sugg"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "input": "Nastya",
+    "answers": [
+     "Like Nastya",
+     "Nastya İvleyeva"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "input": "Ryan",
+    "answers": [
+     "Ryan Higa",
+     "Stevie Ryan"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "input": "Violet",
+    "answers": [
+     "Tessa Violet",
+     "Violet Myers"
+    ]
+   },
+   {
+    "questionId": "dij-yayinci",
+    "input": "Botez",
+    "answers": [
+     "Alexandra Botez",
+     "Andrea Botez"
+    ]
+   },
+   {
+    "questionId": "marka-spor-giyim",
+    "input": "McLaren",
+    "answers": [
+     "McLaren Automotive",
+     "McLaren Group"
+    ]
+   },
+   {
+    "questionId": "dunya-yunan-tanri",
+    "input": "Chronos",
+    "answers": [
+     "Kronos",
+     "Hronos"
+    ]
+   },
+   {
+    "questionId": "dunya-muze",
+    "input": "Guggenheim",
+    "answers": [
+     "Guggenheim Müzesi",
+     "Guggenheim Hermitage Museum"
+    ]
+   },
+   {
+    "questionId": "dunya-muze",
+    "input": "Egyptian",
+    "answers": [
+     "Kahire Mısır Müzesi",
+     "Berlin Mısır Müzesi"
+    ]
+   },
+   {
+    "questionId": "dunya-muze",
+    "input": "Çağdaş Sanat",
+    "answers": [
+     "Modern Sanat Müzesi",
+     "Montsoreau Şatosu-Çağdaş Sanat Müzesi"
+    ]
+   },
+   {
+    "questionId": "dunya-muze",
+    "input": "Natural History",
+    "answers": [
+     "Doğa Tarihi Müzesi",
+     "Viyana Doğa Tarihi Müzesi"
+    ]
+   },
+   {
+    "questionId": "dunya-muze",
+    "input": "Kore Ulusal",
+    "answers": [
+     "Kore Ulusal Halk Müzesi",
+     "Kore Ulusal Müzesi"
+    ]
+   },
+   {
+    "questionId": "dunya-muze",
+    "input": "National",
+    "answers": [
+     "National Gallery",
+     "Ulusal Sanat Galerisi",
+     "Amerika Birleşik Devletleri Hava Kuvvetleri Ulusal Müzesi",
+     "Azerbaycan Ulusal Güzel Sanatlar Müzesi",
+     "Azerbaycan Ulusal Tarih Müzesi",
+     "Çin Ulusal Müzesi",
+     "Danimarka Millî Müzesi",
+     "Kore Ulusal Halk Müzesi",
+     "Kore Ulusal Müzesi",
+     "National Museum",
+     "Taipei Ulusal Saray Müzesi",
+     "Ulusal Amerikan Tarihi Müzesi",
+     "Ulusal Antropoloji Müzesi",
+     "Ulusal Arkeoloji Müzesi",
+     "Ulusal Batı Sanatları Müzesi",
+     "Ulusal Denizcilik Müzesi",
+     "Ulusal Doğa Tarihi Müzesi",
+     "Ulusal Hava ve Uzay Müzesi",
+     "Ulusal Modern ve Çağdaş Sanat Müzesi",
+     "Ulusal Portre Galerisi",
+     "National Museum of India",
+     "National Museum of Natural Science",
+     "National Museum of the American Indian",
+     "National Science and Technology Museum"
+    ]
+   }
+  ],
+  "crossoverFame": [
+   {
+    "questionId": "dij-tr-youtuber",
+    "text": "Cenk Uygur",
+    "tier": 1,
+    "groups": [
+     "politics-media"
+    ]
+   },
+   {
+    "questionId": "dij-tr-youtuber",
+    "text": "Hasan Piker",
+    "tier": 1,
+    "groups": [
+     "politics-media"
+    ]
+   },
+   {
+    "questionId": "dij-tr-youtuber",
+    "text": "Barış Özcan",
+    "tier": 2,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-tr-youtuber",
+    "text": "Ece Mumay",
+    "tier": 2,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-tr-youtuber",
+    "text": "Enes Batur",
+    "tier": 2,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-tr-youtuber",
+    "text": "Enver Aysever",
+    "tier": 2,
+    "groups": [
+     "politics-media"
+    ]
+   },
+   {
+    "questionId": "dij-tr-youtuber",
+    "text": "Ruhi Çenet",
+    "tier": 2,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-tr-youtuber",
+    "text": "AKAY AĞCA",
+    "tier": 3,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-tr-youtuber",
+    "text": "Alvin Soprano",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-tr-youtuber",
+    "text": "Aylin Baykal",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-tr-youtuber",
+    "text": "Aytuğ Ergen",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-tr-youtuber",
+    "text": "Büşra Duran Gündüz",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-tr-youtuber",
+    "text": "Çağrı Ergün",
+    "tier": 3,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-tr-youtuber",
+    "text": "Duru Önver",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-tr-youtuber",
+    "text": "Fırat Sobutay",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-tr-youtuber",
+    "text": "Gülse Göçer",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-tr-youtuber",
+    "text": "Hazar Deniz",
+    "tier": 3,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-tr-youtuber",
+    "text": "Hülya Marquardt",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-tr-youtuber",
+    "text": "Klemens Kılıç",
+    "tier": 3,
+    "groups": [
+     "politics-media"
+    ]
+   },
+   {
+    "questionId": "dij-tr-youtuber",
+    "text": "Mert Uğurdiken",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-tr-youtuber",
+    "text": "Oğuz Yılmaz",
+    "tier": 3,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-tr-youtuber",
+    "text": "Reynmen",
+    "tier": 3,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-tr-youtuber",
+    "text": "Sabri Can Onay Yontar",
+    "tier": 3,
+    "groups": [
+     "chess-poker"
+    ]
+   },
+   {
+    "questionId": "dij-tr-youtuber",
+    "text": "Şule Aydın",
+    "tier": 3,
+    "groups": [
+     "politics-media"
+    ]
+   },
+   {
+    "questionId": "dij-tr-youtuber",
+    "text": "Tolunay Acar",
+    "tier": 3,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-tr-youtuber",
+    "text": "Yalda Lizard",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-tr-youtuber",
+    "text": "Cem Korkmaz",
+    "tier": 4,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-tr-youtuber",
+    "text": "Cemal Can Canseven",
+    "tier": 4,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-tr-youtuber",
+    "text": "Ceyda Kasabalı",
+    "tier": 4,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-tr-youtuber",
+    "text": "İlker Canikligil",
+    "tier": 4,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-tr-youtuber",
+    "text": "Oğuzhan Uğur",
+    "tier": 4,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-tr-youtuber",
+    "text": "Gizem Güven",
+    "tier": 5,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Aleksey Navalni",
+    "tier": 1,
+    "groups": [
+     "politics-media"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Alessia Cara",
+    "tier": 1,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Anatoly Kashpirovsky",
+    "tier": 1,
+    "groups": [
+     "screen",
+     "sport",
+     "politics-media"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Brian May",
+    "tier": 1,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "IShowSpeed",
+    "tier": 1,
+    "groups": [
+     "music",
+     "sport"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Mia Khalifa",
+    "tier": 1,
+    "groups": [
+     "adult-film",
+     "politics-media"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Nikita Mihalkov",
+    "tier": 1,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Ron Paul",
+    "tier": 1,
+    "groups": [
+     "politics-media"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Adelaide Kane",
+    "tier": 2,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Alan Walker",
+    "tier": 2,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Alexis Texas",
+    "tier": 2,
+    "groups": [
+     "adult-film"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Andrés García",
+    "tier": 2,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Belle Delphine",
+    "tier": 2,
+    "groups": [
+     "music",
+     "adult-film"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Bo Burnham",
+    "tier": 2,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Bonnie Wright",
+    "tier": 2,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Brandon Hardesty",
+    "tier": 2,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Candace Owens",
+    "tier": 2,
+    "groups": [
+     "politics-media"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Charlie Puth",
+    "tier": 2,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Chris Hansen",
+    "tier": 2,
+    "groups": [
+     "screen",
+     "politics-media"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Conan Gray",
+    "tier": 2,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Criss Angel",
+    "tier": 2,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Dixie D'Amelio",
+    "tier": 2,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Dylan O'Brien",
+    "tier": 2,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Erik Mongrain",
+    "tier": 2,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Felicia Day",
+    "tier": 2,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Hikaru Nakamura",
+    "tier": 2,
+    "groups": [
+     "chess-poker"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Jack Black",
+    "tier": 2,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Jake Paul",
+    "tier": 2,
+    "groups": [
+     "music",
+     "screen",
+     "sport"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Jake Zyrus",
+    "tier": 2,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "James Maslow",
+    "tier": 2,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Jamie Oliver",
+    "tier": 2,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Jay Leno",
+    "tier": 2,
+    "groups": [
+     "screen",
+     "politics-media"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Jerry Heil",
+    "tier": 2,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "John Green",
+    "tier": 2,
+    "groups": [
+     "politics-media"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Johnny Sins",
+    "tier": 2,
+    "groups": [
+     "adult-film"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Joji",
+    "tier": 2,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "JoJo Siwa",
+    "tier": 2,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Joost Klein",
+    "tier": 2,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Josh Peck",
+    "tier": 2,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Kevin Durant",
+    "tier": 2,
+    "groups": [
+     "sport"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "KSI",
+    "tier": 2,
+    "groups": [
+     "music",
+     "screen",
+     "sport"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Lana Condor",
+    "tier": 2,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Lee Dong-wook",
+    "tier": 2,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Lindsey Stirling",
+    "tier": 2,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Lisa Ann",
+    "tier": 2,
+    "groups": [
+     "screen",
+     "adult-film"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Logan Paul",
+    "tier": 2,
+    "groups": [
+     "screen",
+     "sport"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Logic",
+    "tier": 2,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Madelaine Petsch",
+    "tier": 2,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Maksim Galkin",
+    "tier": 2,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Markiplier",
+    "tier": 2,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Rachel Zegler",
+    "tier": 2,
+    "groups": [
+     "music",
+     "screen",
+     "politics-media"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Ray MacDonald",
+    "tier": 2,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Ray William Johnson",
+    "tier": 2,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Rebecca Black",
+    "tier": 2,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Russell Brand",
+    "tier": 2,
+    "groups": [
+     "music",
+     "screen",
+     "politics-media"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Salih el-Caferavi",
+    "tier": 2,
+    "groups": [
+     "politics-media"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Sasha Pieterse",
+    "tier": 2,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Shane Dawson",
+    "tier": 2,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Shenae Grimes-Beech",
+    "tier": 2,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Stefania Liberakakis",
+    "tier": 2,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Teddy Riner",
+    "tier": 2,
+    "groups": [
+     "sport"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Teri Hatcher",
+    "tier": 2,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Troye Sivan",
+    "tier": 2,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Varg Vikernes",
+    "tier": 2,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Abigail Thorn",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Abraham Mateo",
+    "tier": 3,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Adèle Castillon",
+    "tier": 3,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Afshan Azad",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Ai Kago",
+    "tier": 3,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Akira Hokuto",
+    "tier": 3,
+    "groups": [
+     "sport"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Alan Becker",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Alexander Nevzorov",
+    "tier": 3,
+    "groups": [
+     "screen",
+     "politics-media"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Alexandra Botez",
+    "tier": 3,
+    "groups": [
+     "chess-poker"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Alexis Fawx",
+    "tier": 3,
+    "groups": [
+     "adult-film"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Alexis Jordan",
+    "tier": 3,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Amy Krouse Rosenthal",
+    "tier": 3,
+    "groups": [
+     "politics-media"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Ana Kasparian",
+    "tier": 3,
+    "groups": [
+     "screen",
+     "politics-media"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Anatoliy Şariy",
+    "tier": 3,
+    "groups": [
+     "politics-media"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Anita Sarkeesian",
+    "tier": 3,
+    "groups": [
+     "politics-media"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Anna Cramling",
+    "tier": 3,
+    "groups": [
+     "chess-poker"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Aziz Şaverşyan",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Baby Ariel",
+    "tier": 3,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Baby Keem",
+    "tier": 3,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "BamBam",
+    "tier": 3,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Bhad Bhabie",
+    "tier": 3,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Bonnie Aarons",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Brooke Brodack",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Buakaw Por. Pramuk",
+    "tier": 3,
+    "groups": [
+     "screen",
+     "sport"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Butch Hartman",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Cameron Dallas",
+    "tier": 3,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Cara Cunningham",
+    "tier": 3,
+    "groups": [
+     "music",
+     "screen",
+     "adult-film"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Carlos Pena",
+    "tier": 3,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Casey Neistat",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Caspar Lee",
+    "tier": 3,
+    "groups": [
+     "screen",
+     "sport"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Céline Dept",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Christina Grimmie",
+    "tier": 3,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Claudia Sulewski",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Clemens Arvay",
+    "tier": 3,
+    "groups": [
+     "politics-media"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Colleen Ballinger",
+    "tier": 3,
+    "groups": [
+     "music",
+     "screen",
+     "politics-media"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Connie Selecca",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "conor",
+    "tier": 3,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "ContraPoints",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Cr1TiKaL",
+    "tier": 3,
+    "groups": [
+     "screen",
+     "chess-poker"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Damien Walters",
+    "tier": 3,
+    "groups": [
+     "screen",
+     "sport"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Daneliya Tuleşova",
+    "tier": 3,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Dave Rubin",
+    "tier": 3,
+    "groups": [
+     "screen",
+     "politics-media"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "David Dobrik",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Dennis Prager",
+    "tier": 3,
+    "groups": [
+     "politics-media"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Dio Maddin",
+    "tier": 3,
+    "groups": [
+     "sport"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Diogo Morgado",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Dmitry Gordon",
+    "tier": 3,
+    "groups": [
+     "music",
+     "screen",
+     "politics-media"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Dream",
+    "tier": 3,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Emily Hartridge",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Emma Laird",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Esmée Denters",
+    "tier": 3,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Eva Elfie",
+    "tier": 3,
+    "groups": [
+     "adult-film"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Fabio Rovazzi",
+    "tier": 3,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Fidias Panayotu",
+    "tier": 3,
+    "groups": [
+     "politics-media"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Fuslie",
+    "tier": 3,
+    "groups": [
+     "chess-poker"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Germán Garmendia",
+    "tier": 3,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Gigi Gorgeous",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Grace Van Dien",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Gus Kenworthy",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Hank Green",
+    "tier": 3,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Hazel Brugger",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Ilya Varlamov",
+    "tier": 3,
+    "groups": [
+     "politics-media"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Issa Rae",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "İgor Presnyakov",
+    "tier": 3,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "İJustine",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Jaime Bayly",
+    "tier": 3,
+    "groups": [
+     "screen",
+     "politics-media"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "James Charles",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Jan Gustafsson",
+    "tier": 3,
+    "groups": [
+     "chess-poker"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Jannine Weigel",
+    "tier": 3,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Janusz Korwin-Mikke",
+    "tier": 3,
+    "groups": [
+     "politics-media",
+     "chess-poker"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Jasmine Thompson",
+    "tier": 3,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Jazz Jennings",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Jessie Cave",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Jessie Jazz Vuijk",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Jimmy Conrad",
+    "tier": 3,
+    "groups": [
+     "sport"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Joe Sugg",
+    "tier": 3,
+    "groups": [
+     "screen",
+     "sport"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Joey Graceffa",
+    "tier": 3,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Johnny Suh",
+    "tier": 3,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Jon Lajoie",
+    "tier": 3,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Jordi El Niño Polla",
+    "tier": 3,
+    "groups": [
+     "adult-film"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Jschlatt",
+    "tier": 3,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Jules LeBlanc",
+    "tier": 3,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Justin Chon",
+    "tier": 3,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Kai Cenat",
+    "tier": 3,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Kane Parsons",
+    "tier": 3,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Karol Sevilla",
+    "tier": 3,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Karolina Protsenko",
+    "tier": 3,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Kassem G",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Keemstar",
+    "tier": 3,
+    "groups": [
+     "sport"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Kian Lawley",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Kira Yarmış",
+    "tier": 3,
+    "groups": [
+     "politics-media"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Kyle Kulinski",
+    "tier": 3,
+    "groups": [
+     "politics-media"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Kylie Cantrall",
+    "tier": 3,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Laura González",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Lauren Southern",
+    "tier": 3,
+    "groups": [
+     "politics-media"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Lele Pons",
+    "tier": 3,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Leonid Volkov",
+    "tier": 3,
+    "groups": [
+     "politics-media",
+     "chess-poker"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Levy Rozman",
+    "tier": 3,
+    "groups": [
+     "chess-poker"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Lilly Singh",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Livio Jean-Charles",
+    "tier": 3,
+    "groups": [
+     "sport"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Liviu Dragnea",
+    "tier": 3,
+    "groups": [
+     "politics-media"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Liza Koshy",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Look Mum No Computer",
+    "tier": 3,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Loren Gray",
+    "tier": 3,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Lucas Cruikshank",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Madilyn Bailey",
+    "tier": 3,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Mai Thi Nguyen-Kim",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Maki Goto",
+    "tier": 3,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Maria Aragon",
+    "tier": 3,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "María Becerra",
+    "tier": 3,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Marié Digby",
+    "tier": 3,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Mars Argo",
+    "tier": 3,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Mary Mouser",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Matt Cardona",
+    "tier": 3,
+    "groups": [
+     "screen",
+     "sport"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Maxim Katz",
+    "tier": 3,
+    "groups": [
+     "politics-media",
+     "chess-poker"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Megan Nicole",
+    "tier": 3,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Michael Stevens",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Michele Bravi",
+    "tier": 3,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Mitch Grassi",
+    "tier": 3,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Morgenştern",
+    "tier": 3,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Nadya Dorofeeva",
+    "tier": 3,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Nastya İvleyeva",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Nikita Dragun",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "NLE Choppa",
+    "tier": 3,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Noah Munck",
+    "tier": 3,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Owen Jones",
+    "tier": 3,
+    "groups": [
+     "politics-media"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Paul Joseph Watson",
+    "tier": 3,
+    "groups": [
+     "politics-media"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Peter Hollens",
+    "tier": 3,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Peter Schiff",
+    "tier": 3,
+    "groups": [
+     "politics-media"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Phil Lester",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Pokimane",
+    "tier": 3,
+    "groups": [
+     "chess-poker"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Poppy",
+    "tier": 3,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Qandeel Baloch",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Queen Naija",
+    "tier": 3,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Rae Lil Black",
+    "tier": 3,
+    "groups": [
+     "screen",
+     "adult-film"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Rebecca Mader",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Regina Todorenko",
+    "tier": 3,
+    "groups": [
+     "music",
+     "screen",
+     "adult-film"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Rémi Gaillard",
+    "tier": 3,
+    "groups": [
+     "sport"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Rick Beato",
+    "tier": 3,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Risa Niigaki",
+    "tier": 3,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Rucka Rucka Ali",
+    "tier": 3,
+    "groups": [
+     "music",
+     "politics-media"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Ryan Higa",
+    "tier": 3,
+    "groups": [
+     "screen",
+     "sport"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Rydel Lynch",
+    "tier": 3,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Saba Qamar",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Sally Amaki",
+    "tier": 3,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Sam Tsui",
+    "tier": 3,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Scarlxrd",
+    "tier": 3,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Sean Maguire",
+    "tier": 3,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Simone Giertz",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Skai Jackson",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Stefan Molyneux",
+    "tier": 3,
+    "groups": [
+     "screen",
+     "politics-media"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Steve-O",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Steven Crowder",
+    "tier": 3,
+    "groups": [
+     "screen",
+     "politics-media"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Steven He",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Stevie Ryan",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Sungha Jung",
+    "tier": 3,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Syarhey Tsihanouski",
+    "tier": 3,
+    "groups": [
+     "politics-media"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Tai Orathai",
+    "tier": 3,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Tay Zonday",
+    "tier": 3,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Tessa Violet",
+    "tier": 3,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Titanic Sinclair",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Toby Turner",
+    "tier": 3,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Tom Fletcher",
+    "tier": 3,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Tom Scott",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Tomomi Itano",
+    "tier": 3,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "TotalBiscuit",
+    "tier": 3,
+    "groups": [
+     "politics-media"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Tsubasa Honda",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Violet Myers",
+    "tier": 3,
+    "groups": [
+     "adult-film"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Vlad A4",
+    "tier": 3,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Xavier Woods",
+    "tier": 3,
+    "groups": [
+     "sport"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "XQc",
+    "tier": 3,
+    "groups": [
+     "sport"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "XXXTentacion",
+    "tier": 3,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Yoo Yeon-seok",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Yuri Dud",
+    "tier": 3,
+    "groups": [
+     "screen",
+     "politics-media"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Zach King",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yabanci-youtuber",
+    "text": "Zach Tyler Eisen",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yayinci",
+    "text": "Adriana Chechik",
+    "tier": 1,
+    "groups": [
+     "adult-film"
+    ]
+   },
+   {
+    "questionId": "dij-yayinci",
+    "text": "IShowSpeed",
+    "tier": 1,
+    "groups": [
+     "music",
+     "sport"
+    ]
+   },
+   {
+    "questionId": "dij-yayinci",
+    "text": "Logic",
+    "tier": 1,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-yayinci",
+    "text": "Sasha Grey",
+    "tier": 1,
+    "groups": [
+     "music",
+     "screen",
+     "adult-film"
+    ]
+   },
+   {
+    "questionId": "dij-yayinci",
+    "text": "Sergio Agüero",
+    "tier": 1,
+    "groups": [
+     "sport"
+    ]
+   },
+   {
+    "questionId": "dij-yayinci",
+    "text": "T-Pain",
+    "tier": 1,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yayinci",
+    "text": "Alexandra Botez",
+    "tier": 2,
+    "groups": [
+     "chess-poker"
+    ]
+   },
+   {
+    "questionId": "dij-yayinci",
+    "text": "Andy Milonakis",
+    "tier": 2,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yayinci",
+    "text": "Anna Cramling",
+    "tier": 2,
+    "groups": [
+     "chess-poker"
+    ]
+   },
+   {
+    "questionId": "dij-yayinci",
+    "text": "Bbno$",
+    "tier": 2,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-yayinci",
+    "text": "Bryan Dechart",
+    "tier": 2,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yayinci",
+    "text": "Cr1TiKaL",
+    "tier": 2,
+    "groups": [
+     "screen",
+     "chess-poker"
+    ]
+   },
+   {
+    "questionId": "dij-yayinci",
+    "text": "Dream",
+    "tier": 2,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-yayinci",
+    "text": "Eva Elfie",
+    "tier": 2,
+    "groups": [
+     "adult-film"
+    ]
+   },
+   {
+    "questionId": "dij-yayinci",
+    "text": "Grace Van Dien",
+    "tier": 2,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yayinci",
+    "text": "Hasan Piker",
+    "tier": 2,
+    "groups": [
+     "politics-media"
+    ]
+   },
+   {
+    "questionId": "dij-yayinci",
+    "text": "Hikaru Nakamura",
+    "tier": 2,
+    "groups": [
+     "chess-poker"
+    ]
+   },
+   {
+    "questionId": "dij-yayinci",
+    "text": "Jschlatt",
+    "tier": 2,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-yayinci",
+    "text": "Kai Cenat",
+    "tier": 2,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-yayinci",
+    "text": "Kaya Yanar",
+    "tier": 2,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yayinci",
+    "text": "Levy Rozman",
+    "tier": 2,
+    "groups": [
+     "chess-poker"
+    ]
+   },
+   {
+    "questionId": "dij-yayinci",
+    "text": "Nick Fuentes",
+    "tier": 2,
+    "groups": [
+     "politics-media"
+    ]
+   },
+   {
+    "questionId": "dij-yayinci",
+    "text": "Pokimane",
+    "tier": 2,
+    "groups": [
+     "chess-poker"
+    ]
+   },
+   {
+    "questionId": "dij-yayinci",
+    "text": "Rubén Doblas Gundersen",
+    "tier": 2,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yayinci",
+    "text": "Ryan Higa",
+    "tier": 2,
+    "groups": [
+     "screen",
+     "sport"
+    ]
+   },
+   {
+    "questionId": "dij-yayinci",
+    "text": "Savannah Bond",
+    "tier": 2,
+    "groups": [
+     "adult-film"
+    ]
+   },
+   {
+    "questionId": "dij-yayinci",
+    "text": "Van Darkholme",
+    "tier": 2,
+    "groups": [
+     "screen",
+     "adult-film"
+    ]
+   },
+   {
+    "questionId": "dij-yayinci",
+    "text": "XQc",
+    "tier": 2,
+    "groups": [
+     "sport"
+    ]
+   },
+   {
+    "questionId": "dij-yayinci",
+    "text": "Andrea Botez",
+    "tier": 3,
+    "groups": [
+     "chess-poker"
+    ]
+   },
+   {
+    "questionId": "dij-yayinci",
+    "text": "Asmongold",
+    "tier": 3,
+    "groups": [
+     "politics-media"
+    ]
+   },
+   {
+    "questionId": "dij-yayinci",
+    "text": "Bertín Osborne",
+    "tier": 3,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yayinci",
+    "text": "Charlotte McDonnell",
+    "tier": 3,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yayinci",
+    "text": "Christie Stevens",
+    "tier": 3,
+    "groups": [
+     "screen",
+     "adult-film"
+    ]
+   },
+   {
+    "questionId": "dij-yayinci",
+    "text": "Diogo Morgado",
+    "tier": 3,
+    "groups": [
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yayinci",
+    "text": "Fuslie",
+    "tier": 3,
+    "groups": [
+     "chess-poker"
+    ]
+   },
+   {
+    "questionId": "dij-yayinci",
+    "text": "James Buckley",
+    "tier": 3,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yayinci",
+    "text": "Jan Gustafsson",
+    "tier": 3,
+    "groups": [
+     "chess-poker"
+    ]
+   },
+   {
+    "questionId": "dij-yayinci",
+    "text": "Joey Bizinger",
+    "tier": 3,
+    "groups": [
+     "chess-poker"
+    ]
+   },
+   {
+    "questionId": "dij-yayinci",
+    "text": "Lil B",
+    "tier": 3,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-yayinci",
+    "text": "Ludwig Ahgren",
+    "tier": 3,
+    "groups": [
+     "chess-poker"
+    ]
+   },
+   {
+    "questionId": "dij-yayinci",
+    "text": "Satine Phoenix",
+    "tier": 3,
+    "groups": [
+     "screen",
+     "adult-film"
+    ]
+   },
+   {
+    "questionId": "dij-yayinci",
+    "text": "Slava Marlow",
+    "tier": 3,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-yayinci",
+    "text": "Squeezie",
+    "tier": 3,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-yayinci",
+    "text": "Vikkstar123",
+    "tier": 3,
+    "groups": [
+     "music",
+     "sport"
+    ]
+   },
+   {
+    "questionId": "dij-yayinci",
+    "text": "Wilbur Soot",
+    "tier": 3,
+    "groups": [
+     "music"
+    ]
+   },
+   {
+    "questionId": "dij-yayinci",
+    "text": "Bunda Corla",
+    "tier": 4,
+    "groups": [
+     "music",
+     "screen"
+    ]
+   },
+   {
+    "questionId": "dij-yayinci",
+    "text": "Dean Withers",
+    "tier": 4,
+    "groups": [
+     "politics-media"
+    ]
    }
   ]
  },
@@ -2285,7 +8899,7 @@
   "ambiguous": 26,
   "display": 1,
   "notFound": [],
-  "aliases": 30
+  "aliases": 38
  },
  "preserved": {
   "answers": 3653,
@@ -2294,7 +8908,8 @@
  "matcherQC": {
   "options": {
    "relaxNear": true,
-   "guardScope": "category"
+   "guardScope": "category",
+   "oneCharExact": true
   },
   "rounds": [
    {
@@ -2305,11 +8920,11 @@
      "exact-other": 0,
      "lost": 131
     },
-    "collisions": 161,
-    "sameEntity": 245,
-    "homonyms": 635,
+    "collisions": 160,
+    "sameEntity": 253,
+    "homonyms": 640,
     "droppedNewAliases": 135,
-    "removedAnswers": 9,
+    "removedAnswers": 8,
     "removedAliases": 20,
     "samples": []
    },
@@ -2322,8 +8937,8 @@
      "lost": 130
     },
     "collisions": 14,
-    "sameEntity": 245,
-    "homonyms": 628,
+    "sameEntity": 253,
+    "homonyms": 633,
     "droppedNewAliases": 13,
     "removedAnswers": 1,
     "removedAliases": 0,
@@ -2338,8 +8953,8 @@
      "lost": 130
     },
     "collisions": 0,
-    "sameEntity": 245,
-    "homonyms": 627,
+    "sameEntity": 253,
+    "homonyms": 632,
     "droppedNewAliases": 0,
     "removedAnswers": 0,
     "removedAliases": 0,
@@ -2359,7 +8974,7 @@
    "redirectedFuzzy": 0,
    "lostSamples": 130
   },
-  "homonymsAllowed": 627,
+  "homonymsAllowed": 632,
   "newAcceptances": {
    "exactOnNew": 510,
    "fuzzyOnNew": 0,

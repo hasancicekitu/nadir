@@ -43,7 +43,15 @@ const intlNames = { display: ['trwiki', 'tr', 'enwiki', 'en'], aliases: ['en', '
 const TR_PLATFORMS = ['Q28823222', 'Q100250512', 'Q29840121', 'Q907311', 'Q54958752', 'Q4740856'];
 const SLAMS = ['Q60874', 'Q43605', 'Q41520', 'Q123577'];
 
-export default {
+// Task 6A.1: common answers the Wikidata sources missed (no occupation/platform/league statement,
+// class outside the source's tree). One editor list per question, Wikidata ids checked; see
+// pipeline/content/editorial/6a1/ and staging/RAPOR-6A1.md (Ek B).
+const ED_6A1 = new Set(['spor-premier-turk', 'sin-tr-dijital', 'oyun-mk', 'dij-tr-youtuber', 'dij-yabanci-youtuber', 'dij-yayinci', 'dij-sosyal-medya', 'dij-platform',
+  'marka-otomobil', 'marka-spor-giyim', 'marka-telefon', 'marka-bilgisayar', 'marka-cikolata', 'marka-luks', 'mutfak-makarna', 'mutfak-japon', 'mutfak-dunya-tatli', 'marka-gazli-icecek']);
+const ed6a1 = (id) => ({ id: 'ed-6a1-common', adapter: 'editorial', role: 'verify', weight: 0.8,
+  claim: 'Editör listesi (Task 6A.1): kaynak sorgusunun kaçırdığı yaygın cevaplar, Wikidata kimlikleriyle', file: `content/editorial/6a1/${id}.json` });
+
+const batch = {
   id: 'intl-v1',
   newQuestions: true,
   categories: [
@@ -435,3 +443,5 @@ export default {
       meta: meta({ contentScope: 'everyday', subcategory: 'ekonomi', questionType: 'knowledge', timeSensitivity: changes('2026-12-20', 'para birimi değişebilir'), relatedTopics: ['gun-banka'] }) },
   ],
 };
+for (const q of batch.questions) if (ED_6A1.has(q.id)) q.sources = [...q.sources, ed6a1(q.id)];
+export default batch;

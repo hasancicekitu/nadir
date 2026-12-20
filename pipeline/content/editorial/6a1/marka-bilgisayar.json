@@ -1,0 +1,29 @@
+{
+ "source": "Editör listesi (Task 6A.1): bilgisayar markaları; MSI (Micro-Star International), Monster Notebook ve Casper (Türk üreticiler) Wikidata’da bilgisayar üreticisi kaynağına düşmedi. Wikidata kimlikleri 2026-12-20’de denetlendi.",
+ "retrievedAt": "2026-12-20",
+ "task": "6A.1",
+ "review": "staging-approved 2026-12-20; not approved for production",
+ "entries": [
+  {
+   "qid": "Q502935",
+   "name": "MSI",
+   "aliases": [
+    "Micro-Star International"
+   ]
+  },
+  {
+   "qid": "Q21526650",
+   "name": "Monster Notebook",
+   "aliases": [
+    "Monster"
+   ]
+  },
+  {
+   "qid": "Q6058218",
+   "name": "Casper",
+   "aliases": [
+    "Casper Bilgisayar"
+   ]
+  }
+ ]
+}

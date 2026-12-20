@@ -267,6 +267,21 @@ test('matcherConfig: only matcher.relaxNear is read from a manifest; production 
   assert.deepEqual(c.fuzzy, { ...CONFIG.fuzzy, relaxNear: true });
 });
 
+test('oneCharExact (staging only): a single letter matches only an exact one-letter spelling; off by default', () => {
+  const q = { id: 'sm', answers: [{ text: 'X (Twitter)', aliases: ['Twitter', 'X'] }, { text: 'Xing', aliases: [] }] };
+  const other = { id: 'o', answers: [{ text: 'Xbox', aliases: [] }] };
+  const off = createMatcher({ questions: [q, other] });
+  assert.equal(off.check(q, 'X').status, 'ignored', 'production: single letters are ignored');
+  const cfg = matcherConfig({ matcher: { oneCharExact: true } });
+  assert.equal(cfg.fuzzy.oneCharExact, true);
+  assert.equal(matcherConfig({ matcher: { oneCharExact: 'yes' } }), CONFIG);
+  const on = createMatcher({ questions: [q, other], config: cfg });
+  for (const s of ['X', 'x', ' x ']) { const r = on.check(q, s); assert.equal(r.status, 'ok', s); assert.equal(r.answerIndex, 0); }
+  assert.equal(on.check(other, 'X').status, 'ignored', 'no one-letter spelling: still ignored, never fuzzy');
+  assert.equal(on.check(q, 'Y').status, 'ignored');
+  assert.equal(on.check(q, '1').status, 'ignored');
+});
+
 test('near set: the length-windowed computation equals the all-pairs definition (large lists)', () => {
   let seed = 7;
   const rnd = () => ((seed = (Math.imul(seed, 1103515245) + 12345) >>> 0) / 2 ** 32);

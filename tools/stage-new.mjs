@@ -27,6 +27,81 @@ import { fold, normalize } from '../src/core/match.js';
 export const NO_EVIDENCE_TIER = 3;
 export const NARROW_CEILING = 3;
 export const SALIENCE_STRONG = 3;
+export const CORROBORATED_CEILING = 4;
+
+/** The narrow-evidence ceiling: 3, or 4 when at least `corroboratingFamilies` independent ecosystems back the index. */
+export function narrowCeiling(families, narrow = null) {
+  const n = narrow ?? { ceiling: NARROW_CEILING, corroboratedCeiling: CORROBORATED_CEILING, corroboratingFamilies: 2 };
+  return families >= n.corroboratingFamilies ? n.corroboratedCeiling : n.ceiling;
+}
+
+/**
+ * Independent evidence ecosystems behind a set of engine input families: every Wikipedia/
+ * Wikidata readership or presence family (the engine's wikiOnlyFamilies) together count as ONE;
+ * each other family (outside catalogues, follower counts, activity dates ...) counts on its own.
+ */
+export function evidenceEcosystems(families, wikiOnlyFamilies = []) {
+  const wiki = new Set(wikiOnlyFamilies);
+  const fs = [...new Set(families ?? [])];
+  return (fs.some((f) => wiki.has(f)) ? 1 : 0) + fs.filter((f) => !wiki.has(f)).length;
+}
+
+// ------------------------------------------------ question context (Task 6A.1)
+// tools/bank-src/new-question-rarity.json maps a new question to an entity kind (team, state,
+// character ...). The kind names recorded Wikidata counts (pipeline/tools/context-signals.mjs:
+// external catalogues, seasons won, award statements, follower counts) and the frozen absolute
+// scale each is read on. They become one more engine parameter (domain, family "domain") with
+// the kind's weight; the question's own profile is otherwise unchanged. A count of zero is
+// not evidence: Wikidata coverage is incomplete (a Turkish internet personality with no
+// catalogue entry is uncatalogued, not unknown to players), so a zero is left out and can
+// neither lower an answer's index nor raise the engine's confidence.
+
+/**
+ * Competitive rotation (Task 6A.1): a question whose estimates still cannot tell its answers
+ * apart (at least `minAnswers` answers, `maxDominantShare` or more of them in one tier) cannot
+ * reward a rare answer, so it is marked unsuitable for competitive (scored) rotation. It stays
+ * playable; nothing is re-spread to hide it.
+ * @returns {null | { suitable: false, reason, dominantTier, dominantShare }}
+ */
+export function rotationOf(answers, rule = { minAnswers: 20, maxDominantShare: 0.9 }) {
+  const t = {};
+  for (const a of answers) t[a.estimate?.tier] = (t[a.estimate?.tier] ?? 0) + 1;
+  const [tier, n] = Object.entries(t).sort((x, y) => y[1] - x[1])[0] ?? [null, 0];
+  if (answers.length < rule.minAnswers || n / answers.length < rule.maxDominantShare) return null;
+  return { suitable: false, reason: 'flat-estimate', dominantTier: +tier, dominantShare: Math.round((100 * n) / answers.length) / 100 };
+}
+
+/** The engine profile key a new question uses: its own, or `<profile>@<kind>` with context. */
+export const contextProfileKey = (rarityProfile, kind) => (kind ? `${rarityProfile}@${kind}` : rarityProfile);
+
+/** A copy of the model with the context profiles the configured questions need (the file's model is untouched). */
+export function contextModel(model, cfg, defs) {
+  const profiles = { ...model.profiles };
+  for (const d of defs) {
+    const kind = cfg?.questions?.[d.id];
+    if (!kind) continue;
+    const k = cfg.kinds[kind];
+    if (!k) throw new Error(`${d.id}: unknown context kind ${kind}`);
+    const base = model.profiles[d.rarityProfile];
+    if (!base) throw new Error(`${d.id}: unknown rarity profile ${d.rarityProfile}`);
+    profiles[contextProfileKey(d.rarityProfile, kind)] = { ...base, domain: 'context', target: { ...base.target, domain: k.domainWeight } };
+  }
+  return { ...model, profiles, contextVersion: cfg?.version ?? null };
+}
+
+/** The engine `context` input for one answer, from its recorded signals (null: none recorded). */
+export function contextOf(kind, rec) {
+  if (!kind || !rec) return null;
+  const components = {};
+  for (const [name, scale] of Object.entries(kind.components)) {
+    const v = rec[name];
+    if (!(v > 0)) continue;
+    components[name] = { value: v, scale };
+  }
+  const followers = kind.followers && rec.followers ? rec.followers : null;
+  if (!Object.keys(components).length && !followers) return null;
+  return { components, ...(followers ? { followers } : {}) };
+}
 const keyOf = (s) => fold(normalize(String(s ?? ''))).replace(/[^a-z0-9]/g, '');
 const stripQ = (s) => String(s ?? '').replace(/\s*\([^)]*\)\s*$/, '').trim();
 
@@ -40,13 +115,17 @@ export function salienceOf(count, salience) {
  * Tier of a new question's answer.
  * @returns {{ tier, basis, salience, cappedByConfidence }}
  */
-export function newQuestionTier({ modelTier, uncappedTier = null, confidence, count = null, salience = null, closed = false, narrowTier = null }) {
+export function newQuestionTier({ modelTier, uncappedTier = null, confidence, count = null, salience = null, closed = false, narrowTier = null, narrowFamilies = 1, narrow = null }) {
   if (modelTier == null || confidence === 'insufficient') {
     // narrow evidence (one ecosystem: Wikipedia presence and language count) is trusted only
-    // towards "common": its conservative tier, never above NARROW_CEILING
+    // towards "common": its conservative tier, never above NARROW_CEILING. Task 6A.1: when the
+    // narrow index rests on two independent measured families (language editions AND outside
+    // catalogues, say: see evidenceEcosystems) the ceiling is CORROBORATED_CEILING (Gece
+    // Yarısı); never Abis/Hadal.
     if (narrowTier != null) {
       const s = salienceOf(count, salience);
-      return { tier: Math.max(1, Math.min(narrowTier, NARROW_CEILING) - s), basis: 'narrow-evidence', salience: s, cappedByConfidence: narrowTier > NARROW_CEILING };
+      const ceiling = narrowCeiling(narrowFamilies, narrow);
+      return { tier: Math.max(1, Math.min(narrowTier, ceiling) - s), basis: 'narrow-evidence', salience: s, cappedByConfidence: narrowTier > ceiling, ceiling };
     }
     return closed ? { tier: NO_EVIDENCE_TIER, basis: 'no-evidence-default', salience: 0, cappedByConfidence: false } : null;
   }
@@ -124,7 +203,9 @@ export function checkQuestionMeta(q) {
 // Nothing is invented: every derived alias is a part of a name the answer already has.
 const ORG_AFFIX = /^(?:(?:A\.?F\.?C|F\.?C|C\.?F|A\.?C|S\.?C|S\.?L|S\.?S\.?C|C\.?F\.?C|R\.?C\.?D|U\.?S|S\.?S|A\.?S|K\.?V|1\.)\.?\s+)+|\s+(?:A\.?F\.?C|F\.?C|C\.?F|A\.?C|S\.?C|S\.?L|C\.?F\.?C|Inc\.?|GmbH|S\.?A\.?|S\.?p\.?A\.?|SE|AG|N\.?V\.?|Ltd\.?|Limited|plc|Corporation|Corp\.?|Company|Co\.|Group|Holding|Motor Company|Motor Corporation|Beverage|Watch Company|Müzesi|Museum)\.?$/i;
 const PARTICLES = new Set(['van', 'von', 'de', 'di', 'da', 'del', 'della', 'dos', 'das', 'du', 'le', 'la', 'al', 'el', 'ben', 'bin', 'mac', 'st', 'der', 'den', 'ten', 'ter']);
-const words = (s) => stripQ(s).split(/\s+/).filter(Boolean);
+// a generational suffix is not a surname: "Barty Crouch Junior" → Crouch, "Gary Payton II" → Payton
+const GENERATIONAL = /^(jr\.?|junior|sr\.?|senior|ii|iii|iv)$/i;
+const words = (s) => { const w = stripQ(s).split(/\s+/).filter(Boolean); while (w.length > 2 && GENERATIONAL.test(w.at(-1).replace(/,$/, ''))) w.pop(); if (w.length > 1) w[w.length - 1] = w.at(-1).replace(/,$/, ''); return w; };
 /** Short forms of one name: organisation affixes stripped; for people and characters the surname (with its particle), for characters also the first name. */
 export function shortForms(name, profile) {
   const out = new Set();
@@ -143,39 +224,76 @@ export function shortForms(name, profile) {
 }
 
 /**
- * @param {Array<{text:string, aliases:string[], tier:number, en?:string|null}>} answers  one question's answers
+ * Short forms players type (FC Barcelona → Barcelona, Lionel Messi → Messi), unique within the
+ * question. Alias eligibility never depends on rarity (Task 6A.1): a short form that two answers
+ * share, or that begins another answer's name, goes to NOBODY, whatever their tiers, and is
+ * returned as ambiguous so the bank can answer it with a "type the full name" hint. An answer's
+ * own source alias that another answer also claims as its short form is ambiguous in the same
+ * way (it is returned in `drop`). The result is the same for any order and any tiers.
+ * @param {Array<{text:string, aliases:string[], en?:string|null}>} answers  one question's answers
  * @param {string} profile  pipeline profile (person, character, organization, product, …)
- * @returns {Array<string[]>}  the new aliases of each answer, by index
+ * @returns {{aliases: Array<string[]>, drop: Array<string[]>, ambiguous: Array<{spelling:string, answers:number[]}>}}
  */
 export function deriveAliases(answers, profile) {
-  const taken = new Map(); // key -> answer index of an existing spelling
-  answers.forEach((a, i) => { for (const s of [a.text, ...(a.aliases ?? [])]) taken.set(keyOf(s), i); });
-  const want = new Map(); // key -> [{i, spelling}]
+  const textKey = new Map(); // key -> answer index whose DISPLAY name it is (an exact name stays unambiguous)
+  answers.forEach((a, i) => textKey.set(keyOf(a.text), i));
+  // claims: key -> Map(i -> {spelling, full, source}); a FULL name (English label, a source alias
+  // that is not just a short form of the answer's own names) belongs to its one owner; a SHORT
+  // form (surname, name without club affix) is the answer's only while no other answer claims it
+  const claims = new Map();
+  const claim = (k, i, spelling, full, source) => {
+    if (k.length < 2 || (textKey.has(k) && textKey.get(k) !== i)) return;
+    if (!claims.has(k)) claims.set(k, new Map());
+    const prev = claims.get(k).get(i);
+    if (!prev || (full && !prev.full) || (source && !prev.source)) claims.get(k).set(i, { spelling: prev?.source ? prev.spelling : spelling, full: full || Boolean(prev?.full), source: source || Boolean(prev?.source) });
+  };
   answers.forEach((a, i) => {
-    const names = [a.text, ...(a.aliases ?? [])];
-    const cands = new Set();
-    if (a.en && keyOf(a.en) !== keyOf(a.text)) cands.add(stripQ(a.en));
-    for (const n of [...names, ...(a.en ? [a.en] : [])]) for (const f of shortForms(n, profile)) cands.add(f);
-    for (const c of cands) {
-      const k = keyOf(c);
-      if (k.length < 2 || taken.has(k)) continue;
-      if (!want.has(k)) want.set(k, []);
-      if (!want.get(k).some((x) => x.i === i)) want.get(k).push({ i, spelling: c });
-    }
+    const own = [a.text, ...(a.en ? [a.en] : [])];
+    const ownShort = new Set(own.flatMap((n) => shortForms(n, profile)).map(keyOf));
+    for (const s of a.aliases ?? []) claim(keyOf(s), i, s, !ownShort.has(keyOf(s)), true);
+    if (a.en && keyOf(a.en) !== keyOf(a.text)) claim(keyOf(stripQ(a.en)), i, stripQ(a.en), true, false);
+    for (const n of [a.text, ...(a.aliases ?? []), ...(a.en ? [a.en] : [])]) for (const f of shortForms(n, profile)) claim(keyOf(f), i, f, false, false);
   });
   // a short form that begins another answer's name ("Paris" in "Paris Saint-Germain") is ambiguous
-  const firstWords = answers.map((a) => [a.text, ...(a.aliases ?? [])].map((n) => normalize(stripQ(n))));
-  const begins = (k, i) => answers.some((_, j) => j !== i && firstWords[j].some((n) => n.length > k.length && n.startsWith(`${k} `)));
-  const out = answers.map(() => []);
-  for (const list of want.values()) {
-    if (list.some((x) => begins(normalize(x.spelling), x.i))) continue;
-    let pick = list[0];
-    if (list.length > 1) {
-      const sorted = list.slice().sort((x, y) => answers[x.i].tier - answers[y.i].tier);
-      if (answers[sorted[0].i].tier === answers[sorted[1].i].tier) continue;
-      pick = sorted[0];
+  const firstWords = answers.map((a) => [a.text, ...(a.aliases ?? []), ...(a.en ? [a.en] : [])].map((n) => normalize(stripQ(n))));
+  const beginners = (spelling) => { const k = normalize(spelling); return answers.map((_, j) => j).filter((j) => firstWords[j].some((n) => n.length > k.length && n.startsWith(`${k} `))); };
+  const out = answers.map(() => []), drop = answers.map(() => []), ambiguous = [];
+  for (const [k, by] of claims) {
+    if (textKey.has(k)) continue; // an answer's own display name
+    const full = [...by].filter(([, c]) => c.full);
+    let winner = null;
+    if (full.length === 1) winner = full[0][0];
+    else if (!full.length) {
+      const who = new Set(by.keys());
+      for (const j of beginners(by.values().next().value.spelling)) who.add(j);
+      if (who.size === 1) winner = [...who][0];
     }
-    out[pick.i].push(pick.spelling);
+    if (winner != null) {
+      const c = by.get(winner);
+      if (!c.source) out[winner].push(c.spelling);
+      for (const [i, x] of by) if (i !== winner && x.source) drop[i].push(x.spelling); // another answer's source alias that is only its short form
+      continue;
+    }
+    const who = new Set(by.keys());
+    if (!full.length) for (const j of beginners(by.values().next().value.spelling)) who.add(j);
+    for (const [i, x] of by) if (x.source) drop[i].push(x.spelling);
+    const sp = [...by.values()].find((x) => x.source)?.spelling ?? by.values().next().value.spelling;
+    ambiguous.push({ spelling: sp, answers: [...who].sort((x, y) => x - y) });
   }
-  return out;
+  return { aliases: out, drop, ambiguous };
+}
+
+/**
+ * Task 6A.1: unrelated fame in a creator/streamer question. Eligibility is never decided here
+ * (the question's own criteria decide it); an answer that also holds an occupation of one of
+ * the configured groups is flagged, because its recognition evidence may come from that fame.
+ * @param {string[]|null} occupations  Wikidata occupation QIDs of the entity
+ * @param {{questions:string[], groups:Object<string,string[]>}|null} cfg
+ * @returns {string[]|null}  the matching groups, or null
+ */
+export function crossoverOf(occupations, cfg, questionId) {
+  if (!cfg?.questions?.includes(questionId)) return null;
+  const occ = new Set(occupations ?? []);
+  const groups = Object.entries(cfg.groups ?? {}).filter(([, ids]) => ids.some((x) => occ.has(x))).map(([g]) => g);
+  return groups.length ? groups : null;
 }

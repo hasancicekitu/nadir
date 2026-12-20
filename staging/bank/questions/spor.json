@@ -10972,19 +10972,6 @@
      }
     },
     {
-     "text": "Borussia Dortmund",
-     "aliases": [
-      "B.Dortmund",
-      "BV Borussia Dortmund",
-      "BVB Borussia Dortmund"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
      "text": "Celtic FC",
      "aliases": [
       "Celtic Glasgow",
@@ -11083,47 +11070,6 @@
      }
     },
     {
-     "text": "Feyenoord",
-     "aliases": [
-      "Feyenoord Rotterdam"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "FK Crvena zvezda",
-     "aliases": [
-      "Crvena zvezda",
-      "FC Red Star Belgrade",
-      "FK Red Star",
-      "Kızılyıldız",
-      "Kızılyıldız Belgrad",
-      "Kızılyıldız Belgrade",
-      "Red Star Belgrad",
-      "Red Star Belgrade"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Hamburger SV",
-     "aliases": [
-      "HSV",
-      "Hamburger Sport-Verein"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
      "text": "Juventus FC",
      "aliases": [
       "Juventus"
@@ -11166,18 +11112,6 @@
      "aliases": [
       "Mençıstır",
       "Manchester United"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Nottingham Forest FC",
-     "aliases": [
-      "Forest, The Reds, The Tricky Trees",
-      "Nottingham Forest"
      ],
      "pop": null,
      "estimate": {
@@ -11249,6 +11183,72 @@
       "tier": 1,
       "basis": "question-model"
      }
+    },
+    {
+     "text": "Borussia Dortmund",
+     "aliases": [
+      "B.Dortmund",
+      "BV Borussia Dortmund",
+      "BVB Borussia Dortmund"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Feyenoord",
+     "aliases": [
+      "Feyenoord Rotterdam"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "FK Crvena zvezda",
+     "aliases": [
+      "Crvena zvezda",
+      "FC Red Star Belgrade",
+      "FK Red Star",
+      "Kızılyıldız",
+      "Kızılyıldız Belgrad",
+      "Kızılyıldız Belgrade",
+      "Red Star Belgrad",
+      "Red Star Belgrade"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hamburger SV",
+     "aliases": [
+      "HSV",
+      "Hamburger Sport-Verein"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Nottingham Forest FC",
+     "aliases": [
+      "Forest, The Reds, The Tricky Trees",
+      "Nottingham Forest"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
     }
    ]
   },
@@ -11282,6 +11282,12 @@
      "asOf": "2022-12-18",
      "size": 88,
      "missing": 0
+    },
+    "competitiveRotation": {
+     "suitable": false,
+     "reason": "flat-estimate",
+     "dominantTier": 1,
+     "dominantShare": 0.93
     }
    },
    "answers": [
@@ -11438,17 +11444,6 @@
      }
     },
     {
-     "text": "Curaçao",
-     "aliases": [
-      "Kurasao"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
      "text": "Çekoslovakya",
      "aliases": [
       "Czechoslovakia",
@@ -11489,24 +11484,6 @@
      "aliases": [
       "Danimarka Krallığı",
       "Denmark"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Doğu Almanya",
-     "aliases": [
-      "ADC",
-      "Alman Demokratik Cumhuriyeti",
-      "DAC",
-      "DDR",
-      "Demokratik Alman Cumhuriyeti",
-      "Demokratik Almanya",
-      "Demokratik Almanya Cumhuriyeti",
-      "East Germany"
      ],
      "pop": null,
      "estimate": {
@@ -11643,18 +11620,6 @@
      "text": "Hollanda",
      "aliases": [
       "Netherlands"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Hollanda Doğu Hint Adaları",
-     "aliases": [
-      "Hollanda Doğu Hindistanı",
-      "Dutch East Indies"
      ],
      "pop": null,
      "estimate": {
@@ -12097,19 +12062,6 @@
      }
     },
     {
-     "text": "Sırbistan-Karadağ",
-     "aliases": [
-      "Sırbistan ve Karadağ",
-      "Sırbistan ve Montanegro",
-      "Serbia and Montenegro"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
      "text": "Slovakya",
      "aliases": [
       "Slovakia"
@@ -12260,17 +12212,6 @@
      }
     },
     {
-     "text": "Yeşil Burun Adaları",
-     "aliases": [
-      "Cape Verde"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
      "text": "Yugoslavya",
      "aliases": [
       "Yugoslavia"
@@ -12295,6 +12236,35 @@
      }
     },
     {
+     "text": "Curaçao",
+     "aliases": [
+      "Kurasao"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Doğu Almanya",
+     "aliases": [
+      "ADC",
+      "Alman Demokratik Cumhuriyeti",
+      "DAC",
+      "DDR",
+      "Demokratik Alman Cumhuriyeti",
+      "Demokratik Almanya",
+      "Demokratik Almanya Cumhuriyeti",
+      "East Germany"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
      "text": "Özbekistan",
      "aliases": [
       "Uzbekistan"
@@ -12302,6 +12272,42 @@
      "pop": null,
      "estimate": {
       "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sırbistan-Karadağ",
+     "aliases": [
+      "Sırbistan ve Karadağ",
+      "Sırbistan ve Montanegro",
+      "Serbia and Montenegro"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Yeşil Burun Adaları",
+     "aliases": [
+      "Cape Verde"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hollanda Doğu Hint Adaları",
+     "aliases": [
+      "Hollanda Doğu Hindistanı",
+      "Dutch East Indies"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
       "basis": "question-model"
      }
     }
@@ -12325,7 +12331,8 @@
     },
     "verificationStatus": "source-verified",
     "sourceReferences": [
-     "Wikidata: Türk vatandaşı (P27 = Q43), mesleği futbolcu (P106 = Q937857), Premier Lig takımında (P54 → P118 = Q9448) oynamış"
+     "Wikidata: Türk vatandaşı (P27 = Q43), mesleği futbolcu (P106 = Q937857), Premier Lig takımında (P54 → P118 = Q9448) oynamış",
+     "Editör listesi (Task 6A.1): kaynak sorgusunun kaçırdığı yaygın cevaplar, Wikidata kimlikleriyle"
     ],
     "lastVerified": "2026-12-20",
     "relatedTopics": [
@@ -12407,6 +12414,17 @@
       "Kâzım Kâzım",
       "Kâzım-Richards",
       "Kâzım"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Çağlar Söyüncü",
+     "aliases": [
+      "Söyüncü"
      ],
      "pop": null,
      "estimate": {
@@ -12650,6 +12668,17 @@
      }
     },
     {
+     "text": "Tugay Kerimoğlu",
+     "aliases": [
+      "Kerimoğlu"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
      "text": "Ümit Eminoğlu",
      "aliases": [
       "Eminoğlu"
@@ -12737,163 +12766,11 @@
    },
    "answers": [
     {
-     "text": "1. FC Köln",
-     "aliases": [
-      "F.C. Köln",
-      "Köln"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "1. FC Nürnberg",
-     "aliases": [
-      "Der Club",
-      "Nürnberg"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "1. FC Union Berlin",
-     "aliases": [
-      "Union Berlin"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "1. FSV Mainz 05",
-     "aliases": [
-      "Mainz 05",
-      "FSV Mainz 05"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "AC Ajaccio",
-     "aliases": [
-      "L'ours",
-      "Ajaccio"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "AC ChievoVerona",
-     "aliases": [
-      "Chievo",
-      "ChievoVerona"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
      "text": "AC Milan",
      "aliases": [
       "ACM",
       "Associazione Calcio Milan",
       "Milan"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "AC Monza",
-     "aliases": [
-      "A C Monza Brianza 1912",
-      "A.C. Monza Brianza",
-      "Associazione Calcio Monza",
-      "Associazione Calcio Monza Brianza 1912",
-      "Monza",
-      "Monza Calcio",
-      "S.S. Monza",
-      "S.S. Monza 1912 Srl",
-      "Società Sportiva Monza 1912",
-      "Società Sportiva Monza 1912 Srl",
-      "Monza Brianza",
-      "Monza 1912 Srl"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "ACF Fiorentina",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "AFC Bournemouth",
-     "aliases": [
-      "Bournemouth"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "AJ Auxerre",
-     "aliases": [
-      "AJA",
-      "Association Jeunesse Auxerroise",
-      "Association de la Jeunesse Auxerroise",
-      "Auxerre"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Amiens SC",
-     "aliases": [
-      "Amiens Sporting Club",
-      "Amiens"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Angers SCO",
-     "aliases": [
-      "Angers Sporting Club de l'Ouest",
-      "SCO",
-      "SCO Angers"
      ],
      "pop": null,
      "estimate": {
@@ -12915,20 +12792,6 @@
      }
     },
     {
-     "text": "AS Monaco FC",
-     "aliases": [
-      "AS Monaco",
-      "Association Sportive de Monaco Football Club",
-      "Monaco FC",
-      "Monaco"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
      "text": "AS Roma",
      "aliases": [
       "Roma"
@@ -12940,34 +12803,9 @@
      }
     },
     {
-     "text": "AS Saint-Étienne",
-     "aliases": [
-      "ASSE",
-      "Association Sportive de Saint-Étienne Loire",
-      "Saint-Etienne"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
      "text": "Aston Villa FC",
      "aliases": [
       "Aston Villa"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Atalanta BC",
-     "aliases": [
-      "Atalanta",
-      "Atalanta Bergamasca Calcio"
      ],
      "pop": null,
      "estimate": {
@@ -12998,290 +12836,9 @@
      }
     },
     {
-     "text": "Bayer 04 Leverkusen",
-     "aliases": [
-      "Bayer 04 Leverkusen II",
-      "Bayer leverkusen",
-      "Werkself'', ''Neverkusen"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Benevento Calcio",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Bologna FC 1909",
-     "aliases": [
-      "Bologna Football Club 1909"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Borussia Dortmund",
-     "aliases": [
-      "B.Dortmund",
-      "BV Borussia Dortmund",
-      "BVB Borussia Dortmund"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Borussia Mönchengladbach",
-     "aliases": [
-      "Borissia Mönchengladbach",
-      "Borussia VfL 1900",
-      "Siyah Kartal İncisi"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Brentford FC",
-     "aliases": [
-      "The Bees",
-      "Brentford"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Brighton & Hove Albion FC",
-     "aliases": [
-      "Brighton ve Hove Albion FC",
-      "Brighton and Hove Albion FC",
-      "Brighton & Hove Albion",
-      "Brighton ve Hove Albion",
-      "Brighton and Hove Albion"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Burnley FC",
-     "aliases": [
-      "Burnley"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "CA Osasuna",
-     "aliases": [
-      "Osasuna",
-      "The Navarrans'',''Los Rojillos",
-      "Club Atlético Osasuna"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Cagliari Calcio",
-     "aliases": [
-      "Cagliari",
-      "Rossoblu'', ''Isolani"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Cardiff City FC",
-     "aliases": [
-      "Cardiff City"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "CD Leganés",
-     "aliases": [
-      "Lega, Pepineros",
-      "Leganés"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
      "text": "Chelsea FC",
      "aliases": [
       "Chelsea"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Clermont Foot 63",
-     "aliases": [
-      "Clermont Foot Auvergne 63"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Como 1907",
-     "aliases": [
-      "Calcio Como",
-      "Como",
-      "Como Calcio 1907",
-      "Como calcio",
-      "Lariani"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Coventry City FC",
-     "aliases": [
-      "Coventry City"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Crystal Palace FC",
-     "aliases": [
-      "Crystal Palace"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Delfino Pescara 1936",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Deportivo Alavés",
-     "aliases": [
-      "Alaves",
-      "Deportivo Alavés, S.A.D."
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "DSC Arminia Bielefeld",
-     "aliases": [
-      "Arminia Bielefeld"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Eintracht Frankfurt",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Elche CF",
-     "aliases": [
-      "Elche"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Empoli FC",
-     "aliases": [
-      "Empoli"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "En avant de Guingamp",
-     "aliases": [
-      "Guingamp"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "ES Troyes AC",
-     "aliases": [
-      "ESTAC",
-      "Espérance Sportive Troyes Aube Champagne",
-      "Troyes AF",
-      "ES Troyes"
      ],
      "pop": null,
      "estimate": {
@@ -13326,33 +12883,6 @@
      }
     },
     {
-     "text": "FC Girondins de Bordeaux",
-     "aliases": [
-      "Bordeaux",
-      "FC Bordeaux",
-      "Football Club des Girondins de Bordeaux",
-      "Girondins Bordeaux",
-      "Girondins de Bordeaux"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "FC Hansa Rostock",
-     "aliases": [
-      "Hansa, Hanseaten",
-      "Hansa Rostock"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
      "text": "FC Internazionale Milano",
      "aliases": [
       "FK İnter",
@@ -13373,314 +12903,9 @@
      }
     },
     {
-     "text": "FC Lorient",
-     "aliases": [
-      "Les Merlus",
-      "Lorient"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "FC Metz",
-     "aliases": [
-      "Football Club de Metz",
-      "Les Grenats, Les Graoullys",
-      "Metz"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "FC Nantes",
-     "aliases": [
-      "FC Nantes Atletique",
-      "Fc nantes atlantique",
-      "Football Club de Nantes",
-      "Nantes",
-      "Nantes Atletique"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "FC Schalke 04",
-     "aliases": [
-      "Schalke 04"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "FC St. Pauli",
-     "aliases": [
-      "FCSP",
-      "St. Pauli"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Fortuna Düsseldorf",
-     "aliases": [
-      "F95; Flingeraner; Fortunen"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Frosinone Calcio",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Fulham FC",
-     "aliases": [
-      "Fulham"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Genoa CFC",
-     "aliases": [
-      "Genoa"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Getafe CF",
-     "aliases": [
-      "Getafe"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Girona FC",
-     "aliases": [
-      "Girona"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Hamburger SV",
-     "aliases": [
-      "HSV",
-      "Hamburger Sport-Verein"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Hannover 96",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Hellas Verona FC",
-     "aliases": [
-      "Hellas Verona"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Hércules CF",
-     "aliases": [
-      "Hércules"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Hertha BSC",
-     "aliases": [
-      "Herhta Berlin",
-      "Hertha BSC Berlin",
-      "Hertha Berlin"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Holstein Kiel",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Huddersfield Town AFC",
-     "aliases": [
-      "Huddersfield Town",
-      "The Terriers"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Hull City AFC",
-     "aliases": [
-      "Hull City"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Ipswich Town FC",
-     "aliases": [
-      "Ipswich Town"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
      "text": "Juventus FC",
      "aliases": [
       "Juventus"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Le Havre AC",
-     "aliases": [
-      "Le HAC",
-      "Le Havre Athletic Club Football Association",
-      "Le Havre"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Le Mans FC",
-     "aliases": [
-      "Le Mans",
-      "Le Mans Football Club",
-      "Le Mans UC",
-      "Le Mans UC 72",
-      "Le Mans Union Club 72",
-      "MUC 72"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Leeds United FC",
-     "aliases": [
-      "LUAFC",
-      "LUFC",
-      "Leeds United",
-      "Leeds United A.F.C.",
-      "Leeds United Association Football Club",
-      "Leeds United Football Club",
-      "The Whites"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Leicester City FC",
-     "aliases": [
-      "Leicester City"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Levante UD",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Lille OSC",
-     "aliases": [
-      "LOSC Lille",
-      "Lille Olympique Sporting Club Lille Métropole",
-      "OSC Lille"
      ],
      "pop": null,
      "estimate": {
@@ -13693,29 +12918,6 @@
      "aliases": [
       "F.C. Liverpool",
       "Liverpool"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Luton Town FC",
-     "aliases": [
-      "The Hatters",
-      "Luton Town"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Málaga CF",
-     "aliases": [
-      "Málaga"
      ],
      "pop": null,
      "estimate": {
@@ -13750,55 +12952,9 @@
      }
     },
     {
-     "text": "Montpellier HSC",
-     "aliases": [
-      "HSC Montpellier",
-      "Montpellier Hérault Sport Club",
-      "Montpellier hérault sc",
-      "Montpellier hérault"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
      "text": "Newcastle United FC",
      "aliases": [
       "Newcastle United"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Nîmes Olympique",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Nottingham Forest FC",
-     "aliases": [
-      "Forest, The Reds, The Tricky Trees",
-      "Nottingham Forest"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "OGC Nice",
-     "aliases": [
-      "Nice"
      ],
      "pop": null,
      "estimate": {
@@ -13835,151 +12991,11 @@
      }
     },
     {
-     "text": "Paris FC",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
      "text": "Paris Saint-Germain FC",
      "aliases": [
       "Paris St. Germain",
       "Paris Saint-Germain",
       "PSG"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Parma Calcio 1913",
-     "aliases": [
-      "Crociati, Gialloblu"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Pisa SC",
-     "aliases": [
-      "A.C. Pisa 1909 S.S.D.",
-      "AC Pisa 1909",
-      "Pisa Calcio",
-      "Pisa",
-      "Pisa 1909 S.S.D.",
-      "Pisa 1909"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Racing de Santander",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Rayo Vallecano",
-     "aliases": [
-      "Rayo"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "RC Celta de Vigo",
-     "aliases": [
-      "Celtiñas, Celtistas, Celestes"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "RC Deportivo de La Coruña",
-     "aliases": [
-      "RC Deportivo La Coruña",
-      "Real Club Deportivo de La Coruña",
-      "Deportivo de A Coruña"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "RC Lens",
-     "aliases": [
-      "Lens",
-      "Les Sang et Or",
-      "Racing Club de Lens"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "RC Strasbourg Alsace",
-     "aliases": [
-      "Racing"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "RCD Espanyol",
-     "aliases": [
-      "RCD Espanyol de Barcelona",
-      "Espanyol",
-      "Espanyol de Barcelona"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "RCD Mallorca",
-     "aliases": [
-      "Real Mallorca",
-      "Mallorca"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Real Betis",
-     "aliases": [
-      "Real Betis Balompié"
      ],
      "pop": null,
      "estimate": {
@@ -14000,406 +13016,10 @@
      }
     },
     {
-     "text": "Real Oviedo",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Real Sociedad",
-     "aliases": [
-      "Los Txuri-Urdin"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Real Sporting de Gijón",
-     "aliases": [
-      "Sporting de Gijón"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Real Valladolid CF",
-     "aliases": [
-      "Real Valladolid Club de Fútbol, S.A.D",
-      "Real Valladolid"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "SC Bastia",
-     "aliases": [
-      "Bastia SC",
-      "SEC Bastia",
-      "Sporting Club de Bastia",
-      "Bastia"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "SC Freiburg",
-     "aliases": [
-      "Breisgau-Brasilianer",
-      "Freiburg"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "SC Paderborn 07",
-     "aliases": [
-      "Paderborn 07"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "SD Huesca",
-     "aliases": [
-      "Sociedad Deportiva Huesca"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Sevilla FC",
-     "aliases": [
-      "Sevilla"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Sheffield United FC",
-     "aliases": [
-      "Sheffield United",
-      "The Blades"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "SM Caen",
-     "aliases": [
-      "Stade Malherbe de Caen",
-      "Stade Malherbe Caen"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Southampton FC",
-     "aliases": [
-      "Southampton"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "SPAL",
-     "aliases": [
-      "Ars et Labor Ferrara Calcio"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Spezia Calcio",
-     "aliases": [
-      "Spezia"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "SpVgg Greuther Fürth",
-     "aliases": [
-      "Greuther Fürth",
-      "Yoncalar"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "SS Lazio",
-     "aliases": [
-      "Società Sportiva Lazio",
-      "Lazio"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "SSC Napoli",
-     "aliases": [
-      "Napoli"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Stade Brestois 29",
-     "aliases": [
-      "Stade Brest",
-      "Stade Brest 29",
-      "Stade Brestois"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Stade de Reims",
-     "aliases": [
-      "Stade Reims",
-      "Stade de Reims-Champagne"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Stade Rennais FC",
-     "aliases": [
-      "Rennes",
-      "Rennes FC",
-      "Stade Rennais",
-      "Stade Rennais UC",
-      "Stade Rennes",
-      "Stade de Rennes",
-      "Stade rennais football club"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Sunderland AFC",
-     "aliases": [
-      "Sunderland"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "SV Darmstadt 98",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "SV Elversberg",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "SV Werder Bremen",
-     "aliases": [
-      "Werder Bremen"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
      "text": "Tottenham Hotspur FC",
      "aliases": [
       "Spurs, Lilywhites",
       "Tottenham Hotspur"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Toulouse FC",
-     "aliases": [
-      "FC Toulouse",
-      "TFC",
-      "Téfécé",
-      "le Tef",
-      "le Téfécé",
-      "Toulouse"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "TSG 1899 Hoffenheim",
-     "aliases": [
-      "1899 Hoffenheim",
-      "Hoffe",
-      "TSG Hoffenheim"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "UC Sampdoria",
-     "aliases": [
-      "Sampdoria",
-      "Unione Calcio Sampdoria"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "UD Almería",
-     "aliases": [
-      "Unicorn De Almeira",
-      "Unión Deportiva Almería"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "UD Las Palmas",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Udinese Calcio",
-     "aliases": [
-      "Udinese Futbol",
-      "Udinese Futbol Kulübü"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "US Cremonese",
-     "aliases": [
-      "Cremonese"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "US Lecce",
-     "aliases": [
-      "Lecce"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "US Salernitana 1919",
-     "aliases": [
-      "Salernitana",
-      "Salernitana Sport",
-      "Salernitana 1919"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "US Sassuolo Calcio",
-     "aliases": [
-      "Sassuolo Calcio"
      ],
      "pop": null,
      "estimate": {
@@ -14419,136 +13039,10 @@
      }
     },
     {
-     "text": "Valenciennes FC",
+     "text": "1. FC Köln",
      "aliases": [
-      "FC Valenciennes",
-      "US Valenciennes",
-      "US Valenciennes-Anzin",
-      "Valenciennes",
-      "Valenciennes AFC",
-      "Valenciennes Football Club",
-      "Valenciennes-Anzin"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Venezia FC",
-     "aliases": [
-      "AC Venezia",
-      "F.B.C. Unione Venezia",
-      "S.S.C. Venezia",
-      "Venezia"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "VfB Stuttgart",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "VfL Bochum",
-     "aliases": [
-      "VfL Bochum 1848"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "VfL Wolfsburg",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Villarreal CF",
-     "aliases": [
-      "Villarreal"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Watford FC",
-     "aliases": [
-      "The Hornets",
-      "Watford"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "West Bromwich Albion FC",
-     "aliases": [
-      "West Bromwich Albion"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "West Ham United FC",
-     "aliases": [
-      "West Ham United"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Wolverhampton Wanderers FC",
-     "aliases": [
-      "Wolverhampton Wanderers"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Xerez CD",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "1. FC Heidenheim",
-     "aliases": [
-      "1. FC Heidenheim 1846",
-      "Heidenheim",
-      "Heidenheim 1846"
+      "F.C. Köln",
+      "Köln"
      ],
      "pop": null,
      "estimate": {
@@ -14557,8 +13051,995 @@
      }
     },
     {
-     "text": "RB Leipzig",
+     "text": "1. FC Nürnberg",
+     "aliases": [
+      "Der Club",
+      "Nürnberg"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "1. FC Union Berlin",
+     "aliases": [
+      "Union Berlin"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "ACF Fiorentina",
      "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "AFC Bournemouth",
+     "aliases": [
+      "Bournemouth"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "AJ Auxerre",
+     "aliases": [
+      "AJA",
+      "Association Jeunesse Auxerroise",
+      "Association de la Jeunesse Auxerroise",
+      "Auxerre"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Amiens SC",
+     "aliases": [
+      "Amiens Sporting Club",
+      "Amiens"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "AS Monaco FC",
+     "aliases": [
+      "AS Monaco",
+      "Association Sportive de Monaco Football Club",
+      "Monaco FC",
+      "Monaco"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "AS Saint-Étienne",
+     "aliases": [
+      "ASSE",
+      "Association Sportive de Saint-Étienne Loire",
+      "Saint-Etienne"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Atalanta BC",
+     "aliases": [
+      "Atalanta",
+      "Atalanta Bergamasca Calcio"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Bayer 04 Leverkusen",
+     "aliases": [
+      "Bayer 04 Leverkusen II",
+      "Bayer leverkusen",
+      "Werkself'', ''Neverkusen"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Bologna FC 1909",
+     "aliases": [
+      "Bologna Football Club 1909"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Borussia Dortmund",
+     "aliases": [
+      "B.Dortmund",
+      "BV Borussia Dortmund",
+      "BVB Borussia Dortmund"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Borussia Mönchengladbach",
+     "aliases": [
+      "Borissia Mönchengladbach",
+      "Borussia VfL 1900",
+      "Siyah Kartal İncisi"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Brentford FC",
+     "aliases": [
+      "The Bees",
+      "Brentford"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Brighton & Hove Albion FC",
+     "aliases": [
+      "Brighton ve Hove Albion FC",
+      "Brighton and Hove Albion FC",
+      "Brighton & Hove Albion",
+      "Brighton ve Hove Albion",
+      "Brighton and Hove Albion"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Burnley FC",
+     "aliases": [
+      "Burnley"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "CA Osasuna",
+     "aliases": [
+      "Osasuna",
+      "The Navarrans'',''Los Rojillos",
+      "Club Atlético Osasuna"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Cagliari Calcio",
+     "aliases": [
+      "Cagliari",
+      "Rossoblu'', ''Isolani"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Cardiff City FC",
+     "aliases": [
+      "Cardiff City"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Coventry City FC",
+     "aliases": [
+      "Coventry City"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Crystal Palace FC",
+     "aliases": [
+      "Crystal Palace"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Deportivo Alavés",
+     "aliases": [
+      "Alaves",
+      "Deportivo Alavés, S.A.D."
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Eintracht Frankfurt",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Empoli FC",
+     "aliases": [
+      "Empoli"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "ES Troyes AC",
+     "aliases": [
+      "ESTAC",
+      "Espérance Sportive Troyes Aube Champagne",
+      "Troyes AF",
+      "ES Troyes"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "FC Girondins de Bordeaux",
+     "aliases": [
+      "Bordeaux",
+      "FC Bordeaux",
+      "Football Club des Girondins de Bordeaux",
+      "Girondins Bordeaux",
+      "Girondins de Bordeaux"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "FC Hansa Rostock",
+     "aliases": [
+      "Hansa, Hanseaten",
+      "Hansa Rostock"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "FC Lorient",
+     "aliases": [
+      "Les Merlus",
+      "Lorient"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "FC Metz",
+     "aliases": [
+      "Football Club de Metz",
+      "Les Grenats, Les Graoullys",
+      "Metz"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "FC Nantes",
+     "aliases": [
+      "FC Nantes Atletique",
+      "Fc nantes atlantique",
+      "Football Club de Nantes",
+      "Nantes",
+      "Nantes Atletique"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "FC Schalke 04",
+     "aliases": [
+      "Schalke 04"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "FC St. Pauli",
+     "aliases": [
+      "FCSP",
+      "St. Pauli"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Fortuna Düsseldorf",
+     "aliases": [
+      "F95; Flingeraner; Fortunen"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Frosinone Calcio",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Fulham FC",
+     "aliases": [
+      "Fulham"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Genoa CFC",
+     "aliases": [
+      "Genoa"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Getafe CF",
+     "aliases": [
+      "Getafe"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Girona FC",
+     "aliases": [
+      "Girona"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hamburger SV",
+     "aliases": [
+      "HSV",
+      "Hamburger Sport-Verein"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hannover 96",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hellas Verona FC",
+     "aliases": [
+      "Hellas Verona"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hertha BSC",
+     "aliases": [
+      "Herhta Berlin",
+      "Hertha BSC Berlin",
+      "Hertha Berlin"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Holstein Kiel",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Huddersfield Town AFC",
+     "aliases": [
+      "Huddersfield Town",
+      "The Terriers"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hull City AFC",
+     "aliases": [
+      "Hull City"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ipswich Town FC",
+     "aliases": [
+      "Ipswich Town"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Le Havre AC",
+     "aliases": [
+      "Le HAC",
+      "Le Havre Athletic Club Football Association",
+      "Le Havre"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Leeds United FC",
+     "aliases": [
+      "LUAFC",
+      "LUFC",
+      "Leeds United",
+      "Leeds United A.F.C.",
+      "Leeds United Association Football Club",
+      "Leeds United Football Club",
+      "The Whites"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Leicester City FC",
+     "aliases": [
+      "Leicester City"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Levante UD",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Lille OSC",
+     "aliases": [
+      "LOSC Lille",
+      "Lille Olympique Sporting Club Lille Métropole",
+      "OSC Lille"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Luton Town FC",
+     "aliases": [
+      "The Hatters",
+      "Luton Town"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Montpellier HSC",
+     "aliases": [
+      "HSC Montpellier",
+      "Montpellier Hérault Sport Club",
+      "Montpellier hérault sc",
+      "Montpellier hérault"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Nîmes Olympique",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Nottingham Forest FC",
+     "aliases": [
+      "Forest, The Reds, The Tricky Trees",
+      "Nottingham Forest"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "OGC Nice",
+     "aliases": [
+      "Nice"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Paris FC",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Parma Calcio 1913",
+     "aliases": [
+      "Crociati, Gialloblu"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Racing de Santander",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Rayo Vallecano",
+     "aliases": [
+      "Rayo"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "RC Celta de Vigo",
+     "aliases": [
+      "Celtiñas, Celtistas, Celestes"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "RC Deportivo de La Coruña",
+     "aliases": [
+      "RC Deportivo La Coruña",
+      "Real Club Deportivo de La Coruña",
+      "Deportivo de A Coruña"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "RC Lens",
+     "aliases": [
+      "Lens",
+      "Les Sang et Or",
+      "Racing Club de Lens"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "RC Strasbourg Alsace",
+     "aliases": [
+      "Racing"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "RCD Espanyol",
+     "aliases": [
+      "RCD Espanyol de Barcelona",
+      "Espanyol",
+      "Espanyol de Barcelona"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "RCD Mallorca",
+     "aliases": [
+      "Real Mallorca",
+      "Mallorca"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Real Betis",
+     "aliases": [
+      "Real Betis Balompié"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Real Oviedo",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Real Sociedad",
+     "aliases": [
+      "Los Txuri-Urdin"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Real Sporting de Gijón",
+     "aliases": [
+      "Sporting de Gijón"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Real Valladolid CF",
+     "aliases": [
+      "Real Valladolid Club de Fútbol, S.A.D",
+      "Real Valladolid"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "SC Bastia",
+     "aliases": [
+      "Bastia SC",
+      "SEC Bastia",
+      "Sporting Club de Bastia",
+      "Bastia"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "SC Freiburg",
+     "aliases": [
+      "Breisgau-Brasilianer",
+      "Freiburg"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "SC Paderborn 07",
+     "aliases": [
+      "Paderborn 07"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sevilla FC",
+     "aliases": [
+      "Sevilla"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sheffield United FC",
+     "aliases": [
+      "Sheffield United",
+      "The Blades"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Southampton FC",
+     "aliases": [
+      "Southampton"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "SpVgg Greuther Fürth",
+     "aliases": [
+      "Greuther Fürth",
+      "Yoncalar"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "SS Lazio",
+     "aliases": [
+      "Società Sportiva Lazio",
+      "Lazio"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "SSC Napoli",
+     "aliases": [
+      "Napoli"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Stade de Reims",
+     "aliases": [
+      "Stade Reims",
+      "Stade de Reims-Champagne"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Stade Rennais FC",
+     "aliases": [
+      "Rennes",
+      "Rennes FC",
+      "Stade Rennais",
+      "Stade Rennais UC",
+      "Stade Rennes",
+      "Stade de Rennes",
+      "Stade rennais football club"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Sunderland AFC",
+     "aliases": [
+      "Sunderland"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "SV Elversberg",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "SV Werder Bremen",
+     "aliases": [
+      "Werder Bremen"
+     ],
      "pop": null,
      "estimate": {
       "tier": 2,
@@ -14573,6 +14054,554 @@
      "pop": null,
      "estimate": {
       "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Toulouse FC",
+     "aliases": [
+      "FC Toulouse",
+      "TFC",
+      "Téfécé",
+      "le Tef",
+      "le Téfécé",
+      "Toulouse"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "TSG 1899 Hoffenheim",
+     "aliases": [
+      "1899 Hoffenheim",
+      "Hoffe",
+      "TSG Hoffenheim"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "UC Sampdoria",
+     "aliases": [
+      "Sampdoria",
+      "Unione Calcio Sampdoria"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "UD Almería",
+     "aliases": [
+      "Unicorn De Almeira",
+      "Unión Deportiva Almería"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "UD Las Palmas",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Udinese Calcio",
+     "aliases": [
+      "Udinese Futbol",
+      "Udinese Futbol Kulübü"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Venezia FC",
+     "aliases": [
+      "AC Venezia",
+      "F.B.C. Unione Venezia",
+      "S.S.C. Venezia",
+      "Venezia"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "VfB Stuttgart",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "VfL Bochum",
+     "aliases": [
+      "VfL Bochum 1848"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "VfL Wolfsburg",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Villarreal CF",
+     "aliases": [
+      "Villarreal"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Watford FC",
+     "aliases": [
+      "The Hornets",
+      "Watford"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "West Bromwich Albion FC",
+     "aliases": [
+      "West Bromwich Albion"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "West Ham United FC",
+     "aliases": [
+      "West Ham United"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Wolverhampton Wanderers FC",
+     "aliases": [
+      "Wolverhampton Wanderers"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "1. FC Heidenheim",
+     "aliases": [
+      "1. FC Heidenheim 1846",
+      "Heidenheim",
+      "Heidenheim 1846"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "1. FSV Mainz 05",
+     "aliases": [
+      "Mainz 05",
+      "FSV Mainz 05"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "AC Ajaccio",
+     "aliases": [
+      "L'ours",
+      "Ajaccio"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "AC ChievoVerona",
+     "aliases": [
+      "Chievo",
+      "ChievoVerona"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "AC Monza",
+     "aliases": [
+      "A C Monza Brianza 1912",
+      "A.C. Monza Brianza",
+      "Associazione Calcio Monza",
+      "Associazione Calcio Monza Brianza 1912",
+      "Monza",
+      "Monza Calcio",
+      "S.S. Monza",
+      "S.S. Monza 1912 Srl",
+      "Società Sportiva Monza 1912",
+      "Società Sportiva Monza 1912 Srl",
+      "Monza Brianza",
+      "Monza 1912 Srl"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Angers SCO",
+     "aliases": [
+      "Angers Sporting Club de l'Ouest",
+      "SCO",
+      "SCO Angers"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Benevento Calcio",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "CD Leganés",
+     "aliases": [
+      "Lega, Pepineros",
+      "Leganés"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Clermont Foot 63",
+     "aliases": [
+      "Clermont Foot Auvergne 63"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Como 1907",
+     "aliases": [
+      "Calcio Como",
+      "Como",
+      "Como Calcio 1907",
+      "Como calcio",
+      "Lariani"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Delfino Pescara 1936",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "DSC Arminia Bielefeld",
+     "aliases": [
+      "Arminia Bielefeld"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Elche CF",
+     "aliases": [
+      "Elche"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "En avant de Guingamp",
+     "aliases": [
+      "Guingamp"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hércules CF",
+     "aliases": [
+      "Hércules"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Le Mans FC",
+     "aliases": [
+      "Le Mans",
+      "Le Mans Football Club",
+      "Le Mans UC",
+      "Le Mans UC 72",
+      "Le Mans Union Club 72",
+      "MUC 72"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Málaga CF",
+     "aliases": [
+      "Málaga"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Pisa SC",
+     "aliases": [
+      "A.C. Pisa 1909 S.S.D.",
+      "AC Pisa 1909",
+      "Pisa Calcio",
+      "Pisa",
+      "Pisa 1909 S.S.D.",
+      "Pisa 1909"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "RB Leipzig",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "SD Huesca",
+     "aliases": [
+      "Sociedad Deportiva Huesca"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "SM Caen",
+     "aliases": [
+      "Stade Malherbe de Caen",
+      "Stade Malherbe Caen"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "SPAL",
+     "aliases": [
+      "Ars et Labor Ferrara Calcio"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Spezia Calcio",
+     "aliases": [
+      "Spezia"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Stade Brestois 29",
+     "aliases": [
+      "Stade Brest",
+      "Stade Brest 29",
+      "Stade Brestois"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "SV Darmstadt 98",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "US Cremonese",
+     "aliases": [
+      "Cremonese"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "US Lecce",
+     "aliases": [
+      "Lecce"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "US Salernitana 1919",
+     "aliases": [
+      "Salernitana",
+      "Salernitana Sport",
+      "Salernitana 1919"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "US Sassuolo Calcio",
+     "aliases": [
+      "Sassuolo Calcio"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Valenciennes FC",
+     "aliases": [
+      "FC Valenciennes",
+      "US Valenciennes",
+      "US Valenciennes-Anzin",
+      "Valenciennes",
+      "Valenciennes AFC",
+      "Valenciennes Football Club",
+      "Valenciennes-Anzin"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Xerez CD",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
       "basis": "question-model"
      }
     }
@@ -14612,25 +14641,13 @@
    },
    "answers": [
     {
-     "text": "Atlanta Hawks",
-     "aliases": [
-      "Milwaukee Hawks",
-      "Tri-Cities Blackhawks"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
      "text": "Boston Celtics",
      "aliases": [
       "Celtics"
      ],
      "pop": null,
      "estimate": {
-      "tier": 1,
+      "tier": 2,
       "basis": "question-model"
      }
     },
@@ -14639,7 +14656,7 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 1,
+      "tier": 2,
       "basis": "question-model"
      }
     },
@@ -14650,7 +14667,7 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 1,
+      "tier": 2,
       "basis": "question-model"
      }
     },
@@ -14661,44 +14678,7 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Cleveland Cavaliers",
-     "aliases": [
-      "Cavaliers",
-      "Cavs",
-      "Cleveland Cavs"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Dallas Mavericks",
-     "aliases": [
-      "Dallas Mavs",
-      "Mavericks",
-      "Mavs"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Denver Nuggets",
-     "aliases": [
-      "Nuggets"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
+      "tier": 2,
       "basis": "question-model"
      }
     },
@@ -14709,7 +14689,7 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 1,
+      "tier": 2,
       "basis": "question-model"
      }
     },
@@ -14720,7 +14700,7 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 1,
+      "tier": 2,
       "basis": "question-model"
      }
     },
@@ -14732,7 +14712,7 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 1,
+      "tier": 2,
       "basis": "question-model"
      }
     },
@@ -14743,7 +14723,7 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 1,
+      "tier": 2,
       "basis": "question-model"
      }
     },
@@ -14752,7 +14732,7 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 1,
+      "tier": 2,
       "basis": "question-model"
      }
     },
@@ -14765,7 +14745,7 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 1,
+      "tier": 2,
       "basis": "question-model"
      }
     },
@@ -14777,7 +14757,7 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 1,
+      "tier": 2,
       "basis": "question-model"
      }
     },
@@ -14786,7 +14766,7 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 1,
+      "tier": 2,
       "basis": "question-model"
      }
     },
@@ -14795,7 +14775,7 @@
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 1,
+      "tier": 2,
       "basis": "question-model"
      }
     },
@@ -14806,7 +14786,7 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 1,
+      "tier": 2,
       "basis": "question-model"
      }
     },
@@ -14818,7 +14798,106 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 1,
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Orlando Magic",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Philadelphia 76ers",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "San Antonio Spurs",
+     "aliases": [
+      "SA Spurs",
+      "Spurs"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Utah Jazz",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Atlanta Hawks",
+     "aliases": [
+      "Milwaukee Hawks",
+      "Tri-Cities Blackhawks"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Cleveland Cavaliers",
+     "aliases": [
+      "Cavaliers",
+      "Cavs",
+      "Cleveland Cavs"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Dallas Mavericks",
+     "aliases": [
+      "Dallas Mavs",
+      "Mavericks",
+      "Mavs"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Denver Nuggets",
+     "aliases": [
+      "Nuggets"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "New Orleans Pelicans",
+     "aliases": [
+      "Hornets"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
       "basis": "question-model"
      }
     },
@@ -14829,25 +14908,7 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Orlando Magic",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Philadelphia 76ers",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
+      "tier": 3,
       "basis": "question-model"
      }
     },
@@ -14859,7 +14920,7 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 1,
+      "tier": 3,
       "basis": "question-model"
      }
     },
@@ -14870,7 +14931,7 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 1,
+      "tier": 3,
       "basis": "question-model"
      }
     },
@@ -14884,19 +14945,7 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "San Antonio Spurs",
-     "aliases": [
-      "SA Spurs",
-      "Spurs"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
+      "tier": 3,
       "basis": "question-model"
      }
     },
@@ -14907,16 +14956,7 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Utah Jazz",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 1,
+      "tier": 3,
       "basis": "question-model"
      }
     },
@@ -14929,18 +14969,7 @@
      ],
      "pop": null,
      "estimate": {
-      "tier": 1,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "New Orleans Pelicans",
-     "aliases": [
-      "Hornets"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
+      "tier": 3,
       "basis": "question-model"
      }
     }
@@ -15113,9 +15142,7 @@
     },
     {
      "text": "Anthony Davis",
-     "aliases": [
-      "Davis"
-     ],
+     "aliases": [],
      "pop": null,
      "estimate": {
       "tier": 2,
@@ -15414,7 +15441,6 @@
      "aliases": [
       "Deron Michael Williams",
       "Deron Willams",
-      "Williams",
       "Willams"
      ],
      "pop": null,
@@ -15426,8 +15452,7 @@
     {
      "text": "Derrick Rose",
      "aliases": [
-      "Derrick Martell Rose",
-      "Rose"
+      "Derrick Martell Rose"
      ],
      "pop": null,
      "estimate": {
@@ -15482,9 +15507,7 @@
     },
     {
      "text": "Doc Rivers",
-     "aliases": [
-      "Rivers"
-     ],
+     "aliases": [],
      "pop": null,
      "estimate": {
       "tier": 2,
@@ -15502,9 +15525,7 @@
     },
     {
      "text": "Dominique Wilkins",
-     "aliases": [
-      "Wilkins"
-     ],
+     "aliases": [],
      "pop": null,
      "estimate": {
       "tier": 2,
@@ -15522,9 +15543,7 @@
     },
     {
      "text": "Draymond Green",
-     "aliases": [
-      "Green"
-     ],
+     "aliases": [],
      "pop": null,
      "estimate": {
       "tier": 2,
@@ -15544,9 +15563,7 @@
     },
     {
      "text": "Dwight Howard",
-     "aliases": [
-      "Howard"
-     ],
+     "aliases": [],
      "pop": null,
      "estimate": {
       "tier": 2,
@@ -15589,8 +15606,7 @@
     {
      "text": "Emeka Okafor",
      "aliases": [
-      "Chukwuemeka Ndubuisi Okafor",
-      "Okafor"
+      "Chukwuemeka Ndubuisi Okafor"
      ],
      "pop": null,
      "estimate": {
@@ -15612,9 +15628,7 @@
     },
     {
      "text": "Gary Payton",
-     "aliases": [
-      "Payton"
-     ],
+     "aliases": [],
      "pop": null,
      "estimate": {
       "tier": 2,
@@ -15645,9 +15659,7 @@
     },
     {
      "text": "Goran Dragić",
-     "aliases": [
-      "Dragić"
-     ],
+     "aliases": [],
      "pop": null,
      "estimate": {
       "tier": 2,
@@ -15657,8 +15669,7 @@
     {
      "text": "Grant Hill",
      "aliases": [
-      "Grant Henry Hill",
-      "Hill"
+      "Grant Henry Hill"
      ],
      "pop": null,
      "estimate": {
@@ -15781,9 +15792,7 @@
     },
     {
      "text": "Jaylen Brown",
-     "aliases": [
-      "Brown"
-     ],
+     "aliases": [],
      "pop": null,
      "estimate": {
       "tier": 2,
@@ -15823,9 +15832,7 @@
     },
     {
      "text": "Jerry West",
-     "aliases": [
-      "West"
-     ],
+     "aliases": [],
      "pop": null,
      "estimate": {
       "tier": 2,
@@ -15834,9 +15841,7 @@
     },
     {
      "text": "Jimmy Butler",
-     "aliases": [
-      "Butler"
-     ],
+     "aliases": [],
      "pop": null,
      "estimate": {
       "tier": 2,
@@ -15925,9 +15930,7 @@
     },
     {
      "text": "Jrue Holiday",
-     "aliases": [
-      "Holiday"
-     ],
+     "aliases": [],
      "pop": null,
      "estimate": {
       "tier": 2,
@@ -16003,9 +16006,7 @@
     },
     {
      "text": "Kawhi Leonard",
-     "aliases": [
-      "Leonard"
-     ],
+     "aliases": [],
      "pop": null,
      "estimate": {
       "tier": 2,
@@ -16025,9 +16026,7 @@
     },
     {
      "text": "Kevin Garnett",
-     "aliases": [
-      "Garnett"
-     ],
+     "aliases": [],
      "pop": null,
      "estimate": {
       "tier": 2,
@@ -16060,9 +16059,7 @@
     },
     {
      "text": "Klay Thompson",
-     "aliases": [
-      "Thompson"
-     ],
+     "aliases": [],
      "pop": null,
      "estimate": {
       "tier": 2,
@@ -16170,9 +16167,7 @@
     },
     {
      "text": "Lonzo Ball",
-     "aliases": [
-      "Ball"
-     ],
+     "aliases": [],
      "pop": null,
      "estimate": {
       "tier": 2,
@@ -16360,9 +16355,7 @@
     },
     {
      "text": "Oscar Robertson",
-     "aliases": [
-      "Robertson"
-     ],
+     "aliases": [],
      "pop": null,
      "estimate": {
       "tier": 2,
@@ -16383,8 +16376,7 @@
     {
      "text": "Patrick Ewing",
      "aliases": [
-      "Patrick Aloysius Ewing",
-      "Ewing"
+      "Patrick Aloysius Ewing"
      ],
      "pop": null,
      "estimate": {
@@ -16446,8 +16438,7 @@
     {
      "text": "Phil Jackson",
      "aliases": [
-      "Philip Douglas Jackson",
-      "Jackson"
+      "Philip Douglas Jackson"
      ],
      "pop": null,
      "estimate": {
@@ -16489,9 +16480,7 @@
     },
     {
      "text": "Reggie Miller",
-     "aliases": [
-      "Miller"
-     ],
+     "aliases": [],
      "pop": null,
      "estimate": {
       "tier": 2,
@@ -16502,8 +16491,7 @@
      "text": "Richard Hamilton",
      "aliases": [
       "Richard 'Rip' Hamilton",
-      "Richard Clay Hamilton",
-      "Hamilton"
+      "Richard Clay Hamilton"
      ],
      "pop": null,
      "estimate": {
@@ -16639,9 +16627,7 @@
     },
     {
      "text": "Shaquille O'Neal",
-     "aliases": [
-      "O'Neal"
-     ],
+     "aliases": [],
      "pop": null,
      "estimate": {
       "tier": 2,
@@ -16662,9 +16648,7 @@
     },
     {
      "text": "Stephen Curry",
-     "aliases": [
-      "Curry"
-     ],
+     "aliases": [],
      "pop": null,
      "estimate": {
       "tier": 2,
@@ -16729,9 +16713,7 @@
     },
     {
      "text": "Tony Parker",
-     "aliases": [
-      "Parker"
-     ],
+     "aliases": [],
      "pop": null,
      "estimate": {
       "tier": 2,
@@ -16842,9 +16824,7 @@
     {
      "text": "Yannis Adetokunbo",
      "aliases": [
-      "Giannis Antetokounmpo",
-      "Adetokunbo",
-      "Antetokounmpo"
+      "Giannis Antetokounmpo"
      ],
      "pop": null,
      "estimate": {
@@ -20262,7 +20242,8 @@
     {
      "text": "Gary Trent Jr.",
      "aliases": [
-      "Gary Dajaun Trent Jr"
+      "Gary Dajaun Trent Jr",
+      "Trent"
      ],
      "pop": null,
      "estimate": {
@@ -21799,7 +21780,9 @@
     },
     {
      "text": "Johnny O'Bryant III",
-     "aliases": [],
+     "aliases": [
+      "O'Bryant"
+     ],
      "pop": null,
      "estimate": {
       "tier": 3,
@@ -22187,7 +22170,9 @@
     },
     {
      "text": "Kelly Oubre Jr.",
-     "aliases": [],
+     "aliases": [
+      "Oubre"
+     ],
      "pop": null,
      "estimate": {
       "tier": 3,
@@ -22671,7 +22656,9 @@
     },
     {
      "text": "Larry Nance, Jr.",
-     "aliases": [],
+     "aliases": [
+      "Nance"
+     ],
      "pop": null,
      "estimate": {
       "tier": 3,
@@ -23414,7 +23401,9 @@
     },
     {
      "text": "Mike Conley, Jr.",
-     "aliases": [],
+     "aliases": [
+      "Conley"
+     ],
      "pop": null,
      "estimate": {
       "tier": 3,
@@ -23434,7 +23423,9 @@
     },
     {
      "text": "Mike Dunleavy, Jr.",
-     "aliases": [],
+     "aliases": [
+      "Dunleavy"
+     ],
      "pop": null,
      "estimate": {
       "tier": 3,
@@ -24019,9 +24010,7 @@
     },
     {
      "text": "Otto Porter",
-     "aliases": [
-      "Porter"
-     ],
+     "aliases": [],
      "pop": null,
      "estimate": {
       "tier": 3,
@@ -24492,7 +24481,9 @@
     },
     {
      "text": "Ray McCallum, Jr.",
-     "aliases": [],
+     "aliases": [
+      "McCallum"
+     ],
      "pop": null,
      "estimate": {
       "tier": 3,
@@ -25387,8 +25378,7 @@
     {
      "text": "Spud Webb",
      "aliases": [
-      "Anthony Jerome Webb",
-      "Webb"
+      "Anthony Jerome Webb"
      ],
      "pop": null,
      "estimate": {
@@ -26548,7 +26538,146 @@
       "basis": "narrow-evidence"
      }
     }
-   ]
+   ],
+   "hints": {
+    "Jordan": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Davis": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Sabonis": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Wallace": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Russell": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Anthony": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Charles": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Paul": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Robinson": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Williams": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Rose": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Rivers": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Wilkins": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Mitchell": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Green": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Howard": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Wade": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Okafor": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Payton": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Dragić": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Hill": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Thomas": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Brown": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Lucas": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "West": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Butler": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Noah": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Johnson": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Holiday": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Malone": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Leonard": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Garnett": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Thompson": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "James": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Ball": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Magic": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Gasol": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Robertson": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Ewing": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "George": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Jackson": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Allen": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Miller": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Hamilton": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "O'Neal": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Curry": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Parker": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Chandler": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Adetokunbo": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Antetokounmpo": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Brooks": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Gordon": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Payne": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Smith": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Jefferson": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Anderson": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Henderson": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Adams": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Toney": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Phillip": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Edwards": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Mason": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Reaves": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Bradley": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Simmons": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "McAdoo": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Jennings": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Roberts": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Lopez": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Miles": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Watson": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Wilcox": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Cunningham": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Murphy": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Landry": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Walker": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Andersen": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Wright": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "White": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Zeller": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Joseph": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Jones": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Ellis": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Washington": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Armstrong": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Collison": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Meyers": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Harris": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Nelson": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Powell": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Clark": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Monroe": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Terry": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Turner": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Martín": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Brian": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Wagner": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Karl": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Rodríguez": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Greer": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Barnes": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Grant": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Austin": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Sampson": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Crawford": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Ennis": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Webb": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Young": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Harper": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Jack": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Richardson": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Taylor": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Alexander": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Drew": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Hernangómez": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Winslow": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Langford": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Porter": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Willis": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Patterson": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Beasley": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Hairston": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Morris": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Plumlee": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Bridges": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Scott": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Archibald": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Cole": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Cook": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Silas": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Hardaway": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Baker": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Kelly": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Blake": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Francis": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Bill": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Solomon": "Birden fazla cevaba uyuyor: tam adını yaz."
+   }
   },
   {
    "id": "spor-f1-pilot",
@@ -26578,9 +26707,7 @@
    "answers": [
     {
      "text": "Michael Schumacher",
-     "aliases": [
-      "Schumacher"
-     ],
+     "aliases": [],
      "pop": null,
      "estimate": {
       "tier": 1,
@@ -26760,7 +26887,9 @@
     },
     {
      "text": "Carlos Sainz Jr.",
-     "aliases": [],
+     "aliases": [
+      "Sainz"
+     ],
      "pop": null,
      "estimate": {
       "tier": 2,
@@ -26877,9 +27006,7 @@
     },
     {
      "text": "Emerson Fittipaldi",
-     "aliases": [
-      "Fittipaldi"
-     ],
+     "aliases": [],
      "pop": null,
      "estimate": {
       "tier": 2,
@@ -27076,9 +27203,7 @@
     },
     {
      "text": "Jack Brabham",
-     "aliases": [
-      "Brabham"
-     ],
+     "aliases": [],
      "pop": null,
      "estimate": {
       "tier": 2,
@@ -27332,9 +27457,7 @@
     },
     {
      "text": "Kazuki Nakajima",
-     "aliases": [
-      "Nakajima"
-     ],
+     "aliases": [],
      "pop": null,
      "estimate": {
       "tier": 2,
@@ -27353,8 +27476,7 @@
     {
      "text": "Kevin Magnussen",
      "aliases": [
-      "Kevin Jan Magnussen",
-      "Magnussen"
+      "Kevin Jan Magnussen"
      ],
      "pop": null,
      "estimate": {
@@ -27583,9 +27705,7 @@
     },
     {
      "text": "Nelson Piquet",
-     "aliases": [
-      "Piquet"
-     ],
+     "aliases": [],
      "pop": null,
      "estimate": {
       "tier": 2,
@@ -30060,7 +30180,22 @@
       "basis": "narrow-evidence"
      }
     }
-   ]
+   ],
+   "hints": {
+    "Schumacher": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Senna": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Hill": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Fittipaldi": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Villeneuve": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Brabham": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Verstappen": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Nakajima": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Rosberg": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Magnussen": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Piquet": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Bernard": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Palmer": "Birden fazla cevaba uyuyor: tam adını yaz."
+   }
   },
   {
    "id": "spor-f1-sampiyon",
@@ -30498,7 +30633,11 @@
       "basis": "narrow-evidence"
      }
     }
-   ]
+   ],
+   "hints": {
+    "Hill": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Rosberg": "Birden fazla cevaba uyuyor: tam adını yaz."
+   }
   },
   {
    "id": "spor-ballon-dor",
@@ -30543,9 +30682,55 @@
      }
     },
     {
+     "text": "Franz Beckenbauer",
+     "aliases": [
+      "Beckenbauer"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Johan Cruyff",
+     "aliases": [
+      "Cruyff"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
      "text": "Lionel Messi",
      "aliases": [
       "Messi"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Michel Platini",
+     "aliases": [
+      "Platini"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Ronaldo",
+     "aliases": [
+      "Ronaldo Luis Nazario de Lima",
+      "Ronaldo Nazário",
+      "Nazário"
      ],
      "pop": null,
      "estimate": {
@@ -30569,17 +30754,6 @@
      "text": "Alfredo Di Stéfano",
      "aliases": [
       "Di Stéfano"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Allan Simonsen",
-     "aliases": [
-      "Simonsen"
      ],
      "pop": null,
      "estimate": {
@@ -30626,15 +30800,6 @@
      }
     },
     {
-     "text": "Denis Law",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
      "text": "Eusébio",
      "aliases": [
       "Eusébio da Silva Ferreira"
@@ -30649,30 +30814,6 @@
      "text": "Fabio Cannavaro",
      "aliases": [
       "Cannavaro"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Flórián Albert",
-     "aliases": [
-      "Albert Florian",
-      "Albert",
-      "Florian"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Franz Beckenbauer",
-     "aliases": [
-      "Beckenbauer"
      ],
      "pop": null,
      "estimate": {
@@ -30715,17 +30856,6 @@
      }
     },
     {
-     "text": "Gianni Rivera",
-     "aliases": [
-      "Rivera"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
      "text": "Hristo Stoiçkov",
      "aliases": [
       "Hristo Stoichkov",
@@ -30733,50 +30863,6 @@
       "Stoiçkov",
       "Stoichkov",
       "Stoitchkov"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "İgor Belanov",
-     "aliases": [
-      "Belanov"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Jean-Pierre Papin",
-     "aliases": [
-      "Papin"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Johan Cruyff",
-     "aliases": [
-      "Cruyff"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Josef Masopust",
-     "aliases": [
-      "Masopust"
      ],
      "pop": null,
      "estimate": {
@@ -30865,17 +30951,6 @@
      }
     },
     {
-     "text": "Luis Suárez",
-     "aliases": [
-      "Suárez"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
      "text": "Luka Modrić",
      "aliases": [
       "Modrić"
@@ -30896,32 +30971,10 @@
      }
     },
     {
-     "text": "Matthias Sammer",
-     "aliases": [
-      "Sammer"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
      "text": "Michael Owen",
      "aliases": [
       "Michael James Owen",
       "Owen"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Michel Platini",
-     "aliases": [
-      "Platini"
      ],
      "pop": null,
      "estimate": {
@@ -30938,17 +30991,6 @@
       "Oleh Blokhin",
       "Blohin",
       "Blokhin"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Omar Sívori",
-     "aliases": [
-      "Sívori"
      ],
      "pop": null,
      "estimate": {
@@ -31025,32 +31067,10 @@
      }
     },
     {
-     "text": "Rodri",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
      "text": "Ronaldinho",
      "aliases": [
       "Ronaldinho Gaucho",
       "Gaucho"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Ronaldo",
-     "aliases": [
-      "Ronaldo Luis Nazario de Lima",
-      "Ronaldo Nazário",
-      "Nazário"
      ],
      "pop": null,
      "estimate": {
@@ -31080,8 +31100,130 @@
       "tier": 2,
       "basis": "narrow-evidence"
      }
+    },
+    {
+     "text": "Allan Simonsen",
+     "aliases": [
+      "Simonsen"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Denis Law",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Flórián Albert",
+     "aliases": [
+      "Albert Florian",
+      "Albert",
+      "Florian"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Gianni Rivera",
+     "aliases": [
+      "Rivera"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "İgor Belanov",
+     "aliases": [
+      "Belanov"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Jean-Pierre Papin",
+     "aliases": [
+      "Papin"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Josef Masopust",
+     "aliases": [
+      "Masopust"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Luis Suárez",
+     "aliases": [
+      "Suárez"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Matthias Sammer",
+     "aliases": [
+      "Sammer"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Omar Sívori",
+     "aliases": [
+      "Sívori"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Rodri",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
     }
-   ]
+   ],
+   "hints": {
+    "Ferreira": "Birden fazla cevaba uyuyor: tam adını yaz."
+   }
   },
   {
    "id": "spor-grand-slam",
@@ -31234,8 +31376,7 @@
     {
      "text": "Andy Murray",
      "aliases": [
-      "Andy Murray Bartoli",
-      "Murray"
+      "Andy Murray Bartoli"
      ],
      "pop": null,
      "estimate": {
@@ -31405,9 +31546,7 @@
     },
     {
      "text": "Charlotte Cooper",
-     "aliases": [
-      "Cooper"
-     ],
+     "aliases": [],
      "pop": null,
      "estimate": {
       "tier": 2,
@@ -34073,7 +34212,21 @@
       "basis": "narrow-evidence"
      }
     }
-   ]
+   ],
+   "hints": {
+    "Murray": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Bartoli": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Cooper": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Budge": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Williams": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Wood": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Bowrey": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Parker": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Rice": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Anderson": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Doherty": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Petra": "Birden fazla cevaba uyuyor: tam adını yaz."
+   }
   },
   {
    "id": "spor-kis-sporu",
@@ -34628,7 +34781,10 @@
       "basis": "question-model"
      }
     }
-   ]
+   ],
+   "hints": {
+    "cross-country skiing": "Birden fazla cevaba uyuyor: tam adını yaz."
+   }
   }
  ]
 }

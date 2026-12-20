@@ -52,6 +52,12 @@ export function gatherSignals(item, providers) {
   }
   if (R.status === 'measured') s.portrayal = set('portrayal', R.data, 'portrayal');
 
+  // Question context (staging new questions only, tools/stage-new.mjs): recorded Wikidata counts
+  // the question's own kind makes meaningful (external catalogues, seasons won, ...), and
+  // follower counts recorded on Wikidata. Production items never carry it.
+  if (item.context?.components && Object.keys(item.context.components).length) s.context = set('context', item.context, 'question-context');
+  if (item.context?.followers && !s.followers) s.followers = set('followers', item.context.followers, 'question-context');
+
   // Enriched data (rarity/enrich): current Wikidata facts, category signals, page views.
   // Enriched values win where both exist (same source, newer read); the pilot fills gaps.
   const x = X.status === 'measured' ? X.data : null;

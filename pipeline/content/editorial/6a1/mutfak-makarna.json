@@ -1,0 +1,16 @@
+{
+ "source": "Editör listesi (Task 6A.1): makarna çeşitleri; Wikidata’da makarnanın alt türü değil yemek olarak sınıflı (Lazanya: makarna yemeği; erişte: Türk mutfağının yumurtalı eriştesi). Wikidata kimlikleri 2026-12-20’de denetlendi.",
+ "retrievedAt": "2026-12-20",
+ "task": "6A.1",
+ "review": "staging-approved 2026-12-20; not approved for production",
+ "entries": [
+  {
+   "qid": "Q20034",
+   "name": "Lazanya"
+  },
+  {
+   "qid": "Q3668413",
+   "name": "Erişte"
+  }
+ ]
+}

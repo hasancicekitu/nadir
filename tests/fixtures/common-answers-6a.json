@@ -1,5 +1,5 @@
 {
- "note": "Spellings players commonly type for the 70 Task 6A questions (editorial list; coverage regression only, never a rarity input). accept: must stay accepted (tested). knownGaps: not accepted in the current staging bank (outside the prompt, or missing from the sources); documented in staging/RAPOR-6A.md, Ek B. History: first evaluation 602 probes (incl. 9 for the replaced sin-mcu) -> 593 after sin-mcu was replaced by sin-marvel -> +13 sin-marvel and +10 marka-gazli-icecek probes = 616.",
+ "note": "Spellings players commonly type for the 70 Task 6A questions (editorial list; coverage regression only, never a rarity input). accept: must stay accepted (tested). knownGaps: not accepted in the current staging bank (outside the prompt, or missing from the sources); documented in staging/RAPOR-6A.md, Ek B. History: first evaluation 602 probes (incl. 9 for the replaced sin-mcu) -> 593 after sin-mcu was replaced by sin-marvel -> +13 sin-marvel and +10 marka-gazli-icecek probes = 616. Task 6A.1: the 57 Task 6A gaps are classified in classification6a1 (missing-valid-entity, missing-alias, incorrect-question-scope, ambiguous-input, incorrect-source-data, matcher-limitation, invalid-proposed-answer); the 40 recovered ones moved to accept and recovered6a1 pins the answer each must reach; the other 17 stay in knownGaps. No probe was removed: accept + knownGaps = 616. Task 6A.1 refinement: alias eligibility no longer depends on rarity; a surname shared by several answers belongs to none and answers with a \"type the full name\" hint. Two previously accepted probes (Dumbledore, Snape in sin-harry-potter) moved to ambiguousByDesign6a1: an intentional ambiguity change reported in staging/RAPOR-6A1.md; they must return the hint, never one answer and never a miss.",
  "accept": {
   "spor-ucl-kulup": [
    "Real Madrid",
@@ -29,7 +29,9 @@
    "Emre Belözoğlu",
    "Cenk Tosun",
    "Ferdi Kadıoğlu",
-   "Altay Bayındır"
+   "Altay Bayındır",
+   "Tugay Kerimoğlu",
+   "Çağlar Söyüncü"
   ],
   "spor-avrupa-kulup": [
    "Real Madrid",
@@ -219,9 +221,7 @@
    "Harry Potter",
    "Hermione",
    "Ron Weasley",
-   "Dumbledore",
    "Voldemort",
-   "Snape",
    "Hagrid",
    "Draco Malfoy"
   ],
@@ -289,7 +289,10 @@
    "Atiye",
    "Hakan: Muhafız",
    "Kulüp",
-   "Yakamoz S-245"
+   "Yakamoz S-245",
+   "Erşan Kuneri",
+   "Şahsiyet",
+   "Gibi"
   ],
   "oyun-lol": [
    "Ahri",
@@ -353,7 +356,8 @@
    "Game Boy",
    "Sega Mega Drive",
    "Wii",
-   "Nintendo 64"
+   "Nintendo 64",
+   "Atari"
   ],
   "oyun-mk": [
    "Scorpion",
@@ -363,7 +367,8 @@
    "Sonya Blade",
    "Johnny Cage",
    "Shao Kahn",
-   "Goro"
+   "Goro",
+   "Kitana"
   ],
   "oyun-seri": [
    "Call of Duty",
@@ -381,7 +386,10 @@
    "Orkun Işıtmak",
    "Danla Bilic",
    "Ruhi Çenet",
-   "Barış Özcan"
+   "Barış Özcan",
+   "Enes Batur",
+   "Reynmen",
+   "Kafalar"
   ],
   "dij-yabanci-youtuber": [
    "MrBeast",
@@ -390,7 +398,8 @@
    "Logan Paul",
    "KSI",
    "Jacksepticeye",
-   "Mark Rober"
+   "Mark Rober",
+   "Dude Perfect"
   ],
   "dij-yayinci": [
    "Jahrein",
@@ -399,7 +408,9 @@
    "Kai Cenat",
    "IShowSpeed",
    "Pqueen",
-   "Shroud"
+   "Shroud",
+   "Elraenn",
+   "wtcN"
   ],
   "dij-sosyal-medya": [
    "Instagram",
@@ -410,7 +421,9 @@
    "LinkedIn",
    "Reddit",
    "Pinterest",
-   "Ekşi Sözlük"
+   "Ekşi Sözlük",
+   "X",
+   "YouTube"
   ],
   "dij-tarayici": [
    "Google Chrome",
@@ -445,7 +458,8 @@
    "Gain",
    "Tabii",
    "MUBI",
-   "YouTube"
+   "YouTube",
+   "BluTV"
   ],
   "dij-mobil-oyun": [
    "Candy Crush",
@@ -467,7 +481,8 @@
    "Renault",
    "Ferrari",
    "Togg",
-   "Volkswagen"
+   "Volkswagen",
+   "Tesla"
   ],
   "marka-spor-giyim": [
    "Nike",
@@ -476,7 +491,10 @@
    "Reebok",
    "New Balance",
    "Skechers",
-   "Hummel"
+   "Hummel",
+   "Under Armour",
+   "Kappa",
+   "Lescon"
   ],
   "marka-telefon": [
    "Apple",
@@ -486,7 +504,8 @@
    "Nokia",
    "Oppo",
    "Sony",
-   "Motorola"
+   "Motorola",
+   "Casper"
   ],
   "marka-bilgisayar": [
    "Apple",
@@ -495,7 +514,10 @@
    "Dell",
    "Asus",
    "Acer",
-   "Toshiba"
+   "Toshiba",
+   "MSI",
+   "Monster",
+   "Casper"
   ],
   "marka-enerji-icecegi": [
    "Red Bull",
@@ -522,7 +544,9 @@
    "Twix",
    "KitKat",
    "Ülker",
-   "Cadbury"
+   "Cadbury",
+   "Kinder",
+   "Ferrero Rocher"
   ],
   "marka-saat": [
    "Rolex",
@@ -542,7 +566,8 @@
    "Hermès",
    "Versace",
    "Armani",
-   "Burberry"
+   "Burberry",
+   "Dior"
   ],
   "mutfak-italyan": [
    "Pizza",
@@ -560,7 +585,9 @@
    "Ravioli",
    "Fusilli",
    "Farfalle",
-   "Mantı"
+   "Mantı",
+   "Lazanya",
+   "Erişte"
   ],
   "mutfak-japon": [
    "Suşi",
@@ -569,7 +596,10 @@
    "Miso çorbası",
    "Udon",
    "Sashimi",
-   "Onigiri"
+   "Onigiri",
+   "Tempura",
+   "Mochi",
+   "Teriyaki"
   ],
   "mutfak-kahve": [
    "Türk kahvesi",
@@ -578,7 +608,9 @@
    "Cappuccino",
    "Americano",
    "Filtre kahve",
-   "Frappe"
+   "Frappe",
+   "Mocha",
+   "Macchiato"
   ],
   "mutfak-dunya-tatli": [
    "Tiramisu",
@@ -587,7 +619,11 @@
    "Creme brulee",
    "Donut",
    "Makaron",
-   "Panna cotta"
+   "Panna cotta",
+   "Cheesecake",
+   "Sufle",
+   "Waffle",
+   "Krep"
   ],
   "mutfak-dunya-peynir": [
    "Cheddar",
@@ -698,14 +734,12 @@
    "7Up",
    "Schweppes",
    "Dr Pepper",
-   "Mountain Dew"
+   "Mountain Dew",
+   "Uludağ Gazoz",
+   "Cola Turka"
   ]
  },
  "knownGaps": {
-  "spor-premier-turk": [
-   "Tugay Kerimoğlu",
-   "Çağlar Söyüncü"
-  ],
   "spor-avrupa-kulup": [
    "Ajax",
    "Porto",
@@ -714,58 +748,20 @@
   "sin-netflix": [
    "Diriliş"
   ],
-  "sin-tr-dijital": [
-   "Erşan Kuneri",
-   "Şahsiyet",
-   "Gibi"
-  ],
-  "oyun-konsol": [
-   "Atari"
-  ],
-  "oyun-mk": [
-   "Kitana"
-  ],
   "dij-tr-youtuber": [
-   "Enes Batur",
-   "Reynmen",
-   "Murat Soner",
-   "Kafalar"
-  ],
-  "dij-yabanci-youtuber": [
-   "Dude Perfect"
+   "Murat Soner"
   ],
   "dij-yayinci": [
-   "Elraenn",
-   "wtcN",
    "Unlost"
   ],
-  "dij-sosyal-medya": [
-   "X",
-   "YouTube"
-  ],
   "dij-platform": [
-   "BluTV",
    "TOD"
   ],
   "dij-mobil-oyun": [
    "Okey"
   ],
-  "marka-otomobil": [
-   "Tesla"
-  ],
-  "marka-spor-giyim": [
-   "Under Armour",
-   "Kappa",
-   "Lescon"
-  ],
   "marka-telefon": [
-   "Casper",
    "Reeder"
-  ],
-  "marka-bilgisayar": [
-   "MSI",
-   "Monster",
-   "Casper"
   ],
   "marka-enerji-icecegi": [
    "Prime",
@@ -774,37 +770,11 @@
   "marka-fast-food": [
    "Starbucks"
   ],
-  "marka-cikolata": [
-   "Kinder",
-   "Ferrero Rocher"
-  ],
   "marka-saat": [
    "Apple Watch"
   ],
-  "marka-luks": [
-   "Dior"
-  ],
   "mutfak-italyan": [
    "Ravioli"
-  ],
-  "mutfak-makarna": [
-   "Lazanya",
-   "Erişte"
-  ],
-  "mutfak-japon": [
-   "Tempura",
-   "Mochi",
-   "Teriyaki"
-  ],
-  "mutfak-kahve": [
-   "Mocha",
-   "Macchiato"
-  ],
-  "mutfak-dunya-tatli": [
-   "Cheesecake",
-   "Sufle",
-   "Waffle",
-   "Krep"
   ],
   "dunya-asya-ulke": [
    "Kore"
@@ -812,10 +782,220 @@
   "dunya-para-birimi": [
    "Frank",
    "Rupi"
-  ],
-  "marka-gazli-icecek": [
-   "Uludağ Gazoz",
-   "Cola Turka"
   ]
+ },
+ "recovered6a1": {
+  "spor-premier-turk": {
+   "Tugay Kerimoğlu": "Tugay Kerimoğlu",
+   "Çağlar Söyüncü": "Çağlar Söyüncü"
+  },
+  "sin-tr-dijital": {
+   "Erşan Kuneri": "Erşan Kuneri",
+   "Şahsiyet": "Şahsiyet",
+   "Gibi": "Gibi"
+  },
+  "oyun-konsol": {
+   "Atari": "Atari 2600"
+  },
+  "oyun-mk": {
+   "Kitana": "Kitana"
+  },
+  "dij-tr-youtuber": {
+   "Enes Batur": "Enes Batur",
+   "Reynmen": "Reynmen",
+   "Kafalar": "Kafalar"
+  },
+  "dij-yabanci-youtuber": {
+   "Dude Perfect": "Dude Perfect"
+  },
+  "dij-yayinci": {
+   "Elraenn": "Tuğkan Gönültaş",
+   "wtcN": "Ferit Karakaya"
+  },
+  "dij-sosyal-medya": {
+   "X": "X (Twitter)",
+   "YouTube": "YouTube"
+  },
+  "dij-platform": {
+   "BluTV": "BluTV"
+  },
+  "marka-otomobil": {
+   "Tesla": "Tesla"
+  },
+  "marka-spor-giyim": {
+   "Under Armour": "Under Armour",
+   "Kappa": "Kappa",
+   "Lescon": "Lescon"
+  },
+  "marka-telefon": {
+   "Casper": "Casper"
+  },
+  "marka-bilgisayar": {
+   "MSI": "Micro-Star International",
+   "Monster": "Monster Notebook",
+   "Casper": "Casper"
+  },
+  "marka-cikolata": {
+   "Kinder": "Kinder",
+   "Ferrero Rocher": "Ferrero Rocher"
+  },
+  "marka-luks": {
+   "Dior": "Dior"
+  },
+  "mutfak-makarna": {
+   "Lazanya": "Lazanya",
+   "Erişte": "Erişte"
+  },
+  "mutfak-japon": {
+   "Tempura": "Tempura",
+   "Mochi": "Mochi",
+   "Teriyaki": "Teriyaki"
+  },
+  "mutfak-kahve": {
+   "Mocha": "Caffè mocha",
+   "Macchiato": "Caffè macchiato"
+  },
+  "mutfak-dunya-tatli": {
+   "Cheesecake": "Cheesecake",
+   "Sufle": "Sufle",
+   "Waffle": "Waffle",
+   "Krep": "Krep"
+  },
+  "marka-gazli-icecek": {
+   "Uludağ Gazoz": "Uludağ Gazoz",
+   "Cola Turka": "Cola Turka"
+  }
+ },
+ "classification6a1": {
+  "spor-premier-turk": {
+   "Tugay Kerimoğlu": "incorrect-source-data",
+   "Çağlar Söyüncü": "incorrect-source-data"
+  },
+  "spor-avrupa-kulup": {
+   "Ajax": "invalid-proposed-answer",
+   "Porto": "invalid-proposed-answer",
+   "Benfica": "invalid-proposed-answer"
+  },
+  "sin-netflix": {
+   "Diriliş": "invalid-proposed-answer"
+  },
+  "sin-tr-dijital": {
+   "Erşan Kuneri": "incorrect-source-data",
+   "Şahsiyet": "incorrect-source-data",
+   "Gibi": "incorrect-source-data"
+  },
+  "oyun-konsol": {
+   "Atari": "missing-alias"
+  },
+  "oyun-mk": {
+   "Kitana": "missing-valid-entity"
+  },
+  "dij-tr-youtuber": {
+   "Enes Batur": "incorrect-question-scope",
+   "Reynmen": "incorrect-question-scope",
+   "Murat Soner": "missing-valid-entity",
+   "Kafalar": "incorrect-question-scope"
+  },
+  "dij-yabanci-youtuber": {
+   "Dude Perfect": "incorrect-question-scope"
+  },
+  "dij-yayinci": {
+   "Elraenn": "missing-alias",
+   "wtcN": "missing-alias",
+   "Unlost": "missing-valid-entity"
+  },
+  "dij-sosyal-medya": {
+   "X": "matcher-limitation",
+   "YouTube": "incorrect-question-scope"
+  },
+  "dij-platform": {
+   "BluTV": "missing-valid-entity",
+   "TOD": "missing-valid-entity"
+  },
+  "dij-mobil-oyun": {
+   "Okey": "ambiguous-input"
+  },
+  "marka-otomobil": {
+   "Tesla": "incorrect-question-scope"
+  },
+  "marka-spor-giyim": {
+   "Under Armour": "missing-valid-entity",
+   "Kappa": "missing-valid-entity",
+   "Lescon": "missing-valid-entity"
+  },
+  "marka-telefon": {
+   "Casper": "incorrect-source-data",
+   "Reeder": "missing-valid-entity"
+  },
+  "marka-bilgisayar": {
+   "MSI": "missing-alias",
+   "Monster": "missing-valid-entity",
+   "Casper": "incorrect-source-data"
+  },
+  "marka-enerji-icecegi": {
+   "Prime": "invalid-proposed-answer",
+   "Powerade": "invalid-proposed-answer"
+  },
+  "marka-fast-food": {
+   "Starbucks": "invalid-proposed-answer"
+  },
+  "marka-cikolata": {
+   "Kinder": "missing-valid-entity",
+   "Ferrero Rocher": "missing-valid-entity"
+  },
+  "marka-saat": {
+   "Apple Watch": "invalid-proposed-answer"
+  },
+  "marka-luks": {
+   "Dior": "incorrect-question-scope"
+  },
+  "mutfak-italyan": {
+   "Ravioli": "invalid-proposed-answer"
+  },
+  "mutfak-makarna": {
+   "Lazanya": "incorrect-question-scope",
+   "Erişte": "incorrect-question-scope"
+  },
+  "mutfak-japon": {
+   "Tempura": "matcher-limitation",
+   "Mochi": "incorrect-question-scope",
+   "Teriyaki": "incorrect-question-scope"
+  },
+  "mutfak-kahve": {
+   "Mocha": "missing-alias",
+   "Macchiato": "missing-alias"
+  },
+  "mutfak-dunya-tatli": {
+   "Cheesecake": "incorrect-question-scope",
+   "Sufle": "incorrect-question-scope",
+   "Waffle": "incorrect-question-scope",
+   "Krep": "incorrect-question-scope"
+  },
+  "dunya-asya-ulke": {
+   "Kore": "ambiguous-input"
+  },
+  "dunya-para-birimi": {
+   "Frank": "ambiguous-input",
+   "Rupi": "ambiguous-input"
+  },
+  "marka-gazli-icecek": {
+   "Uludağ Gazoz": "incorrect-question-scope",
+   "Cola Turka": "incorrect-question-scope"
+  }
+ },
+ "ambiguousByDesign6a1": {
+  "sin-harry-potter": {
+   "Dumbledore": [
+    "Albus Dumbledore",
+    "Aberforth Dumbledore",
+    "Ariana Dumbledore",
+    "Kendra Dumbledore",
+    "Percival Dumbledore"
+   ],
+   "Snape": [
+    "Severus Snape",
+    "Tobias Snape"
+   ]
+  }
  }
 }

@@ -98,11 +98,12 @@ test('staging: Classic and Experimental scores of every existing answer are unch
   assert.equal(n, 2 * prod.questions.reduce((x, q) => x + q.answers.length, 0));
 });
 
-test('staging: matcher options come from the staging manifest (relaxNear; category-scoped guard with new questions); production stays default', { skip }, () => {
-  assert.deepEqual(stage.manifest.matcher, stage.manifest.newQuestions ? { relaxNear: true, guardScope: 'category' } : { relaxNear: true });
+test('staging: matcher options come from the staging manifest (relaxNear; category-scoped guard and one-letter exact with new questions); production stays default', { skip }, () => {
+  assert.deepEqual(stage.manifest.matcher, stage.manifest.newQuestions ? { relaxNear: true, guardScope: 'category', oneCharExact: true } : { relaxNear: true });
   assert.equal(prod.manifest.matcher, undefined);
   assert.equal(matcherConfig(prod.manifest), CONFIG);
   assert.equal(CONFIG.fuzzy.guardScope, 'all');
+  assert.equal(CONFIG.fuzzy.oneCharExact, false);
   assert.equal(stageCfg.fuzzy.relaxNear, true);
 });
 

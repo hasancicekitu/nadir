@@ -30036,7 +30036,9 @@
     },
     {
      "text": "Emma Marrone",
-     "aliases": [],
+     "aliases": [
+      "Emma"
+     ],
      "pop": null,
      "estimate": {
       "tier": 2,

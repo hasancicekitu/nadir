@@ -1,0 +1,16 @@
+{
+ "source": "Editör listesi (Task 6A.1): çikolata markası/ürünü; Kinder (Ferrero’nun gıda markası) ve Ferrero Rocher (çikolata ürünü). Wikidata kimlikleri 2026-12-20’de denetlendi.",
+ "retrievedAt": "2026-12-20",
+ "task": "6A.1",
+ "review": "staging-approved 2026-12-20; not approved for production",
+ "entries": [
+  {
+   "qid": "Q15410057",
+   "name": "Kinder"
+  },
+  {
+   "qid": "Q526516",
+   "name": "Ferrero Rocher"
+  }
+ ]
+}

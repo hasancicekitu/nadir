@@ -6,7 +6,9 @@ import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { loadBank, checkBank } from '../tools/check-bank.mjs';
-import { newQuestionTier, referenceCheck, salienceOf, checkQuestionMeta, NO_EVIDENCE_TIER, NARROW_CEILING, questionMeta, shortForms, deriveAliases } from '../tools/stage-new.mjs';
+import { newQuestionTier, referenceCheck, salienceOf, checkQuestionMeta, NO_EVIDENCE_TIER, NARROW_CEILING, CORROBORATED_CEILING, questionMeta, shortForms, deriveAliases,
+  narrowCeiling, evidenceEcosystems, contextOf, contextModel, contextProfileKey, rotationOf, crossoverOf } from '../tools/stage-new.mjs';
+import { loadModel } from '../rarity/core/engine.mjs';
 import { createMatcher, matcherConfig, normalize, fold, answerKeys } from '../src/core/match.js';
 import { createGame } from '../src/core/engine.js';
 import { EstimateProvider } from '../src/data/popularity.js';
@@ -45,10 +47,55 @@ test('new-question tier: missing evidence never yields a high tier (curated: pen
 
 test('new-question tier: narrow (Wikipedia-only) evidence counts towards "common" only, capped at Alacakaranlık', () => {
   assert.equal(NARROW_CEILING, 3);
-  assert.deepEqual(newQuestionTier({ modelTier: null, confidence: 'insufficient', narrowTier: 1 }), { tier: 1, basis: 'narrow-evidence', salience: 0, cappedByConfidence: false });
+  assert.deepEqual(newQuestionTier({ modelTier: null, confidence: 'insufficient', narrowTier: 1 }), { tier: 1, basis: 'narrow-evidence', salience: 0, cappedByConfidence: false, ceiling: 3 });
   assert.equal(newQuestionTier({ modelTier: null, confidence: 'insufficient', narrowTier: 6 }).tier, 3);
   assert.equal(newQuestionTier({ modelTier: null, confidence: 'insufficient', narrowTier: 6 }).cappedByConfidence, true);
   assert.equal(newQuestionTier({ modelTier: null, confidence: 'insufficient', narrowTier: 5, count: 4, salience: { fact: 't' } }).tier, 2);
+});
+
+test('Task 6A.1: corroborated narrow ceiling (Gece Yarısı) only with two independent ecosystems; never Abis/Hadal', () => {
+  assert.equal(CORROBORATED_CEILING, 4);
+  const wiki = ['trViews', 'trwiki', 'international', 'recentViews'];
+  // Wikipedia/Wikidata presence families count as ONE ecosystem, however many
+  assert.equal(evidenceEcosystems(['international', 'trwiki'], wiki), 1);
+  assert.equal(evidenceEcosystems(['international', 'domain'], wiki), 2);
+  assert.equal(evidenceEcosystems(['domain'], wiki), 1);
+  assert.equal(evidenceEcosystems([], wiki), 0);
+  assert.equal(narrowCeiling(1), 3);
+  assert.equal(narrowCeiling(2), 4);
+  const n = (f) => newQuestionTier({ modelTier: null, confidence: 'insufficient', narrowTier: 6, narrowFamilies: f });
+  assert.equal(n(1).tier, 3);
+  assert.equal(n(2).tier, 4);
+  assert.equal(n(5).tier, 4, 'never beyond Gece Yarısı on narrow evidence');
+  // default (no families given): the Task 6A behaviour
+  assert.equal(newQuestionTier({ modelTier: null, confidence: 'insufficient', narrowTier: 6 }).tier, 3);
+  // missing evidence is still never rare
+  assert.equal(newQuestionTier({ modelTier: null, confidence: 'insufficient', closed: true, narrowFamilies: 3 }).tier, NO_EVIDENCE_TIER);
+});
+
+test('Task 6A.1: question context is built from recorded counts only; a zero count is not evidence', () => {
+  const kind = { domainWeight: 0.35, components: { identifiers: { kind: 'log', lo: 5, hi: 150 }, seasonsWon: { kind: 'log', lo: 1, hi: 60 } } };
+  assert.equal(contextOf(kind, null), null);
+  assert.deepEqual(contextOf(kind, { identifiers: 30, seasonsWon: 0 }), { components: { identifiers: { value: 30, scale: kind.components.identifiers } } });
+  assert.equal(contextOf(kind, { identifiers: 0, seasonsWon: 0 }), null, 'zero counts are not evidence (no index drop, no confidence gain)');
+  assert.equal(contextOf({ ...kind, followers: false }, { identifiers: 3, followers: { youtube: { n: 9, at: '2026-01-01' } } }).followers, undefined);
+  // the file's model is untouched; the copy gets <profile>@<kind> with a domain weight
+  const model = loadModel();
+  const before = JSON.stringify(model.profiles);
+  const cm = contextModel(model, { version: 't', kinds: { team: kind }, questions: { 'q-x': 'team' } }, [{ id: 'q-x', rarityProfile: 'organisation' }]);
+  assert.equal(JSON.stringify(model.profiles), before);
+  const pr = cm.profiles[contextProfileKey('organisation', 'team')];
+  assert.equal(pr.domain, 'context');
+  assert.equal(pr.target.domain, 0.35);
+  assert.deepEqual({ ...pr.target, domain: 0 }, { ...model.profiles.organisation.target, domain: 0 });
+  assert.equal(contextProfileKey('place', null), 'place');
+});
+
+test('Task 6A.1: competitive-rotation flag only for questions whose estimates stay flat', () => {
+  const mk = (tiers) => tiers.map((t) => ({ estimate: { tier: t } }));
+  assert.equal(rotationOf(mk([...Array(19).fill(3)])), null, 'too few answers to judge');
+  assert.deepEqual(rotationOf(mk([...Array(19).fill(3), 4])), { suitable: false, reason: 'flat-estimate', dominantTier: 3, dominantShare: 0.95 });
+  assert.equal(rotationOf(mk([...Array(17).fill(3), 4, 4, 1])), null);
 });
 
 test('new-question tier: independent of list position and pool size (no such inputs)', () => {
@@ -93,19 +140,48 @@ test('derived aliases: short forms players type, only from names the answer has,
   assert.deepEqual(shortForms('Alfredo Di Stéfano', 'person'), ['Di Stéfano']);
   assert.deepEqual(shortForms('Ross Geller', 'character'), ['Geller', 'Ross']);
   assert.deepEqual(shortForms('Emre Can', 'person'), [], 'too short to be safe');
+  assert.deepEqual(shortForms('Barty Crouch Junior', 'character'), ['Crouch', 'Barty'], 'a generational suffix is not a surname');
+  assert.deepEqual(shortForms('Gary Payton II', 'person'), ['Payton']);
   assert.deepEqual(shortForms('Pizza', 'dish'), []);
   assert.deepEqual(shortForms("Carl Johnson's father", 'character'), [], 'descriptive names have no short form');
-  assert.deepEqual(deriveAliases([{ text: 'Paris FC', aliases: [], tier: 2 }, { text: 'Paris Saint-Germain FC', aliases: ['Paris Saint-Germain'], tier: 1 }], 'organization')[0], [],
-    'a short form that begins another answer’s name is ambiguous');
-  const d = deriveAliases([
-    { text: 'Albus Dumbledore', aliases: [], tier: 1 }, { text: 'Aberforth Dumbledore', aliases: [], tier: 3 },
-    { text: 'Ross Geller', aliases: [], tier: 2 }, { text: 'Monica Geller', aliases: [], tier: 2 },
-    { text: 'Novak Đoković', aliases: [], tier: 1, en: 'Novak Djokovic' }, { text: 'Ross', aliases: [], tier: 4 },
-  ], 'character');
-  assert.ok(d[0].includes('Dumbledore') && !d[1].includes('Dumbledore'), 'a shared short form goes to the clearly most common answer');
-  assert.ok(!d[2].includes('Geller') && !d[3].includes('Geller'), 'a tie gives the short form to nobody');
-  assert.ok(!d[2].includes('Ross'), 'an existing spelling of another answer is never taken');
-  assert.ok(d[4].includes('Novak Djokovic') && d[4].includes('Djokovic'), 'English label and its short form');
+  const psg = deriveAliases([{ text: 'Paris FC', aliases: [] }, { text: 'Paris Saint-Germain FC', aliases: ['Paris Saint-Germain'] }], 'organization');
+  assert.deepEqual(psg.aliases[0], [], 'a short form that begins another answer’s name is ambiguous');
+  assert.deepEqual(psg.ambiguous, [{ spelling: 'Paris', answers: [0, 1] }], '… and is reported for an ambiguity hint');
+  const list = [
+    { text: 'Albus Dumbledore', aliases: [] }, { text: 'Aberforth Dumbledore', aliases: [] },
+    { text: 'Ross Geller', aliases: [] }, { text: 'Monica Geller', aliases: [] },
+    { text: 'Novak Đoković', aliases: [], en: 'Novak Djokovic' }, { text: 'Ross', aliases: [] },
+    { text: 'Alexandra Botez', aliases: ['Alex Botez', 'Botez'] }, { text: 'Andrea Botez', aliases: [] },
+  ];
+  const d = deriveAliases(list, 'character');
+  assert.ok(!d.aliases[0].includes('Dumbledore') && !d.aliases[1].includes('Dumbledore'), 'a shared short form goes to nobody, whatever the tiers');
+  assert.ok(!d.aliases[2].includes('Geller') && !d.aliases[3].includes('Geller'));
+  assert.ok(!d.aliases[2].includes('Ross'), 'an exact name of another answer is never taken (and stays that answer)');
+  assert.ok(!d.ambiguous.some((m) => m.spelling === 'Ross'), '… an exact name is not ambiguous');
+  assert.ok(d.aliases[4].includes('Novak Djokovic') && d.aliases[4].includes('Djokovic'), 'English label and its short form');
+  assert.deepEqual(d.drop[6], ['Botez'], 'a source alias another answer also claims as its short form is ambiguous too');
+  assert.deepEqual(d.ambiguous.map((m) => m.spelling).sort(), ['Botez', 'Dumbledore', 'Geller']);
+  assert.ok(d.aliases[0].includes('Albus') && d.aliases[2].length === 0 && d.aliases[3].includes('Monica'), 'unambiguous short forms are kept');
+});
+
+test('aliases: rarity never changes which answer an input resolves to (Task 6A.1)', () => {
+  const base = [
+    { text: 'Niko Bellic', aliases: ['Niko Belic'] }, { text: 'Roman Bellic', aliases: [] }, { text: 'Lance Vance', aliases: [] },
+    { text: 'Victor Vance', aliases: [] }, { text: 'Lester Crest', aliases: [] }, { text: 'Paris FC', aliases: [] }, { text: 'Paris Saint-Germain FC', aliases: [] },
+  ];
+  const norm = (r, order) => ({
+    aliases: Object.fromEntries(r.aliases.map((l, i) => [order[i].text, [...l].sort()])),
+    drop: Object.fromEntries(r.drop.map((l, i) => [order[i].text, [...l].sort()])),
+    ambiguous: r.ambiguous.map((m) => `${m.spelling}:${m.answers.map((i) => order[i].text).sort().join('|')}`).sort(),
+  });
+  const ref = norm(deriveAliases(base, 'character'), base);
+  // tiers (any extra field) and answer order are not inputs: reversed lists with arbitrary tiers give the same aliases
+  for (const tiers of [[1, 6, 2, 5, 3, 4, 1], [6, 1, 5, 2, 4, 3, 6]]) {
+    const withTiers = base.map((a, i) => ({ ...a, tier: tiers[i], estimate: { tier: tiers[i] } }));
+    for (const order of [withTiers, withTiers.slice().reverse()]) assert.deepEqual(norm(deriveAliases(order, 'character'), order), ref);
+  }
+  assert.ok(ref.ambiguous.includes('Bellic:Niko Bellic|Roman Bellic') && ref.ambiguous.includes('Vance:Lance Vance|Victor Vance'));
+  assert.deepEqual(ref.aliases['Lester Crest'].sort(), ['Crest', 'Lester']);
 });
 
 test('batch: new question ids and prompts do not repeat the existing 111 questions; pending ones give a reason', () => {
@@ -161,8 +237,10 @@ test('staging/new: answers are pipeline-validated, with entity id and evidence, 
       if (a.estimate.basis === 'no-evidence-default') { assert.equal(q.setType, 'closed'); assert.ok(a.estimate.tier <= 3); }
       else if (a.estimate.basis === 'narrow-evidence') {
         assert.equal(r.rarity.modelConfidence, 'insufficient');
-        assert.equal(a.estimate.tier, Math.max(1, Math.min(r.rarity.narrowTier, 3) - r.rarity.salience), `${q.id}: ${a.text} narrow tier`);
-        assert.ok(a.estimate.tier <= 3);
+        const ceiling = r.rarity.narrowCeiling ?? 3;
+        assert.ok(ceiling === 3 || (ceiling === 4 && r.rarity.contextKind && r.rarity.ecosystems >= 2), `${q.id}: ${a.text} corroborated ceiling needs a context kind and two ecosystems`);
+        assert.equal(a.estimate.tier, Math.max(1, Math.min(r.rarity.narrowTier, ceiling) - r.rarity.salience), `${q.id}: ${a.text} narrow tier`);
+        assert.ok(a.estimate.tier <= 4);
       } else {
         assert.notEqual(r.rarity.modelConfidence, 'insufficient');
         assert.equal(a.estimate.tier, Math.max(1, r.rarity.rawModelTier - r.rarity.salience), `${q.id}: ${a.text} tier reproducible`);
@@ -261,6 +339,69 @@ test('staging/new: answers players commonly type are accepted (coverage regressi
   assert.ok(n >= 500, `${n} common spellings checked`);
 });
 
+test('Task 6A.1: every Task 6A gap is classified; none removed; recovered inputs reach their intended answer', { skip }, () => {
+  const fx = JSON.parse(readFileSync(new URL('./fixtures/common-answers-6a.json', import.meta.url), 'utf8'));
+  const count = (o) => Object.values(o).reduce((s, l) => s + l.length, 0);
+  const designed = Object.values(fx.ambiguousByDesign6a1).reduce((s, o) => s + Object.keys(o).length, 0);
+  assert.equal(count(fx.accept) + count(fx.knownGaps) + designed, 616, 'the same 616 probes as Task 6A');
+  assert.equal(designed, 2, 'intentional ambiguity changes (Task 6A.1 refinement): reported, not hidden');
+  const CLASSES = ['missing-valid-entity', 'missing-alias', 'incorrect-question-scope', 'ambiguous-input', 'incorrect-source-data', 'matcher-limitation', 'invalid-proposed-answer'];
+  const cls = Object.entries(fx.classification6a1).flatMap(([q, o]) => Object.entries(o).map(([i, c]) => ({ q, i, c })));
+  assert.equal(cls.length, 57);
+  for (const x of cls) assert.ok(CLASSES.includes(x.c), `${x.q}: ${x.i} ${x.c}`);
+  // every remaining gap is classified, and no remaining gap is a recovered one
+  for (const [q, l] of Object.entries(fx.knownGaps)) for (const i of l) { assert.ok(fx.classification6a1[q]?.[i], `${q}: ${i} classified`); assert.ok(!fx.recovered6a1[q]?.[i]); }
+  const ms = createMatcher({ questions: stage.questions, gazetteer: stage.gazetteer, config: matcherConfig(stage.manifest) });
+  const byId = new Map(NEW.map((q) => [q.id, q]));
+  let n = 0;
+  for (const [id, o] of Object.entries(fx.recovered6a1)) for (const [input, want] of Object.entries(o)) {
+    const q = byId.get(id), r = ms.check(q, input);
+    assert.equal(r.status, 'ok', `${id}: “${input}”`);
+    assert.equal(q.answers[r.answerIndex].text, want, `${id}: “${input}” reaches ${want}`);
+    assert.ok(fx.accept[id].includes(input), `${id}: ${input} is in accept`);
+    n++;
+  }
+  assert.equal(n, 40);
+});
+
+test('Task 6A.1: recovered spellings do not create false matches', { skip }, () => {
+  const ms = createMatcher({ questions: stage.questions, gazetteer: stage.gazetteer, config: matcherConfig(stage.manifest) });
+  const q = (id) => stage.questions.find((x) => x.id === id);
+  const text = (id, s) => { const r = ms.check(q(id), s); return r.status === 'ok' ? q(id).answers[r.answerIndex].text : r.status; };
+  // a single letter is only ever an exact one-letter spelling; elsewhere it stays ignored
+  assert.equal(text('dij-sosyal-medya', 'x'), 'X (Twitter)');
+  for (const [id, s] of [['dij-platform', 'X'], ['dij-sosyal-medya', 'Y'], ['marka-otomobil', 'X'], ['spor-ucl-kulup', 'x']]) assert.equal(text(id, s), 'ignored', `${id}: ${s}`);
+  // the same word keeps its own meaning in each question
+  assert.equal(text('marka-enerji-icecegi', 'Monster'), 'Monster Energy');
+  assert.equal(text('marka-bilgisayar', 'Monster'), 'Monster Notebook');
+  assert.equal(text('mutfak-kahve', 'Latte macchiato'), 'Latte macchiato');
+  assert.equal(text('oyun-konsol', 'Atari Jaguar'), 'Atari Jaguar');
+  assert.equal(text('oyun-konsol', 'Atari 7800'), 'Atari 7800');
+  assert.equal(text('marka-cikolata', 'Kinder Bueno'), 'Kinder Bueno');
+  assert.equal(text('mutfak-japon', 'Mochi dondurması'), 'Mochi dondurması');
+  // ambiguous or out-of-scope inputs stay unaccepted
+  for (const [id, s] of [['dunya-asya-ulke', 'Kore'], ['dunya-para-birimi', 'Frank'], ['dunya-para-birimi', 'Rupi'], ['marka-enerji-icecegi', 'Powerade'],
+    ['marka-fast-food', 'Starbucks'], ['spor-avrupa-kulup', 'Ajax'], ['sin-netflix', 'Diriliş'], ['mutfak-italyan', 'Ravioli']]) assert.notEqual(ms.check(q(id), s).status, 'ok', `${id}: ${s}`);
+  // a cross-category name stays a typo for this question only when the matcher itself would accept it
+  assert.equal(text('mutfak-japon', 'Tempura'), 'Tempura');
+});
+
+test('Task 6A.1: the 17 flat questions were re-estimated with question context; the rest keep their method', { skip }, () => {
+  const cfg = JSON.parse(readFileSync(new URL('../tools/bank-src/new-question-rarity.json', import.meta.url), 'utf8'));
+  const adds = metaFile('additions.json');
+  const s = metaFile('summary.json').newQuestions;
+  assert.equal(Object.keys(cfg.questions).length, 17);
+  for (const q of NEW) for (const r of adds[q.id]) {
+    if (cfg.questions[q.id]) assert.equal(r.rarity.contextKind, cfg.questions[q.id], `${q.id}: ${r.text}`);
+    else { assert.equal(r.rarity.contextKind, undefined, `${q.id}: ${r.text}`); assert.ok((r.rarity.narrowCeiling ?? 3) === 3); }
+  }
+  // the questions still flat are marked unsuitable for competitive rotation, on the question itself
+  const flagged = NEW.filter((q) => q.meta.competitiveRotation).map((q) => q.id).sort();
+  assert.deepEqual(s.unsuitableForRotation.map((x) => x.id).sort(), flagged);
+  assert.deepEqual(flagged, s.rarityReview.map((x) => x.id).sort());
+  for (const id of flagged) assert.equal(NEW.find((q) => q.id === id).meta.competitiveRotation.suitable, false);
+});
+
 test('staging/new: questions whose estimates cannot tell answers apart are flagged for review (never re-spread)', { skip }, () => {
   const s = metaFile('summary.json').newQuestions;
   const flat = NEW.filter((q) => {
@@ -269,4 +410,106 @@ test('staging/new: questions whose estimates cannot tell answers apart are flagg
   }).map((q) => q.id).sort();
   assert.deepEqual(s.rarityReview.map((x) => x.id).sort(), flat);
   for (const x of s.rarityReview) assert.equal(s.perQuestion[x.id].rarityReview, 'flat-estimate');
+});
+
+test('staging bank: answer order and rarity estimates do not change how any spelling, hint or typo resolves (Task 6A.1)', { skip }, () => {
+  const config = matcherConfig(stage.manifest);
+  const m1 = createMatcher({ questions: stage.questions, gazetteer: stage.gazetteer, config });
+  // the same bank with every NEW question's answers reversed and every estimate/pop moved
+  const flip = (t) => (t ? 7 - t : 3);
+  const moved = stage.questions.map((q) => (P.has(q.id) ? q : { ...q, answers: q.answers.slice().reverse().map((a) => ({ ...a, pop: null, estimate: { ...a.estimate, tier: flip(a.estimate?.tier) } })) }));
+  const m2 = createMatcher({ questions: moved, gazetteer: stage.gazetteer, config });
+  const view = (q, r) => (r.status === 'ok' ? `ok ${q.answers[r.answerIndex].text}` : r.status === 'hint' ? `hint ${r.hint}` : r.status);
+  let n = 0;
+  NEW.forEach((q) => {
+    const q2 = moved.find((x) => x.id === q.id);
+    const inputs = [...q.answers.flatMap((a) => [a.text, ...(a.aliases ?? [])]), ...Object.keys(q.hints ?? {})];
+    // plus a few one-letter typos (fuzzy path) per question
+    for (const a of q.answers.slice(0, 5)) if (a.text.length >= 6) inputs.push(a.text.slice(0, 2) + a.text.slice(3));
+    for (const input of inputs) { assert.equal(view(q2, m2.check(q2, input)), view(q, m1.check(q, input)), `${q.id}: “${input}”`); n++; }
+  });
+  assert.ok(n > 15000, `${n} inputs`);
+});
+
+test('staging bank: ambiguous short forms answer with a hint and belong to no answer (Task 6A.1)', { skip }, () => {
+  const config = matcherConfig(stage.manifest);
+  const m = createMatcher({ questions: stage.questions, gazetteer: stage.gazetteer, config });
+  const hints = metaFile('summary.json').newQuestions.ambiguityHints;
+  assert.ok(hints.length > 0);
+  for (const h of hints) {
+    const q = stage.questions.find((x) => x.id === h.questionId);
+    assert.ok(h.answers.length >= 2 && h.answers.every((t) => q.answers.some((a) => a.text === t)), `${h.questionId} ${h.input}`);
+    assert.equal(m.check(q, h.input).status, 'hint', `${h.questionId}: “${h.input}” must not resolve to one answer`);
+    for (const t of h.answers) assert.equal(m.check(q, t).status, 'ok', `${t} (full name) still matches`);
+  }
+  // examples whose short form was given to the "more common" answer before Task 6A.1
+  const gta = stage.questions.find((q) => q.id === 'oyun-gta');
+  for (const s of ['Bellic', 'Vance']) assert.equal(m.check(gta, s).status, 'hint', `oyun-gta “${s}”`);
+  // existing (production) questions get no new hints
+  for (const q of stage.questions) if (P.has(q.id)) assert.deepEqual(q.hints ?? null, P.get(q.id).hints ?? null, q.id);
+});
+
+test('crossover fame: flagged, never excluded, only in configured creator questions (Task 6A.1)', () => {
+  const cfg = { questions: ['dij-yayinci'], groups: { music: ['Q177220'], sport: ['Q937857'] } };
+  assert.deepEqual(crossoverOf(['Q57414145', 'Q177220'], cfg, 'dij-yayinci'), ['music']);
+  assert.equal(crossoverOf(['Q57414145'], cfg, 'dij-yayinci'), null, 'a streamer only is not flagged');
+  assert.equal(crossoverOf(['Q177220'], cfg, 'muz-grammy'), null, 'other questions are not flagged');
+  assert.equal(crossoverOf(null, cfg, 'dij-yayinci'), null);
+});
+
+test('staging bank: crossover-fame answers stay in the bank with their tiers (Task 6A.1)', { skip }, () => {
+  const list = metaFile('summary.json').newQuestions.crossoverFame;
+  assert.ok(list.length > 0);
+  for (const c of list) {
+    const q = stage.questions.find((x) => x.id === c.questionId);
+    const a = q.answers.find((x) => x.text === c.text);
+    assert.ok(a, `${c.text} kept in ${c.questionId}`);
+    assert.equal(a.estimate.tier, c.tier);
+  }
+});
+
+test('aliases: a full name belongs to its owner, a shared short form to nobody (Task 6A.1)', () => {
+  const ans = [{ text: 'Oyuncak Hikâyesi', aliases: [], en: 'Toy Story' }, { text: 'Oyuncak Hikâyesi 2', aliases: [], en: 'Toy Story 2' },
+    { text: 'Sevimli Canavarlar', aliases: [], en: 'Monsters, Inc.' }, { text: 'Sevimli Canavarlar Üniversitesi', aliases: [], en: 'Monsters University' }];
+  const r = deriveAliases(ans, 'work');
+  assert.ok(r.aliases[0].includes('Toy Story'), 'the first film’s full English title is its own, not ambiguous');
+  assert.ok(!r.aliases[2].includes('Monsters') && r.ambiguous.some((m) => m.spelling === 'Monsters'), '“Monsters” could be either film');
+  for (const order of [ans.slice().reverse()]) {
+    const r2 = deriveAliases(order, 'work');
+    assert.ok(r2.aliases[3].includes('Toy Story') && r2.ambiguous.some((m) => m.spelling === 'Monsters'));
+  }
+});
+
+test('Task 6A.1: probes made ambiguous by design answer with the hint, never with one of the answers', { skip }, () => {
+  const fx = JSON.parse(readFileSync(new URL('./fixtures/common-answers-6a.json', import.meta.url), 'utf8'));
+  const ms = createMatcher({ questions: stage.questions, gazetteer: stage.gazetteer, config: matcherConfig(stage.manifest) });
+  for (const [id, o] of Object.entries(fx.ambiguousByDesign6a1)) {
+    const q = NEW.find((x) => x.id === id);
+    for (const [input, cands] of Object.entries(o)) {
+      assert.equal(ms.check(q, input).status, 'hint', `${id}: “${input}”`);
+      for (const c of cands) assert.equal(ms.check(q, c).status, 'ok', `${id}: “${c}” (full name) still accepted`);
+    }
+  }
+});
+
+test('aliases: Sr and Jr share their surname, so it goes to neither (Task 6A.1)', () => {
+  const r = deriveAliases([{ text: 'Barty Crouch Sr', aliases: [], en: 'Barty Crouch' }, { text: 'Barty Crouch Junior', aliases: [], en: 'Barty Crouch Jr.' }], 'character');
+  assert.ok(r.ambiguous.some((m) => m.spelling === 'Crouch'));
+  assert.ok(!r.aliases[0].includes('Crouch') && !r.aliases[1].includes('Crouch'));
+  assert.ok(r.aliases[0].includes('Barty Crouch'), 'Sr’s own full English label stays his');
+});
+
+test('game: an ambiguous short form keeps the round open with the hint; the full name then scores (Task 6A.1)', { skip }, () => {
+  const matcher = createMatcher({ questions: stage.questions, gazetteer: stage.gazetteer, config: matcherConfig(stage.manifest) });
+  const q = NEW.find((x) => x.id === 'sin-harry-potter');
+  let done = false;
+  const deck = { next: () => (done ? null : (done = true, q)), length: 1 };
+  const g = createGame({ mode: 'classic', deck, matcher, provider: new EstimateProvider() });
+  g.start(0);
+  const first = g.submit('Snape', 1000);
+  assert.deepEqual([first.kind, first.round], ['hint', undefined], 'a hint, and no round is decided');
+  const second = g.submit('Severus Snape', 2000);
+  assert.equal(second.kind, 'correct', 'the round was still open');
+  assert.equal(second.round.answer.text, 'Severus Snape');
+  assert.ok(second.round.points > 0);
 });

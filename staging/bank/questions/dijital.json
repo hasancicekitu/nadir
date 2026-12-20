@@ -18,7 +18,8 @@
     },
     "verificationStatus": "source-verified",
     "sourceReferences": [
-     "Wikidata: Türk vatandaşı (P27 = Q43), mesleği YouTuber, influencer, TikToker ya da yayıncı (P106)"
+     "Wikidata: Türk vatandaşı (P27 = Q43), mesleği YouTuber, influencer, TikToker ya da yayıncı (P106)",
+     "Editör listesi (Task 6A.1): kaynak sorgusunun kaçırdığı yaygın cevaplar, Wikidata kimlikleriyle"
     ],
     "lastVerified": "2026-12-20",
     "relatedTopics": [
@@ -28,13 +29,167 @@
    },
    "answers": [
     {
+     "text": "Cenk Uygur",
+     "aliases": [
+      "Uygur"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Hasan Piker",
+     "aliases": [
+      "Piker"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Barış Özcan",
+     "aliases": [
+      "Özcan"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Danla Bilic",
+     "aliases": [
+      "Neslihan Damla Akdemir",
+      "Bilic",
+      "Akdemir"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Ece Mumay",
+     "aliases": [
+      "Mumay"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Enes Batur",
+     "aliases": [
+      "Enes Batur Sungurtekin",
+      "Batur",
+      "Sungurtekin"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Enver Aysever",
+     "aliases": [
+      "Aysever"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Jahrein",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "kingani",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Köksal Baba",
+     "aliases": [
+      "Baba"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Orkun Işıtmak",
+     "aliases": [
+      "Orkuncan Işıtmak",
+      "Işıtmak"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Pqueen",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
      "text": "Ruhi Çenet",
      "aliases": [
       "Çenet"
      ],
      "pop": null,
      "estimate": {
-      "tier": 1,
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tuba Geçkil",
+     "aliases": [
+      "Geçkil"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Tuğkan Gönültaş",
+     "aliases": [
+      "Gönültaş",
+      "Elraenn"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
       "basis": "question-model"
      }
     },
@@ -46,7 +201,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -141,18 +296,18 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
-     "text": "Barış Özcan",
+     "text": "Barkın Bayoğlu",
      "aliases": [
-      "Özcan"
+      "Bayoğlu"
      ],
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -189,15 +344,6 @@
      }
     },
     {
-     "text": "Burhan Kocabıyık",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
      "text": "Büşra Duran Gündüz",
      "aliases": [
       "Gündüz"
@@ -220,81 +366,9 @@
      }
     },
     {
-     "text": "Cem Korkmaz",
-     "aliases": [
-      "Korkmaz"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Cemal Can Canseven",
-     "aliases": [
-      "Canseven"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Cenk Uygur",
-     "aliases": [
-      "Uygur"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Ceyda Kasabalı",
-     "aliases": [
-      "Ceyda Kasabalı Albayram",
-      "Kasabalı",
-      "Albayram"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
      "text": "Çağrı Ergün",
      "aliases": [
       "Ergün"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Çağrı Mert Bakırcı",
-     "aliases": [
-      "Çağrı Mert Bakırcı-Taylor",
-      "Bakırcı",
-      "Bakırcı-Taylor"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Danla Bilic",
-     "aliases": [
-      "Neslihan Damla Akdemir",
-      "Bilic",
-      "Akdemir"
      ],
      "pop": null,
      "estimate": {
@@ -308,7 +382,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -319,18 +393,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Deniz Dülgeroğlu",
-     "aliases": [
-      "Dülgeroğlu"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -341,7 +404,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -352,18 +415,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Ece Mumay",
-     "aliases": [
-      "Mumay"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -409,17 +461,6 @@
      }
     },
     {
-     "text": "Enver Aysever",
-     "aliases": [
-      "Aysever"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
      "text": "Erhan Yılmaz",
      "aliases": [],
      "pop": null,
@@ -431,12 +472,13 @@
     {
      "text": "Ferit Karakaya",
      "aliases": [
-      "Karakaya"
+      "Karakaya",
+      "wtcN"
      ],
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -480,18 +522,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Hasan Piker",
-     "aliases": [
-      "Piker"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -529,26 +560,6 @@
      }
     },
     {
-     "text": "İlker Canikligil",
-     "aliases": [
-      "Canikligil"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Jahrein",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
      "text": "Kaan Atıcı",
      "aliases": [
       "Atıcı"
@@ -556,11 +567,11 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
-     "text": "kingani",
+     "text": "Kafalar",
      "aliases": [],
      "pop": null,
      "estimate": {
@@ -580,17 +591,6 @@
      }
     },
     {
-     "text": "Köksal Baba",
-     "aliases": [
-      "Baba"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
      "text": "Levent Balım",
      "aliases": [
       "Balım"
@@ -598,7 +598,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -629,7 +629,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -647,7 +647,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -664,29 +664,6 @@
     {
      "text": "Oğuz Yılmaz",
      "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Oğuzhan Uğur",
-     "aliases": [
-      "Uğur"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Orkun Işıtmak",
-     "aliases": [
-      "Orkuncan Işıtmak",
-      "Işıtmak"
-     ],
      "pop": null,
      "estimate": {
       "tier": 3,
@@ -716,8 +693,11 @@
      }
     },
     {
-     "text": "Pqueen",
-     "aliases": [],
+     "text": "Reynmen",
+     "aliases": [
+      "Yusuf Aktaş",
+      "Aktaş"
+     ],
      "pop": null,
      "estimate": {
       "tier": 3,
@@ -780,7 +760,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -846,29 +826,7 @@
      "pop": null,
      "estimate": {
       "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Tuba Geçkil",
-     "aliases": [
-      "Geçkil"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Tuğkan Gönültaş",
-     "aliases": [
-      "Gönültaş"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
+      "basis": "question-model"
      }
     },
     {
@@ -883,9 +841,18 @@
      }
     },
     {
-     "text": "Barkın Bayoğlu",
+     "text": "Burhan Kocabıyık",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Cem Korkmaz",
      "aliases": [
-      "Bayoğlu"
+      "Korkmaz"
      ],
      "pop": null,
      "estimate": {
@@ -894,14 +861,62 @@
      }
     },
     {
-     "text": "Gizem Güven",
+     "text": "Cemal Can Canseven",
      "aliases": [
-      "Güven"
+      "Canseven"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Ceyda Kasabalı",
+     "aliases": [
+      "Ceyda Kasabalı Albayram",
+      "Kasabalı",
+      "Albayram"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Çağrı Mert Bakırcı",
+     "aliases": [
+      "Çağrı Mert Bakırcı-Taylor",
+      "Bakırcı",
+      "Bakırcı-Taylor"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Deniz Dülgeroğlu",
+     "aliases": [
+      "Dülgeroğlu"
      ],
      "pop": null,
      "estimate": {
       "tier": 4,
       "basis": "question-model"
+     }
+    },
+    {
+     "text": "İlker Canikligil",
+     "aliases": [
+      "Canikligil"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "narrow-evidence"
      }
     },
     {
@@ -914,8 +929,36 @@
       "tier": 4,
       "basis": "question-model"
      }
+    },
+    {
+     "text": "Oğuzhan Uğur",
+     "aliases": [
+      "Uğur"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Gizem Güven",
+     "aliases": [
+      "Güven"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 5,
+      "basis": "question-model"
+     }
     }
-   ]
+   ],
+   "hints": {
+    "Kocabıyık": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Yılmaz": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Dereli": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Deniz": "Birden fazla cevaba uyuyor: tam adını yaz."
+   }
   },
   {
    "id": "dij-yabanci-youtuber",
@@ -935,7 +978,8 @@
     "verificationStatus": "source-verified",
     "sourceReferences": [
      "Wikidata: mesleği YouTuber (P106 = Q17125263) (Türkçe Vikipedi maddesi olanlar)",
-     "Wikidata: mesleği YouTuber (P106 = Q17125263) (en az 20 Vikipedi dilinde maddesi olanlar)"
+     "Wikidata: mesleği YouTuber (P106 = Q17125263) (en az 20 Vikipedi dilinde maddesi olanlar)",
+     "Editör listesi (Task 6A.1): kaynak sorgusunun kaçırdığı yaygın cevaplar, Wikidata kimlikleriyle"
     ],
     "lastVerified": "2026-12-20",
     "relatedTopics": [
@@ -993,7 +1037,8 @@
      "text": "IShowSpeed",
      "aliases": [
       "Darren Jason Watkins Jr.",
-      "Darren Watkins Jr."
+      "Darren Watkins Jr.",
+      "Watkins"
      ],
      "pop": null,
      "estimate": {
@@ -1160,8 +1205,7 @@
     {
      "text": "Conan Gray",
      "aliases": [
-      "Conan Lee Gray",
-      "Gray"
+      "Conan Lee Gray"
      ],
      "pop": null,
      "estimate": {
@@ -1345,9 +1389,7 @@
     },
     {
      "text": "John Green",
-     "aliases": [
-      "Green"
-     ],
+     "aliases": [],
      "pop": null,
      "estimate": {
       "tier": 2,
@@ -1603,8 +1645,7 @@
     {
      "text": "PewDiePie",
      "aliases": [
-      "Felix Arvid Ulf Kjellberg",
-      "Kjellberg"
+      "Felix Arvid Ulf Kjellberg"
      ],
      "pop": null,
      "estimate": {
@@ -2141,7 +2182,6 @@
       "Carlos Roberto Pena Junior",
       "Carlos PenaVega",
       "Pena",
-      "Junior",
       "PenaVega"
      ],
      "pop": null,
@@ -2451,6 +2491,17 @@
     {
      "text": "DrLupo",
      "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Dude Perfect",
+     "aliases": [
+      "Perfect"
+     ],
      "pop": null,
      "estimate": {
       "tier": 3,
@@ -4414,7 +4465,23 @@
       "basis": "narrow-evidence"
      }
     }
-   ]
+   ],
+   "hints": {
+    "Cara": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Paul": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Kane": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Gray": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Black": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Green": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Kjellberg": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Jordan": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Gordon": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Oakley": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Sugg": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Nastya": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Ryan": "Birden fazla cevaba uyuyor: tam adını yaz.",
+    "Violet": "Birden fazla cevaba uyuyor: tam adını yaz."
+   }
   },
   {
    "id": "dij-yayinci",
@@ -4434,7 +4501,8 @@
     "verificationStatus": "source-verified",
     "sourceReferences": [
      "Wikidata: mesleği canlı yayıncı / Twitch yayıncısı (P106 = Q50279140 ya da Q57414145) (Türkçe Vikipedi maddesi olanlar)",
-     "Wikidata: mesleği canlı yayıncı / Twitch yayıncısı (P106 = Q50279140 ya da Q57414145) (en az 12 Vikipedi dilinde maddesi olanlar)"
+     "Wikidata: mesleği canlı yayıncı / Twitch yayıncısı (P106 = Q50279140 ya da Q57414145) (en az 12 Vikipedi dilinde maddesi olanlar)",
+     "Editör listesi (Task 6A.1): kaynak sorgusunun kaçırdığı yaygın cevaplar, Wikidata kimlikleriyle"
     ],
     "lastVerified": "2026-12-20",
     "relatedTopics": [
@@ -4443,10 +4511,51 @@
    },
    "answers": [
     {
+     "text": "Adriana Chechik",
+     "aliases": [
+      "Chechik"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
      "text": "IShowSpeed",
      "aliases": [
       "Darren Jason Watkins Jr.",
-      "Darren Watkins Jr."
+      "Darren Watkins Jr.",
+      "Watkins"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Jacksepticeye",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Logic",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Sasha Grey",
+     "aliases": [
+      "Grey"
      ],
      "pop": null,
      "estimate": {
@@ -4468,6 +4577,142 @@
      }
     },
     {
+     "text": "T-Pain",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Alexandra Botez",
+     "aliases": [
+      "Alex Botez",
+      "Alexandra Valeria Botez"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Andy Milonakis",
+     "aliases": [
+      "Andrew Michael Milonakis",
+      "Andrew Milonakis",
+      "Milonakis"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Anna Cramling",
+     "aliases": [
+      "Anna Cramling Bellón",
+      "Cramling",
+      "Bellón"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Bbno$",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Bryan Dechart",
+     "aliases": [
+      "Dechart"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Cr1TiKaL",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "DanTDM",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Dream",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Eva Elfie",
+     "aliases": [
+      "Elfie"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "GeorgeNotFound",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Grace Van Dien",
+     "aliases": [
+      "Van Dien"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Hasan Piker",
+     "aliases": [
+      "Piker"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
      "text": "Hikaru Nakamura",
      "aliases": [
       "GM Hikaru",
@@ -4482,27 +4727,10 @@
      }
     },
     {
-     "text": "Jacksepticeye",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Logic",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 2,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Sasha Grey",
+     "text": "Jordan Maron",
      "aliases": [
-      "Grey"
+      "CaptainSparklez",
+      "Maron"
      ],
      "pop": null,
      "estimate": {
@@ -4511,7 +4739,149 @@
      }
     },
     {
-     "text": "T-Pain",
+     "text": "Jschlatt",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Kai Cenat",
+     "aliases": [
+      "Kai Carlo Cenat",
+      "Kai Carlo Cenat III",
+      "Cenat"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Karl Jacobs",
+     "aliases": [
+      "Jacobs"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Kaya Yanar",
+     "aliases": [
+      "Yanar"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Levy Rozman",
+     "aliases": [
+      "Rozman"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Nick Fuentes",
+     "aliases": [
+      "Fuentes"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Ninja",
+     "aliases": [
+      "Richard Tyler Blevins",
+      "Blevins"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Pokimane",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Rubén Doblas Gundersen",
+     "aliases": [
+      "El Rubius",
+      "Gundersen",
+      "Rubius"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Ryan Higa",
+     "aliases": [
+      "Higa"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Savannah Bond",
+     "aliases": [
+      "Bond"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Shroud",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Van Darkholme",
+     "aliases": [
+      "Darkholme"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 2,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "XQc",
      "aliases": [],
      "pop": null,
      "estimate": {
@@ -4531,44 +4901,8 @@
      }
     },
     {
-     "text": "Adriana Chechik",
-     "aliases": [
-      "Chechik"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Alexandra Botez",
-     "aliases": [
-      "Alex Botez",
-      "Alexandra Valeria Botez"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
      "text": "Andrea Botez",
      "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Andy Milonakis",
-     "aliases": [
-      "Andrew Michael Milonakis",
-      "Andrew Milonakis",
-      "Milonakis"
-     ],
      "pop": null,
      "estimate": {
       "tier": 3,
@@ -4587,29 +4921,7 @@
      }
     },
     {
-     "text": "Anna Cramling",
-     "aliases": [
-      "Anna Cramling Bellón",
-      "Cramling",
-      "Bellón"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
      "text": "Asmongold",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Bbno$",
      "aliases": [],
      "pop": null,
      "estimate": {
@@ -4621,28 +4933,6 @@
      "text": "Bertín Osborne",
      "aliases": [
       "Osborne"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Bryan Dechart",
-     "aliases": [
-      "Dechart"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Bunda Corla",
-     "aliases": [
-      "Corla"
      ],
      "pop": null,
      "estimate": {
@@ -4673,62 +4963,6 @@
      }
     },
     {
-     "text": "Clavicular",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Clix",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Cr1TiKaL",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Dakotaz",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "DanTDM",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Dean Withers",
-     "aliases": [
-      "Withers"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
      "text": "Diogo Morgado",
      "aliases": [
       "Morgado"
@@ -4744,15 +4978,6 @@
      "aliases": [
       "Disrespect"
      ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Dream",
-     "aliases": [],
      "pop": null,
      "estimate": {
       "tier": 3,
@@ -4778,19 +5003,11 @@
      }
     },
     {
-     "text": "Eva Elfie",
+     "text": "Ferit Karakaya",
      "aliases": [
-      "Elfie"
+      "Karakaya",
+      "wtcN"
      ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Fanum",
-     "aliases": [],
      "pop": null,
      "estimate": {
       "tier": 3,
@@ -4800,46 +5017,6 @@
     {
      "text": "Fuslie",
      "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "GeorgeNotFound",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Grace Van Dien",
-     "aliases": [
-      "Van Dien"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "GypsyCrusader",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Hasan Piker",
-     "aliases": [
-      "Piker"
-     ],
      "pop": null,
      "estimate": {
       "tier": 3,
@@ -4915,88 +5092,8 @@
      }
     },
     {
-     "text": "Jordan Maron",
-     "aliases": [
-      "CaptainSparklez",
-      "Maron"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Jschlatt",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
      "text": "Jynxzi",
      "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Kai Cenat",
-     "aliases": [
-      "Kai Carlo Cenat",
-      "Kai Carlo Cenat III",
-      "Cenat"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Karl Jacobs",
-     "aliases": [
-      "Jacobs"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Kaya Yanar",
-     "aliases": [
-      "Yanar"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Kristina Dukic",
-     "aliases": [
-      "Kristina Đukić",
-      "Dukic",
-      "Đukić"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "question-model"
-     }
-    },
-    {
-     "text": "Levy Rozman",
-     "aliases": [
-      "Rozman"
-     ],
      "pop": null,
      "estimate": {
       "tier": 3,
@@ -5024,68 +5121,7 @@
      }
     },
     {
-     "text": "Maximilian Dood",
-     "aliases": [
-      "Dood"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
      "text": "Mizkif",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Myth",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Nick Fuentes",
-     "aliases": [
-      "Fuentes"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Ninja",
-     "aliases": [
-      "Richard Tyler Blevins",
-      "Blevins"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Pokimane",
-     "aliases": [],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Pqueen",
      "aliases": [],
      "pop": null,
      "estimate": {
@@ -5103,54 +5139,10 @@
      }
     },
     {
-     "text": "Rubén Doblas Gundersen",
-     "aliases": [
-      "El Rubius",
-      "Gundersen",
-      "Rubius"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Ryan Higa",
-     "aliases": [
-      "Higa"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
      "text": "Satine Phoenix",
      "aliases": [
       "Phoenix"
      ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Savannah Bond",
-     "aliases": [
-      "Bond"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
-     "text": "Shroud",
-     "aliases": [],
      "pop": null,
      "estimate": {
       "tier": 3,
@@ -5178,17 +5170,6 @@
      }
     },
     {
-     "text": "Tarık Çelik",
-     "aliases": [
-      "Çelik"
-     ],
-     "pop": null,
-     "estimate": {
-      "tier": 3,
-      "basis": "narrow-evidence"
-     }
-    },
-    {
      "text": "Tfue",
      "aliases": [],
      "pop": null,
@@ -5207,8 +5188,11 @@
      }
     },
     {
-     "text": "Valkyrae",
-     "aliases": [],
+     "text": "Tuğkan Gönültaş",
+     "aliases": [
+      "Gönültaş",
+      "Elraenn"
+     ],
      "pop": null,
      "estimate": {
       "tier": 3,
@@ -5216,10 +5200,8 @@
      }
     },
     {
-     "text": "Van Darkholme",
-     "aliases": [
-      "Darkholme"
-     ],
+     "text": "Valkyrae",
+     "aliases": [],
      "pop": null,
      "estimate": {
       "tier": 3,
@@ -5256,15 +5238,129 @@
      }
     },
     {
-     "text": "XQc",
+     "text": "Bunda Corla",
+     "aliases": [
+      "Corla"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Clavicular",
      "aliases": [],
      "pop": null,
      "estimate": {
-      "tier": 3,
+      "tier": 4,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Clix",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Dakotaz",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Dean Withers",
+     "aliases": [
+      "Withers"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Fanum",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "GypsyCrusader",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Kristina Dukic",
+     "aliases": [
+      "Kristina Đukić",
+      "Dukic",
+      "Đukić"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "Maximilian Dood",
+     "aliases": [
+      "Dood"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Myth",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Pqueen",
+     "aliases": [],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
+      "basis": "narrow-evidence"
+     }
+    },
+    {
+     "text": "Tarık Çelik",
+     "aliases": [
+      "Çelik"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 4,
       "basis": "narrow-evidence"
      }
     }
-   ]
+   ],
+   "hints": {
+    "Botez": "Birden fazla cevaba uyuyor: tam adını yaz."
+   }
   },
   {
    "id": "dij-sosyal-medya",
@@ -5284,7 +5380,8 @@
     "verificationStatus": "source-verified",
     "sourceReferences": [
      "Wikidata: sosyal ağ hizmeti (Q3220391) (Türkçe Vikipedi maddesi olanlar)",
-     "Wikidata: sosyal ağ hizmeti (Q3220391) (en az 25 Vikipedi dilinde maddesi olanlar)"
+     "Wikidata: sosyal ağ hizmeti (Q3220391) (en az 25 Vikipedi dilinde maddesi olanlar)",
+     "Editör listesi (Task 6A.1): kaynak sorgusunun kaçırdığı yaygın cevaplar, Wikidata kimlikleriyle"
     ],
     "lastVerified": "2026-12-20",
     "relatedTopics": [
@@ -5473,8 +5570,18 @@
     {
      "text": "X (Twitter)",
      "aliases": [
-      "Twitter"
+      "Twitter",
+      "X"
      ],
+     "pop": null,
+     "estimate": {
+      "tier": 1,
+      "basis": "question-model"
+     }
+    },
+    {
+     "text": "YouTube",
+     "aliases": [],
      "pop": null,
      "estimate": {
       "tier": 1,
@@ -8146,7 +8253,8 @@
     "verificationStatus": "source-verified",
     "sourceReferences": [
      "Wikidata: video akış hizmeti (Q63241860) (Türkçe Vikipedi maddesi olanlar)",
-     "Wikidata: video akış hizmeti (Q63241860) (en az 15 Vikipedi dilinde maddesi olanlar)"
+     "Wikidata: video akış hizmeti (Q63241860) (en az 15 Vikipedi dilinde maddesi olanlar)",
+     "Editör listesi (Task 6A.1): kaynak sorgusunun kaçırdığı yaygın cevaplar, Wikidata kimlikleriyle"
     ],
     "lastVerified": "2026-12-20",
     "relatedTopics": [
@@ -8675,6 +8783,18 @@
      "estimate": {
       "tier": 3,
       "basis": "question-model"
+     }
+    },
+    {
+     "text": "BluTV",
+     "aliases": [
+      "Blue TV",
+      "blutv.com"
+     ],
+     "pop": null,
+     "estimate": {
+      "tier": 3,
+      "basis": "narrow-evidence"
      }
     },
     {

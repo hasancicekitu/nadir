@@ -35,6 +35,15 @@ Written 2026-12-18 at the end of the session.
 - It was committed as a staging checkpoint. It is not approved for production.
 - Next task: the rarity quality of the new questions (RAPOR-6A Ek A lists 17 flat questions; Ek B lists 57 common-answer gaps).
 - After that: Task 6B (everyday-life and association questions), then Task 7 (the 35/35/30 scheduler).
+
+**Task 6A.1 status (2026-12-20):** committed as a staging development checkpoint; not approved for production. See `staging/RAPOR-6A1.md`.
+
+- Question-specific rarity signals were added for the 17 flat questions, all of them Wikidata counts entering the engine as the `domain` family. Five questions are still flat; they stay in staging, flagged unsuitable for competitive rotation (kept for future calibration).
+- Probes: 40 of the 57 were recovered. Of the 616, 597 are accepted, 2 (Dumbledore, Snape) are ambiguous by design and get a hint, and 17 stay documented gaps.
+- **Alias eligibility is independent of rarity.** A short form shared by several answers belongs to none; the question answers it with a "type the full name" hint.
+- **Creator/streamer answers that are also famous elsewhere are flagged** (`crossover-fame`), never excluded.
+- Next task: Task 6B (everyday-life and association questions).
+
 6. **The next priority is the reusable automated content pipeline** (Wikidata, Wikipedia, domain-specific sources).
 7. Keep the rarity principles: anchored values, youth recognition, media visibility, question-specific parameters.
 

@@ -6,6 +6,7 @@ pilot/cache/
 pipeline/cache/
 pipeline/content/entities/
 pipeline/content/memberships/
+pipeline/content/signals/
 pipeline/out/
 pipeline/review/
 # pipeline/content/decisions/ is the editorial record and IS tracked

@@ -116,15 +116,16 @@ function formsOf(text, q) {
 
 /**
  * Matcher settings for a bank: the game's CONFIG plus the options the bank's manifest may
- * set. Only `matcher.relaxNear` and `matcher.guardScope: "category"` are honoured (the staging
- * bank sets them); anything else in the manifest is ignored, so a bank file cannot loosen the
- * other fuzzy limits.
+ * set. Only `matcher.relaxNear`, `matcher.guardScope: "category"` and `matcher.oneCharExact`
+ * are honoured (the staging bank sets them); anything else in the manifest is ignored, so a bank
+ * file cannot loosen the other fuzzy limits.
  */
 export function matcherConfig(manifest, base = CONFIG) {
   const relax = manifest?.matcher?.relaxNear === true;
   const scope = manifest?.matcher?.guardScope === 'category' ? 'category' : 'all';
-  if (relax === Boolean(base.fuzzy.relaxNear) && scope === (base.fuzzy.guardScope ?? 'all')) return base;
-  return { ...base, fuzzy: { ...base.fuzzy, relaxNear: relax, guardScope: scope } };
+  const one = manifest?.matcher?.oneCharExact === true;
+  if (relax === Boolean(base.fuzzy.relaxNear) && scope === (base.fuzzy.guardScope ?? 'all') && one === Boolean(base.fuzzy.oneCharExact)) return base;
+  return { ...base, fuzzy: { ...base.fuzzy, relaxNear: relax, guardScope: scope, ...(one ? { oneCharExact: true } : {}) } };
 }
 
 /**
@@ -210,7 +211,16 @@ export function createMatcher({ questions, gazetteer = [], config = CONFIG } = {
    */
   function check(q, input) {
     const raw = normalize(input);
-    if (compact(raw).length < 2 || !HAS_LETTER.test(raw)) return { status: 'ignored' };
+    if (compact(raw).length < 2 || !HAS_LETTER.test(raw)) {
+      // oneCharExact (staging): a single letter is an answer only when the question has exactly
+      // that one-letter spelling ("X" for X/Twitter); otherwise it stays ignored, never fuzzy
+      if (fz.oneCharExact && compact(raw).length === 1 && HAS_LETTER.test(raw)) {
+        const idx1 = indexOf(q);
+        const i = idx1.exact.get(compact(raw)) ?? idx1.folded.get(compact(fold(raw)));
+        if (i !== undefined) return ok(q, i, idx1.exact.has(compact(raw)) ? 'exact' : 'folded');
+      }
+      return { status: 'ignored' };
+    }
     const idx = indexOf(q);
     const variants = formsOf(input, q);
 

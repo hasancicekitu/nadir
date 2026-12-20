@@ -61,6 +61,14 @@
         }
       ],
       "minSitelinks": 40
+    },
+    {
+      "id": "ed-6a1-common",
+      "adapter": "editorial",
+      "role": "verify",
+      "weight": 0.8,
+      "claim": "Editör listesi (Task 6A.1): kaynak sorgusunun kaçırdığı yaygın cevaplar, Wikidata kimlikleriyle",
+      "file": "content/editorial/6a1/marka-otomobil.json"
     }
   ],
   "support": [
