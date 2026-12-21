@@ -1,0 +1,970 @@
+# Dış dünya: hayvanlar, doğa, yapılar, araçlar, kişiler, mekânların öğeleri (Task 6B, editör listesi).
+# Biçim: ../README.md
+
+## hayvan-ciftlik | Çiftlik ve köy hayvanları | dünya/hayvan | fam=3 spec=2
+İnek
+Öküz {fam=2}
+Boğa
+Buzağı ~ Dana yavrusu {fam=2}
+Koyun
+Kuzucuk ~ Kuzu yavrusu {fam=2 spec=3}
+Keçi
+Oğlak {fam=1 spec=3}
+Koç {fam=2}
+Tavuklar ~ Piliç {spec=2}
+Horoz
+Civciv
+Baba hindi {fam=2 spec=3}
+Kaz
+Ördek
+Eşek
+At
+Katır {fam=2}
+Manda {fam=2}
+Arı ~ Bal arısı
+Arı kovanı ~ Kovan
+Köpek ~ Çoban köpeği ~ Kangal
+Kedi
+Sokak kedisi {spec=3}
+Sokak köpeği {spec=3}
+Güvercin
+Serçe
+Kırlangıç {fam=2}
+Leylek {fam=2}
+Karga
+Martı
+Kumru {fam=2}
+Baykuş {fam=2}
+Sincap
+Kirpi {fam=2}
+Tavşan
+Kaplumbağa
+Kurbağa
+Kertenkele
+Yılan {fam=2}
+Tilki {fam=2}
+Kurt {fam=2}
+Fare
+Sinek
+Sivrisinek
+Böcek {spec=1}
+Uğur böceği
+Kelebek
+Karınca
+Örümcek
+Hamamböceği ~ Hamam böceği {fam=2}
+Ateş böceği {fam=2 spec=3}
+Ağustos böceği {fam=2}
+Salyangoz {fam=2}
+Solucan {fam=2}
+Ördek yavrusu {fam=2 spec=3}
+Kuğu {fam=2}
+Japon balığı ~ Akvaryum balığı
+Muhabbet kuşu ~ Kuş
+Kanarya {fam=2}
+Papağan {fam=2}
+Hamster {fam=2}
+Bıldırcın {fam=1 spec=3}
+Tavus kuşu {fam=2 spec=3}
+Deve {fam=2}
+
+## doga | Doğa öğeleri | dünya/doğa | fam=3 spec=2
+Meyve ağacı
+Elma ağacı {spec=3}
+Ceviz ağacı {spec=3}
+Dut ağacı {spec=3}
+Kayısı ağacı {fam=2 spec=3}
+Zeytin ağacı {spec=3}
+İncir ağacı {fam=2 spec=3}
+Çam ağacı ~ Çam
+Çınar ~ Çınar ağacı
+Kavak ~ Kavak ağacı {fam=2}
+Söğüt ~ Söğüt ağacı {fam=2}
+Meşe ~ Meşe ağacı {fam=2}
+Palmiye ~ Palmiye ağacı
+Kuru yaprak ~ Sonbahar yaprağı ~ Dökülen yaprak {fam=2 spec=3}
+Çalı {fam=2}
+Ot ~ Yabani ot
+Kır çiçeği ~ Gelincik
+Papatya tarlası {fam=1 spec=3}
+Çayır ~ Mera
+Tarla
+Bostan ~ Sebze bahçesi
+Bahçe
+Bağ ~ Üzüm bağı
+Meyve bahçesi
+Ekin ~ Buğday tarlası ~ Başak
+Buğday
+Arpa {fam=2}
+Mısır tarlası {fam=2 spec=3}
+Ayçiçeği tarlası ~ Ayçiçeği
+Saman ~ Saman balyası ~ Balya
+Ot yığını ~ Kuru ot {fam=2}
+Dere
+Nehir ~ Irmak
+Göl
+Gölet {fam=2}
+Deniz
+Dalga
+Kum
+Çakıl ~ Çakıl taşı
+Deniz kabuğu ~ Midye kabuğu ~ Kabuk
+Taş
+Kaya
+Dağ
+Tepe
+Orman
+Yayla
+Çeşme
+Kuyu
+Pınar ~ Kaynak suyu {fam=2}
+Gökkuşağı
+Tüy ~ Kuş tüyü
+Diken ~ Gül dikeni
+Gün batımı ~ Akşam güneşi {fam=2}
+Kütük ~ Ağaç kütüğü {fam=2}
+Dal ~ Ağaç dalı
+Güneş
+Ay
+Yıldız
+Bulut
+Yağmur
+Kar
+Çamur
+Toprak yol ~ Patika
+Ateş
+Duman
+Kuş yuvası ~ Yuva
+Örümcek ağı {fam=2}
+Yosun {fam=2}
+Gölge
+
+## koy-yapi | Köy yapıları ve öğeleri | dünya/köy | fam=3 spec=2
+Ahır
+Ağıl {fam=2}
+Kümes
+Samanlık
+Ambar {fam=2}
+Köy evi ~ Kerpiç ev ~ Taş ev
+Tandır
+Köy fırını ~ Taş fırın {fam=2 spec=3}
+Ocak başı {fam=1 spec=3}
+Kuyu çıkrığı ~ Çıkrık {fam=1 spec=3}
+Değirmen ~ Su değirmeni ~ Yel değirmeni
+Köprü
+Cami
+Minare
+Mezarlık
+Köy meydanı ~ Meydan
+Köy kahvesi ~ Kahvehane
+Bakkal ~ Köy bakkalı
+Muhtarlık
+Köy okulu ~ Okul
+Sağlık ocağı {fam=2}
+Çit ~ Tel örgü
+Bahçe duvarı ~ Taş duvar
+Odun yığını ~ Odunluk
+Tezek {fam=1 spec=3}
+Gübre yığını {fam=1 spec=3}
+Su deposu ~ Depo {fam=2}
+Sulama kanalı ~ Ark {fam=2}
+Bahçe kapısı ~ Bahçe çiti {fam=2 spec=3}
+Sundurma ~ Çardak
+Asma çardağı {fam=2 spec=3}
+Elektrik direği
+Trafo
+Kuş evi {fam=1 spec=3}
+Korkuluk tarla ~ Bostan korkuluğu ~ Tarla korkuluğu {fam=2}
+Dut kurusu sergisi ~ Kurutmalık sergi {fam=1 spec=3}
+Salça kurutma ~ Güneşte salça {fam=1 spec=3}
+Tarhana kurutma {fam=1 spec=3}
+Yayık ~ Yayık ayranı {fam=1 spec=3}
+Bakır kazan {fam=1 spec=3}
+Köy düğünü {fam=2 spec=3}
+Köy minibüsü ~ Köy dolmuşu
+Tarihi konak ~ Konak {fam=2}
+
+## arac | Taşıtlar | dünya/araç | fam=3 spec=2
+Araba ~ Otomobil
+Taksi
+Otobüs
+Minibüs ~ Dolmuş
+Kamyon
+Kamyonet ~ Pikap kamyonet ~ Pick-up {fam=2}
+Tır
+Motosiklet ~ Motor
+Moped ~ Scooter motor ~ Mobilet {fam=2}
+Traktör
+Römork ~ Traktör römorku ~ Treyler
+Biçerdöver
+Pulluk {fam=2}
+Tarım aleti {fam=2 spec=1}
+At arabası ~ Fayton
+Kağnı {fam=1 spec=3}
+Tren
+Metro
+Tramvay
+Teleferik
+Füniküler {fam=1 spec=3}
+Vapur ~ Feribot
+Gemi
+Tekne ~ Kayık ~ Sandal
+Yat {fam=2}
+Uçak
+Helikopter
+Jet ~ Özel jet {fam=2}
+Yolcu uçağı {spec=3}
+Kargo uçağı {fam=1 spec=3}
+Ambulans
+İtfaiye aracı ~ İtfaiye
+Polis arabası ~ Polis aracı
+Çöp kamyonu
+İş makinesi ~ Ekskavatör ~ Kepçe makinesi
+Vinç
+Forklift
+Beton mikseri ~ Mikser kamyon {fam=2}
+Silindir ~ Yol silindiri {fam=1 spec=3}
+Karavan
+Elektrikli araba ~ Elektrikli otomobil {fam=2}
+Tekerlek ~ Teker
+Direksiyon {fam=2}
+Araba camı ~ Ön cam {fam=2 spec=3}
+Araba farı ~ Farlar {fam=2 spec=3}
+Dikiz aynası {fam=2 spec=3}
+Servis aracı ~ Servis ~ Okul servisi
+Tank ~ Askeri araç {fam=2}
+Golf arabası {fam=1 spec=3}
+Segway {fam=1 spec=3}
+ATV ~ Dört teker motor {fam=1 spec=3}
+Kar motoru {fam=1 spec=3}
+Gokart ~ Go-kart {fam=2}
+Çekici ~ Oto çekici
+Uçak merdiveni {fam=1 spec=3}
+Apron otobüsü {fam=1 spec=3}
+Bagaj arabası ~ Valiz arabası ~ Bagaj taşıma arabası
+Yakıt tankeri {fam=1 spec=3}
+Havalimanı servisi ~ Havaş ~ Havabüs
+Uçak park aracı ~ Pushback aracı {fam=1 spec=3}
+Yürüyen bant ~ Yürüyen yol
+
+## parca-tekerlek | Tekerlekli eşya ve düzenekler | dünya/tekerlek | fam=3 spec=2
+Market arabası ~ Alışveriş arabası ~ Market sepeti arabası
+Hastane sedyesi ~ Tekerlekli sedye {fam=2 spec=3}
+Tekerlekli valiz ~ Çekçekli valiz {spec=3}
+Tekerlekli çöp konteyneri ~ Konteyner ~ Çöp konteyneri
+Tekerlekli dolap ~ Mobil dolap {fam=1 spec=3}
+Servis arabası ~ Çay arabası ~ Tekerlekli servis arabası {fam=2}
+Simit arabası
+Seyyar satıcı arabası ~ Seyyar araba ~ Tezgah araba ~ Kağnı satıcı
+Mısır arabası ~ Kestane arabası {fam=2}
+Dondurma arabası {fam=2}
+Hurdacı arabası ~ Hurdacı {fam=2}
+Bebek yürüteci {fam=2 spec=3}
+Tekerlekli kafes ~ Tekerlekli oyuncak {fam=1 spec=3}
+Saat tekerleği ~ Dişli ~ Çark {fam=1 spec=3}
+Çarkıfelek {fam=2 spec=3}
+Dönme dolap ~ Lunapark dönme dolabı
+Çarpışan araba
+Lunapark treni ~ Hız treni
+Rulman ~ Rulmanlı araba ~ Tahta araba {fam=1 spec=3}
+Tekerlekli bavul taşıyıcı ~ Puset taşıyıcı {fam=1 spec=3}
+Değirmen çarkı ~ Su çarkı {fam=1 spec=3}
+Top arabası ~ Top araba tarih {fam=1 spec=3}
+Savaş arabası {fam=1 spec=3}
+Puset ~ Bebek arabası puset ~ Baston puset {fam=2}
+Tekerlekli hasta yatağı {fam=1 spec=3}
+Tekerlekli masa ~ Sehpa tekerlekli {fam=1 spec=3}
+Kapı tekerleği ~ Sürgülü kapı {fam=1 spec=3}
+Tekerlekli kaydırak {fam=1 spec=3}
+Kepçe araba ~ Hafriyat kamyonu {fam=1 spec=3}
+Patenli ayakkabı ~ Tekerlekli ayakkabı {fam=1 spec=3}
+Halı saha topu taşıyıcı {fam=1 spec=3}
+Gezer vinç {fam=1 spec=3}
+Tekerlekli çanta ~ Tekerlekli okul çantası {fam=2 spec=3}
+Ayaklı ütü masası ~ Tekerlekli askılık {fam=1 spec=3}
+Hamal arabası ~ Yük arabası ~ Taşıma arabası
+
+## kisi | Kişiler ve meslekler | dünya/kişi | fam=3 spec=2
+Çiftçi
+Çoban
+Muhtar
+İmam ~ Hoca
+Köylü ~ Köy halkı
+Teyze ~ Köylü teyze
+Dede ~ Büyükbaba
+Nine ~ Babaanne ~ Anneanne ~ Büyükanne
+Çocuk ~ Çocuklar
+Bebek
+Genç ~ Gençler
+Yaşlı ~ Yaşlılar
+Aile
+Anne
+Baba
+Kardeş
+Kuzen
+Amca ~ Dayı ~ Enişte
+Hala ~ Yenge
+Akraba ~ Akrabalar
+Arkadaş ~ Arkadaşlar
+Komşu
+Misafir ~ Davetli ~ Konuk
+Gelin
+Damat
+Sağdıç
+Nikah memuru
+Nikah şahidi ~ Şahit
+Fotoğrafçı
+Kameraman
+Orkestra
+Davulcu
+Zurnacı {fam=2}
+DJ
+Garson
+Aşçı
+Pastacı {fam=2}
+Doktor
+Hemşire
+Cerrah {fam=2}
+Hasta
+Hasta yakını ~ Refakatçi
+Ebe {fam=2}
+Hastabakıcı ~ Hasta bakıcı {fam=2}
+Ambulans şoförü ~ Sağlık görevlisi ~ Paramedik {fam=2}
+Eczacı
+Laborant ~ Tahlil görevlisi {fam=2}
+Danışma görevlisi ~ Danışman ~ Resepsiyonist
+Temizlik görevlisi ~ Temizlikçi
+Güvenlik görevlisi ~ Güvenlik ~ Bekçi
+Polis
+Asker
+İtfaiyeci
+Öğretmen
+Müdür ~ Okul müdürü
+Öğrenci
+Nöbetçi öğrenci ~ Sınıf başkanı
+Hademe ~ Okul görevlisi ~ Hizmetli
+Kantinci
+Pilot
+Hostes ~ Kabin memuru ~ Host
+Yolcu
+Gümrük memuru ~ Gümrük görevlisi
+Pasaport polisi ~ Pasaport görevlisi {fam=2}
+Hamal ~ Bagaj görevlisi
+Taksici ~ Taksi şoförü
+Şoför ~ Sürücü
+Turist
+Satıcı ~ Tezgahtar ~ Pazarcı
+Kasiyer
+Mağaza görevlisi ~ Satış danışmanı
+Müşteri ~ Alışverişçi
+Seyyar satıcı ~ Simitçi ~ Dondurmacı
+Balonçu ~ Balon satıcısı
+Bahçıvan ~ Park görevlisi
+Koşucu ~ Koşan insan
+Bisikletli ~ Bisiklet süren
+Köpek gezdiren ~ Köpeğiyle yürüyen
+Bebek arabalı anne {fam=2 spec=3}
+Sevgili ~ Çift ~ Sevgililer
+Yaşlı amca ~ Bankta oturan yaşlı ~ Emekli
+Antrenör ~ Çalıştırıcı ~ Eğitmen
+Kişisel antrenör ~ PT {fam=2 spec=3}
+Sporcu
+Vücut geliştirmeci {fam=2}
+Hakem
+Yan hakem {fam=2 spec=3}
+Dördüncü hakem {fam=1 spec=3}
+Futbolcu
+Kaleci
+Teknik direktör ~ TD
+Yedek oyuncu {fam=2}
+Taraftar ~ Seyirci ~ Taraftarlar
+Tezahüratçı ~ Amigo {fam=2}
+Muhabir ~ Gazeteci
+Spiker ~ Maç spikeri {fam=2}
+Top toplayıcı ~ Top toplayan çocuk {fam=2}
+Maskot
+Çevik kuvvet {fam=2}
+Sağlık ekibi ~ Sedyeciler {fam=2 spec=3}
+Çekirdekçi ~ Su satıcısı ~ Stadyum satıcısı {fam=2}
+Yöneticiler ~ Kulüp başkanı ~ Başkan {fam=2}
+Sekreter
+Patron ~ Yönetici
+Çalışan ~ Memur ~ Personel
+Stajyer
+Çaycı ~ Ofis çaycısı
+Kurye ~ Postacı
+Teknik servis ~ Bilgi işlemci {fam=2}
+Muhasebeci {fam=2}
+Usta ~ Tamirci ~ Tesisatçı ~ Elektrikçi
+Mal sahibi ~ Ev sahibi
+Nakliyeci ~ Taşıma ekibi
+Kuaför ~ Berber
+Bebek bakıcısı ~ Dadı {fam=2}
+Hokkabaz ~ Sihirbaz ~ Palyaço
+Animatör {fam=2}
+Pasta şefi {fam=1 spec=3}
+Davetsiz misafir {fam=1 spec=3}
+Kayınvalide ~ Kaynana
+Kaynata ~ Kayınpeder
+Görümce ~ Elti ~ Baldız {fam=2}
+Okul aile birliği ~ Veli ~ Veliler
+Gönüllü {fam=2 spec=3}
+Müfettiş {fam=1 spec=3}
+Zabıta {fam=2}
+Sokak müzisyeni ~ Sokak sanatçısı {fam=2}
+Ressam {fam=2}
+Hacı ~ Hacı adayı {fam=2}
+Sünnet çocuğu {fam=1 spec=3}
+Ünlü ~ Ünlü biri ~ Şarkıcı {fam=2 spec=1}
+Futbol takımı ~ Takım {fam=2}
+Kayıp çocuk ~ Kaybolan çocuk {fam=1 spec=3}
+Ayakkabı boyacısı {fam=1 spec=3}
+
+## sehir | Şehir yerleri ve etkinlikleri | dünya/şehir | fam=3 spec=2
+Otobüs durağı ~ Durak
+Kütüphane
+Hastane
+Konser ~ Canlı müzik
+Fuar ~ Sergi ~ Fuar alanı {fam=2}
+İmza günü {fam=1 spec=3}
+Kermes {fam=2}
+Asker uğurlaması {fam=2 spec=3}
+Antika ~ Antika eşya {fam=2}
+Eski para ~ Koleksiyon parası {fam=1 spec=3}
+
+## magaza | Mağaza ve dükkân türleri | dünya/mağaza | fam=3 spec=2
+Mağaza ~ Dükkan {spec=1}
+Giyim mağazası ~ Kıyafet mağazası
+Ayakkabı mağazası ~ Ayakkabıcı
+Çanta mağazası {fam=2 spec=3}
+Kozmetik mağazası ~ Parfümeri
+Takı mağazası ~ Kuyumcu ~ Bijuteri
+Saatçi ~ Saat mağazası {fam=2}
+Gözlükçü ~ Optik {fam=2}
+Eczane
+Elektronik mağazası ~ Teknoloji mağazası
+Telefon mağazası ~ Telefoncu ~ GSM bayisi
+Kitapçı ~ Kırtasiye mağazası
+Kırtasiye ~ Kırtasiyeci
+Oyuncakçı ~ Oyuncak mağazası
+Spor mağazası
+Ev eşyası mağazası ~ Züccaciye ~ Ev tekstili mağazası
+Mobilya mağazası
+Yapı market ~ Hırdavatçı
+Market ~ Süpermarket ~ Hipermarket
+Kasap
+Manav
+Fırıncı ~ Ekmek fırını
+Pastane
+Kafe ~ Kahve dükkanı
+Kahveci ~ Kahve zinciri
+Restoran ~ Lokanta
+Fast food ~ Hamburgerci
+Dönerci ~ Kebapçı
+Pizzacı
+Tatlıcı ~ Baklavacı
+Çikolatacı ~ Şekerci {fam=2 spec=3}
+Kuruyemişçi
+Lokum dükkanı {fam=1 spec=3}
+Kuaför salonu ~ Kuaför dükkanı {fam=2}
+Berber dükkanı {fam=2 spec=3}
+Terzi
+Kuru temizleme ~ Kuru temizlemeci
+Ayakkabı tamircisi {fam=1 spec=3}
+Anahtarcı ~ Çilingir {fam=2}
+Banka ~ Banka şubesi
+ATM ~ Bankamatik
+Döviz bürosu ~ Döviz {fam=2}
+Kargo şubesi ~ Kargo
+PTT ~ Postane
+Seyahat acentesi ~ Tur şirketi
+Fotoğrafçı dükkanı ~ Fotoğraf stüdyosu {fam=2}
+Çiçekçi
+Petshop ~ Evcil hayvan dükkanı
+Duty free ~ Gümrüksüz mağaza
+Hediyelik eşya dükkanı ~ Hediyelik eşyacı
+Bavul mağazası {fam=1 spec=3}
+Gazete bayii ~ Bayi ~ Büfe
+Tütüncü {fam=2}
+Oto yıkama {fam=2}
+Benzinlik ~ Benzin istasyonu
+Halı mağazası {fam=2 spec=3}
+Butik
+Outlet {fam=2}
+Mobilyacı {fam=1 spec=3}
+Nalbur
+Aktar
+
+## avm | AVM'nin öğeleri | dünya/avm | fam=3 spec=2
+Yemek katı ~ Food court ~ Yemek alanı
+Sinema ~ Sinema salonu
+Oyun alanı ~ Çocuk oyun alanı ~ Oyun parkı
+Oyun salonu ~ Atari salonu
+Bowling ~ Bowling salonu
+Buz pisti {fam=2}
+Yürüyen merdiven
+Otopark ~ Kapalı otopark
+Danışma ~ Danışma masası ~ Bilgi masası
+Umumi tuvalet ~ WC ~ Lavabolar
+Mescit ~ Namazgah ~ İbadet odası
+Bebek bakım odası ~ Emzirme odası {fam=2}
+Mağaza vitrini ~ Vitrin mağaza
+Manken
+Deneme kabini ~ Soyunma kabini ~ Kabin
+Kasa ~ Ödeme noktası
+İndirim ~ İndirim tabelası ~ Etiket indirim
+Kampanya ~ Kampanya afişi {fam=2}
+Fiyat etiketi
+Reklam panosu ~ Reklam ~ Billboard
+Dijital ekran ~ Led ekran ~ Reklam ekranı
+Turnike {fam=2}
+X-ray cihazı ~ Güvenlik kontrolü ~ X-ray ~ Kapı dedektörü
+Güvenlik kapısı ~ Alarm kapısı ~ Hırsız alarmı {fam=2}
+Kayan kapı ~ Döner kapı ~ Otomatik kapı
+Süs havuzu ~ Fıskiye ~ Havuz süs
+Süs bitkisi ~ Dev saksı {fam=2}
+Bank ~ Oturak ~ Bank oturma
+Masaj koltuğu ~ Jetonlu masaj koltuğu
+Fotoğraf kabini ~ Vesikalık kabini {fam=1 spec=3}
+Pelüş makinesi ~ Kıskaçlı oyun makinesi ~ Vinç oyunu
+Oyuncak araba kiralama ~ Akülü araba kiralama {fam=1 spec=3}
+Kat planı ~ AVM haritası ~ Yönlendirme tabelası
+Geri dönüşüm kutusu ~ Atık kutusu {fam=2}
+Kat ~ Bodrum kat ~ Zemin kat {fam=2 spec=1}
+Konser alanı ~ Etkinlik alanı {fam=2}
+Stant ~ Ada mağaza ~ Kiosk
+Kayıp çocuk anonsu ~ Anons {fam=2}
+Arka plan müziği ~ Mağaza müziği {fam=2}
+Havalandırma {fam=2}
+Hediye paketi ~ Hediye kutusu ~ Hediye paket
+Valiz emanet ~ Emanet dolabı ~ Bagaj emanet
+Bebek arabası kiralama ~ Araç kiralama {fam=1 spec=3}
+Yemek tepsisi ~ Plastik tepsi {fam=2}
+Engelli rampası ~ Rampa {fam=2}
+Kalabalık ~ İnsan kalabalığı
+Arabalı vale ~ Vale {fam=2}
+
+## hastane | Hastane birimleri ve yerleri | dünya/hastane | fam=3 spec=2
+Acil servis ~ Acil
+Poliklinik ~ Muayene odası
+Ameliyathane
+Yoğun bakım
+Hasta odası ~ Hastane odası
+Bekleme salonu ~ Bekleme odası
+Laboratuvar
+Röntgen odası ~ Radyoloji {fam=2}
+Doğumhane ~ Doğum servisi {fam=2}
+Bebek odası ~ Yenidoğan {fam=2 spec=3}
+Morg {fam=2}
+Hastane kantini ~ Kantin
+Kafeterya
+Vezne ~ Hasta kabul ~ Kayıt
+Sıra numarası ~ Sıramatik ~ Sıra fişi
+Randevu ~ Randevu kağıdı ~ MHRS {fam=2}
+Hasta dosyası {fam=2}
+Bekleme koltuğu ~ Bekleme sandalyesi
+Helikopter pisti {fam=1 spec=3}
+Sağlık bakanlığı tabelası ~ Hastane tabelası {fam=1 spec=3}
+Hijyen istasyonu ~ Dezenfektan istasyonu {fam=1 spec=3}
+Geçmiş olsun çiçeği {fam=2 spec=3}
+Geçmiş olsun ziyareti ~ Ziyaretçi ~ Ziyaretçiler
+Hastane yemeği {fam=2 spec=3}
+Kan merkezi ~ Kızılay ~ Kan bağışı {fam=2}
+Dişçi ~ Diş polikliniği {fam=2}
+Fizik tedavi {fam=2}
+Kemoterapi ünitesi {fam=1 spec=3}
+Diyaliz ünitesi {fam=1 spec=3}
+Sedye asansörü {fam=1 spec=3}
+Koridor
+Ambulans girişi {fam=1 spec=3}
+Hasta önlüğü ~ Hastane önlüğü
+Hasta terliği {fam=1 spec=3}
+Serum askısı ~ Serum standı {fam=2}
+Tahlil kabı ~ İdrar kabı {fam=2 spec=3}
+Tansiyon ölçümü ~ Tansiyon {fam=2 spec=3}
+Hastane kokusu ~ İlaç kokusu ~ Çamaşır suyu kokusu {fam=2 spec=3}
+Sessizlik levhası ~ Sessiz olun yazısı {fam=1 spec=3}
+Muayene masası ~ Muayene sedyesi
+Nöbetçi doktor {fam=2 spec=3}
+Kayıt bilgisayarı {fam=1 spec=3}
+Hasta yatağı yanı dolabı ~ Hasta dolabı {fam=1 spec=3}
+Zemin işaretleri ~ Yön okları ~ Renkli çizgiler {fam=1 spec=3}
+
+## havalimani | Havalimanının öğeleri | dünya/havalimanı | fam=3 spec=2
+Pist
+Terminal
+Kule ~ Kontrol kulesi
+Check-in ~ Check-in bankosu ~ Bilet kontuarı
+Pasaport kontrolü
+Gümrük
+Bagaj bandı ~ Bagaj teslim bandı
+Bagaj ~ Bavullar
+Kayıp eşya ofisi ~ Kayıp eşya bürosu ~ Kayıp bagaj {fam=2}
+Kalkış panosu ~ Uçuş panosu ~ Uçuş tabelası ~ Kalkış ekranı
+Biniş kapısı ~ Gate ~ Kapı numarası
+Körük ~ Yolcu köprüsü {fam=2}
+Lounge ~ CIP salonu
+Uçuş anonsu ~ Son çağrı
+Vize ~ Vize başvurusu {fam=1 spec=3}
+Döviz ofisi ~ Exchange {fam=2 spec=3}
+Kiralık araba ~ Araç kiralama ofisi ~ Rent a car {fam=2}
+Taksi durağı {fam=2}
+Uçak hangarı ~ Hangar {fam=2}
+Valiz streçleme ~ Bagaj sarma ~ Streç bagaj
+Bagaj tartısı ~ Bagaj kantarı {fam=2 spec=3}
+Kemer çıkarma ~ Güvenlik kutusu ~ Gri kutu {fam=1 spec=3}
+Uyuşturucu köpeği ~ Narkotik köpeği ~ K9 {fam=2}
+Bayrak ~ Türk bayrağı
+Dünya saatleri {fam=1 spec=3}
+Karşılayıcılar ~ İsim tabelası ~ Karşılama {fam=2}
+Vedalaşma ~ Uğurlama {fam=2}
+Sırt çantalı gezgin {fam=1 spec=3}
+Uçak koltuğu {fam=2}
+Emniyet kemeri
+Can yeleği
+Kusma poşeti ~ Mide bulantısı poşeti {fam=1 spec=3}
+Uçak yemeği ~ İkram {fam=2}
+Biniş kartı yazıcısı ~ Kiosk check-in {fam=1 spec=3}
+Kuş korkutucu ~ Kuş kovucu {fam=1 spec=3}
+Rüzgar tulumu ~ Rüzgar çorabı {fam=1 spec=3}
+Pist ışıkları ~ Işıklar {fam=1 spec=3}
+Kayıp eşya ~ Unutulmuş eşya {fam=1 spec=3}
+Sigara içme alanı ~ Sigara odası {fam=2}
+Telefon şarj istasyonu ~ Şarj istasyonu {fam=2}
+Uyku kapsülü ~ Uyku kabini {fam=1 spec=3}
+Gecikme ~ Rötar ~ İptal uçuş {fam=2}
+Kuyruk ~ Bekleme kuyruğu ~ Kahve kuyruğu {fam=2}
+
+## park | Parkın öğeleri | dünya/park | fam=3 spec=2
+Kaydırak
+Tahterevalli
+Döner tabla ~ Dönme dönme ~ Atlıkarınca
+Tırmanma duvarı ~ Tırmanma ağı ~ Örümcek ağı oyun
+Kum havuzu
+Anıt
+Yürüyüş yolu ~ Yürüyüş parkuru ~ Koşu parkuru
+Bisiklet yolu
+Açık hava spor aletleri ~ Park spor aletleri ~ Spor aletleri
+Basketbol potası ~ Pota
+Halı saha ~ Futbol sahası ~ Saha
+Tenis kortu {fam=2}
+Kaykay parkı ~ Skate park {fam=2}
+Oynayan çocuklar {spec=3}
+Çimenlik ~ Çimen
+Çiçek tarhı ~ Çiçeklik ~ Tarh
+Kamelya ~ Pergola
+Piknik alanı
+Sokak lambası ~ Aydınlatma direği ~ Park lambası
+Kırmızı ışık ~ Trafik lambası ~ Trafik ışığı
+Dur levhası ~ Dur tabelası {fam=2}
+Tabela ~ Bilgi tabelası ~ Uyarı levhası
+İçme suyu çeşmesi ~ Su çeşmesi
+Çay ocağı ~ Çay bahçesi
+Pamuk şekerci ~ Pamuk şeker satıcısı {fam=2}
+Mısırcı ~ Mısır satıcısı {fam=2}
+Balon ~ Uçan balon
+Sokak hayvanı mama kabı ~ Sokak hayvanları yemliği {fam=2 spec=3}
+Kuş yemliği ~ Yemlik {fam=2}
+Güvercin yemi {fam=2 spec=3}
+Gelin fotoğrafı ~ Dış çekim ~ Gelin damat çekimi {fam=2}
+Mangal alanı ~ Mangal yeri {fam=2}
+Amfi tiyatro ~ Açık hava sahnesi {fam=2}
+Yaprak toplayan görevli {fam=1 spec=3}
+Sulama sistemi ~ Fıskiye çim ~ Yağmurlama
+Rüzgar gülü ~ Fırıldak
+Bebek salıncağı {fam=2 spec=3}
+Dinlenme alanı {fam=1 spec=3}
+Satranç masası ~ Taş masa {fam=1 spec=3}
+Ördek göleti {fam=1 spec=3}
+Gölgelik ~ Tente
+
+## ofis | Ofisin öğeleri | dünya/ofis | fam=3 spec=2
+Toplantı odası
+Toplantı masası
+Beyaz tahta ~ Yazı tahtası
+Pano ~ Mantar pano ~ Duyuru panosu
+Flipchart ~ Kağıt tahta {fam=2}
+Kartlı giriş ~ Kart okuyucu {fam=2}
+Mesai saati ~ Parmak izi okuyucu ~ PDKS {fam=1 spec=3}
+Ofis mutfağı ~ Mutfak ofis ~ Pantry {fam=2}
+Kahve köşesi ~ Kahve molası köşesi {fam=2}
+Ofis bölmesi ~ Bölme ~ Seperatör {fam=2}
+Açık ofis {fam=2 spec=3}
+Arşiv ~ Arşiv dolabı ~ Evrak dolabı ~ Dosya dolabı
+Çelik kasa ~ Para kasası {fam=2}
+Servis odası ~ Sunucu ~ Sunucu odası {fam=1 spec=3}
+Çalışma alanı ~ Masa başı {fam=1 spec=3}
+İsimlik ~ Kapı isimliği ~ Masa isimliği
+Şirket logosu ~ Logo {fam=2}
+Ödül plaketi ~ Plaket {fam=2}
+Takvim masa ~ Masa takvimi
+Dosya kutusu ~ Arşiv kutusu {fam=2}
+Mektup açacağı {fam=1 spec=3}
+Kurumsal ajanda ~ Hediye ajanda {fam=1 spec=3}
+Kartvizit kutusu {fam=1 spec=3}
+Kablosuz internet ~ İnternet ~ Wi-Fi
+Telefon santrali ~ Dahili telefon ~ Masa telefonu
+Kulaklıklı mikrofon ~ Headset {fam=2}
+Ergonomik sandalye {fam=1 spec=3}
+Ayakta çalışma masası {fam=1 spec=3}
+Ofis bitkisi ~ Ofis çiçeği
+Yangın tüpü ~ Yangın söndürücü
+Acil çıkış ~ Acil çıkış tabelası
+Toplantı ~ Sunum
+E-posta ~ Mail {fam=2}
+Mola ~ Öğle arası {fam=2}
+Mesai ~ Fazla mesai {fam=2}
+Bordro ~ Maaş bordrosu {fam=1 spec=3}
+Kırtasiye dolabı ~ Malzeme dolabı {fam=1 spec=3}
+Yoklama listesi ~ İmza föyü {fam=1 spec=3}
+
+## okul | Sınıf ve okulun öğeleri | dünya/okul | fam=3 spec=2
+Sıra ~ Okul sırası
+Tahta ~ Kara tahta ~ Sınıf tahtası
+Öğretmen masası
+Öğretmen sandalyesi {fam=2 spec=3}
+Kürsü {fam=2}
+Atatürk portresi ~ Atatürk resmi ~ Atatürk köşesi
+İstiklal Marşı ~ İstiklal Marşı levhası
+Gençliğe Hitabe {fam=2}
+Ders programı ~ Ders çizelgesi
+Okuma köşesi ~ Sınıf kitaplığı {fam=2}
+Sınıf panosu
+Duvar haritası ~ Türkiye haritası
+Sınıf dolabı ~ Öğrenci dolabı
+Mont askılığı ~ Elbise askılığı
+Yoklama ~ Yoklama defteri ~ Sınıf defteri
+Ödev ~ Ödev kağıdı
+Sınav kağıdı ~ Sınav ~ Yazılı kağıdı
+Teneffüs zili ~ Okul zili
+Deney seti ~ Deney malzemesi {fam=2}
+İskelet maketi ~ Maket ~ İnsan vücudu maketi {fam=2}
+Abaküs ~ Sayı boncuğu {fam=2}
+Periyodik tablo ~ Periyodik cetvel
+Çarpım tablosu ~ Alfabe şeridi ~ Harf şeridi
+Proje ödevi ~ Sınıf projesi {fam=1 spec=3}
+Resim panosu ~ Öğrenci resimleri {fam=1 spec=3}
+Sıraya yapışmış sakız ~ Sıra altı sakızı {fam=1 spec=3}
+Kopya kağıdı ~ Kopya {fam=2 spec=3}
+Sıra yazısı ~ Sıraya yazılmış yazı {fam=1 spec=3}
+Kağıt uçak
+Kağıt not ~ Not kağıdı sınıf {id=kv:kagit-not fam=2 spec=3}
+Okul bahçesi
+Spor salonu ~ Jimnastik salonu ~ Fitness salonu
+Bayrak direği {fam=2}
+Bilgisayar sınıfı ~ Bilgisayar laboratuvarı {fam=2}
+Müzik sınıfı ~ Müzik odası {fam=2}
+Fen laboratuvarı ~ Fen sınıfı {fam=2}
+
+## spor-salonu | Spor salonunun öğeleri | dünya/spor salonu | fam=3 spec=2
+Koşu bandı ~ Treadmill
+Kondisyon bisikleti ~ Spin bisikleti ~ Sabit bisiklet
+Eliptik bisiklet ~ Eliptik
+Kürek çekme makinesi ~ Kürek makinesi {fam=2}
+Step aleti ~ Merdiven makinesi {fam=2}
+Bench ~ Bench press ~ Göğüs sehpası
+Halter ~ Bar ~ Olimpik bar
+Plaka ~ Ağırlık plakası ~ Ağırlık
+Ağırlık makinesi ~ Kablo istasyonu ~ Fitness makinesi
+Barfiks barı ~ Barfiks
+Paralel bar ~ Dips {fam=2}
+Smith makinesi {fam=1 spec=3}
+Leg press ~ Bacak presi {fam=2 spec=3}
+Kum torbası ~ Boks torbası
+Boks eldiveni
+Duvar aynası {fam=2 spec=3}
+Soyunma odası ~ Soyunma dolabı
+Spor havlusu ~ Ter havlusu
+Protein tozu ~ Protein ~ Whey
+Protein bar ~ Enerji barı
+Shaker ~ Protein şişesi
+Sporcu içeceği ~ İzotonik içecek {fam=2}
+Kreatin {fam=2 spec=3}
+Ağırlık kemeri ~ Bel kemeri ~ Fitness kemeri {fam=2 spec=3}
+Fitness eldiveni ~ Ağırlık eldiveni {fam=2 spec=3}
+Ter bandı ~ Bilek bandı {fam=2 spec=3}
+Köpük rulo ~ Foam roller {fam=1 spec=3}
+Abdominal tekerleği ~ Karın tekerleği {fam=1 spec=3}
+Plyo kutusu ~ Atlama kutusu {fam=1 spec=3}
+TRX ~ Askı bandı {fam=1 spec=3}
+Savaş halatı ~ Battle rope {fam=1 spec=3}
+Sağlık topu ~ Ağırlık topu ~ Medicine ball {fam=1 spec=3}
+Bosu topu {fam=1 spec=3}
+Boks ~ Kick boks {fam=2}
+Magnezyum tozu {fam=1 spec=3}
+Diyet listesi ~ Beslenme programı {fam=1 spec=3}
+Step tahtası ~ Step {fam=2 spec=3}
+Grup dersi ~ Zumba ~ Pilates dersi ~ Aerobik {fam=2}
+Yoga ~ Yoga dersi {fam=2}
+Sauna
+Buhar odası ~ Hamam {fam=2}
+Havuz ~ Yüzme havuzu
+Jakuzi {fam=2}
+Masaj odası {fam=1 spec=3}
+Resepsiyon ~ Karşılama masası
+Üyelik kartı ~ Spor salonu kartı {fam=2}
+Vücut analizi cihazı ~ Yağ ölçer ~ Tanita {fam=1 spec=3}
+Ter ~ Terlemiş insanlar {fam=2}
+Program kartı ~ Antrenman programı {fam=2 spec=3}
+Mekik sehpası ~ Mekik aleti ~ Abdominal sehpası {fam=2 spec=3}
+Kas ~ Kaslı insan ~ Kaslı adam {fam=2}
+
+## stadyum | Stadyumun öğeleri | dünya/stadyum | fam=3 spec=2
+Kale
+Ağlar ~ Kale ağı
+Korner bayrağı ~ Köşe bayrağı
+Çim saha ~ Yeşil saha ~ Zemin saha
+Tribün
+Kale arkası ~ Kale arkası tribünü {fam=2}
+Maraton tribünü ~ Kapalı tribün {fam=2 spec=3}
+Loca ~ VIP loca {fam=2}
+Basın tribünü {fam=2 spec=3}
+Skor tabelası ~ Skorbord ~ Dev ekran
+Yedek kulübesi ~ Kulübe
+Tünel ~ Oyuncu tüneli {fam=2}
+Teknik alan {fam=1 spec=3}
+Maç bileti ~ Passolig ~ Kombine ~ Kombine bilet
+Taraftar atkısı ~ Takım atkısı
+Takım bayrağı ~ Flama ~ Taraftar bayrağı
+Pankart ~ Dev pankart
+Koreografi ~ Tribün koreografisi
+Meşale ~ Yer meşalesi ~ Fişek
+Duman bombası ~ Renkli duman {fam=2}
+Tezahürat ~ Marş ~ Taraftar marşı ~ Beste
+Megafon ~ Megafonla amigo
+Islık ~ Düdük ~ Hakem düdüğü
+Sarı kart
+Kırmızı kart
+Kırmızı halı {fam=2 spec=3}
+Ofsayt bayrağı ~ Yan hakem bayrağı {fam=2 spec=3}
+VAR ~ VAR ekranı ~ VAR odası
+Isınma ~ Isınan oyuncular {fam=2 spec=3}
+Gol
+Penaltı noktası ~ Penaltı
+Orta yuvarlak ~ Santra {fam=2}
+Ceza sahası {fam=2}
+Çizgi ~ Saha çizgisi ~ Taç çizgisi {fam=2}
+Taç atışı {fam=2 spec=3}
+Şampiyonluk kupası {fam=2}
+Kaptanlık bandı ~ Pazubant {fam=2 spec=3}
+Tekmelik ~ Tozluk {fam=2 spec=3}
+Kaleci eldiveni
+Stadyum ışıkları ~ Işık direği ~ Stadyum projektörü
+Kamera vinci ~ Yayın kamerası ~ TV kamerası
+Röportaj panosu ~ Sponsor panosu
+LED reklam bandı ~ Saha kenarı reklamı ~ LED pano {fam=2}
+Fotoğraf muhabirleri ~ Foto muhabiri {fam=2 spec=3}
+Polis kordonu ~ Güvenlik çemberi ~ Kordon {fam=2}
+Kapalı gişe ~ Gişe ~ Bilet gişesi {fam=2}
+Selfie ~ Fotoğraf çekenler {fam=1 spec=3}
+Yüz boyası ~ Yüz boyama ~ Takım renginde yüz boyası {fam=2}
+Taraftar grubu {fam=2}
+Deplasman tribünü ~ Misafir taraftar {fam=2 spec=3}
+Devre arası
+Uzatma dakikaları ~ Uzatmalar {fam=2 spec=3}
+Faul ~ Sakatlık
+Ofsayt
+Gol sevinci ~ Sevinç {fam=2}
+Ölüm sessizliği ~ Saygı duruşu {fam=1 spec=3}
+Bozuk saha ~ Çamur saha {fam=1 spec=3}
+Panço {fam=1 spec=3}
+
+## otel | Otel odasının öğeleri | dünya/otel | fam=3 spec=2
+Minibar
+Oda kartı ~ Kartlı anahtar ~ Otel kartı
+Oda kasası ~ Emanet kasası ~ Otel kasası
+Rahatsız etmeyin kartı ~ Rahatsız etmeyin tabelası
+Oda servisi menüsü ~ Oda servisi ~ Room service
+Otel terliği ~ Tek kullanımlık terlik
+Otel bornozu {fam=2 spec=3}
+Mini şampuan ~ Tek kullanımlık şampuan ~ Minik şampuan
+Mini sabun ~ Otel sabunu
+Bakım seti ~ Banyo seti ~ Diş seti
+Poşet çay ~ Bitki çayı poşeti ~ Çay poşeti
+Neskafe paketi ~ Hazır kahve paketi ~ Kahve paketi {fam=2}
+Şeker paketi ~ Küp şeker
+Şişe su ~ İkram su ~ Ücretsiz su
+Meyve tabağı ~ Karşılama meyvesi {fam=2 spec=3}
+Karşılama kartı ~ Hoşgeldin notu {fam=1 spec=3}
+Havlu kuğu ~ Havludan figür ~ Havludan hayvan {fam=1 spec=3}
+Otel kalemi ~ Otel not defteri ~ Logolu kalem
+Otel broşürü ~ Otel rehberi
+Oda telefonu ~ Resepsiyon telefonu
+Kemerli askı ~ Çıkmayan askı ~ Sabit askı {fam=1 spec=3}
+Bavul sehpası ~ Valiz sehpası ~ Bagaj sehpası
+Yangın talimatı ~ Kaçış planı ~ Acil durum planı
+Mini buzdolabı ~ Oda buzdolabı {fam=2}
+İncil {fam=1 spec=3}
+Kıble oku ~ Kıble yönü işareti {fam=1 spec=3}
+Tek kullanımlık tarak ~ Mini tarak {fam=1 spec=3}
+Ayakkabı parlatma süngeri ~ Ayakkabı süngeri {fam=1 spec=3}
+Çamaşır torbası ~ Laundry torbası {fam=1 spec=3}
+Manzara ~ Deniz manzarası {fam=2}
+Wi-Fi şifresi ~ İnternet şifresi
+Yastık menüsü {fam=1 spec=3}
+Ekstra battaniye ~ Yedek battaniye {fam=1 spec=3}
+Buz kovası ~ Şampanya kovası {fam=1 spec=3}
+Şarap kadehi ~ Kadeh
+
+## pazar-yer | Pazar ve dış mekân satıcı öğeleri | dünya/pazar | fam=3 spec=2
+Tezgah ~ Pazar tezgahı
+Branda ~ Pazar brandası
+Terazi ~ Kantar
+Pazar poşeti ~ Siyah poşet
+Pazarcı bağırışı ~ Bağıran pazarcı ~ Pazarcı sesi {fam=2}
+Çürük meyve ~ Ezik domates {fam=1 spec=3}
+Kasa meyve ~ Meyve kasası ~ Sebze kasası
+Tadımlık ~ Tadım ~ Tadına bak {fam=2 spec=3}
+Pazarlık
+Ucuz ürün ~ Kelepir {fam=2}
+
+## giyim-pazar | Pazarda satılan giyim ve ev ürünleri | dünya/pazar | fam=3 spec=2
+Ucuz tişört ~ Pazar tişörtü {fam=1 spec=3}
+Kadın çorabı ~ Çorap paketi
+Plastik eşya ~ Plastik ürünler
+Mutfak eşyası ~ Mutfak gereci {spec=1}
+Köy ürünü ~ Organik ürün ~ Köy yumurtası ~ Köy peyniri
+Ev yapımı erişte ~ Ev eriştesi {fam=2 spec=3}
+Ev yapımı salça ~ Ev salçası {fam=2 spec=3}
+Ev turşusu {fam=2 spec=3}
+Seyyar çaycı {fam=2}
+Kurutulmuş biber ~ Kuru patlıcan ~ Dolmalık kuru {fam=1 spec=3}
+Taze kekik {fam=1 spec=3}
+Kese kağıdı ~ Kağıt torba
+
+## ornek-nesne | Özellik soruları için nesne ve doğa örnekleri | nesne/örnek | fam=2 spec=2
+Kalp ~ Kalp şekli ~ Kalp sembolü {fam=3 spec=2}
+Kılçık ~ Balık kılçığı {fam=2}
+Akrep {fam=2}
+Köpek balığı {fam=2}
+Istakoz {fam=2 spec=3}
+Yengeç {fam=2}
+Boynuz {fam=2}
+Göz ~ Göz bebeği
+Gezegen {fam=2}
+Mars ~ Kızıl gezegen {fam=2}
+Lav ~ Volkan lavı {fam=2}
+Buz sarkıtı ~ Sarkıt {fam=1 spec=3}
+Kalas ~ Tahta parçası ~ Ahşap kalas {fam=2}
+Kontrplak ~ Sunta ~ MDF {fam=2 spec=3}
+Talaş {fam=2 spec=3}
+İnci {fam=2}
+Damla ~ Su damlası {fam=2}
+Kar topu {fam=2}
+Kristal {fam=2}
+Sera {fam=2}
+Gökdelen ~ Cam bina {fam=2}
+Vitray {fam=1 spec=3}
+Cam kırığı ~ Kırık cam ~ Ayna kırığı {fam=2}
+Dikenli tel {fam=2}
+Kubbe {fam=2}
+Piramit {fam=2}
+Ağaç ev {fam=1 spec=3}
+Köpek balığı dişi ~ Köpekbalığı dişi {fam=1 spec=3}
+
+## vucut | Vücut bölümleri | nesne/vücut | fam=3 spec=2
+Yanak
+Kulak memesi {fam=2}
+Saç
+Sakal
+Dudak

@@ -1,6 +1,7 @@
 // Answer validation. Strict first, fuzzy last and only when it is unambiguous.
 //
-// Order: ignored → exact → folded (ASCII-insensitive) → hints → known guard → fuzzy → miss.
+// Order: ignored → exact → folded (ASCII-insensitive) → [inflected, opt-in per question] → hints →
+// known guard → fuzzy → miss.
 // Known guard: a place from the gazetteer is rejected with its description (known-wrong).
 // An answer of another question is rejected as known-wrong in a closed list (the list is
 // complete, so it really is not an answer) and neutrally as known-elsewhere in an open,
@@ -92,6 +93,32 @@ export function tokenPlausible(input, target) {
 }
 
 /**
+ * Turkish plural readings of a folded, spaced input, for questions that set `inflection: 'tr'`
+ * (the everyday association questions, where players naturally type "kitaplar" or "diş
+ * fırçaları"). Only the last word changes: "-lar/-ler" is dropped ("kitaplar" -> "kitap"), and a
+ * compound's "-ları/-leri" becomes its singular possessive ("fırçaları" -> "fırçası", with the
+ * softened stem "bardakları" -> "bardağı"). The stem keeps at least three letters. A reading only
+ * counts when it is exactly (folded) a spelling of an answer of the same question, so this never
+ * guesses: it cannot reach anything a correct singular spelling would not reach.
+ */
+export function inflectionCandidates(spaced) {
+  const words = spaced.split(' ');
+  const last = words.pop();
+  const head = words.length ? words.join(' ') + ' ' : '';
+  const out = [];
+  const m2 = last.match(/^(.{3,})l[ae]ri$/);
+  if (m2 && words.length) {
+    const st = m2[1];
+    const soft = st.replace(/k$/, 'g').replace(/p$/, 'b').replace(/t$/, 'd');
+    for (const s of ['si', 'su', 'i', 'u']) out.push(head + st + s);
+    if (soft !== st) for (const s of ['i', 'u']) out.push(head + soft + s);
+  }
+  const m1 = last.match(/^(.{3,})l[ae]r$/);
+  if (m1) out.push(head + m1[1]);
+  return out;
+}
+
+/**
  * Every normalised form of a text under a question's rules:
  *  - `suffixes`: generic trailing words that may be omitted ("gölü", "ili")
  *  - `ignoreWords`: words that never matter ("sultan", "han")
@@ -138,11 +165,15 @@ export function createMatcher({ questions, gazetteer = [], config = CONFIG } = {
   // Every known entity in the world of the game, keyed by folded form. The first source
   // wins, so a place that is both in the gazetteer and an answer keeps its description.
   const known = new Map();
-  const addKnown = (text, info, source, questionId, category) => {
+  // A question with knownScope 'category' (the everyday association questions) makes its answers
+  // known only inside its own category: "Masa" answering "Balkonda ne olur?" must not change how
+  // a film or football question treats the input "Masa". `open` = known everywhere.
+  const addKnown = (text, info, source, questionId, category, scoped = false) => {
     const k = keysOf(text).folded;
     if (!k) return;
-    if (!known.has(k)) known.set(k, { text: info.text, desc: info.desc || null, source, questions: [], categories: [] });
+    if (!known.has(k)) known.set(k, { text: info.text, desc: info.desc || null, source, questions: [], categories: [], open: false });
     const e = known.get(k);
+    if (!scoped) e.open = true;
     if (questionId && !e.questions.includes(questionId)) e.questions.push(questionId);
     if (category && !e.categories.includes(category)) e.categories.push(category);
   };
@@ -150,7 +181,7 @@ export function createMatcher({ questions, gazetteer = [], config = CONFIG } = {
     for (const t of [g.text, ...(g.aliases || [])]) addKnown(t, g, 'gazetteer');
   }
   for (const q of questions) {
-    for (const a of q.answers) addKnown(a.text, { text: a.text }, 'answer', q.id, q.category);
+    for (const a of q.answers) addKnown(a.text, { text: a.text }, 'answer', q.id, q.category, q.knownScope === 'category');
   }
   const knownList = [...known.entries()].map(([key, info]) => ({ key, ...info }));
 
@@ -204,7 +235,7 @@ export function createMatcher({ questions, gazetteer = [], config = CONFIG } = {
 
   /**
    * Check one input against one question.
-   * @returns {{status:'ignored'} | {status:'ok', answerIndex:number, via:'exact'|'folded'|'fuzzy', matched:string}
+   * @returns {{status:'ignored'} | {status:'ok', answerIndex:number, via:'exact'|'folded'|'inflected'|'fuzzy', matched:string}
    *   | {status:'known-wrong', entity:string, desc:string|null}
    *   | {status:'known-elsewhere', entity:string, questions:string[]} | {status:'hint', hint:string}
  *   | {status:'ambiguous'} | {status:'miss'}}
@@ -233,6 +264,16 @@ export function createMatcher({ questions, gazetteer = [], config = CONFIG } = {
       if (i !== undefined) return ok(q, i, 'folded');
     }
 
+    // inflection 'tr' (everyday questions only): a plural reading that is exactly an answer
+    if (q.inflection === 'tr') {
+      for (const v of variants) {
+        for (const c of inflectionCandidates(fold(v))) {
+          const i = idx.folded.get(compact(c));
+          if (i !== undefined) return ok(q, i, 'inflected');
+        }
+      }
+    }
+
     const key = compact(fold(variants[0]));
     const spaced = fold(variants[0]);
 
@@ -244,7 +285,7 @@ export function createMatcher({ questions, gazetteer = [], config = CONFIG } = {
     // A real, different thing: never fuzzy-match it into something it is not.
     for (const v of variants) {
       const k = known.get(compact(fold(v)));
-      if (!k) continue;
+      if (!k || (!k.open && !k.categories.includes(q.category))) continue;
       if (k.source !== 'gazetteer' && q.setType !== 'closed') {
         return { status: 'known-elsewhere', entity: k.text, questions: k.questions.slice() };
       }
@@ -286,6 +327,7 @@ export function createMatcher({ questions, gazetteer = [], config = CONFIG } = {
     for (const k of knownList) {
       if (own.has(k.key)) continue;
       if (scoped && k.source !== 'gazetteer' && !k.categories.includes(q.category)) continue;
+      if (!k.open && !k.categories.includes(q.category)) continue; // knownScope 'category' answers
       if (editDistance(key, k.key, best + fz.gap - 1) < best + fz.gap) return ambiguous();
     }
     return ok(q, bestAnswer, 'fuzzy');

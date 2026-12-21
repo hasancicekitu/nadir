@@ -1,0 +1,200 @@
+# Sosyal Hayat & Gelenekler: soru-kavram ilişkileri (Task 6B). Biçim: ../README.md
+
+@ sosyal-dugun
+core: Gelin+; Damat+; Gelinlik+; Takı; Davul zurna; Düğün pastası; Halay+; Takı merasimi; Duvak; Gelin arabası; Davul; Zurna; Nikah; Düğün salonu; Orkestra
+typical: g:dugun -Kına gecesi -Gelin ağlatma -Damat traşı
+  Sağdıç; Nikah memuru; Nikah şahidi; Fotoğrafçı; Kameraman; Davulcu; Zurnacı; DJ; Garson; Kayınvalide; Kaynata; Görümce; Akraba; Misafir; Teyze; Amca; Hala; Kuzen; Çocuk; Anne; Baba; Dede; Nine; Arkadaş; Komşu
+  Altın bilezik; Çeyrek altın; Alyans; Tektaş; Para; Kağıt para; Damatlık; Abiye; Topuklu ayakkabı; Kravat; Papyon; Çiçek; Çiçek buketi; Gül; Balon; Konfeti; Davetiye; Hediye; Dans; Fotoğraf çekmek; Pasta =Düğün pastası
+  Pilav; Et; Kuru fasulye pilav?; Baklava; Şerbet; Kola; Ayran; Su; Meyve suyu; Nikah şekeri; Lokum; Kuruyemiş; Çerez
+plausible: Mevlit?; Sahne; Hoparlör; Mikrofon; Ses sistemi; Işık zinciri; Kristal avize; Masa örtüsü; Mum; Yapay çiçek; Kurdele; Helyum balon; Folyo balon; Parti süsü; Süs; Fotoğraf köşesi; Polaroid; Hatıra defteri
+  Fotoğraf makinesi; Cep telefonu; Selfie; Gelin fotoğrafı; Ceket; Takım elbise?; Gömlek; Elbise; Kol düğmesi; Kolye; Küpe; Toka; Makyaj malzemesi; Ruj; Parfüm; Kolonya; Yelpaze
+  Çay; Kahve; Türk kahvesi; Gazoz; Limonata; Kek; Kurabiye; Çikolata; Şeker; Dondurma; Kebap; Köfte; Tavuk; Salata; Çorba; Ekmek; Meyve; Karpuz; Kavun; Sarma; Dolma; Börek
+  Bebek; Genç; Yaşlı; Sevgili; Aşçı; Güvenlik görevlisi; Temizlik görevlisi; Davetsiz misafir; Ağlayan anne; Havai fişek; Soğuk ateş; Göbek havası; Horon; Zeybek; Çiftetelli
+creative: Silah atma; Maganda?; Drone; Kırmızı halı?; Bayrak?; Kalabalık; Kahkaha; Gözyaşı?; Kağıt mendil; Mendil?; Yağmur; Araba; Korna? — konvoy kornası; Trafik?; Kavga?; Polis; Ünlü; Sünnet çocuğu?
+  Bekar arkadaş? — gelin buketini yakalayan; Uyuyan çocuk; Masa numarası; Oturma planı; İlk dans; Klip?
+exclude: Kına; Kına gecesi — kapsam düğün günü; Nişan yüzüğü? — nişan kapsam dışı
+review: 
+exclude: Ambulans — kapsam dışı (editör gözden geçirmesi); Kedi — kapsam dışı (editör gözden geçirmesi); Tavla — kapsam dışı (editör gözden geçirmesi)
+creative: Konvoy kornası
+
+@ sosyal-sahil
+core: Havlu+; Plaj havlusu; Mayo+; Bikini; Güneş kremi+; Güneş gözlüğü+; Şapka; Güneş şemsiyesi; Plaj çantası; Terlik; Parmak arası terlik; Su; Şemsiye =Güneş şemsiyesi
+typical: Hasır şapka; Plaj sandalyesi; Plaj hasırı; Şezlong; Peştemal; Deniz şortu; Haşema; Deniz ayakkabısı; Su şişesi; Matara; Termos; Buzluk; Buz aküsü; Karpuz; Kavun; Meyve; Sandviç; Ay çekirdeği; Çekirdek =Ay çekirdeği; Kuruyemiş; Cips; Bisküvi
+  Kola; Gazoz; Ayran; Meyve suyu; Soğuk çay; Plaj topu; Top; Plaj raketi; Frizbi; Kova kürek; Kova =Kova kürek; Şişme bot; Deniz yatağı; Can simidi; Kolluk; Şnorkel; Palet; Kitap; Dergi; Kulaklık; Bluetooth hoparlör; Cep telefonu; Powerbank; Cüzdan; Para; Islak mendil
+  Kağıt mendil; Çöp poşeti; Bakkal poşeti; Tarak; Toka; Saç lastiği; Nemlendirici krem; Dudak kremi; Tişört; Şort; Kıyafet; Rüzgar kesici
+plausible: Elbise; İç çamaşırı; Hırka; Rüzgarlık; Pareo; Yelpaze; Kolonya; Şampuan; Duş jeli; Sabun; Tavla; İskambil destesi; Okey takımı; Uno; Yapboz?; Sudoku; Bulmaca =Kelime avı; Gazete; Roman; E-kitap okuyucu; Tablet; Aksiyon kamerası; Fotoğraf makinesi; Anahtar; Araba anahtarı; Bozuk para; Kimlik
+  Termos bardak; Saklama kabı; Beslenme çantası; Dondurma; Simit; Poğaça; Börek; Tost; Haşlanmış yumurta; Peynir; Domates; Salatalık; Şeftali; Üzüm; Elma; Kiraz; Bira; Maden suyu; Limonata; Çay; Kahve
+  Olta; Balık yemi; Sörf tahtası; Kano; Dürbün; Şişme havuz; Bebek bezi; Biberon; Emzik; Bebek şampuanı; Pişik kremi; Plaj voleybolu; Kumdan kale
+creative: Kamp çadırı; Hamak; Gitar; Ukulele; Uçurtma; Mangal?; Portatif mangal; Battaniye; Yastık; Boyun yastığı; Kulak tıkacı; Uyku maskesi; Sinek kovucu; İlk yardım çantası; Yara bandı; Su tabancası; Kaykay?; Bisiklet; Köpek; Sevgili; Arkadaş; Aile
+remote: Şarj aleti; Laptop çantası; Dizüstü bilgisayar
+exclude: Deniz — sahilde zaten var, götürülmez; Kum; Güneş — götürülmez; Yüzmek; Güneşlenmek — eylem, eşya değil
+review: Pareo — kavram yok
+ambiguous: Krem — güneş kremi ya da nemlendirici
+exclude: Dalış — kapsam dışı (editör gözden geçirmesi); Kumanda — kapsam dışı (editör gözden geçirmesi); Uyku — kapsam dışı (editör gözden geçirmesi)
+
+@ sosyal-piknik
+core: Mangal+; Piknik örtüsü+; Örtü =Piknik örtüsü; Piknik sepeti; Köfte+; Semaver; Çay+; Karpuz; Sucuk; Ekmek; Top; Kömür; Tavuk kanadı; Piknik masası
+typical: g:sahil-piknik -Plaj voleybolu -Plaj futbolu -Plaj raketi -Dalış -Kumdan kale -Güneşlenmek -Kapalı yerde piknik -Çöp toplamak -Sıcak
+  Portatif mangal; Izgara teli; Mangal maşası; Mangal yelpazesi; Tutuşturucu; Odun; Kibrit; Çakmak; Katlanır masa; Hamak; Çaydanlık; Demlik; Termos; Çay bardağı; Kağıt bardak; Plastik bardak; Plastik çatal; Karton tabak; Peçete; Kağıt havlu; Islak mendil; Çöp poşeti; Buzluk; Buz aküsü
+  Su; Damacana; Kola; Ayran; Gazoz; Meyve suyu; Kavun; Meyve; Et; Tavuk şiş; Pirzola; Kanat şiş; Lavaş; Domates; Salatalık; Biber; Soğan; Közlenmiş biber; Közde mısır; Salata; Çoban salatası; Kısır; Sarma; Dolma; Börek; Poğaça; Kek; Haşlanmış yumurta; Peynir; Zeytin; Ay çekirdeği; Kuruyemiş; Cips; Gözleme
+  Badminton raketi; Frizbi; Uçurtma; Bisiklet; Atlama ipi; Tavla; Okey; İskambil destesi; Gitar; Battaniye; Minder; Sinek; Karınca; Arı; Ağaç; Çimenlik; Aile; Çocuk; Akraba; Arkadaş
+plausible: g:mangal-ek -Közde ananas -Izgara şeftali -Közde pancar
+  Bağlama; Darbuka; Bluetooth hoparlör; Hoparlör; Şapka; Güneş kremi; Sinek kovucu; Eşek arısı =Eşek arısı; Çim; Dere; Göl; Çeşme; Kamp çadırı; Kamp ocağı; Araba; Köpek; Kedi; Sokak köpeği; Kuş; Kelebek; Uğur böceği; Örümcek; Böcek
+  Bisküvi; Kurabiye; Çikolata; Dondurma; Simit; Tost; Sandviç; Hamburger; Sosis; Kokoreç?; Ciğer; Çöp şiş; Biftek; Kebap; Patates; Közlenmiş patlıcan; Közde kestane; Mısır; Yeşil soğan; Maydanoz; Roka; Limon; Turşu; Ketçap; Mayonez; Acı sos; Tuz; Pul biber
+  Bıçak; Kesme tahtası; Tencere; Tava; Saklama kabı; Kavanoz; Bidon; Su şişesi; Matara; Kahve; Türk kahvesi; Cezve; Bira; Şalgam; Limonata; Ballı süt?
+  Futbol topu =Top; Voleybol topu; Basketbol topu; Kaykay; Scooter; Paten; Kitap; Yastık; Uyku tulumu; Balkon sandalyesi; Kamp feneri; El feneri; Powerbank; Cep telefonu; Fotoğraf makinesi
+creative: Yağmur; Bulut; Gölge; Rüzgar?; Duman; Ateş; İnek; Koyun; Keçi; At; Eşek; Yılan; Kirpi; Kaplumbağa; Sincap; Tavşan
+  Davul; Zurna; Halay; Karaoke?; Sevgili; Komşu; Dede; Nine; Kalabalık; Çaycı?; Seyyar satıcı; Dondurmacı?; Mısırcı; Pamuk şekerci; Zabıta?; Orman bekçisi; Olta; Hamsi?; Alabalık
+remote: Yangın tüpü
+review: Orman bekçisi — kavram yok; Yangın — tehlike, kavram yok
+exclude: Ambulans — kapsam dışı (editör gözden geçirmesi); Arı kovanı — kapsam dışı (editör gözden geçirmesi); Kar — kapsam dışı (editör gözden geçirmesi); Yangın — kapsam dışı (editör gözden geçirmesi)
+
+@ sosyal-odunc
+core: Kalem+; Para+; Şarj aleti+; Kitap+; Silgi; Defter; Kıyafet+; Araba; Şemsiye; Bisiklet; Kulaklık; Powerbank; Şarj kablosu
+typical: Tükenmez kalem; Kurşun kalem; Ders kitabı; Test kitabı; Roman; Sözlük; Dergi; Çizgi roman; Hesap makinesi; Cetvel; Makas; Okul makası; Zımba; Bant; Koli bandı; Stick yapıştırıcı; Boya kalemi; Pastel boya; Kalemtıraş
+  Elbise; Ceket; Takım elbise; Mont; Kazak; Hırka; Tişört; Abiye; Kravat; Ayakkabı; Topuklu ayakkabı; Spor ayakkabı; Bot; Şapka; Atkı; Eldiven; Çanta; El çantası; Clutch; Sırt çantası; Valiz; Kabin valizi; Güneş gözlüğü; Takı; Kolye; Küpe
+  Saç kurutma makinesi; Saç düzleştirici; Makyaj malzemesi; Ruj; Parfüm; Toka; Saç lastiği; Tarak
+  Video oyunu; Oyun konsolu; Oyun kolu; Kutu oyunu; DVD; Bilgisayar; Dizüstü bilgisayar; Tablet; Cep telefonu; Fotoğraf makinesi; Kablosuz kulaklık; USB bellek; Harici disk; Hafıza kartı
+  Matkap; Tornavida; Çekiç; Alet çantası; Seyyar merdiven; Merdiven =Seyyar merdiven; Kamp çadırı; Uyku tulumu; Toplu taşıma kartı; Çakmak; Bozuk para; Kağıt para
+plausible: Pasta kalıbı; Tencere; Tava; Düdüklü tencere; Mikser; Blender; Ütü; Elektrikli süpürge; Halı yıkama makinesi; Katlanır masa; Sandalye; Mangal; Portatif mangal; Termos; Piknik sepeti; Buzluk; Kamp ocağı; Kamp feneri; El feneri
+  Gitar; Ukulele; Davul?; Bağlama; Mikrofon; Hoparlör; Bluetooth hoparlör; Projeksiyon cihazı; Drone; Dürbün; Teleskop; Uzatma kablosu; Pil; Kalem pil
+  Kaykay; Paten; Scooter; Top; Basketbol topu; Futbol topu =Top; Raket; Badminton raketi; Yoga matı; Dambıl; Krampon; Futbol forması; Forma =Futbol forması; Kostüm; Papyon; Kol düğmesi; Kemer; Bere; Yağmurluk; Kaban; Palto; Mayo?
+  Bisiklet pompası; Kriko; Akü takviye kablosu; Bebek arabası; Mama sandalyesi; Bebek karyolası; Pazar arabası; Araba anahtarı; Dolma kalem; Fosforlu kalem; Keçeli kalem; Sulu boya; Pergel; İletki; Not kağıdı; Kağıt; A4 kağıdı; Dosya; Şarjlı tornavida; Su terazisi; Şerit metre; Testere
+creative: Ödev?; Ders notu; Tuz; Şeker; Un; Yumurta; Sigara; Sakız; Su; Peçete; Kağıt mendil; Tuvalet kağıdı; Islak mendil; Ağrı kesici; Yara bandı; Nane şekeri; Çay; Kahve
+  Kredi kartı; Yedek anahtar; Anahtar; Omuz?; Zaman; Ev?; Oda?; Yatak?; Koltuk?; Kanepe?; Yorgan; Battaniye; Yastık; Bebek bakıcısı?
+remote: Diş fırçası; Tıraş bıçağı; İç çamaşırı; Çorap? — genelde istenmez
+exclude: Sevgili; Arkadaş — kişi, ödünç alınmaz; Alyans — kişisel, ödünç istenmez
+review: Ödev, Ders notu — kavram yok; Tüketilen şeyler (tuz, şeker, sigara) — kapsam notuna göre yaratıcı
+exclude: Ehliyet — kapsam dışı (editör gözden geçirmesi); Kedi — kapsam dışı (editör gözden geçirmesi); Kimlik — kapsam dışı (editör gözden geçirmesi); Köpek — kapsam dışı (editör gözden geçirmesi)
+plausible: Hijyenik ped — QC örneklemi: arkadaştan sık istenir (creative → plausible)
+
+@ sosyal-dogum-gunu
+core: Doğum günü pastası+; Pasta+; Balon+; Doğum günü mumu+; Hediye+; Parti şapkası; Konfeti; Mum =Doğum günü mumu; İyi ki doğdun şarkısı?; Kutlama müziği; Mum üflemek; Pasta kesme; Yaş pasta
+typical: g:sus-parti -Kostümlü parti -Parti;
+  Kek; Kurabiye; Cips; Kola; Meyve suyu; Gazoz; Limonata; Çikolata; Şeker; Lolipop; Pamuk şeker; Dondurma; Pizza; Hamburger; Sandviç; Börek; Poğaça; Patates kızartması; Patlamış mısır; Kuruyemiş; Meyve; Profiterol; Muffin; Çay; Su;
+  Karton tabak; Kağıt bardak; Plastik çatal; Peçete; Pipet; Masa örtüsü; Işık zinciri; Kurdele; Hediye paketi; Fotoğraf makinesi; Cep telefonu; Selfie; Hoparlör; Bluetooth hoparlör; Animatör; Palyaço; Sihirbaz =Hokkabaz; Hokkabaz;
+  Çocuk; Arkadaş; Aile; Anne; Baba; Dede; Nine; Kuzen; Komşu; Akraba; Kardeş; Oyuncak; Peluş oyuncak; Oyuncak bebek; Lego; Taç =Parti şapkası
+plausible: Kostümlü parti; Kostüm; Yüz boyası; Karaoke; Mikrofon; DJ; Dans pisti?; Doğruluk mu cesaretlik mi; Twister; Pantomim; Şişe çevirmece; Saklambaç; Körebe; Tombala?; Uno; Tabu; Kutu oyunu;
+  Brownie; Cheesecake; Waffle; Kumpir; Tost; Lahmacun; Pide; Kahve; Sıcak çikolata; Milkshake; Smoothie; Elma şekeri; Marshmallow; Jöle; Puding; Sütlaç?;
+  Tebrik kartı; Çiçek; Çiçek buketi; Gül; Kitap; Parfüm; Kıyafet; Takı; Kolye; Para; Hediye çeki; Peluş ayı =Dev peluş ayı; Oyun hamuru; Boyama kitabı; Pastel boya; Yapboz; Rubik küp; Uçurtma; Su tabancası; Baloncuk;
+  Garson; Pastacı; Pasta şefi; Kafe; Restoran; Oyun alanı; Top havuzu; Şişme oyun parkı; Pinyata; Davetsiz misafir; Bebek; Genç; Sevgili; Kedi; Köpek
+creative: Gözyaşı?; Pasta yüzü; Kahkaha; Kavga?; Yaş =Rakam mum?; Takvim; Fotoğraf albümü; Video?; Projeksiyon cihazı; Televizyon; Oyun konsolu; Sinema; Bowling; Lunapark; Atlıkarınca =Döner tabla?; Havai fişek; Maytap; Soğuk ateş
+remote: Tavla; Okey
+exclude: Doğum; Hastane — doğum günü partisi değil
+exclude: Polis — kapsam dışı (editör gözden geçirmesi)
+
+@ sosyal-hediye
+core: Kitap+; Parfüm+; Çiçek+; Çikolata+; Kol saati; Saat =Kol saati; Kolye; Kupa; Kıyafet; Takı; Hediye çeki; Cüzdan; Çanta
+typical: g:hediye -Sevgililer günü -Geçmiş olsun kartı -Evcil hayvan hediye -Sarılma -Zaman;
+  Akıllı saat; Küpe; Yüzük; Bileklik; Çiçek buketi; Gül; Orkide; Kaktüs; Sukulent; Saksı çiçeği; Bitki; Kutu çikolata; Lokum; Kurabiye; Pasta; Fincan takımı; Çay takımı; Termos; Termos bardak; Mum; Kokulu mum; Çerçeve; Fotoğraf albümü; Tablo; Biblo; Kar küresi; Vazo;
+  Kulaklık; Kablosuz kulaklık; Bluetooth hoparlör; Powerbank; Telefon kılıfı; Cep telefonu; Tablet; Oyun konsolu; Yapboz; Lego; Peluş oyuncak; Rubik küp;
+  Tişört; Kazak; Atkı; Bere; Eldiven; Şapka; Çorap; Pijama; Ayakkabı; Spor ayakkabı; Sırt çantası; Kemer; Güneş gözlüğü; Kravat; Ajanda; Defter; Not defteri; Dolma kalem; Kalem; Kitap ayracı; Günlük;
+  Makyaj malzemesi; Ruj; Kozmetik çantası; Nemlendirici krem; Kolonya; Şarap; Kahve; Türk kahvesi; Kahve makinesi; Cezve; Pikap; Para; Çeyrek altın; Altın =Çeyrek altın; Fotoğraf makinesi; Polaroid; Anahtarlık; Buzdolabı magneti; Magnet =Buzdolabı magneti
+plausible: Rozet; Nazar boncuğu; Rüya kapanı; Tespih; Takvim; Poster; Harita; Dünya küresi; Kum saati; Yoga matı; Dambıl; Bisiklet; Kamp çadırı; Gitar; Ukulele; Mızıka; Saksı; Tohum; Yastık; Battaniye; Kırlent; Peştemal; Bornoz; Ev terliği; Terlik;
+  Hasır şapka; Bere; Boyunluk; Fular; Şal; Yelpaze; Şemsiye; Kozmetik?; Saç kurutma makinesi; Saç düzleştirici; Tıraş makinesi; Elektrikli diş fırçası; Masaj aleti; Airfryer; Blender; Kahve fincanı; Çay; Bal; Kuruyemiş; Baklava; Lokum kutusu; Pestil; Kestane şekeri;
+  E-kitap okuyucu; Kulak üstü kulaklık; Oyun kolu; Klavye; Mouse; USB bellek; Drone; Aksiyon kamerası; Dijital çerçeve; Sanal gerçeklik gözlüğü; Kutu oyunu; Uno; Tabu; Satranç takımı; Tavla takımı; Tavla; Okey takımı;
+  Boyama kitabı; Pastel boya; Sulu boya; Tuval; Şövale; Oyun hamuru; Çizgi roman; Atlas; Yemek kitabı; Fotoğraf kitabı; Deri ceket; Mont; Sweatshirt; Gömlek; Elbise; Topuklu ayakkabı; Bot; El çantası; Bel çantası; Valiz
+creative: El yapımı resim; Evcil hayvan hediye; Sarılma; Zaman; El yazısı mektup; Şiir; Şarkı hediye; Kalp?; Mektup; Kartpostal; Tebrik kartı; Fotoğraf; Bebek fotoğrafı?; Kedi?; Köpek?; Japon balığı; Akvaryum; Muhabbet kuşu?; Bonsai; Teleskop; Mikroskop?; Hamak; Uçurtma; Yo-yo; Topaç?;
+  Kaktüs; Sevgililer günü?; Dondurma; Pizza?; Yemek daveti; Ekmek?; Tuz?; Çorap; Kalemtıraş?
+remote: Süpürge =Elektrikli süpürge?; Ütü?
+exclude: Arkadaş — kişi; Sigara — sağlık nedeniyle sorunlu hediye
+exclude: Akıllı tahta — kapsam dışı (editör gözden geçirmesi); Diş fırçası — kapsam dışı (editör gözden geçirmesi); Çöp kovası — kapsam dışı (editör gözden geçirmesi)
+
+@ sosyal-bayram
+core: Bayramlaşma+; El öpmek+; Harçlık+; Bayram şekeri+; Kurban+; Bayram namazı; Baklava; Lokum; Kolonya; Akraba ziyareti; Şeker; Bayramlık; Mezarlık ziyareti
+typical: g:bayram -Toplu taşıma ücretsiz
+  Akide şekeri; Çikolata; Lokum ikramı; Kolonya ikramı; Para; Bozuk para; Mendil?; Kahve; Türk kahvesi; Çay; Sarma; Börek; Et; Kavurma; Kuşbaşı; Ciğer; Kebap; Pilav; Dolma; Kurban eti; Bayram sofrası; Bayram kahvaltısı =Bayram sofrası
+  Dede; Nine; Misafir; Komşu; Çocuk; Teyze; Amca; Hala; Kuzen; Aile; Akraba; Anne; Baba; Kardeş; Cami; İmam; Tekbir; Seccade
+  Otobüs; Otogar kalabalığı; Memleket; Bayram tatili; Koç; Koyun; Keçi; Boğa; Dana eti?; Bıçak; Satır; Kurban kasabı; Kasap; Bayram yeri; Lunapark =Bayram yeri; Salıncak; Pamuk şeker; Balon; Cep telefonu; Bayram tebriği; Tebrik kartı
+  Yeni kıyafet; Bayramlık giymek =Yeni kıyafet; Kına kurban; Fitre
+plausible: Tespih; Ezan; Mevlit?; Arife; Takke; Başörtüsü?; Yazma; Takım elbise?; Gömlek; Kravat; Elbise; Ayakkabı; Yeni ayakkabı =Yeni kıyafet
+  Atlıkarınca =Döner tabla; Dönme dolap?; Çarpışan araba?; Oyuncak; Oyuncak tabanca?; Su tabancası; Pamuk şekerci; Seyyar satıcı
+  Kadayıf; Revani; Şekerpare; Tulumba; Güllaç?; Sütlaç; Kurabiye; Kuru pasta; Pasta; Kek; Meyve; Şerbet; Meyve suyu; Kola; Ayran; Su; Kuruyemiş; Lokum kutusu; Kutu çikolata; Kavanoz?
+  Uçak; Tren; Araba; Trafik?; Polis; Bilet; Valiz; Kalabalık; Köy?; Mezarlık; Çiçek; Gül; Su =Su; Kuran
+creative: Kavga?; Barışma; Küslerin barışması; Gözyaşı?; Fotoğraf; Selfie; Video?; Televizyon; Bayram programı; Bayram filmi?; Kedi; Köpek; Kuzucuk; Deve?; Manda?; Bayram sabahı; Erken kalkmak; Kuyruk; Çocukların kapı çalması
+remote: Yağmur; Tatil köyü?
+exclude: Hediye paketi? — bayram geleneği değil; Yılbaşı ağacı — başka kutlama
+review: Takke, Başörtüsü, Takım elbise — giysi kavramı yok; Dönme dolap, Çarpışan araba — lunapark aletleri, kavram yok
+exclude: Kar — kapsam dışı (editör gözden geçirmesi); Leylek — kapsam dışı (editör gözden geçirmesi)
+
+@ sosyal-yilbasi
+core: Yılbaşı ağacı+; Noel Baba+; Geri sayım+; Havai fişek+; Milli Piyango; Hediye; Yılbaşı partisi; Hindi; Kar; Yılbaşı süsü; Kardan adam; Saat 12; Konfeti
+typical: g:yilbasi
+  Pasta; Kek; Kurabiye; Çikolata; Mandalina; Portakal; Nar; Kuruyemiş; Çerez; Cips; Şampanya; Şarap; Rakı; Bira; Alkol; Kola; Meze; Rus salatası; Patates salatası; Dolma; Sarma; Hindi =Hindi
+  Işık zinciri; Led şerit; Mum; Maytap; Kar küresi; Çam ağacı; Hediye paketi; Kurdele; Takvim; Ajanda; Televizyon; Tombala; Okey; Tavla; İskambil destesi; Poker; Parti; Dans; Müzik dinlemek; DJ; Konser; Kalabalık; Dilek tutmak; Dilek =Dilek tutmak
+  Arkadaş; Aile; Sevgili; Polis; Taksi; Soğuk?; Atkı; Bere; Kazak; Eldiven; Abiye; Simli kıyafet; Kırmızı iç çamaşırı
+plausible: Konfeti =Konfeti; Helyum balon; Balon; Parti şapkası; Kaynana zırlağı; Serpantin; Kostümlü parti; Karaoke; Mikrofon; Kutu oyunu; Tabu; Pantomim; Blackjack?; Kumar?
+  Kestane; Közde kestane; Sahlep; Sıcak çikolata; Kahve; Çay; Meyve; Ananas; Kivi; Muz; Pizza; Hamburger; Lahmacun?; Börek; Fırın?; Yaş pasta; Profiterol; Tiramisu; Cheesecake
+  Hediye çeki; Parfüm; Kitap; Takı; Çorap; Pijama; Kar botu; Mont; Şişme mont; Kaban; Kırmızı; Fotoğraf; Selfie; Cep telefonu; Mesaj =Yeni yıl mesajı; Video?
+  Taksim; Trafik; Otel?; Restoran; Eğlence mekanı?; Bar?; Garson; Komşu; Akraba; Çocuk; Buz?; Kış?; Ay; Yıldız
+creative: Kurşun dökme; Nar kırma; Yeni yıl kararı; Spor salonu? — yeni yıl kararı; Diyet?; Takvim değişmesi; Ren geyiği =Geyik; Kızak; Baca; Şömine; Elf; Çan; Kokulu mum; Tarçın; Zencefil
+  Uyku?; Baş ağrısı?; Ağrı kesici?; Yalnızlık?; Kalabalık
+review: Eğlence mekanı, Bar — mekân kavramı yok; Kumar, Diyet, Elf — kavram yok
+exclude: Ambulans — kapsam dışı (editör gözden geçirmesi); Deniz — kapsam dışı (editör gözden geçirmesi); Kedi — kapsam dışı (editör gözden geçirmesi); Köpek — kapsam dışı (editör gözden geçirmesi); Yaz — kapsam dışı (editör gözden geçirmesi); Zabıta — kapsam dışı (editör gözden geçirmesi)
+
+@ sosyal-mac
+core: Hakem+; Futbolcu+; Taraftar+; Top+; Kale+; Gol+; Tribün; Kaleci; Atkı =Taraftar atkısı; Taraftar atkısı; Forma =Futbol forması; Futbol forması; Ay çekirdeği; Çekirdek =Ay çekirdeği
+typical: g:stadyum -Kırmızı halı
+  Yan hakem; Dördüncü hakem; Teknik direktör; Yedek oyuncu; Tezahüratçı; Muhabir; Spiker; Top toplayıcı; Maskot; Çevik kuvvet; Sağlık ekibi; Çekirdekçi; Polis; Güvenlik görevlisi; Fotoğrafçı; Kameraman; Futbol takımı; Seyyar satıcı
+  Futbol topu =Top; Krampon; Kaleci eldiveni; Bere; Şapka; Bayrak =Takım bayrağı; Yüz boyası; Davul; Su; Kola; Çay; Simit; Köfte ekmek; Sucuk ekmek; Tost; Kahve; Gazoz; Maç bileti; Bilet; Turnike; Ambulans; Polis arabası; Kupa =Şampiyonluk kupası
+plausible: Düdük?; Trampet; Tef?; Zurna?; Kalabalık; Çocuk; Baba; Arkadaş; Ünlü; Antrenör; Sporcu; Satıcı
+  Hamburger; Döner; Dürüm; Patlamış mısır; Sahlep; Su şişesi; Pide?; Lahmacun?; Cips; Çikolata; Gofret; Bisküvi; Sigara?
+  Dürbün; Cep telefonu; Selfie; Yağmurluk; Şemsiye?; Battaniye; Termos; Minder; Mont; Eldiven; Kaban; Kapüşonlu
+  Otopark; Otobüs; Metro; Taksi; Güvenlik kapısı; X-ray cihazı?; Helikopter; Yağmur; Kar; Sis?; Rüzgar?; Güvercin; Martı; Kedi; Sokak köpeği?; Çim; Çizgi =Çizgi; Kamera?; Televizyon?
+creative: Kavga?; Gözyaşı?; Kahkaha; Küfür?; Islık; Ölüm sessizliği; Bozuk saha; Kapalı gişe; Deplasman tribünü; Devre arası; Uzatma dakikaları; Penaltı?; Korner?; Taç atışı; Sarı kart; Kırmızı kart; VAR; Ofsayt; Faul
+  Taraftar grubu; Koreografi; Panço; Meşale; Duman bombası; Pankart; Megafon; Gol sevinci; Drone; Sevgili; Kayıp çocuk
+remote: Kırmızı halı
+exclude: Basketbol potası — farklı spor; Smaç — farklı spor
+review: Düdük, Küfür, Penaltı, Korner — kavram yok ya da başka kavram
+exclude: Basketbol topu — kapsam dışı (editör gözden geçirmesi); Kırmızı ışık — kapsam dışı (editör gözden geçirmesi); Uçak — kapsam dışı (editör gözden geçirmesi)
+
+@ sosyal-iftar
+core: Ramazan pidesi+; Hurma+; Çorba+; Mercimek çorbası; Güllaç+; Zeytin; Peynir; Su+; Pide =Ramazan pidesi; Ezan; İftar topu; Tatlı; Pilav
+typical: g:iftar-sahur -Sahur -Teravih -Mahya -Ramazan davulcusu -İmsakiye -İftar çadırı;
+  Ezogelin; Yayla çorbası; Domates çorbası; Tarhana çorbası; Baklava; Sütlaç; Kadayıf; Bulgur pilavı; Et; Tavuk; Köfte; Kebap; Etli nohut; Kuru fasulye; Sarma; Dolma; Börek; Su böreği; Salata; Çoban salatası; Cacık; Turşu; Yoğurt; Ayran; Şerbet; Meyve suyu; Çay; Türk kahvesi; Hoşaf;
+  Kuru kayısı; Kuru incir; Ceviz; Fındık; Badem; Reçel; Bal; Kaymak; Tereyağı; Sucuk; Pastırma; Yumurta; Kaşar; Domates; Salatalık; Biber; Zeytin tabağı; İftariyelik; Hünkar beğendi; Karnıyarık; İmam bayıldı; Musakka; Mantı; Kısır; İçli köfte
+plausible: Çiğ köfte; Patates kızartması; Tavuk sote; Et sote; Kuzu tandır; Lahmacun; Pide çeşidi; Gözleme; Pişi; Simit; Poğaça; Açma; Ekmek; Lavaş; Kayısı; Üzüm; Karpuz; Kavun; Meyve; Limon; Maydanoz; Nane; Roka; Tuz; Karabiber; Pul biber; Kimyon; Sumak;
+  Tuzluk; Biberlik; Ekmek sepeti; Sürahi; Bardak; Su bardağı; Çay bardağı; Tabak; Kase; Kaşık; Çatal; Bıçak; Peçete; Masa örtüsü; Sofra bezi; Yer sofrası; Sini; Tepsi; Çay takımı; Semaver; Demlik; Cezve; Fincan takımı;
+  Kola; Gazoz; Maden suyu; Limonata; Süt; Ballı süt?; Kefir; Lokum; Revani; Şekerpare; Tulumba; Kazandibi; Muhallebi; Keşkül; Helva; Kuru meyve; Ay çekirdeği; Leblebi; Kuruyemiş;
+  Aile; Misafir; Akraba; Komşu; Çocuk; Dede; Nine; Anne; Baba
+creative: Oruç; Dua?; Televizyon; Saat?; Mum; Ramazan sofrası; Hamsi; Balık; Pizza?; Hamburger?; Kalabalık; Sabır?; Açlık?; Mahya; İftar çadırı; Kandil simidi
+remote: Sahur — farklı öğün
+exclude: Şarap; Rakı; Bira; Alkol — iftar sofrası bağlamına uymaz
+review: Dua, Sabır, Açlık — soyut
+exclude: Kedi — kapsam dışı (editör gözden geçirmesi)
+
+@ sosyal-misafir
+core: Tatlı kutusu+; Çiçek+; Çikolata+; Baklava kutusu; Pasta götürmek; Kuru pasta kutusu; Meyve sepeti =Meyve tabağı götürmek; Lokum; Kutu çikolata; Baklava; Pasta; Tatlı; Kurabiye
+typical: g:misafir -Haber;
+  Çiçek buketi; Saksı =Saksı çiçeği; Orkide; Bitki; Lokum kutusu; Yaş pasta; Kuru pasta; Ev yapımı kurabiye; Kek; Börek; Poğaça; Meyve; Kuruyemiş; Çerez; Dondurma; Şerbetli tatlı; Sütlü tatlı; Kadayıf; Künefe; Revani; Helva; Pişmaniye; Kestane şekeri;
+  Çay; Kahve; Türk kahvesi; Hediye; Hediye sepeti; Oyuncak; Peluş oyuncak; Kolonya; Mum; Kokulu mum
+plausible: Meyve suyu; Kola; Şarap; Oda kokusu; Kitap; Biblo; Vazo; Kupa; Fincan takımı; Çay takımı; Havlu; Peştemal; Simit; Pide; Ramazan pidesi; Bayram şekeri; Bal; Reçel; Zeytinyağı; Peynir; Tarhana; Pekmez; Pestil; Köme;
+  Ev yapımı tatlı; Sarma?; Dolma?; Turşu?; Karpuz; Kavun; Kiraz; Çilek; Üzüm; Mandalina; Elma; Portakal; Tulumba; Şekerpare; Profiterol; Tiramisu; Cheesecake; Muffin; Brownie; Kek =Kek; Gofret; Bisküvi; Akide şekeri; Badem ezmesi; Cezerye; Lokma;
+  Kaktüs; Sukulent; Begonvil?; Gül; Lale; Karanfil; Papatya; Kartpostal; Tebrik kartı; Çocuğa oyuncak; Boyama kitabı; Balon
+creative: Güler yüz; Haber; Ekmek; Tuz?; Nazar boncuğu; Tespih; Seccade?; Kuran?; Çocuk; Bebek; Sevgili; Pizza; Lahmacun; Dürüm?; Tavla; Okey takımı; Kutu oyunu; Gitar?
+remote: Valiz; Pijama — yatılı misafirlik
+exclude: Boş el — götürmemek; Haber — dedikodu yaratıcı sayıldı, ikinci kez değil
+review: Pijama, Valiz — yatılı misafirlik ayrı bağlam
+exclude: Kalp — kapsam dışı (editör gözden geçirmesi); Kedi — kapsam dışı (editör gözden geçirmesi); Köpek — kapsam dışı (editör gözden geçirmesi); Su — kapsam dışı (editör gözden geçirmesi)
+
+@ sosyal-oyun
+core: Okey+; Tavla+; Uno+; Tabu+; Monopoly+; Batak; Pişti; Satranç; Kızma birader; Tombala; Pantomim; Vampir köylü; Jenga; Poker
+typical: g:sosyal-oyun -Hulahop -Beyzbol sopası -Istaka -Yemek çubuğu -Tavla zarı -Okey taşı -İskambil destesi -Solitaire -Sudoku -Kelime avı -Labirent oyunu -Kart kulesi -Sihirbazlık oyunu -Masa tenisi -Bilardo -Dart -Langırt -Karaoke -Escape room -Twister -Mendil kapmaca;
+  Kutu oyunu; Parti oyunu
+plausible: Bilardo; Dart; Langırt; Masa tenisi; Karaoke; Twister; Escape room; Domino taşları; Domino =Domino taşları; Kart kulesi; Sihirbazlık oyunu; Mendil kapmaca; Yapboz; Rubik küp?; Bowling?; Taş kağıt makas; Yazı tura?
+creative: Sudoku; Kelime avı; Labirent oyunu; Video oyunu?; Oyun konsolu?; Kemer kemer; Sihirli küp?
+exclude: Futbol; Basketbol; Voleybol — spor, kapsam dışı; Saklambaç; Körebe; Yakan top — sokak oyunu, kapsam dışı; Solitaire — tek kişilik
+review: Video oyunları — kapsam notu dışarıda bırakıyor, yine de yaratıcı tutuldu
+
+@ sosyal-mangal
+core: Köfte+; Sucuk+; Tavuk kanadı+; Pirzola+; Et; Tavuk şiş; Kanat şiş; Biber; Domates; Mısır; Közde mısır; Közlenmiş biber; Şiş kebap; Şiş =Şiş kebap — oyuncu şiş kebabı kastediyor
+typical: g:mangal-ek
+  Tavuk; Tavuk but; Tavuk baget; Tavuk pirzola; Tavuk göğsü; Kuzu eti; Dana eti; Biftek; Bonfile; Antrikot; Kaburga; Kuşbaşı; Kebap; Adana kebap; Urfa kebap; Çöp şiş; Ciğer şiş; Ciğer; Sosis; Hamburger köftesi; Kırmızı et; Pirzola şiş
+  Balık; Hamsi; Levrek; Çipura; Somon; Uskumru; Palamut; Lüfer; Sardalya; İstavrit; Alabalık; Barbun; Kalamar; Karides; Ahtapot
+  Patlıcan; Soğan; Mantar; Patates; Kabak; Kapya biber; Sivri biber; Közlenmiş patlıcan; Közlenmiş soğan; Közlenmiş domates; Hellim; Izgara hellim; Ekmek; Lavaş; Kestane; Közde kestane
+plausible: Kokoreç; Böbrek; Yürek; Uykuluk; Kanat =Tavuk kanadı; Hamburger; Sucuk ekmek; Köfte ekmek; Balık ekmek; Dürüm; Pide; Bazlama; Tost; Peynir; Kaşar; Sarımsak; Acı biber; Dolmalık biber; Çarliston biber; Havuç?; Brokoli?; Karnabahar?; Kuşkonmaz
+  Ananas; Közde ananas; Şeftali; Izgara şeftali; Közde pancar; Pancar; Tatlı patates; Kumpir =Patates; Hindi; Midye?; Yengeç?; Istakoz
+creative: Marshmallow; Muz?; Elma?; Armut?; İncir?; Yumurta?; Çay? — kömürde çay; Kahve?; Gözleme?; Çikolata?; Patlamış mısır
+exclude: Çorba; Pilav; Makarna — tencerede pişer, mangal yemeği değil; Salata — çiğ yenir; Cacık; Ayran; Kola — içecek, pişirilmez; Dondurma — pişirilmez
+review: Kuşkonmaz — kavram yok; Mangalda çay demlemek — pişirme mi?
+exclude: Domates salçası — kapsam dışı (editör gözden geçirmesi); Ekmek kadayıfı — kapsam dışı (editör gözden geçirmesi); Kek — kapsam dışı (editör gözden geçirmesi); Kuzu tandır — kapsam dışı (editör gözden geçirmesi); Lahmacun — kapsam dışı (editör gözden geçirmesi); Pizza — kapsam dışı (editör gözden geçirmesi); Simit — kapsam dışı (editör gözden geçirmesi); Tavuk döner — kapsam dışı (editör gözden geçirmesi); Waffle — kapsam dışı (editör gözden geçirmesi)

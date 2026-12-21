@@ -1,0 +1,5902 @@
+{
+ "evalSha256": "d97b251e0ff644769813ae71787f250dccae21f9c231f325fc8aca2f09b7f196",
+ "firstRun": {
+  "profileVersion": "0.1.0",
+  "evalSha256": "d97b251e0ff644769813ae71787f250dccae21f9c231f325fc8aca2f09b7f196",
+  "total": 650,
+  "pass": 580,
+  "rate": 0.892,
+  "byKind": {
+   "obvious": {
+    "n": 150,
+    "pass": 148
+   },
+   "uncommon": {
+    "n": 150,
+    "pass": 144
+   },
+   "creative": {
+    "n": 100,
+    "pass": 85
+   },
+   "invalid": {
+    "n": 150,
+    "pass": 139
+   },
+   "ambiguous": {
+    "n": 100,
+    "pass": 64
+   }
+  },
+  "failures": [
+   {
+    "questionId": "ev-yatak-odasi",
+    "kind": "ambiguous",
+    "input": "Makyaj",
+    "got": "ok exact → Makyaj malzemesi"
+   },
+   {
+    "questionId": "ev-raf",
+    "kind": "invalid",
+    "input": "Kedi",
+    "got": "ok exact → Kedi"
+   },
+   {
+    "questionId": "ev-banyo",
+    "kind": "creative",
+    "input": "Ördek",
+    "got": "known-elsewhere (Ördek)"
+   },
+   {
+    "questionId": "ev-elektrik",
+    "kind": "ambiguous",
+    "input": "Fener",
+    "got": "ok exact → El feneri"
+   },
+   {
+    "questionId": "ev-tasinma",
+    "kind": "uncommon",
+    "input": "Paspas",
+    "got": "known-elsewhere (Paspas)"
+   },
+   {
+    "questionId": "ev-tasinma",
+    "kind": "creative",
+    "input": "Buzdolabı mıknatısı",
+    "got": "miss"
+   },
+   {
+    "questionId": "ev-tasinma",
+    "kind": "invalid",
+    "input": "Komşu",
+    "got": "ok exact → Komşu"
+   },
+   {
+    "questionId": "ev-salon",
+    "kind": "ambiguous",
+    "input": "Lamba",
+    "got": "ok exact → Lamba"
+   },
+   {
+    "questionId": "ev-balkon",
+    "kind": "obvious",
+    "input": "Çamaşır askısı",
+    "got": "miss"
+   },
+   {
+    "questionId": "ev-balkon",
+    "kind": "invalid",
+    "input": "Buzdolabı",
+    "got": "ok exact → Buzdolabı"
+   },
+   {
+    "questionId": "ev-balkon",
+    "kind": "ambiguous",
+    "input": "Masa",
+    "got": "ok exact → Masa"
+   },
+   {
+    "questionId": "ev-hasta",
+    "kind": "ambiguous",
+    "input": "Şurup",
+    "got": "ok exact → Şurup"
+   },
+   {
+    "questionId": "ev-tamir",
+    "kind": "creative",
+    "input": "Ataç",
+    "got": "miss"
+   },
+   {
+    "questionId": "ev-tamir",
+    "kind": "creative",
+    "input": "Diş ipi",
+    "got": "known-elsewhere (Diş ipi)"
+   },
+   {
+    "questionId": "ev-tamir",
+    "kind": "ambiguous",
+    "input": "Bant",
+    "got": "ok exact → Bant"
+   },
+   {
+    "questionId": "ev-cikarken",
+    "kind": "ambiguous",
+    "input": "Kart",
+    "got": "ok exact → Kredi kartı"
+   },
+   {
+    "questionId": "ev-cikarken",
+    "kind": "ambiguous",
+    "input": "Gözlük",
+    "got": "ok exact → Gözlük"
+   },
+   {
+    "questionId": "mekan-koy",
+    "kind": "invalid",
+    "input": "Gökdelen",
+    "got": "ok exact → Gökdelen"
+   },
+   {
+    "questionId": "mekan-avm",
+    "kind": "ambiguous",
+    "input": "Merdiven",
+    "got": "ok exact → Merdiven"
+   },
+   {
+    "questionId": "mekan-avm",
+    "kind": "ambiguous",
+    "input": "Kat",
+    "got": "ok exact → Kat"
+   },
+   {
+    "questionId": "mekan-torpido",
+    "kind": "uncommon",
+    "input": "Lastik basınç ölçer",
+    "got": "miss"
+   },
+   {
+    "questionId": "mekan-torpido",
+    "kind": "ambiguous",
+    "input": "Kart",
+    "got": "ok exact → Kredi kartı"
+   },
+   {
+    "questionId": "mekan-ogrenci-canta",
+    "kind": "creative",
+    "input": "Harçlık",
+    "got": "known-elsewhere (Harçlık)"
+   },
+   {
+    "questionId": "mekan-sinif",
+    "kind": "ambiguous",
+    "input": "Masa",
+    "got": "ok exact → Masa"
+   },
+   {
+    "questionId": "mekan-park",
+    "kind": "invalid",
+    "input": "Uçak",
+    "got": "ok exact → Uçak"
+   },
+   {
+    "questionId": "mekan-havalimani",
+    "kind": "creative",
+    "input": "Bekleme salonu",
+    "got": "known-elsewhere (Bekleme salonu)"
+   },
+   {
+    "questionId": "mekan-havalimani",
+    "kind": "creative",
+    "input": "Kayıp eşya bürosu",
+    "got": "miss"
+   },
+   {
+    "questionId": "mekan-ofis",
+    "kind": "ambiguous",
+    "input": "Dolap",
+    "got": "ok exact → Dolap"
+   },
+   {
+    "questionId": "mekan-pazar",
+    "kind": "ambiguous",
+    "input": "Fasulye",
+    "got": "ok exact → Taze fasulye"
+   },
+   {
+    "questionId": "mekan-spor-salonu",
+    "kind": "ambiguous",
+    "input": "Top",
+    "got": "ok exact → Top"
+   },
+   {
+    "questionId": "nesne-kirmizi",
+    "kind": "ambiguous",
+    "input": "Elma şekeri",
+    "got": "ok exact → Elma şekeri"
+   },
+   {
+    "questionId": "nesne-yuvarlak",
+    "kind": "invalid",
+    "input": "Masa",
+    "got": "ok exact → Masa"
+   },
+   {
+    "questionId": "nesne-yuvarlak",
+    "kind": "ambiguous",
+    "input": "Masa",
+    "got": "ok exact → Masa"
+   },
+   {
+    "questionId": "nesne-yuvarlak",
+    "kind": "ambiguous",
+    "input": "Pasta",
+    "got": "ok exact → Pasta"
+   },
+   {
+    "questionId": "nesne-tekerlekli",
+    "kind": "creative",
+    "input": "Hamster çarkı",
+    "got": "miss"
+   },
+   {
+    "questionId": "nesne-tekerlekli",
+    "kind": "ambiguous",
+    "input": "Sandalye",
+    "got": "ok exact → Sandalye"
+   },
+   {
+    "questionId": "nesne-pilli",
+    "kind": "ambiguous",
+    "input": "Telefon",
+    "got": "ok exact → Cep telefonu"
+   },
+   {
+    "questionId": "nesne-pilli",
+    "kind": "ambiguous",
+    "input": "Araba",
+    "got": "ok exact → Akü"
+   },
+   {
+    "questionId": "nesne-cam",
+    "kind": "creative",
+    "input": "Gözlük camı",
+    "got": "miss"
+   },
+   {
+    "questionId": "nesne-cam",
+    "kind": "ambiguous",
+    "input": "Kapı",
+    "got": "ok exact → Kapı"
+   },
+   {
+    "questionId": "nesne-ahsap",
+    "kind": "creative",
+    "input": "Satranç takımı",
+    "got": "miss"
+   },
+   {
+    "questionId": "nesne-ahsap",
+    "kind": "invalid",
+    "input": "Cetvel",
+    "got": "ok exact → Cetvel"
+   },
+   {
+    "questionId": "nesne-ahsap",
+    "kind": "ambiguous",
+    "input": "Kaşık",
+    "got": "ok exact → Kaşık"
+   },
+   {
+    "questionId": "nesne-ahsap",
+    "kind": "ambiguous",
+    "input": "Cetvel",
+    "got": "ok exact → Cetvel"
+   },
+   {
+    "questionId": "nesne-keskin",
+    "kind": "creative",
+    "input": "Köpekbalığı dişi",
+    "got": "miss"
+   },
+   {
+    "questionId": "nesne-keskin",
+    "kind": "ambiguous",
+    "input": "Kalem",
+    "got": "ok exact → Kalem"
+   },
+   {
+    "questionId": "nesne-keskin",
+    "kind": "ambiguous",
+    "input": "Çatal",
+    "got": "ok exact → Çatal"
+   },
+   {
+    "questionId": "nesne-yumusak",
+    "kind": "creative",
+    "input": "Yanak",
+    "got": "miss"
+   },
+   {
+    "questionId": "nesne-yumusak",
+    "kind": "ambiguous",
+    "input": "Ekmek",
+    "got": "ok exact → Ekmek"
+   },
+   {
+    "questionId": "nesne-yumusak",
+    "kind": "ambiguous",
+    "input": "Yatak",
+    "got": "ok exact → Yatak"
+   },
+   {
+    "questionId": "sosyal-dugun",
+    "kind": "uncommon",
+    "input": "Takı",
+    "got": "hint"
+   },
+   {
+    "questionId": "sosyal-dugun",
+    "kind": "creative",
+    "input": "Davul zurna",
+    "got": "miss"
+   },
+   {
+    "questionId": "sosyal-dugun",
+    "kind": "ambiguous",
+    "input": "Çiçek",
+    "got": "ok exact → Çiçek"
+   },
+   {
+    "questionId": "sosyal-sahil",
+    "kind": "uncommon",
+    "input": "Kova",
+    "got": "miss"
+   },
+   {
+    "questionId": "sosyal-sahil",
+    "kind": "uncommon",
+    "input": "Şnorkel",
+    "got": "known-elsewhere (Şnorkel)"
+   },
+   {
+    "questionId": "sosyal-sahil",
+    "kind": "ambiguous",
+    "input": "Krem",
+    "got": "ok exact → Nemlendirici krem"
+   },
+   {
+    "questionId": "sosyal-piknik",
+    "kind": "obvious",
+    "input": "Örtü",
+    "got": "known-elsewhere (Örtü)"
+   },
+   {
+    "questionId": "sosyal-odunc",
+    "kind": "uncommon",
+    "input": "Takım elbise",
+    "got": "miss"
+   },
+   {
+    "questionId": "sosyal-hediye",
+    "kind": "creative",
+    "input": "Kendi yaptığın resim",
+    "got": "miss"
+   },
+   {
+    "questionId": "sosyal-hediye",
+    "kind": "ambiguous",
+    "input": "Takı",
+    "got": "ok exact → Takı"
+   },
+   {
+    "questionId": "sosyal-bayram",
+    "kind": "ambiguous",
+    "input": "Ziyaret",
+    "got": "ok exact → Bayramlaşma"
+   },
+   {
+    "questionId": "sosyal-mac",
+    "kind": "ambiguous",
+    "input": "Bayrak",
+    "got": "ok exact → Takım bayrağı"
+   },
+   {
+    "questionId": "sosyal-iftar",
+    "kind": "invalid",
+    "input": "Alkol",
+    "got": "ok exact → Alkol"
+   },
+   {
+    "questionId": "sosyal-iftar",
+    "kind": "ambiguous",
+    "input": "Tatlı",
+    "got": "ok exact → Tatlı"
+   },
+   {
+    "questionId": "sosyal-misafir",
+    "kind": "creative",
+    "input": "Saksı",
+    "got": "hint"
+   },
+   {
+    "questionId": "sosyal-oyun",
+    "kind": "invalid",
+    "input": "Saklambaç",
+    "got": "ok exact → Saklambaç"
+   },
+   {
+    "questionId": "sosyal-mangal",
+    "kind": "invalid",
+    "input": "Çorba",
+    "got": "ok exact → Çorba"
+   },
+   {
+    "questionId": "sosyal-mangal",
+    "kind": "invalid",
+    "input": "Pilav",
+    "got": "ok exact → Pilav"
+   },
+   {
+    "questionId": "sosyal-mangal",
+    "kind": "ambiguous",
+    "input": "Kanat",
+    "got": "ok exact → Tavuk kanadı"
+   },
+   {
+    "questionId": "sosyal-mangal",
+    "kind": "ambiguous",
+    "input": "Et",
+    "got": "ok exact → Et"
+   }
+  ]
+ },
+ "currentRun": {
+  "profileVersion": "0.2.1",
+  "evalSha256": "d97b251e0ff644769813ae71787f250dccae21f9c231f325fc8aca2f09b7f196",
+  "total": 650,
+  "pass": 618,
+  "rate": 0.951,
+  "rulings": 3,
+  "passWithRulings": 621,
+  "byKind": {
+   "obvious": {
+    "n": 150,
+    "pass": 150
+   },
+   "uncommon": {
+    "n": 150,
+    "pass": 150
+   },
+   "creative": {
+    "n": 100,
+    "pass": 100
+   },
+   "invalid": {
+    "n": 150,
+    "pass": 147
+   },
+   "ambiguous": {
+    "n": 100,
+    "pass": 71
+   }
+  },
+  "failures": [
+   {
+    "questionId": "ev-yatak-odasi",
+    "kind": "ambiguous",
+    "input": "Makyaj",
+    "got": "ok exact → Makyaj malzemesi"
+   },
+   {
+    "questionId": "ev-elektrik",
+    "kind": "ambiguous",
+    "input": "Fener",
+    "got": "ok exact → El feneri"
+   },
+   {
+    "questionId": "ev-salon",
+    "kind": "ambiguous",
+    "input": "Lamba",
+    "got": "ok exact → Lamba"
+   },
+   {
+    "questionId": "ev-balkon",
+    "kind": "invalid",
+    "input": "Buzdolabı",
+    "got": "ok exact → Buzdolabı",
+    "ruling": "valid (proje sahibi, 2026-12-20)"
+   },
+   {
+    "questionId": "ev-balkon",
+    "kind": "ambiguous",
+    "input": "Masa",
+    "got": "ok exact → Masa"
+   },
+   {
+    "questionId": "ev-hasta",
+    "kind": "ambiguous",
+    "input": "Şurup",
+    "got": "ok exact → Şurup"
+   },
+   {
+    "questionId": "ev-tamir",
+    "kind": "ambiguous",
+    "input": "Bant",
+    "got": "ok exact → Bant"
+   },
+   {
+    "questionId": "ev-cikarken",
+    "kind": "ambiguous",
+    "input": "Gözlük",
+    "got": "ok exact → Gözlük"
+   },
+   {
+    "questionId": "mekan-avm",
+    "kind": "ambiguous",
+    "input": "Merdiven",
+    "got": "ok exact → Merdiven"
+   },
+   {
+    "questionId": "mekan-avm",
+    "kind": "ambiguous",
+    "input": "Kat",
+    "got": "ok exact → Kat"
+   },
+   {
+    "questionId": "mekan-sinif",
+    "kind": "ambiguous",
+    "input": "Masa",
+    "got": "ok exact → Masa"
+   },
+   {
+    "questionId": "mekan-ofis",
+    "kind": "ambiguous",
+    "input": "Dolap",
+    "got": "ok exact → Dolap"
+   },
+   {
+    "questionId": "mekan-spor-salonu",
+    "kind": "ambiguous",
+    "input": "Top",
+    "got": "ok exact → Top"
+   },
+   {
+    "questionId": "nesne-kirmizi",
+    "kind": "ambiguous",
+    "input": "Elma şekeri",
+    "got": "ok exact → Elma şekeri"
+   },
+   {
+    "questionId": "nesne-yuvarlak",
+    "kind": "invalid",
+    "input": "Masa",
+    "got": "ok exact → Masa",
+    "ruling": "valid (proje sahibi, 2026-12-20)"
+   },
+   {
+    "questionId": "nesne-yuvarlak",
+    "kind": "ambiguous",
+    "input": "Masa",
+    "got": "ok exact → Masa"
+   },
+   {
+    "questionId": "nesne-yuvarlak",
+    "kind": "ambiguous",
+    "input": "Pasta",
+    "got": "ok exact → Pasta"
+   },
+   {
+    "questionId": "nesne-pilli",
+    "kind": "ambiguous",
+    "input": "Telefon",
+    "got": "ok exact → Cep telefonu"
+   },
+   {
+    "questionId": "nesne-ahsap",
+    "kind": "invalid",
+    "input": "Cetvel",
+    "got": "ok exact → Cetvel",
+    "ruling": "valid (proje sahibi, 2026-12-20)"
+   },
+   {
+    "questionId": "nesne-ahsap",
+    "kind": "ambiguous",
+    "input": "Kaşık",
+    "got": "ok exact → Kaşık"
+   },
+   {
+    "questionId": "nesne-ahsap",
+    "kind": "ambiguous",
+    "input": "Cetvel",
+    "got": "ok exact → Cetvel"
+   },
+   {
+    "questionId": "nesne-keskin",
+    "kind": "ambiguous",
+    "input": "Kalem",
+    "got": "ok exact → Kalem"
+   },
+   {
+    "questionId": "nesne-keskin",
+    "kind": "ambiguous",
+    "input": "Çatal",
+    "got": "ok exact → Çatal"
+   },
+   {
+    "questionId": "nesne-yumusak",
+    "kind": "ambiguous",
+    "input": "Ekmek",
+    "got": "ok exact → Ekmek"
+   },
+   {
+    "questionId": "nesne-yumusak",
+    "kind": "ambiguous",
+    "input": "Yatak",
+    "got": "ok exact → Yatak"
+   },
+   {
+    "questionId": "sosyal-dugun",
+    "kind": "ambiguous",
+    "input": "Çiçek",
+    "got": "ok exact → Çiçek"
+   },
+   {
+    "questionId": "sosyal-hediye",
+    "kind": "ambiguous",
+    "input": "Takı",
+    "got": "ok exact → Takı"
+   },
+   {
+    "questionId": "sosyal-bayram",
+    "kind": "ambiguous",
+    "input": "Ziyaret",
+    "got": "ok exact → Bayramlaşma"
+   },
+   {
+    "questionId": "sosyal-mac",
+    "kind": "ambiguous",
+    "input": "Bayrak",
+    "got": "ok exact → Takım bayrağı"
+   },
+   {
+    "questionId": "sosyal-iftar",
+    "kind": "ambiguous",
+    "input": "Tatlı",
+    "got": "ok exact → Tatlı"
+   },
+   {
+    "questionId": "sosyal-mangal",
+    "kind": "ambiguous",
+    "input": "Kanat",
+    "got": "ok exact → Tavuk kanadı"
+   },
+   {
+    "questionId": "sosyal-mangal",
+    "kind": "ambiguous",
+    "input": "Et",
+    "got": "ok exact → Et"
+   }
+  ]
+ },
+ "results": [
+  {
+   "questionId": "ev-buzdolabi",
+   "kind": "obvious",
+   "input": "Süt",
+   "pass": true,
+   "got": "ok exact → Süt",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-buzdolabi",
+   "kind": "obvious",
+   "input": "Yumurta",
+   "pass": true,
+   "got": "ok exact → Yumurta",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-buzdolabi",
+   "kind": "obvious",
+   "input": "Peynir",
+   "pass": true,
+   "got": "ok exact → Peynir",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-buzdolabi",
+   "kind": "uncommon",
+   "input": "Turşu",
+   "pass": true,
+   "got": "ok exact → Turşu",
+   "tier": 3
+  },
+  {
+   "questionId": "ev-buzdolabi",
+   "kind": "uncommon",
+   "input": "Maya",
+   "pass": true,
+   "got": "ok exact → Maya",
+   "tier": 4
+  },
+  {
+   "questionId": "ev-buzdolabi",
+   "kind": "uncommon",
+   "input": "Hardal",
+   "pass": true,
+   "got": "ok exact → Hardal",
+   "tier": 3
+  },
+  {
+   "questionId": "ev-buzdolabi",
+   "kind": "creative",
+   "input": "İnsülin",
+   "pass": true,
+   "got": "ok exact → İnsülin",
+   "tier": 5
+  },
+  {
+   "questionId": "ev-buzdolabi",
+   "kind": "creative",
+   "input": "Oje",
+   "pass": true,
+   "got": "ok exact → Oje",
+   "tier": 5
+  },
+  {
+   "questionId": "ev-buzdolabi",
+   "kind": "invalid",
+   "input": "Çorap",
+   "pass": true,
+   "got": "known-elsewhere (Çorap)",
+   "tier": null
+  },
+  {
+   "questionId": "ev-buzdolabi",
+   "kind": "invalid",
+   "input": "Televizyon",
+   "pass": true,
+   "got": "known-elsewhere (Televizyon)",
+   "tier": null
+  },
+  {
+   "questionId": "ev-buzdolabi",
+   "kind": "invalid",
+   "input": "Telefon",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "ev-buzdolabi",
+   "kind": "ambiguous",
+   "input": "Krem",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "ev-buzdolabi",
+   "kind": "ambiguous",
+   "input": "Su ürünü",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "ev-yatak-odasi",
+   "kind": "obvious",
+   "input": "Yatak",
+   "pass": true,
+   "got": "ok exact → Yatak",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-yatak-odasi",
+   "kind": "obvious",
+   "input": "Yastık",
+   "pass": true,
+   "got": "ok exact → Yastık",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-yatak-odasi",
+   "kind": "obvious",
+   "input": "Gardırop",
+   "pass": true,
+   "got": "ok exact → Gardırop",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-yatak-odasi",
+   "kind": "uncommon",
+   "input": "Komodin",
+   "pass": true,
+   "got": "ok exact → Komodin",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-yatak-odasi",
+   "kind": "uncommon",
+   "input": "Abajur",
+   "pass": true,
+   "got": "ok exact → Abajur",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-yatak-odasi",
+   "kind": "uncommon",
+   "input": "Şifonyer",
+   "pass": true,
+   "got": "ok exact → Şifonyer",
+   "tier": 4
+  },
+  {
+   "questionId": "ev-yatak-odasi",
+   "kind": "creative",
+   "input": "Gitar",
+   "pass": true,
+   "got": "ok exact → Gitar",
+   "tier": 5
+  },
+  {
+   "questionId": "ev-yatak-odasi",
+   "kind": "creative",
+   "input": "Akvaryum",
+   "pass": true,
+   "got": "ok exact → Akvaryum",
+   "tier": 5
+  },
+  {
+   "questionId": "ev-yatak-odasi",
+   "kind": "invalid",
+   "input": "Buzdolabı",
+   "pass": true,
+   "got": "known-elsewhere (Buzdolabı)",
+   "tier": null
+  },
+  {
+   "questionId": "ev-yatak-odasi",
+   "kind": "invalid",
+   "input": "Fırın",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "ev-yatak-odasi",
+   "kind": "invalid",
+   "input": "Klozet",
+   "pass": true,
+   "got": "known-elsewhere (Klozet)",
+   "tier": null
+  },
+  {
+   "questionId": "ev-yatak-odasi",
+   "kind": "ambiguous",
+   "input": "Makyaj",
+   "pass": false,
+   "got": "ok exact → Makyaj malzemesi",
+   "tier": 4
+  },
+  {
+   "questionId": "ev-yatak-odasi",
+   "kind": "ambiguous",
+   "input": "Örtü",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "ev-raf",
+   "kind": "obvious",
+   "input": "Kitap",
+   "pass": true,
+   "got": "ok exact → Kitap",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-raf",
+   "kind": "obvious",
+   "input": "Vazo",
+   "pass": true,
+   "got": "ok exact → Vazo",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-raf",
+   "kind": "obvious",
+   "input": "Çerçeve",
+   "pass": true,
+   "got": "ok exact → Çerçeve",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-raf",
+   "kind": "uncommon",
+   "input": "Kavanoz",
+   "pass": true,
+   "got": "ok exact → Kavanoz",
+   "tier": 3
+  },
+  {
+   "questionId": "ev-raf",
+   "kind": "uncommon",
+   "input": "Saksı",
+   "pass": true,
+   "got": "ok exact → Saksı",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-raf",
+   "kind": "uncommon",
+   "input": "Mum",
+   "pass": true,
+   "got": "ok exact → Mum",
+   "tier": 3
+  },
+  {
+   "questionId": "ev-raf",
+   "kind": "creative",
+   "input": "Kupa",
+   "pass": true,
+   "got": "ok exact → Kupa",
+   "tier": 3
+  },
+  {
+   "questionId": "ev-raf",
+   "kind": "creative",
+   "input": "Kum saati",
+   "pass": true,
+   "got": "ok exact → Kum saati",
+   "tier": 3
+  },
+  {
+   "questionId": "ev-raf",
+   "kind": "invalid",
+   "input": "Buzdolabı",
+   "pass": true,
+   "got": "hint",
+   "tier": null
+  },
+  {
+   "questionId": "ev-raf",
+   "kind": "invalid",
+   "input": "Kanepe",
+   "pass": true,
+   "got": "known-elsewhere (Kanepe)",
+   "tier": null
+  },
+  {
+   "questionId": "ev-raf",
+   "kind": "invalid",
+   "input": "Kedi",
+   "pass": true,
+   "got": "known-elsewhere (Kedi)",
+   "tier": null
+  },
+  {
+   "questionId": "ev-raf",
+   "kind": "ambiguous",
+   "input": "Kutusu",
+   "pass": true,
+   "got": "hint",
+   "tier": null
+  },
+  {
+   "questionId": "ev-raf",
+   "kind": "ambiguous",
+   "input": "Baharat",
+   "pass": true,
+   "got": "known-elsewhere (Baharat)",
+   "tier": null
+  },
+  {
+   "questionId": "ev-banyo",
+   "kind": "obvious",
+   "input": "Havlu",
+   "pass": true,
+   "got": "ok exact → Havlu",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-banyo",
+   "kind": "obvious",
+   "input": "Sabun",
+   "pass": true,
+   "got": "ok exact → Sabun",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-banyo",
+   "kind": "obvious",
+   "input": "Diş fırçası",
+   "pass": true,
+   "got": "ok exact → Diş fırçası",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-banyo",
+   "kind": "uncommon",
+   "input": "Bone",
+   "pass": true,
+   "got": "ok exact → Bone",
+   "tier": 5
+  },
+  {
+   "questionId": "ev-banyo",
+   "kind": "uncommon",
+   "input": "Kese",
+   "pass": true,
+   "got": "ok exact → Kese",
+   "tier": 4
+  },
+  {
+   "questionId": "ev-banyo",
+   "kind": "uncommon",
+   "input": "Tartı",
+   "pass": true,
+   "got": "ok exact → Elektronik tartı",
+   "tier": 4
+  },
+  {
+   "questionId": "ev-banyo",
+   "kind": "creative",
+   "input": "Ördek",
+   "pass": true,
+   "got": "ok exact → Oyuncak ördek",
+   "tier": 6
+  },
+  {
+   "questionId": "ev-banyo",
+   "kind": "creative",
+   "input": "Radyo",
+   "pass": true,
+   "got": "ok exact → Radyo",
+   "tier": 5
+  },
+  {
+   "questionId": "ev-banyo",
+   "kind": "invalid",
+   "input": "Tencere",
+   "pass": true,
+   "got": "known-elsewhere (Tencere)",
+   "tier": null
+  },
+  {
+   "questionId": "ev-banyo",
+   "kind": "invalid",
+   "input": "Yastık",
+   "pass": true,
+   "got": "known-elsewhere (Yastık)",
+   "tier": null
+  },
+  {
+   "questionId": "ev-banyo",
+   "kind": "invalid",
+   "input": "Televizyon",
+   "pass": true,
+   "got": "known-elsewhere (Televizyon)",
+   "tier": null
+  },
+  {
+   "questionId": "ev-banyo",
+   "kind": "ambiguous",
+   "input": "Diş",
+   "pass": true,
+   "got": "hint",
+   "tier": null
+  },
+  {
+   "questionId": "ev-banyo",
+   "kind": "ambiguous",
+   "input": "Makine",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "ev-elektrik",
+   "kind": "obvious",
+   "input": "Mum",
+   "pass": true,
+   "got": "ok exact → Mum",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-elektrik",
+   "kind": "obvious",
+   "input": "El feneri",
+   "pass": true,
+   "got": "ok exact → El feneri",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-elektrik",
+   "kind": "obvious",
+   "input": "Çakmak",
+   "pass": true,
+   "got": "ok exact → Çakmak",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-elektrik",
+   "kind": "uncommon",
+   "input": "Gaz lambası",
+   "pass": true,
+   "got": "ok exact → Gaz lambası",
+   "tier": 3
+  },
+  {
+   "questionId": "ev-elektrik",
+   "kind": "uncommon",
+   "input": "Powerbank",
+   "pass": true,
+   "got": "ok exact → Powerbank",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-elektrik",
+   "kind": "uncommon",
+   "input": "Kibrit",
+   "pass": true,
+   "got": "ok exact → Kibrit",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-elektrik",
+   "kind": "creative",
+   "input": "Jeneratör",
+   "pass": true,
+   "got": "ok exact → Jeneratör",
+   "tier": 2
+  },
+  {
+   "questionId": "ev-elektrik",
+   "kind": "creative",
+   "input": "Masa oyunu",
+   "pass": true,
+   "got": "ok exact → Kutu oyunu",
+   "tier": 3
+  },
+  {
+   "questionId": "ev-elektrik",
+   "kind": "invalid",
+   "input": "Elektrikli süpürge",
+   "pass": true,
+   "got": "known-elsewhere (Elektrikli süpürge)",
+   "tier": null
+  },
+  {
+   "questionId": "ev-elektrik",
+   "kind": "invalid",
+   "input": "Mikrodalga",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "ev-elektrik",
+   "kind": "invalid",
+   "input": "Saç kurutma makinesi",
+   "pass": true,
+   "got": "known-elsewhere (Saç kurutma makinesi)",
+   "tier": null
+  },
+  {
+   "questionId": "ev-elektrik",
+   "kind": "ambiguous",
+   "input": "Lamba",
+   "pass": true,
+   "got": "hint",
+   "tier": null
+  },
+  {
+   "questionId": "ev-elektrik",
+   "kind": "ambiguous",
+   "input": "Fener",
+   "pass": false,
+   "got": "ok exact → El feneri",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-tasinma",
+   "kind": "obvious",
+   "input": "Şarj aleti",
+   "pass": true,
+   "got": "ok exact → Şarj aleti",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-tasinma",
+   "kind": "obvious",
+   "input": "Anahtar",
+   "pass": true,
+   "got": "ok exact → Anahtar",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-tasinma",
+   "kind": "obvious",
+   "input": "Perde",
+   "pass": true,
+   "got": "ok exact → Perde",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-tasinma",
+   "kind": "uncommon",
+   "input": "Ampul",
+   "pass": true,
+   "got": "ok exact → Ampul",
+   "tier": 3
+  },
+  {
+   "questionId": "ev-tasinma",
+   "kind": "uncommon",
+   "input": "Kumanda",
+   "pass": true,
+   "got": "ok exact → Uzaktan kumanda",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-tasinma",
+   "kind": "uncommon",
+   "input": "Paspas",
+   "pass": true,
+   "got": "ok exact → Paspas",
+   "tier": 3
+  },
+  {
+   "questionId": "ev-tasinma",
+   "kind": "creative",
+   "input": "Kedi maması",
+   "pass": true,
+   "got": "ok exact → Kedi maması",
+   "tier": 5
+  },
+  {
+   "questionId": "ev-tasinma",
+   "kind": "creative",
+   "input": "Buzdolabı mıknatısı",
+   "pass": true,
+   "got": "ok exact → Buzdolabı magneti",
+   "tier": 3
+  },
+  {
+   "questionId": "ev-tasinma",
+   "kind": "invalid",
+   "input": "Ev",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "ev-tasinma",
+   "kind": "invalid",
+   "input": "Komşu",
+   "pass": true,
+   "got": "known-elsewhere (Komşu)",
+   "tier": null
+  },
+  {
+   "questionId": "ev-tasinma",
+   "kind": "invalid",
+   "input": "Bina",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "ev-tasinma",
+   "kind": "ambiguous",
+   "input": "Kablo",
+   "pass": true,
+   "got": "known-elsewhere (Kablo)",
+   "tier": null
+  },
+  {
+   "questionId": "ev-tasinma",
+   "kind": "ambiguous",
+   "input": "Şarj",
+   "pass": true,
+   "got": "hint",
+   "tier": null
+  },
+  {
+   "questionId": "ev-cekmece",
+   "kind": "obvious",
+   "input": "Çatal",
+   "pass": true,
+   "got": "ok exact → Çatal",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-cekmece",
+   "kind": "obvious",
+   "input": "Kaşık",
+   "pass": true,
+   "got": "ok exact → Kaşık",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-cekmece",
+   "kind": "obvious",
+   "input": "Bıçak",
+   "pass": true,
+   "got": "ok exact → Bıçak",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-cekmece",
+   "kind": "uncommon",
+   "input": "Rende",
+   "pass": true,
+   "got": "ok exact → Rende",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-cekmece",
+   "kind": "uncommon",
+   "input": "Kevgir",
+   "pass": true,
+   "got": "ok exact → Kevgir",
+   "tier": 3
+  },
+  {
+   "questionId": "ev-cekmece",
+   "kind": "uncommon",
+   "input": "Kürdan",
+   "pass": true,
+   "got": "ok exact → Kürdan",
+   "tier": 4
+  },
+  {
+   "questionId": "ev-cekmece",
+   "kind": "creative",
+   "input": "Lastik",
+   "pass": true,
+   "got": "ok exact → Lastik",
+   "tier": 3
+  },
+  {
+   "questionId": "ev-cekmece",
+   "kind": "creative",
+   "input": "Doğum günü mumu",
+   "pass": true,
+   "got": "ok exact → Doğum günü mumu",
+   "tier": 3
+  },
+  {
+   "questionId": "ev-cekmece",
+   "kind": "invalid",
+   "input": "Buzdolabı",
+   "pass": true,
+   "got": "hint",
+   "tier": null
+  },
+  {
+   "questionId": "ev-cekmece",
+   "kind": "invalid",
+   "input": "Tencere",
+   "pass": true,
+   "got": "known-elsewhere (Tencere)",
+   "tier": null
+  },
+  {
+   "questionId": "ev-cekmece",
+   "kind": "invalid",
+   "input": "Halı",
+   "pass": true,
+   "got": "known-elsewhere (Halı)",
+   "tier": null
+  },
+  {
+   "questionId": "ev-cekmece",
+   "kind": "ambiguous",
+   "input": "Kaşığı",
+   "pass": true,
+   "got": "hint",
+   "tier": null
+  },
+  {
+   "questionId": "ev-cekmece",
+   "kind": "ambiguous",
+   "input": "Açacağı",
+   "pass": true,
+   "got": "hint",
+   "tier": null
+  },
+  {
+   "questionId": "ev-temizlik",
+   "kind": "obvious",
+   "input": "Süpürge",
+   "pass": true,
+   "got": "ok exact → Elektrikli süpürge",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-temizlik",
+   "kind": "obvious",
+   "input": "Paspas",
+   "pass": true,
+   "got": "ok exact → Paspas",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-temizlik",
+   "kind": "obvious",
+   "input": "Deterjan",
+   "pass": true,
+   "got": "ok exact → Deterjan",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-temizlik",
+   "kind": "uncommon",
+   "input": "Faraş",
+   "pass": true,
+   "got": "ok exact → Faraş",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-temizlik",
+   "kind": "uncommon",
+   "input": "Çamaşır suyu",
+   "pass": true,
+   "got": "ok exact → Çamaşır suyu",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-temizlik",
+   "kind": "uncommon",
+   "input": "Sünger",
+   "pass": true,
+   "got": "ok exact → Bulaşık süngeri",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-temizlik",
+   "kind": "creative",
+   "input": "Sirke",
+   "pass": true,
+   "got": "ok exact → Sirke",
+   "tier": 3
+  },
+  {
+   "questionId": "ev-temizlik",
+   "kind": "creative",
+   "input": "Gazete",
+   "pass": true,
+   "got": "ok exact → Gazete",
+   "tier": 4
+  },
+  {
+   "questionId": "ev-temizlik",
+   "kind": "invalid",
+   "input": "Pizza",
+   "pass": true,
+   "got": "known-elsewhere (Pizza)",
+   "tier": null
+  },
+  {
+   "questionId": "ev-temizlik",
+   "kind": "invalid",
+   "input": "Televizyon",
+   "pass": true,
+   "got": "known-elsewhere (Televizyon)",
+   "tier": null
+  },
+  {
+   "questionId": "ev-temizlik",
+   "kind": "invalid",
+   "input": "Kitap",
+   "pass": true,
+   "got": "known-elsewhere (Kitap)",
+   "tier": null
+  },
+  {
+   "questionId": "ev-temizlik",
+   "kind": "ambiguous",
+   "input": "Bezi",
+   "pass": true,
+   "got": "hint",
+   "tier": null
+  },
+  {
+   "questionId": "ev-temizlik",
+   "kind": "ambiguous",
+   "input": "Su",
+   "pass": true,
+   "got": "known-elsewhere (Su)",
+   "tier": null
+  },
+  {
+   "questionId": "ev-salon",
+   "kind": "obvious",
+   "input": "Koltuk",
+   "pass": true,
+   "got": "ok exact → Koltuk",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-salon",
+   "kind": "obvious",
+   "input": "Televizyon",
+   "pass": true,
+   "got": "ok exact → Televizyon",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-salon",
+   "kind": "obvious",
+   "input": "Halı",
+   "pass": true,
+   "got": "ok exact → Halı",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-salon",
+   "kind": "uncommon",
+   "input": "Sehpa",
+   "pass": true,
+   "got": "ok exact → Sehpa",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-salon",
+   "kind": "uncommon",
+   "input": "Avize",
+   "pass": true,
+   "got": "ok exact → Avize",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-salon",
+   "kind": "uncommon",
+   "input": "Vitrin",
+   "pass": true,
+   "got": "ok exact → Vitrin",
+   "tier": 3
+  },
+  {
+   "questionId": "ev-salon",
+   "kind": "creative",
+   "input": "Akvaryum",
+   "pass": true,
+   "got": "ok exact → Akvaryum",
+   "tier": 3
+  },
+  {
+   "questionId": "ev-salon",
+   "kind": "creative",
+   "input": "Piyano",
+   "pass": true,
+   "got": "ok exact → Piyano",
+   "tier": 3
+  },
+  {
+   "questionId": "ev-salon",
+   "kind": "invalid",
+   "input": "Klozet",
+   "pass": true,
+   "got": "known-elsewhere (Klozet)",
+   "tier": null
+  },
+  {
+   "questionId": "ev-salon",
+   "kind": "invalid",
+   "input": "Fırın",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "ev-salon",
+   "kind": "invalid",
+   "input": "Çamaşır makinesi",
+   "pass": true,
+   "got": "known-elsewhere (Çamaşır makinesi)",
+   "tier": null
+  },
+  {
+   "questionId": "ev-salon",
+   "kind": "ambiguous",
+   "input": "Masa",
+   "pass": true,
+   "got": "hint",
+   "tier": null
+  },
+  {
+   "questionId": "ev-salon",
+   "kind": "ambiguous",
+   "input": "Lamba",
+   "pass": false,
+   "got": "ok exact → Lamba",
+   "tier": 2
+  },
+  {
+   "questionId": "ev-camasir",
+   "kind": "obvious",
+   "input": "Tişört",
+   "pass": true,
+   "got": "ok exact → Tişört",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-camasir",
+   "kind": "obvious",
+   "input": "Çorap",
+   "pass": true,
+   "got": "ok exact → Çorap",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-camasir",
+   "kind": "obvious",
+   "input": "Havlu",
+   "pass": true,
+   "got": "ok exact → Havlu",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-camasir",
+   "kind": "uncommon",
+   "input": "Perde",
+   "pass": true,
+   "got": "ok exact → Perde",
+   "tier": 4
+  },
+  {
+   "questionId": "ev-camasir",
+   "kind": "uncommon",
+   "input": "Nevresim",
+   "pass": true,
+   "got": "ok exact → Nevresim",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-camasir",
+   "kind": "uncommon",
+   "input": "Spor ayakkabı",
+   "pass": true,
+   "got": "ok exact → Spor ayakkabı",
+   "tier": 3
+  },
+  {
+   "questionId": "ev-camasir",
+   "kind": "creative",
+   "input": "Peluş oyuncak",
+   "pass": true,
+   "got": "ok exact → Peluş oyuncak",
+   "tier": 4
+  },
+  {
+   "questionId": "ev-camasir",
+   "kind": "creative",
+   "input": "Paspas",
+   "pass": true,
+   "got": "ok exact → Paspas",
+   "tier": 3
+  },
+  {
+   "questionId": "ev-camasir",
+   "kind": "invalid",
+   "input": "Deri ceket",
+   "pass": true,
+   "got": "known-elsewhere (Deri ceket)",
+   "tier": null
+  },
+  {
+   "questionId": "ev-camasir",
+   "kind": "invalid",
+   "input": "Telefon",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "ev-camasir",
+   "kind": "invalid",
+   "input": "Kitap",
+   "pass": true,
+   "got": "known-elsewhere (Kitap)",
+   "tier": null
+  },
+  {
+   "questionId": "ev-camasir",
+   "kind": "ambiguous",
+   "input": "Takım",
+   "pass": true,
+   "got": "hint",
+   "tier": null
+  },
+  {
+   "questionId": "ev-camasir",
+   "kind": "ambiguous",
+   "input": "Örtü",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "ev-balkon",
+   "kind": "obvious",
+   "input": "Saksı",
+   "pass": true,
+   "got": "ok exact → Saksı",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-balkon",
+   "kind": "obvious",
+   "input": "Çamaşır askısı",
+   "pass": true,
+   "got": "ok exact → Kurutmalık",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-balkon",
+   "kind": "obvious",
+   "input": "Sandalye",
+   "pass": true,
+   "got": "ok exact → Sandalye",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-balkon",
+   "kind": "uncommon",
+   "input": "Mangal",
+   "pass": true,
+   "got": "ok exact → Mangal",
+   "tier": 3
+  },
+  {
+   "questionId": "ev-balkon",
+   "kind": "uncommon",
+   "input": "Hamak",
+   "pass": true,
+   "got": "ok exact → Hamak",
+   "tier": 3
+  },
+  {
+   "questionId": "ev-balkon",
+   "kind": "uncommon",
+   "input": "Tüp",
+   "pass": true,
+   "got": "ok exact → Tüp",
+   "tier": 3
+  },
+  {
+   "questionId": "ev-balkon",
+   "kind": "creative",
+   "input": "Kuş kafesi",
+   "pass": true,
+   "got": "ok exact → Kuş kafesi",
+   "tier": 3
+  },
+  {
+   "questionId": "ev-balkon",
+   "kind": "creative",
+   "input": "Bisiklet",
+   "pass": true,
+   "got": "ok exact → Bisiklet",
+   "tier": 3
+  },
+  {
+   "questionId": "ev-balkon",
+   "kind": "invalid",
+   "input": "Buzdolabı",
+   "pass": false,
+   "got": "ok exact → Buzdolabı",
+   "tier": 5,
+   "ruling": {
+    "ruling": "valid",
+    "by": "proje sahibi",
+    "date": "2026-12-20",
+    "passes": true
+   }
+  },
+  {
+   "questionId": "ev-balkon",
+   "kind": "invalid",
+   "input": "Yatak",
+   "pass": true,
+   "got": "known-elsewhere (Yatak)",
+   "tier": null
+  },
+  {
+   "questionId": "ev-balkon",
+   "kind": "invalid",
+   "input": "Klozet",
+   "pass": true,
+   "got": "known-elsewhere (Klozet)",
+   "tier": null
+  },
+  {
+   "questionId": "ev-balkon",
+   "kind": "ambiguous",
+   "input": "Askı",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "ev-balkon",
+   "kind": "ambiguous",
+   "input": "Masa",
+   "pass": false,
+   "got": "ok exact → Masa",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-gardirop",
+   "kind": "obvious",
+   "input": "Gömlek",
+   "pass": true,
+   "got": "ok exact → Gömlek",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-gardirop",
+   "kind": "obvious",
+   "input": "Elbise",
+   "pass": true,
+   "got": "ok exact → Elbise",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-gardirop",
+   "kind": "obvious",
+   "input": "Mont",
+   "pass": true,
+   "got": "ok exact → Mont",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-gardirop",
+   "kind": "uncommon",
+   "input": "Askı",
+   "pass": true,
+   "got": "ok exact → Elbise askısı",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-gardirop",
+   "kind": "uncommon",
+   "input": "Naftalin",
+   "pass": true,
+   "got": "ok exact → Güve kovucu",
+   "tier": 4
+  },
+  {
+   "questionId": "ev-gardirop",
+   "kind": "uncommon",
+   "input": "Kravat",
+   "pass": true,
+   "got": "ok exact → Kravat",
+   "tier": 3
+  },
+  {
+   "questionId": "ev-gardirop",
+   "kind": "creative",
+   "input": "Valiz",
+   "pass": true,
+   "got": "ok exact → Valiz",
+   "tier": 3
+  },
+  {
+   "questionId": "ev-gardirop",
+   "kind": "creative",
+   "input": "Gelinlik",
+   "pass": true,
+   "got": "ok exact → Gelinlik",
+   "tier": 4
+  },
+  {
+   "questionId": "ev-gardirop",
+   "kind": "invalid",
+   "input": "Tencere",
+   "pass": true,
+   "got": "known-elsewhere (Tencere)",
+   "tier": null
+  },
+  {
+   "questionId": "ev-gardirop",
+   "kind": "invalid",
+   "input": "Buzdolabı",
+   "pass": true,
+   "got": "known-elsewhere (Buzdolabı)",
+   "tier": null
+  },
+  {
+   "questionId": "ev-gardirop",
+   "kind": "invalid",
+   "input": "Klozet",
+   "pass": true,
+   "got": "known-elsewhere (Klozet)",
+   "tier": null
+  },
+  {
+   "questionId": "ev-gardirop",
+   "kind": "ambiguous",
+   "input": "Takım",
+   "pass": true,
+   "got": "hint",
+   "tier": null
+  },
+  {
+   "questionId": "ev-gardirop",
+   "kind": "ambiguous",
+   "input": "Kutusu",
+   "pass": true,
+   "got": "hint",
+   "tier": null
+  },
+  {
+   "questionId": "ev-hasta",
+   "kind": "obvious",
+   "input": "İlaç",
+   "pass": true,
+   "got": "ok exact → İlaç",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-hasta",
+   "kind": "obvious",
+   "input": "Termometre",
+   "pass": true,
+   "got": "ok exact → Termometre",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-hasta",
+   "kind": "obvious",
+   "input": "Çorba",
+   "pass": true,
+   "got": "ok exact → Çorba",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-hasta",
+   "kind": "uncommon",
+   "input": "Ihlamur",
+   "pass": true,
+   "got": "ok exact → Ihlamur",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-hasta",
+   "kind": "uncommon",
+   "input": "Nane limon",
+   "pass": true,
+   "got": "ok exact → Nane limon",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-hasta",
+   "kind": "uncommon",
+   "input": "Burun spreyi",
+   "pass": true,
+   "got": "ok exact → Burun spreyi",
+   "tier": 4
+  },
+  {
+   "questionId": "ev-hasta",
+   "kind": "creative",
+   "input": "Battaniye",
+   "pass": true,
+   "got": "ok exact → Battaniye",
+   "tier": 2
+  },
+  {
+   "questionId": "ev-hasta",
+   "kind": "creative",
+   "input": "Dizi",
+   "pass": true,
+   "got": "ok exact → Dizi izlemek",
+   "tier": 4
+  },
+  {
+   "questionId": "ev-hasta",
+   "kind": "invalid",
+   "input": "Halter",
+   "pass": true,
+   "got": "known-elsewhere (Halter)",
+   "tier": null
+  },
+  {
+   "questionId": "ev-hasta",
+   "kind": "invalid",
+   "input": "Çekiç",
+   "pass": true,
+   "got": "known-elsewhere (Çekiç)",
+   "tier": null
+  },
+  {
+   "questionId": "ev-hasta",
+   "kind": "invalid",
+   "input": "Bisiklet",
+   "pass": true,
+   "got": "known-elsewhere (Bisiklet)",
+   "tier": null
+  },
+  {
+   "questionId": "ev-hasta",
+   "kind": "ambiguous",
+   "input": "Çay",
+   "pass": true,
+   "got": "known-elsewhere (Çay)",
+   "tier": null
+  },
+  {
+   "questionId": "ev-hasta",
+   "kind": "ambiguous",
+   "input": "Şurup",
+   "pass": false,
+   "got": "ok exact → Şurup",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-tamir",
+   "kind": "obvious",
+   "input": "Tornavida",
+   "pass": true,
+   "got": "ok exact → Tornavida",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-tamir",
+   "kind": "obvious",
+   "input": "Çekiç",
+   "pass": true,
+   "got": "ok exact → Çekiç",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-tamir",
+   "kind": "obvious",
+   "input": "Pense",
+   "pass": true,
+   "got": "ok exact → Pense",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-tamir",
+   "kind": "uncommon",
+   "input": "Silikon",
+   "pass": true,
+   "got": "ok exact → Silikon",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-tamir",
+   "kind": "uncommon",
+   "input": "Matkap",
+   "pass": true,
+   "got": "ok exact → Matkap",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-tamir",
+   "kind": "uncommon",
+   "input": "İzole bant",
+   "pass": true,
+   "got": "ok exact → İzole bant",
+   "tier": 3
+  },
+  {
+   "questionId": "ev-tamir",
+   "kind": "creative",
+   "input": "Ataç",
+   "pass": true,
+   "got": "ok exact → Ataş",
+   "tier": 4
+  },
+  {
+   "questionId": "ev-tamir",
+   "kind": "creative",
+   "input": "Diş ipi",
+   "pass": true,
+   "got": "ok exact → Diş ipi",
+   "tier": 5
+  },
+  {
+   "questionId": "ev-tamir",
+   "kind": "invalid",
+   "input": "Yastık",
+   "pass": true,
+   "got": "known-elsewhere (Yastık)",
+   "tier": null
+  },
+  {
+   "questionId": "ev-tamir",
+   "kind": "invalid",
+   "input": "Çorba",
+   "pass": true,
+   "got": "known-elsewhere (Çorba)",
+   "tier": null
+  },
+  {
+   "questionId": "ev-tamir",
+   "kind": "invalid",
+   "input": "Kitap",
+   "pass": true,
+   "got": "known-elsewhere (Kitap)",
+   "tier": null
+  },
+  {
+   "questionId": "ev-tamir",
+   "kind": "ambiguous",
+   "input": "Bant",
+   "pass": false,
+   "got": "ok exact → Bant",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-tamir",
+   "kind": "ambiguous",
+   "input": "Anahtar",
+   "pass": true,
+   "got": "hint",
+   "tier": null
+  },
+  {
+   "questionId": "ev-cikarken",
+   "kind": "obvious",
+   "input": "Anahtar",
+   "pass": true,
+   "got": "ok exact → Anahtar",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-cikarken",
+   "kind": "obvious",
+   "input": "Telefon",
+   "pass": true,
+   "got": "ok exact → Cep telefonu",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-cikarken",
+   "kind": "obvious",
+   "input": "Cüzdan",
+   "pass": true,
+   "got": "ok exact → Cüzdan",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-cikarken",
+   "kind": "uncommon",
+   "input": "Kulaklık",
+   "pass": true,
+   "got": "ok exact → Kulaklık",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-cikarken",
+   "kind": "uncommon",
+   "input": "Şemsiye",
+   "pass": true,
+   "got": "ok exact → Şemsiye",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-cikarken",
+   "kind": "uncommon",
+   "input": "Maske",
+   "pass": true,
+   "got": "ok exact → Maske",
+   "tier": 1
+  },
+  {
+   "questionId": "ev-cikarken",
+   "kind": "creative",
+   "input": "Islak mendil",
+   "pass": true,
+   "got": "ok exact → Islak mendil",
+   "tier": 3
+  },
+  {
+   "questionId": "ev-cikarken",
+   "kind": "creative",
+   "input": "Powerbank",
+   "pass": true,
+   "got": "ok exact → Powerbank",
+   "tier": 3
+  },
+  {
+   "questionId": "ev-cikarken",
+   "kind": "invalid",
+   "input": "Buzdolabı",
+   "pass": true,
+   "got": "known-elsewhere (Buzdolabı)",
+   "tier": null
+  },
+  {
+   "questionId": "ev-cikarken",
+   "kind": "invalid",
+   "input": "Yatak",
+   "pass": true,
+   "got": "known-elsewhere (Yatak)",
+   "tier": null
+  },
+  {
+   "questionId": "ev-cikarken",
+   "kind": "invalid",
+   "input": "Kanepe",
+   "pass": true,
+   "got": "known-elsewhere (Kanepe)",
+   "tier": null
+  },
+  {
+   "questionId": "ev-cikarken",
+   "kind": "ambiguous",
+   "input": "Kart",
+   "pass": true,
+   "got": "hint",
+   "tier": null
+  },
+  {
+   "questionId": "ev-cikarken",
+   "kind": "ambiguous",
+   "input": "Gözlük",
+   "pass": false,
+   "got": "ok exact → Gözlük",
+   "tier": 3
+  },
+  {
+   "questionId": "mekan-koy",
+   "kind": "obvious",
+   "input": "İnek",
+   "pass": true,
+   "got": "ok exact → İnek",
+   "tier": 1
+  },
+  {
+   "questionId": "mekan-koy",
+   "kind": "obvious",
+   "input": "Traktör",
+   "pass": true,
+   "got": "ok exact → Traktör",
+   "tier": 1
+  },
+  {
+   "questionId": "mekan-koy",
+   "kind": "obvious",
+   "input": "Tavuk",
+   "pass": true,
+   "got": "ok exact → Tavuk",
+   "tier": 1
+  },
+  {
+   "questionId": "mekan-koy",
+   "kind": "uncommon",
+   "input": "Kerpiç ev",
+   "pass": true,
+   "got": "ok exact → Köy evi",
+   "tier": 3
+  },
+  {
+   "questionId": "mekan-koy",
+   "kind": "uncommon",
+   "input": "Çeşme",
+   "pass": true,
+   "got": "ok exact → Çeşme",
+   "tier": 3
+  },
+  {
+   "questionId": "mekan-koy",
+   "kind": "uncommon",
+   "input": "Muhtar",
+   "pass": true,
+   "got": "ok exact → Muhtar",
+   "tier": 1
+  },
+  {
+   "questionId": "mekan-koy",
+   "kind": "creative",
+   "input": "Leylek",
+   "pass": true,
+   "got": "ok exact → Leylek",
+   "tier": 5
+  },
+  {
+   "questionId": "mekan-koy",
+   "kind": "creative",
+   "input": "Köy kahvesi",
+   "pass": true,
+   "got": "ok exact → Köy kahvesi",
+   "tier": 3
+  },
+  {
+   "questionId": "mekan-koy",
+   "kind": "invalid",
+   "input": "Metro",
+   "pass": true,
+   "got": "known-elsewhere (Metro)",
+   "tier": null
+  },
+  {
+   "questionId": "mekan-koy",
+   "kind": "invalid",
+   "input": "Gökdelen",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "mekan-koy",
+   "kind": "invalid",
+   "input": "Yürüyen merdiven",
+   "pass": true,
+   "got": "known-elsewhere (Yürüyen merdiven)",
+   "tier": null
+  },
+  {
+   "questionId": "mekan-koy",
+   "kind": "ambiguous",
+   "input": "Ev",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "mekan-koy",
+   "kind": "ambiguous",
+   "input": "Hayvan",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "mekan-avm",
+   "kind": "obvious",
+   "input": "Mağaza",
+   "pass": true,
+   "got": "ok exact → Mağaza",
+   "tier": 1
+  },
+  {
+   "questionId": "mekan-avm",
+   "kind": "obvious",
+   "input": "Sinema",
+   "pass": true,
+   "got": "ok exact → Sinema",
+   "tier": 1
+  },
+  {
+   "questionId": "mekan-avm",
+   "kind": "obvious",
+   "input": "Yürüyen merdiven",
+   "pass": true,
+   "got": "ok exact → Yürüyen merdiven",
+   "tier": 1
+  },
+  {
+   "questionId": "mekan-avm",
+   "kind": "uncommon",
+   "input": "Yemek katı",
+   "pass": true,
+   "got": "ok exact → Yemek katı",
+   "tier": 1
+  },
+  {
+   "questionId": "mekan-avm",
+   "kind": "uncommon",
+   "input": "Otopark",
+   "pass": true,
+   "got": "ok exact → Otopark",
+   "tier": 1
+  },
+  {
+   "questionId": "mekan-avm",
+   "kind": "uncommon",
+   "input": "Asansör",
+   "pass": true,
+   "got": "ok exact → Asansör",
+   "tier": 1
+  },
+  {
+   "questionId": "mekan-avm",
+   "kind": "creative",
+   "input": "Güvenlik görevlisi",
+   "pass": true,
+   "got": "ok exact → Güvenlik görevlisi",
+   "tier": 3
+  },
+  {
+   "questionId": "mekan-avm",
+   "kind": "creative",
+   "input": "Oyun alanı",
+   "pass": true,
+   "got": "ok exact → Oyun alanı",
+   "tier": 1
+  },
+  {
+   "questionId": "mekan-avm",
+   "kind": "invalid",
+   "input": "İnek",
+   "pass": true,
+   "got": "known-elsewhere (İnek)",
+   "tier": null
+  },
+  {
+   "questionId": "mekan-avm",
+   "kind": "invalid",
+   "input": "Traktör",
+   "pass": true,
+   "got": "known-elsewhere (Traktör)",
+   "tier": null
+  },
+  {
+   "questionId": "mekan-avm",
+   "kind": "invalid",
+   "input": "Tarla",
+   "pass": true,
+   "got": "known-elsewhere (Tarla)",
+   "tier": null
+  },
+  {
+   "questionId": "mekan-avm",
+   "kind": "ambiguous",
+   "input": "Merdiven",
+   "pass": false,
+   "got": "ok exact → Merdiven",
+   "tier": 4
+  },
+  {
+   "questionId": "mekan-avm",
+   "kind": "ambiguous",
+   "input": "Kat",
+   "pass": false,
+   "got": "ok exact → Kat",
+   "tier": 3
+  },
+  {
+   "questionId": "mekan-torpido",
+   "kind": "obvious",
+   "input": "Ruhsat",
+   "pass": true,
+   "got": "ok exact → Ruhsat",
+   "tier": 1
+  },
+  {
+   "questionId": "mekan-torpido",
+   "kind": "obvious",
+   "input": "Güneş gözlüğü",
+   "pass": true,
+   "got": "ok exact → Güneş gözlüğü",
+   "tier": 1
+  },
+  {
+   "questionId": "mekan-torpido",
+   "kind": "obvious",
+   "input": "Peçete",
+   "pass": true,
+   "got": "ok exact → Peçete",
+   "tier": 1
+  },
+  {
+   "questionId": "mekan-torpido",
+   "kind": "uncommon",
+   "input": "Sigorta poliçesi",
+   "pass": true,
+   "got": "ok exact → Trafik sigortası poliçesi",
+   "tier": 1
+  },
+  {
+   "questionId": "mekan-torpido",
+   "kind": "uncommon",
+   "input": "Lastik basınç ölçer",
+   "pass": true,
+   "got": "ok exact → Lastik basınç ölçer",
+   "tier": 5
+  },
+  {
+   "questionId": "mekan-torpido",
+   "kind": "uncommon",
+   "input": "Para",
+   "pass": true,
+   "got": "ok exact → Para",
+   "tier": 3
+  },
+  {
+   "questionId": "mekan-torpido",
+   "kind": "creative",
+   "input": "Sakız",
+   "pass": true,
+   "got": "ok exact → Sakız",
+   "tier": 3
+  },
+  {
+   "questionId": "mekan-torpido",
+   "kind": "creative",
+   "input": "Şarj kablosu",
+   "pass": true,
+   "got": "ok exact → Şarj kablosu",
+   "tier": 3
+  },
+  {
+   "questionId": "mekan-torpido",
+   "kind": "invalid",
+   "input": "Yedek lastik",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "mekan-torpido",
+   "kind": "invalid",
+   "input": "Buzdolabı",
+   "pass": true,
+   "got": "known-elsewhere (Buzdolabı)",
+   "tier": null
+  },
+  {
+   "questionId": "mekan-torpido",
+   "kind": "invalid",
+   "input": "Televizyon",
+   "pass": true,
+   "got": "known-elsewhere (Televizyon)",
+   "tier": null
+  },
+  {
+   "questionId": "mekan-torpido",
+   "kind": "ambiguous",
+   "input": "Kart",
+   "pass": true,
+   "got": "hint",
+   "tier": null
+  },
+  {
+   "questionId": "mekan-torpido",
+   "kind": "ambiguous",
+   "input": "Kablo",
+   "pass": true,
+   "got": "known-elsewhere (Kablo)",
+   "tier": null
+  },
+  {
+   "questionId": "mekan-otel",
+   "kind": "obvious",
+   "input": "Yatak",
+   "pass": true,
+   "got": "ok exact → Yatak",
+   "tier": 1
+  },
+  {
+   "questionId": "mekan-otel",
+   "kind": "obvious",
+   "input": "Havlu",
+   "pass": true,
+   "got": "ok exact → Havlu",
+   "tier": 1
+  },
+  {
+   "questionId": "mekan-otel",
+   "kind": "obvious",
+   "input": "Televizyon",
+   "pass": true,
+   "got": "ok exact → Televizyon",
+   "tier": 1
+  },
+  {
+   "questionId": "mekan-otel",
+   "kind": "uncommon",
+   "input": "Minibar",
+   "pass": true,
+   "got": "ok exact → Minibar",
+   "tier": 1
+  },
+  {
+   "questionId": "mekan-otel",
+   "kind": "uncommon",
+   "input": "Kasa",
+   "pass": true,
+   "got": "ok exact → Oda kasası",
+   "tier": 1
+  },
+  {
+   "questionId": "mekan-otel",
+   "kind": "uncommon",
+   "input": "Terlik",
+   "pass": true,
+   "got": "ok exact → Terlik",
+   "tier": 3
+  },
+  {
+   "questionId": "mekan-otel",
+   "kind": "creative",
+   "input": "İncil",
+   "pass": true,
+   "got": "ok exact → İncil",
+   "tier": 5
+  },
+  {
+   "questionId": "mekan-otel",
+   "kind": "creative",
+   "input": "Rahatsız etmeyin kartı",
+   "pass": true,
+   "got": "ok exact → Rahatsız etmeyin kartı",
+   "tier": 3
+  },
+  {
+   "questionId": "mekan-otel",
+   "kind": "invalid",
+   "input": "Traktör",
+   "pass": true,
+   "got": "known-elsewhere (Traktör)",
+   "tier": null
+  },
+  {
+   "questionId": "mekan-otel",
+   "kind": "invalid",
+   "input": "Çamaşır makinesi",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "mekan-otel",
+   "kind": "invalid",
+   "input": "Fırın",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "mekan-otel",
+   "kind": "ambiguous",
+   "input": "Kart",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "mekan-otel",
+   "kind": "ambiguous",
+   "input": "Makine",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "mekan-ogrenci-canta",
+   "kind": "obvious",
+   "input": "Kalem",
+   "pass": true,
+   "got": "ok exact → Kalem",
+   "tier": 1
+  },
+  {
+   "questionId": "mekan-ogrenci-canta",
+   "kind": "obvious",
+   "input": "Defter",
+   "pass": true,
+   "got": "ok exact → Defter",
+   "tier": 1
+  },
+  {
+   "questionId": "mekan-ogrenci-canta",
+   "kind": "obvious",
+   "input": "Kitap",
+   "pass": true,
+   "got": "ok exact → Kitap",
+   "tier": 1
+  },
+  {
+   "questionId": "mekan-ogrenci-canta",
+   "kind": "uncommon",
+   "input": "Cetvel",
+   "pass": true,
+   "got": "ok exact → Cetvel",
+   "tier": 1
+  },
+  {
+   "questionId": "mekan-ogrenci-canta",
+   "kind": "uncommon",
+   "input": "Pergel",
+   "pass": true,
+   "got": "ok exact → Pergel",
+   "tier": 5
+  },
+  {
+   "questionId": "mekan-ogrenci-canta",
+   "kind": "uncommon",
+   "input": "Suluk",
+   "pass": true,
+   "got": "ok exact → Matara",
+   "tier": 4
+  },
+  {
+   "questionId": "mekan-ogrenci-canta",
+   "kind": "creative",
+   "input": "Harçlık",
+   "pass": true,
+   "got": "ok exact → Harçlık",
+   "tier": 4
+  },
+  {
+   "questionId": "mekan-ogrenci-canta",
+   "kind": "creative",
+   "input": "Top",
+   "pass": true,
+   "got": "ok exact → Top",
+   "tier": 4
+  },
+  {
+   "questionId": "mekan-ogrenci-canta",
+   "kind": "invalid",
+   "input": "Buzdolabı",
+   "pass": true,
+   "got": "known-elsewhere (Buzdolabı)",
+   "tier": null
+  },
+  {
+   "questionId": "mekan-ogrenci-canta",
+   "kind": "invalid",
+   "input": "Yatak",
+   "pass": true,
+   "got": "known-elsewhere (Yatak)",
+   "tier": null
+  },
+  {
+   "questionId": "mekan-ogrenci-canta",
+   "kind": "invalid",
+   "input": "Traktör",
+   "pass": true,
+   "got": "known-elsewhere (Traktör)",
+   "tier": null
+  },
+  {
+   "questionId": "mekan-ogrenci-canta",
+   "kind": "ambiguous",
+   "input": "Kutusu",
+   "pass": true,
+   "got": "hint",
+   "tier": null
+  },
+  {
+   "questionId": "mekan-ogrenci-canta",
+   "kind": "ambiguous",
+   "input": "Boya",
+   "pass": true,
+   "got": "hint",
+   "tier": null
+  },
+  {
+   "questionId": "mekan-hastane",
+   "kind": "obvious",
+   "input": "Doktor",
+   "pass": true,
+   "got": "ok exact → Doktor",
+   "tier": 1
+  },
+  {
+   "questionId": "mekan-hastane",
+   "kind": "obvious",
+   "input": "Hemşire",
+   "pass": true,
+   "got": "ok exact → Hemşire",
+   "tier": 1
+  },
+  {
+   "questionId": "mekan-hastane",
+   "kind": "obvious",
+   "input": "Sedye",
+   "pass": true,
+   "got": "ok exact → Sedye",
+   "tier": 1
+  },
+  {
+   "questionId": "mekan-hastane",
+   "kind": "uncommon",
+   "input": "Serum",
+   "pass": true,
+   "got": "ok exact → Serum",
+   "tier": 1
+  },
+  {
+   "questionId": "mekan-hastane",
+   "kind": "uncommon",
+   "input": "Tekerlekli sandalye",
+   "pass": true,
+   "got": "ok exact → Tekerlekli sandalye",
+   "tier": 1
+  },
+  {
+   "questionId": "mekan-hastane",
+   "kind": "uncommon",
+   "input": "Röntgen",
+   "pass": true,
+   "got": "ok exact → Röntgen cihazı",
+   "tier": 3
+  },
+  {
+   "questionId": "mekan-hastane",
+   "kind": "creative",
+   "input": "Çiçek",
+   "pass": true,
+   "got": "ok exact → Çiçek",
+   "tier": 4
+  },
+  {
+   "questionId": "mekan-hastane",
+   "kind": "creative",
+   "input": "Kantin",
+   "pass": true,
+   "got": "ok exact → Hastane kantini",
+   "tier": 3
+  },
+  {
+   "questionId": "mekan-hastane",
+   "kind": "invalid",
+   "input": "Traktör",
+   "pass": true,
+   "got": "known-elsewhere (Traktör)",
+   "tier": null
+  },
+  {
+   "questionId": "mekan-hastane",
+   "kind": "invalid",
+   "input": "Gelinlik",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "mekan-hastane",
+   "kind": "invalid",
+   "input": "Halter",
+   "pass": true,
+   "got": "known-elsewhere (Halter)",
+   "tier": null
+  },
+  {
+   "questionId": "mekan-hastane",
+   "kind": "ambiguous",
+   "input": "Cihaz",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "mekan-hastane",
+   "kind": "ambiguous",
+   "input": "Oda",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "mekan-sinif",
+   "kind": "obvious",
+   "input": "Tahta",
+   "pass": true,
+   "got": "ok exact → Tahta",
+   "tier": 1
+  },
+  {
+   "questionId": "mekan-sinif",
+   "kind": "obvious",
+   "input": "Sıra",
+   "pass": true,
+   "got": "ok exact → Sıra",
+   "tier": 1
+  },
+  {
+   "questionId": "mekan-sinif",
+   "kind": "obvious",
+   "input": "Öğretmen",
+   "pass": true,
+   "got": "ok exact → Öğretmen",
+   "tier": 1
+  },
+  {
+   "questionId": "mekan-sinif",
+   "kind": "uncommon",
+   "input": "Harita",
+   "pass": true,
+   "got": "ok exact → Duvar haritası",
+   "tier": 3
+  },
+  {
+   "questionId": "mekan-sinif",
+   "kind": "uncommon",
+   "input": "Atatürk portresi",
+   "pass": true,
+   "got": "ok exact → Atatürk portresi",
+   "tier": 1
+  },
+  {
+   "questionId": "mekan-sinif",
+   "kind": "uncommon",
+   "input": "Tebeşir",
+   "pass": true,
+   "got": "ok exact → Tebeşir",
+   "tier": 1
+  },
+  {
+   "questionId": "mekan-sinif",
+   "kind": "creative",
+   "input": "Akıllı tahta",
+   "pass": true,
+   "got": "ok exact → Akıllı tahta",
+   "tier": 2
+  },
+  {
+   "questionId": "mekan-sinif",
+   "kind": "creative",
+   "input": "Saksı",
+   "pass": true,
+   "got": "ok exact → Saksı",
+   "tier": 4
+  },
+  {
+   "questionId": "mekan-sinif",
+   "kind": "invalid",
+   "input": "Buzdolabı",
+   "pass": true,
+   "got": "known-elsewhere (Buzdolabı)",
+   "tier": null
+  },
+  {
+   "questionId": "mekan-sinif",
+   "kind": "invalid",
+   "input": "Yatak",
+   "pass": true,
+   "got": "known-elsewhere (Yatak)",
+   "tier": null
+  },
+  {
+   "questionId": "mekan-sinif",
+   "kind": "invalid",
+   "input": "Klozet",
+   "pass": true,
+   "got": "known-elsewhere (Klozet)",
+   "tier": null
+  },
+  {
+   "questionId": "mekan-sinif",
+   "kind": "ambiguous",
+   "input": "Kalemi",
+   "pass": true,
+   "got": "hint",
+   "tier": null
+  },
+  {
+   "questionId": "mekan-sinif",
+   "kind": "ambiguous",
+   "input": "Masa",
+   "pass": false,
+   "got": "ok exact → Masa",
+   "tier": 4
+  },
+  {
+   "questionId": "mekan-park",
+   "kind": "obvious",
+   "input": "Bank",
+   "pass": true,
+   "got": "ok exact → Bank",
+   "tier": 1
+  },
+  {
+   "questionId": "mekan-park",
+   "kind": "obvious",
+   "input": "Salıncak",
+   "pass": true,
+   "got": "ok exact → Salıncak",
+   "tier": 1
+  },
+  {
+   "questionId": "mekan-park",
+   "kind": "obvious",
+   "input": "Ağaç",
+   "pass": true,
+   "got": "ok exact → Ağaç",
+   "tier": 1
+  },
+  {
+   "questionId": "mekan-park",
+   "kind": "uncommon",
+   "input": "Kaydırak",
+   "pass": true,
+   "got": "ok exact → Kaydırak",
+   "tier": 1
+  },
+  {
+   "questionId": "mekan-park",
+   "kind": "uncommon",
+   "input": "Çimen",
+   "pass": true,
+   "got": "ok exact → Çimenlik",
+   "tier": 1
+  },
+  {
+   "questionId": "mekan-park",
+   "kind": "uncommon",
+   "input": "Güvercin",
+   "pass": true,
+   "got": "ok exact → Güvercin",
+   "tier": 1
+  },
+  {
+   "questionId": "mekan-park",
+   "kind": "creative",
+   "input": "Simitçi",
+   "pass": true,
+   "got": "ok exact → Seyyar satıcı",
+   "tier": 3
+  },
+  {
+   "questionId": "mekan-park",
+   "kind": "creative",
+   "input": "Satranç masası",
+   "pass": true,
+   "got": "ok exact → Satranç masası",
+   "tier": 5
+  },
+  {
+   "questionId": "mekan-park",
+   "kind": "invalid",
+   "input": "Buzdolabı",
+   "pass": true,
+   "got": "known-elsewhere (Buzdolabı)",
+   "tier": null
+  },
+  {
+   "questionId": "mekan-park",
+   "kind": "invalid",
+   "input": "Yatak",
+   "pass": true,
+   "got": "known-elsewhere (Yatak)",
+   "tier": null
+  },
+  {
+   "questionId": "mekan-park",
+   "kind": "invalid",
+   "input": "Uçak",
+   "pass": true,
+   "got": "known-elsewhere (Uçak)",
+   "tier": null
+  },
+  {
+   "questionId": "mekan-park",
+   "kind": "ambiguous",
+   "input": "Oyun",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "mekan-park",
+   "kind": "ambiguous",
+   "input": "Alet",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "mekan-havalimani",
+   "kind": "obvious",
+   "input": "Uçak",
+   "pass": true,
+   "got": "ok exact → Uçak",
+   "tier": 1
+  },
+  {
+   "questionId": "mekan-havalimani",
+   "kind": "obvious",
+   "input": "Valiz",
+   "pass": true,
+   "got": "ok exact → Valiz",
+   "tier": 1
+  },
+  {
+   "questionId": "mekan-havalimani",
+   "kind": "obvious",
+   "input": "Pasaport",
+   "pass": true,
+   "got": "ok exact → Pasaport",
+   "tier": 1
+  },
+  {
+   "questionId": "mekan-havalimani",
+   "kind": "uncommon",
+   "input": "Bagaj bandı",
+   "pass": true,
+   "got": "ok exact → Bagaj bandı",
+   "tier": 1
+  },
+  {
+   "questionId": "mekan-havalimani",
+   "kind": "uncommon",
+   "input": "Gümrük",
+   "pass": true,
+   "got": "ok exact → Gümrük",
+   "tier": 3
+  },
+  {
+   "questionId": "mekan-havalimani",
+   "kind": "uncommon",
+   "input": "Duty free",
+   "pass": true,
+   "got": "ok exact → Duty free",
+   "tier": 1
+  },
+  {
+   "questionId": "mekan-havalimani",
+   "kind": "creative",
+   "input": "Bekleme salonu",
+   "pass": true,
+   "got": "ok exact → Bekleme salonu",
+   "tier": 3
+  },
+  {
+   "questionId": "mekan-havalimani",
+   "kind": "creative",
+   "input": "Kayıp eşya bürosu",
+   "pass": true,
+   "got": "ok exact → Kayıp eşya ofisi",
+   "tier": 5
+  },
+  {
+   "questionId": "mekan-havalimani",
+   "kind": "invalid",
+   "input": "Traktör",
+   "pass": true,
+   "got": "known-elsewhere (Traktör)",
+   "tier": null
+  },
+  {
+   "questionId": "mekan-havalimani",
+   "kind": "invalid",
+   "input": "Tarla",
+   "pass": true,
+   "got": "known-elsewhere (Tarla)",
+   "tier": null
+  },
+  {
+   "questionId": "mekan-havalimani",
+   "kind": "invalid",
+   "input": "Ahır",
+   "pass": true,
+   "got": "known-elsewhere (Ahır)",
+   "tier": null
+  },
+  {
+   "questionId": "mekan-havalimani",
+   "kind": "ambiguous",
+   "input": "Kart",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "mekan-havalimani",
+   "kind": "ambiguous",
+   "input": "Kapı",
+   "pass": true,
+   "got": "hint",
+   "tier": null
+  },
+  {
+   "questionId": "mekan-ofis",
+   "kind": "obvious",
+   "input": "Bilgisayar",
+   "pass": true,
+   "got": "ok exact → Bilgisayar",
+   "tier": 1
+  },
+  {
+   "questionId": "mekan-ofis",
+   "kind": "obvious",
+   "input": "Masa",
+   "pass": true,
+   "got": "ok exact → Masa",
+   "tier": 1
+  },
+  {
+   "questionId": "mekan-ofis",
+   "kind": "obvious",
+   "input": "Yazıcı",
+   "pass": true,
+   "got": "ok exact → Yazıcı",
+   "tier": 1
+  },
+  {
+   "questionId": "mekan-ofis",
+   "kind": "uncommon",
+   "input": "Zımba",
+   "pass": true,
+   "got": "ok exact → Zımba",
+   "tier": 3
+  },
+  {
+   "questionId": "mekan-ofis",
+   "kind": "uncommon",
+   "input": "Dosya dolabı",
+   "pass": true,
+   "got": "ok exact → Arşiv",
+   "tier": 3
+  },
+  {
+   "questionId": "mekan-ofis",
+   "kind": "uncommon",
+   "input": "Su sebili",
+   "pass": true,
+   "got": "ok exact → Su sebili",
+   "tier": 3
+  },
+  {
+   "questionId": "mekan-ofis",
+   "kind": "creative",
+   "input": "Saksı bitkisi",
+   "pass": true,
+   "got": "ok exact → Bitki",
+   "tier": 2
+  },
+  {
+   "questionId": "mekan-ofis",
+   "kind": "creative",
+   "input": "Doğum günü pastası",
+   "pass": true,
+   "got": "ok exact → Doğum günü pastası",
+   "tier": 5
+  },
+  {
+   "questionId": "mekan-ofis",
+   "kind": "invalid",
+   "input": "Traktör",
+   "pass": true,
+   "got": "known-elsewhere (Traktör)",
+   "tier": null
+  },
+  {
+   "questionId": "mekan-ofis",
+   "kind": "invalid",
+   "input": "Yatak",
+   "pass": true,
+   "got": "known-elsewhere (Yatak)",
+   "tier": null
+  },
+  {
+   "questionId": "mekan-ofis",
+   "kind": "invalid",
+   "input": "Mangal",
+   "pass": true,
+   "got": "known-elsewhere (Mangal)",
+   "tier": null
+  },
+  {
+   "questionId": "mekan-ofis",
+   "kind": "ambiguous",
+   "input": "Makine",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "mekan-ofis",
+   "kind": "ambiguous",
+   "input": "Dolap",
+   "pass": false,
+   "got": "ok exact → Dolap",
+   "tier": 2
+  },
+  {
+   "questionId": "mekan-pazar",
+   "kind": "obvious",
+   "input": "Domates",
+   "pass": true,
+   "got": "ok exact → Domates",
+   "tier": 1
+  },
+  {
+   "questionId": "mekan-pazar",
+   "kind": "obvious",
+   "input": "Salatalık",
+   "pass": true,
+   "got": "ok exact → Salatalık",
+   "tier": 1
+  },
+  {
+   "questionId": "mekan-pazar",
+   "kind": "obvious",
+   "input": "Biber",
+   "pass": true,
+   "got": "ok exact → Biber",
+   "tier": 1
+  },
+  {
+   "questionId": "mekan-pazar",
+   "kind": "uncommon",
+   "input": "Zeytin",
+   "pass": true,
+   "got": "ok exact → Zeytin",
+   "tier": 3
+  },
+  {
+   "questionId": "mekan-pazar",
+   "kind": "uncommon",
+   "input": "Çorap",
+   "pass": true,
+   "got": "ok exact → Çorap",
+   "tier": 3
+  },
+  {
+   "questionId": "mekan-pazar",
+   "kind": "uncommon",
+   "input": "Kuru fasulye",
+   "pass": true,
+   "got": "ok exact → Kuru fasulye",
+   "tier": 4
+  },
+  {
+   "questionId": "mekan-pazar",
+   "kind": "creative",
+   "input": "Terlik",
+   "pass": true,
+   "got": "ok exact → Terlik",
+   "tier": 3
+  },
+  {
+   "questionId": "mekan-pazar",
+   "kind": "creative",
+   "input": "Tencere",
+   "pass": true,
+   "got": "ok exact → Tencere",
+   "tier": 3
+  },
+  {
+   "questionId": "mekan-pazar",
+   "kind": "invalid",
+   "input": "Buzdolabı",
+   "pass": true,
+   "got": "known-elsewhere (Buzdolabı)",
+   "tier": null
+  },
+  {
+   "questionId": "mekan-pazar",
+   "kind": "invalid",
+   "input": "Araba",
+   "pass": true,
+   "got": "known-elsewhere (Araba)",
+   "tier": null
+  },
+  {
+   "questionId": "mekan-pazar",
+   "kind": "invalid",
+   "input": "Televizyon",
+   "pass": true,
+   "got": "known-elsewhere (Televizyon)",
+   "tier": null
+  },
+  {
+   "questionId": "mekan-pazar",
+   "kind": "ambiguous",
+   "input": "Biberi",
+   "pass": true,
+   "got": "ambiguous",
+   "tier": null
+  },
+  {
+   "questionId": "mekan-pazar",
+   "kind": "ambiguous",
+   "input": "Fasulye",
+   "pass": true,
+   "got": "hint",
+   "tier": null
+  },
+  {
+   "questionId": "mekan-spor-salonu",
+   "kind": "obvious",
+   "input": "Dambıl",
+   "pass": true,
+   "got": "ok exact → Dambıl",
+   "tier": 1
+  },
+  {
+   "questionId": "mekan-spor-salonu",
+   "kind": "obvious",
+   "input": "Koşu bandı",
+   "pass": true,
+   "got": "ok exact → Koşu bandı",
+   "tier": 1
+  },
+  {
+   "questionId": "mekan-spor-salonu",
+   "kind": "obvious",
+   "input": "Halter",
+   "pass": true,
+   "got": "ok exact → Halter",
+   "tier": 1
+  },
+  {
+   "questionId": "mekan-spor-salonu",
+   "kind": "uncommon",
+   "input": "Bench",
+   "pass": true,
+   "got": "ok exact → Bench",
+   "tier": 1
+  },
+  {
+   "questionId": "mekan-spor-salonu",
+   "kind": "uncommon",
+   "input": "Pilates topu",
+   "pass": true,
+   "got": "ok exact → Pilates topu",
+   "tier": 3
+  },
+  {
+   "questionId": "mekan-spor-salonu",
+   "kind": "uncommon",
+   "input": "Ayna",
+   "pass": true,
+   "got": "ok exact → Ayna",
+   "tier": 1
+  },
+  {
+   "questionId": "mekan-spor-salonu",
+   "kind": "creative",
+   "input": "Protein tozu",
+   "pass": true,
+   "got": "ok exact → Protein tozu",
+   "tier": 3
+  },
+  {
+   "questionId": "mekan-spor-salonu",
+   "kind": "creative",
+   "input": "Duş",
+   "pass": true,
+   "got": "ok exact → Duş",
+   "tier": 3
+  },
+  {
+   "questionId": "mekan-spor-salonu",
+   "kind": "invalid",
+   "input": "Buzdolabı",
+   "pass": true,
+   "got": "known-elsewhere (Buzdolabı)",
+   "tier": null
+  },
+  {
+   "questionId": "mekan-spor-salonu",
+   "kind": "invalid",
+   "input": "Traktör",
+   "pass": true,
+   "got": "known-elsewhere (Traktör)",
+   "tier": null
+  },
+  {
+   "questionId": "mekan-spor-salonu",
+   "kind": "invalid",
+   "input": "Tencere",
+   "pass": true,
+   "got": "known-elsewhere (Tencere)",
+   "tier": null
+  },
+  {
+   "questionId": "mekan-spor-salonu",
+   "kind": "ambiguous",
+   "input": "Bant",
+   "pass": true,
+   "got": "known-elsewhere (Bant)",
+   "tier": null
+  },
+  {
+   "questionId": "mekan-spor-salonu",
+   "kind": "ambiguous",
+   "input": "Top",
+   "pass": false,
+   "got": "ok exact → Top",
+   "tier": 4
+  },
+  {
+   "questionId": "nesne-kirmizi",
+   "kind": "obvious",
+   "input": "Domates",
+   "pass": true,
+   "got": "ok exact → Domates",
+   "tier": 1
+  },
+  {
+   "questionId": "nesne-kirmizi",
+   "kind": "obvious",
+   "input": "Çilek",
+   "pass": true,
+   "got": "ok exact → Çilek",
+   "tier": 1
+  },
+  {
+   "questionId": "nesne-kirmizi",
+   "kind": "obvious",
+   "input": "Kan",
+   "pass": true,
+   "got": "ok exact → Kan torbası",
+   "tier": 1
+  },
+  {
+   "questionId": "nesne-kirmizi",
+   "kind": "uncommon",
+   "input": "Uğur böceği",
+   "pass": true,
+   "got": "ok exact → Uğur böceği",
+   "tier": 3
+  },
+  {
+   "questionId": "nesne-kirmizi",
+   "kind": "uncommon",
+   "input": "Ruj",
+   "pass": true,
+   "got": "ok exact → Ruj",
+   "tier": 1
+  },
+  {
+   "questionId": "nesne-kirmizi",
+   "kind": "uncommon",
+   "input": "İtfaiye aracı",
+   "pass": true,
+   "got": "ok exact → İtfaiye aracı",
+   "tier": 1
+  },
+  {
+   "questionId": "nesne-kirmizi",
+   "kind": "creative",
+   "input": "Kırmızı halı",
+   "pass": true,
+   "got": "ok exact → Kırmızı halı",
+   "tier": 4
+  },
+  {
+   "questionId": "nesne-kirmizi",
+   "kind": "creative",
+   "input": "Mars",
+   "pass": true,
+   "got": "ok exact → Mars",
+   "tier": 5
+  },
+  {
+   "questionId": "nesne-kirmizi",
+   "kind": "invalid",
+   "input": "Muz",
+   "pass": true,
+   "got": "known-elsewhere (Muz)",
+   "tier": null
+  },
+  {
+   "questionId": "nesne-kirmizi",
+   "kind": "invalid",
+   "input": "Gökyüzü",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "nesne-kirmizi",
+   "kind": "invalid",
+   "input": "Çimen",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "nesne-kirmizi",
+   "kind": "ambiguous",
+   "input": "Araba",
+   "pass": true,
+   "got": "known-elsewhere (Araba)",
+   "tier": null
+  },
+  {
+   "questionId": "nesne-kirmizi",
+   "kind": "ambiguous",
+   "input": "Elma şekeri",
+   "pass": false,
+   "got": "ok exact → Elma şekeri",
+   "tier": 5
+  },
+  {
+   "questionId": "nesne-yuvarlak",
+   "kind": "obvious",
+   "input": "Top",
+   "pass": true,
+   "got": "ok exact → Top",
+   "tier": 1
+  },
+  {
+   "questionId": "nesne-yuvarlak",
+   "kind": "obvious",
+   "input": "Dünya",
+   "pass": true,
+   "got": "ok exact → Dünya küresi",
+   "tier": 1
+  },
+  {
+   "questionId": "nesne-yuvarlak",
+   "kind": "obvious",
+   "input": "Portakal",
+   "pass": true,
+   "got": "ok exact → Portakal",
+   "tier": 1
+  },
+  {
+   "questionId": "nesne-yuvarlak",
+   "kind": "uncommon",
+   "input": "Simit",
+   "pass": true,
+   "got": "ok exact → Simit",
+   "tier": 1
+  },
+  {
+   "questionId": "nesne-yuvarlak",
+   "kind": "uncommon",
+   "input": "Saat",
+   "pass": true,
+   "got": "ok exact → Kol saati",
+   "tier": 3
+  },
+  {
+   "questionId": "nesne-yuvarlak",
+   "kind": "uncommon",
+   "input": "Tabak",
+   "pass": true,
+   "got": "ok exact → Tabak",
+   "tier": 1
+  },
+  {
+   "questionId": "nesne-yuvarlak",
+   "kind": "creative",
+   "input": "Göz bebeği",
+   "pass": true,
+   "got": "ok exact → Göz",
+   "tier": 4
+  },
+  {
+   "questionId": "nesne-yuvarlak",
+   "kind": "creative",
+   "input": "Bilye",
+   "pass": true,
+   "got": "ok exact → Bilye",
+   "tier": 1
+  },
+  {
+   "questionId": "nesne-yuvarlak",
+   "kind": "invalid",
+   "input": "Kitap",
+   "pass": true,
+   "got": "known-elsewhere (Kitap)",
+   "tier": null
+  },
+  {
+   "questionId": "nesne-yuvarlak",
+   "kind": "invalid",
+   "input": "Cetvel",
+   "pass": true,
+   "got": "known-elsewhere (Cetvel)",
+   "tier": null
+  },
+  {
+   "questionId": "nesne-yuvarlak",
+   "kind": "invalid",
+   "input": "Masa",
+   "pass": false,
+   "got": "ok exact → Masa",
+   "tier": 5,
+   "ruling": {
+    "ruling": "valid",
+    "by": "proje sahibi",
+    "date": "2026-12-20",
+    "passes": true
+   }
+  },
+  {
+   "questionId": "nesne-yuvarlak",
+   "kind": "ambiguous",
+   "input": "Masa",
+   "pass": false,
+   "got": "ok exact → Masa",
+   "tier": 5
+  },
+  {
+   "questionId": "nesne-yuvarlak",
+   "kind": "ambiguous",
+   "input": "Pasta",
+   "pass": false,
+   "got": "ok exact → Pasta",
+   "tier": 2
+  },
+  {
+   "questionId": "nesne-tekerlekli",
+   "kind": "obvious",
+   "input": "Araba",
+   "pass": true,
+   "got": "ok exact → Araba",
+   "tier": 1
+  },
+  {
+   "questionId": "nesne-tekerlekli",
+   "kind": "obvious",
+   "input": "Bisiklet",
+   "pass": true,
+   "got": "ok exact → Bisiklet",
+   "tier": 1
+  },
+  {
+   "questionId": "nesne-tekerlekli",
+   "kind": "obvious",
+   "input": "Otobüs",
+   "pass": true,
+   "got": "ok exact → Otobüs",
+   "tier": 1
+  },
+  {
+   "questionId": "nesne-tekerlekli",
+   "kind": "uncommon",
+   "input": "Bebek arabası",
+   "pass": true,
+   "got": "ok exact → Bebek arabası",
+   "tier": 1
+  },
+  {
+   "questionId": "nesne-tekerlekli",
+   "kind": "uncommon",
+   "input": "Valiz",
+   "pass": true,
+   "got": "ok exact → Valiz",
+   "tier": 1
+  },
+  {
+   "questionId": "nesne-tekerlekli",
+   "kind": "uncommon",
+   "input": "Paten",
+   "pass": true,
+   "got": "ok exact → Paten",
+   "tier": 1
+  },
+  {
+   "questionId": "nesne-tekerlekli",
+   "kind": "creative",
+   "input": "Ofis sandalyesi",
+   "pass": true,
+   "got": "ok exact → Çalışma sandalyesi",
+   "tier": 3
+  },
+  {
+   "questionId": "nesne-tekerlekli",
+   "kind": "creative",
+   "input": "Hamster çarkı",
+   "pass": true,
+   "got": "ok exact → Hamster çarkı",
+   "tier": 6
+  },
+  {
+   "questionId": "nesne-tekerlekli",
+   "kind": "invalid",
+   "input": "Uçurtma",
+   "pass": true,
+   "got": "known-elsewhere (Uçurtma)",
+   "tier": null
+  },
+  {
+   "questionId": "nesne-tekerlekli",
+   "kind": "invalid",
+   "input": "Tekne",
+   "pass": true,
+   "got": "known-elsewhere (Tekne)",
+   "tier": null
+  },
+  {
+   "questionId": "nesne-tekerlekli",
+   "kind": "invalid",
+   "input": "Masa",
+   "pass": true,
+   "got": "known-elsewhere (Masa)",
+   "tier": null
+  },
+  {
+   "questionId": "nesne-tekerlekli",
+   "kind": "ambiguous",
+   "input": "Sandalye",
+   "pass": true,
+   "got": "hint",
+   "tier": null
+  },
+  {
+   "questionId": "nesne-tekerlekli",
+   "kind": "ambiguous",
+   "input": "Çanta",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "nesne-pilli",
+   "kind": "obvious",
+   "input": "Kumanda",
+   "pass": true,
+   "got": "ok exact → Uzaktan kumanda",
+   "tier": 1
+  },
+  {
+   "questionId": "nesne-pilli",
+   "kind": "obvious",
+   "input": "Saat",
+   "pass": true,
+   "got": "ok exact → Kol saati",
+   "tier": 1
+  },
+  {
+   "questionId": "nesne-pilli",
+   "kind": "obvious",
+   "input": "El feneri",
+   "pass": true,
+   "got": "ok exact → El feneri",
+   "tier": 1
+  },
+  {
+   "questionId": "nesne-pilli",
+   "kind": "uncommon",
+   "input": "Tartı",
+   "pass": true,
+   "got": "ok exact → Elektronik tartı",
+   "tier": 3
+  },
+  {
+   "questionId": "nesne-pilli",
+   "kind": "uncommon",
+   "input": "Oyuncak araba",
+   "pass": true,
+   "got": "ok exact → Kumandalı araba",
+   "tier": 1
+  },
+  {
+   "questionId": "nesne-pilli",
+   "kind": "uncommon",
+   "input": "Hesap makinesi",
+   "pass": true,
+   "got": "ok exact → Hesap makinesi",
+   "tier": 1
+  },
+  {
+   "questionId": "nesne-pilli",
+   "kind": "creative",
+   "input": "Duman dedektörü",
+   "pass": true,
+   "got": "ok exact → Duman dedektörü",
+   "tier": 3
+  },
+  {
+   "questionId": "nesne-pilli",
+   "kind": "creative",
+   "input": "Elektrikli diş fırçası",
+   "pass": true,
+   "got": "ok exact → Elektrikli diş fırçası",
+   "tier": 3
+  },
+  {
+   "questionId": "nesne-pilli",
+   "kind": "invalid",
+   "input": "Buzdolabı",
+   "pass": true,
+   "got": "known-elsewhere (Buzdolabı)",
+   "tier": null
+  },
+  {
+   "questionId": "nesne-pilli",
+   "kind": "invalid",
+   "input": "Mum",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "nesne-pilli",
+   "kind": "invalid",
+   "input": "Kitap",
+   "pass": true,
+   "got": "known-elsewhere (Kitap)",
+   "tier": null
+  },
+  {
+   "questionId": "nesne-pilli",
+   "kind": "ambiguous",
+   "input": "Telefon",
+   "pass": false,
+   "got": "ok exact → Cep telefonu",
+   "tier": 1
+  },
+  {
+   "questionId": "nesne-pilli",
+   "kind": "ambiguous",
+   "input": "Araba",
+   "pass": true,
+   "got": "hint",
+   "tier": null
+  },
+  {
+   "questionId": "nesne-fisli",
+   "kind": "obvious",
+   "input": "Buzdolabı",
+   "pass": true,
+   "got": "ok exact → Buzdolabı",
+   "tier": 1
+  },
+  {
+   "questionId": "nesne-fisli",
+   "kind": "obvious",
+   "input": "Televizyon",
+   "pass": true,
+   "got": "ok exact → Televizyon",
+   "tier": 1
+  },
+  {
+   "questionId": "nesne-fisli",
+   "kind": "obvious",
+   "input": "Ütü",
+   "pass": true,
+   "got": "ok exact → Ütü",
+   "tier": 1
+  },
+  {
+   "questionId": "nesne-fisli",
+   "kind": "uncommon",
+   "input": "Tost makinesi",
+   "pass": true,
+   "got": "ok exact → Tost makinesi",
+   "tier": 3
+  },
+  {
+   "questionId": "nesne-fisli",
+   "kind": "uncommon",
+   "input": "Saç düzleştirici",
+   "pass": true,
+   "got": "ok exact → Saç düzleştirici",
+   "tier": 3
+  },
+  {
+   "questionId": "nesne-fisli",
+   "kind": "uncommon",
+   "input": "Kettle",
+   "pass": true,
+   "got": "ok exact → Su ısıtıcısı",
+   "tier": 1
+  },
+  {
+   "questionId": "nesne-fisli",
+   "kind": "creative",
+   "input": "Akvaryum motoru",
+   "pass": true,
+   "got": "ok exact → Akvaryum",
+   "tier": 3
+  },
+  {
+   "questionId": "nesne-fisli",
+   "kind": "creative",
+   "input": "Elektrikli battaniye",
+   "pass": true,
+   "got": "ok exact → Elektrikli battaniye",
+   "tier": 3
+  },
+  {
+   "questionId": "nesne-fisli",
+   "kind": "invalid",
+   "input": "Mum",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "nesne-fisli",
+   "kind": "invalid",
+   "input": "Kitap",
+   "pass": true,
+   "got": "known-elsewhere (Kitap)",
+   "tier": null
+  },
+  {
+   "questionId": "nesne-fisli",
+   "kind": "invalid",
+   "input": "Bisiklet",
+   "pass": true,
+   "got": "hint",
+   "tier": null
+  },
+  {
+   "questionId": "nesne-fisli",
+   "kind": "ambiguous",
+   "input": "Makine",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "nesne-fisli",
+   "kind": "ambiguous",
+   "input": "Şarj",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "nesne-cam",
+   "kind": "obvious",
+   "input": "Bardak",
+   "pass": true,
+   "got": "ok exact → Bardak",
+   "tier": 1
+  },
+  {
+   "questionId": "nesne-cam",
+   "kind": "obvious",
+   "input": "Pencere",
+   "pass": true,
+   "got": "ok exact → Pencere",
+   "tier": 1
+  },
+  {
+   "questionId": "nesne-cam",
+   "kind": "obvious",
+   "input": "Ayna",
+   "pass": true,
+   "got": "ok exact → Ayna",
+   "tier": 1
+  },
+  {
+   "questionId": "nesne-cam",
+   "kind": "uncommon",
+   "input": "Kavanoz",
+   "pass": true,
+   "got": "ok exact → Kavanoz",
+   "tier": 1
+  },
+  {
+   "questionId": "nesne-cam",
+   "kind": "uncommon",
+   "input": "Şişe",
+   "pass": true,
+   "got": "ok exact → Cam şişe",
+   "tier": 2
+  },
+  {
+   "questionId": "nesne-cam",
+   "kind": "uncommon",
+   "input": "Akvaryum",
+   "pass": true,
+   "got": "ok exact → Akvaryum",
+   "tier": 3
+  },
+  {
+   "questionId": "nesne-cam",
+   "kind": "creative",
+   "input": "Gözlük camı",
+   "pass": true,
+   "got": "ok exact → Gözlük",
+   "tier": 1
+  },
+  {
+   "questionId": "nesne-cam",
+   "kind": "creative",
+   "input": "Kum saati",
+   "pass": true,
+   "got": "ok exact → Kum saati",
+   "tier": 3
+  },
+  {
+   "questionId": "nesne-cam",
+   "kind": "invalid",
+   "input": "Çorap",
+   "pass": true,
+   "got": "known-elsewhere (Çorap)",
+   "tier": null
+  },
+  {
+   "questionId": "nesne-cam",
+   "kind": "invalid",
+   "input": "Ekmek",
+   "pass": true,
+   "got": "known-elsewhere (Ekmek)",
+   "tier": null
+  },
+  {
+   "questionId": "nesne-cam",
+   "kind": "invalid",
+   "input": "Yastık",
+   "pass": true,
+   "got": "known-elsewhere (Yastık)",
+   "tier": null
+  },
+  {
+   "questionId": "nesne-cam",
+   "kind": "ambiguous",
+   "input": "Kapı",
+   "pass": true,
+   "got": "hint",
+   "tier": null
+  },
+  {
+   "questionId": "nesne-cam",
+   "kind": "ambiguous",
+   "input": "Masa",
+   "pass": true,
+   "got": "known-elsewhere (Masa)",
+   "tier": null
+  },
+  {
+   "questionId": "nesne-ahsap",
+   "kind": "obvious",
+   "input": "Masa",
+   "pass": true,
+   "got": "ok exact → Masa",
+   "tier": 1
+  },
+  {
+   "questionId": "nesne-ahsap",
+   "kind": "obvious",
+   "input": "Sandalye",
+   "pass": true,
+   "got": "ok exact → Sandalye",
+   "tier": 1
+  },
+  {
+   "questionId": "nesne-ahsap",
+   "kind": "obvious",
+   "input": "Kapı",
+   "pass": true,
+   "got": "ok exact → Kapı",
+   "tier": 1
+  },
+  {
+   "questionId": "nesne-ahsap",
+   "kind": "uncommon",
+   "input": "Oklava",
+   "pass": true,
+   "got": "ok exact → Oklava",
+   "tier": 1
+  },
+  {
+   "questionId": "nesne-ahsap",
+   "kind": "uncommon",
+   "input": "Kürdan",
+   "pass": true,
+   "got": "ok exact → Kürdan",
+   "tier": 4
+  },
+  {
+   "questionId": "nesne-ahsap",
+   "kind": "uncommon",
+   "input": "Kaşık",
+   "pass": true,
+   "got": "ok exact → Kaşık",
+   "tier": 3
+  },
+  {
+   "questionId": "nesne-ahsap",
+   "kind": "creative",
+   "input": "Keman",
+   "pass": true,
+   "got": "ok exact → Keman",
+   "tier": 3
+  },
+  {
+   "questionId": "nesne-ahsap",
+   "kind": "creative",
+   "input": "Satranç takımı",
+   "pass": true,
+   "got": "ok exact → Satranç takımı",
+   "tier": 5
+  },
+  {
+   "questionId": "nesne-ahsap",
+   "kind": "invalid",
+   "input": "Bardak",
+   "pass": true,
+   "got": "known-elsewhere (Bardak)",
+   "tier": null
+  },
+  {
+   "questionId": "nesne-ahsap",
+   "kind": "invalid",
+   "input": "Cetvel",
+   "pass": false,
+   "got": "ok exact → Cetvel",
+   "tier": 4,
+   "ruling": {
+    "ruling": "valid",
+    "by": "proje sahibi",
+    "date": "2026-12-20",
+    "passes": true
+   }
+  },
+  {
+   "questionId": "nesne-ahsap",
+   "kind": "invalid",
+   "input": "Ayna",
+   "pass": true,
+   "got": "known-elsewhere (Ayna)",
+   "tier": null
+  },
+  {
+   "questionId": "nesne-ahsap",
+   "kind": "ambiguous",
+   "input": "Kaşık",
+   "pass": false,
+   "got": "ok exact → Kaşık",
+   "tier": 3
+  },
+  {
+   "questionId": "nesne-ahsap",
+   "kind": "ambiguous",
+   "input": "Cetvel",
+   "pass": false,
+   "got": "ok exact → Cetvel",
+   "tier": 4
+  },
+  {
+   "questionId": "nesne-kagit",
+   "kind": "obvious",
+   "input": "Kitap",
+   "pass": true,
+   "got": "ok exact → Kitap",
+   "tier": 1
+  },
+  {
+   "questionId": "nesne-kagit",
+   "kind": "obvious",
+   "input": "Defter",
+   "pass": true,
+   "got": "ok exact → Defter",
+   "tier": 1
+  },
+  {
+   "questionId": "nesne-kagit",
+   "kind": "obvious",
+   "input": "Gazete",
+   "pass": true,
+   "got": "ok exact → Gazete",
+   "tier": 1
+  },
+  {
+   "questionId": "nesne-kagit",
+   "kind": "uncommon",
+   "input": "Zarf",
+   "pass": true,
+   "got": "ok exact → Zarf",
+   "tier": 1
+  },
+  {
+   "questionId": "nesne-kagit",
+   "kind": "uncommon",
+   "input": "Peçete",
+   "pass": true,
+   "got": "ok exact → Peçete",
+   "tier": 1
+  },
+  {
+   "questionId": "nesne-kagit",
+   "kind": "uncommon",
+   "input": "Uçurtma",
+   "pass": true,
+   "got": "ok exact → Uçurtma",
+   "tier": 3
+  },
+  {
+   "questionId": "nesne-kagit",
+   "kind": "creative",
+   "input": "Origami",
+   "pass": true,
+   "got": "ok exact → Origami",
+   "tier": 4
+  },
+  {
+   "questionId": "nesne-kagit",
+   "kind": "creative",
+   "input": "Para",
+   "pass": true,
+   "got": "ok exact → Para",
+   "tier": 3
+  },
+  {
+   "questionId": "nesne-kagit",
+   "kind": "invalid",
+   "input": "Bardak",
+   "pass": true,
+   "got": "known-elsewhere (Bardak)",
+   "tier": null
+  },
+  {
+   "questionId": "nesne-kagit",
+   "kind": "invalid",
+   "input": "Kaşık",
+   "pass": true,
+   "got": "known-elsewhere (Kaşık)",
+   "tier": null
+  },
+  {
+   "questionId": "nesne-kagit",
+   "kind": "invalid",
+   "input": "Çatal",
+   "pass": true,
+   "got": "known-elsewhere (Çatal)",
+   "tier": null
+  },
+  {
+   "questionId": "nesne-kagit",
+   "kind": "ambiguous",
+   "input": "Bardak",
+   "pass": true,
+   "got": "known-elsewhere (Bardak)",
+   "tier": null
+  },
+  {
+   "questionId": "nesne-kagit",
+   "kind": "ambiguous",
+   "input": "Torba",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "nesne-keskin",
+   "kind": "obvious",
+   "input": "Bıçak",
+   "pass": true,
+   "got": "ok exact → Bıçak",
+   "tier": 1
+  },
+  {
+   "questionId": "nesne-keskin",
+   "kind": "obvious",
+   "input": "Makas",
+   "pass": true,
+   "got": "ok exact → Makas",
+   "tier": 1
+  },
+  {
+   "questionId": "nesne-keskin",
+   "kind": "obvious",
+   "input": "İğne",
+   "pass": true,
+   "got": "ok exact → İğne",
+   "tier": 1
+  },
+  {
+   "questionId": "nesne-keskin",
+   "kind": "uncommon",
+   "input": "Jilet",
+   "pass": true,
+   "got": "ok exact → Tıraş bıçağı",
+   "tier": 1
+  },
+  {
+   "questionId": "nesne-keskin",
+   "kind": "uncommon",
+   "input": "Balta",
+   "pass": true,
+   "got": "ok exact → Balta",
+   "tier": 1
+  },
+  {
+   "questionId": "nesne-keskin",
+   "kind": "uncommon",
+   "input": "Testere",
+   "pass": true,
+   "got": "ok exact → Testere",
+   "tier": 1
+  },
+  {
+   "questionId": "nesne-keskin",
+   "kind": "creative",
+   "input": "Diken",
+   "pass": true,
+   "got": "ok exact → Diken",
+   "tier": 3
+  },
+  {
+   "questionId": "nesne-keskin",
+   "kind": "creative",
+   "input": "Köpekbalığı dişi",
+   "pass": true,
+   "got": "ok exact → Köpek balığı dişi",
+   "tier": 6
+  },
+  {
+   "questionId": "nesne-keskin",
+   "kind": "invalid",
+   "input": "Yastık",
+   "pass": true,
+   "got": "known-elsewhere (Yastık)",
+   "tier": null
+  },
+  {
+   "questionId": "nesne-keskin",
+   "kind": "invalid",
+   "input": "Top",
+   "pass": true,
+   "got": "known-elsewhere (Top)",
+   "tier": null
+  },
+  {
+   "questionId": "nesne-keskin",
+   "kind": "invalid",
+   "input": "Pamuk",
+   "pass": true,
+   "got": "known-elsewhere (Pamuk)",
+   "tier": null
+  },
+  {
+   "questionId": "nesne-keskin",
+   "kind": "ambiguous",
+   "input": "Kalem",
+   "pass": false,
+   "got": "ok exact → Kalem",
+   "tier": 4
+  },
+  {
+   "questionId": "nesne-keskin",
+   "kind": "ambiguous",
+   "input": "Çatal",
+   "pass": false,
+   "got": "ok exact → Çatal",
+   "tier": 3
+  },
+  {
+   "questionId": "nesne-yumusak",
+   "kind": "obvious",
+   "input": "Yastık",
+   "pass": true,
+   "got": "ok exact → Yastık",
+   "tier": 1
+  },
+  {
+   "questionId": "nesne-yumusak",
+   "kind": "obvious",
+   "input": "Pamuk",
+   "pass": true,
+   "got": "ok exact → Pamuk",
+   "tier": 1
+  },
+  {
+   "questionId": "nesne-yumusak",
+   "kind": "obvious",
+   "input": "Peluş oyuncak",
+   "pass": true,
+   "got": "ok exact → Peluş oyuncak",
+   "tier": 1
+  },
+  {
+   "questionId": "nesne-yumusak",
+   "kind": "uncommon",
+   "input": "Kedi",
+   "pass": true,
+   "got": "ok exact → Kedi",
+   "tier": 1
+  },
+  {
+   "questionId": "nesne-yumusak",
+   "kind": "uncommon",
+   "input": "Hamur",
+   "pass": true,
+   "got": "ok exact → Hamur",
+   "tier": 2
+  },
+  {
+   "questionId": "nesne-yumusak",
+   "kind": "uncommon",
+   "input": "Bulut",
+   "pass": true,
+   "got": "ok exact → Bulut",
+   "tier": 3
+  },
+  {
+   "questionId": "nesne-yumusak",
+   "kind": "creative",
+   "input": "Marshmallow",
+   "pass": true,
+   "got": "ok exact → Marshmallow",
+   "tier": 4
+  },
+  {
+   "questionId": "nesne-yumusak",
+   "kind": "creative",
+   "input": "Yanak",
+   "pass": true,
+   "got": "ok exact → Yanak",
+   "tier": 4
+  },
+  {
+   "questionId": "nesne-yumusak",
+   "kind": "invalid",
+   "input": "Taş",
+   "pass": true,
+   "got": "known-elsewhere (Taş)",
+   "tier": null
+  },
+  {
+   "questionId": "nesne-yumusak",
+   "kind": "invalid",
+   "input": "Çekiç",
+   "pass": true,
+   "got": "known-elsewhere (Çekiç)",
+   "tier": null
+  },
+  {
+   "questionId": "nesne-yumusak",
+   "kind": "invalid",
+   "input": "Kaya",
+   "pass": true,
+   "got": "known-elsewhere (Kaya)",
+   "tier": null
+  },
+  {
+   "questionId": "nesne-yumusak",
+   "kind": "ambiguous",
+   "input": "Ekmek",
+   "pass": false,
+   "got": "ok exact → Ekmek",
+   "tier": 3
+  },
+  {
+   "questionId": "nesne-yumusak",
+   "kind": "ambiguous",
+   "input": "Yatak",
+   "pass": false,
+   "got": "ok exact → Yatak",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-dugun",
+   "kind": "obvious",
+   "input": "Gelin",
+   "pass": true,
+   "got": "ok exact → Gelin",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-dugun",
+   "kind": "obvious",
+   "input": "Damat",
+   "pass": true,
+   "got": "ok exact → Damat",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-dugun",
+   "kind": "obvious",
+   "input": "Gelinlik",
+   "pass": true,
+   "got": "ok exact → Gelinlik",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-dugun",
+   "kind": "uncommon",
+   "input": "Takı",
+   "pass": true,
+   "got": "ok exact → Takı",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-dugun",
+   "kind": "uncommon",
+   "input": "Pasta",
+   "pass": true,
+   "got": "ok exact → Düğün pastası",
+   "tier": 2
+  },
+  {
+   "questionId": "sosyal-dugun",
+   "kind": "uncommon",
+   "input": "Halay",
+   "pass": true,
+   "got": "ok exact → Halay",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-dugun",
+   "kind": "creative",
+   "input": "Davul zurna",
+   "pass": true,
+   "got": "ok exact → Davul zurna",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-dugun",
+   "kind": "creative",
+   "input": "Çiçek buketi",
+   "pass": true,
+   "got": "ok exact → Çiçek buketi",
+   "tier": 3
+  },
+  {
+   "questionId": "sosyal-dugun",
+   "kind": "invalid",
+   "input": "Traktör",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-dugun",
+   "kind": "invalid",
+   "input": "Röntgen",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-dugun",
+   "kind": "invalid",
+   "input": "Halter",
+   "pass": true,
+   "got": "known-elsewhere (Halter)",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-dugun",
+   "kind": "ambiguous",
+   "input": "Takım",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-dugun",
+   "kind": "ambiguous",
+   "input": "Çiçek",
+   "pass": false,
+   "got": "ok exact → Çiçek",
+   "tier": 2
+  },
+  {
+   "questionId": "sosyal-sahil",
+   "kind": "obvious",
+   "input": "Havlu",
+   "pass": true,
+   "got": "ok exact → Havlu",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-sahil",
+   "kind": "obvious",
+   "input": "Mayo",
+   "pass": true,
+   "got": "ok exact → Mayo",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-sahil",
+   "kind": "obvious",
+   "input": "Güneş kremi",
+   "pass": true,
+   "got": "ok exact → Güneş kremi",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-sahil",
+   "kind": "uncommon",
+   "input": "Şemsiye",
+   "pass": true,
+   "got": "ok exact → Güneş şemsiyesi",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-sahil",
+   "kind": "uncommon",
+   "input": "Kova",
+   "pass": true,
+   "got": "ok exact → Kova kürek",
+   "tier": 3
+  },
+  {
+   "questionId": "sosyal-sahil",
+   "kind": "uncommon",
+   "input": "Şnorkel",
+   "pass": true,
+   "got": "ok exact → Şnorkel",
+   "tier": 3
+  },
+  {
+   "questionId": "sosyal-sahil",
+   "kind": "creative",
+   "input": "Tavla",
+   "pass": true,
+   "got": "ok exact → Tavla",
+   "tier": 4
+  },
+  {
+   "questionId": "sosyal-sahil",
+   "kind": "creative",
+   "input": "Karpuz",
+   "pass": true,
+   "got": "ok exact → Karpuz",
+   "tier": 3
+  },
+  {
+   "questionId": "sosyal-sahil",
+   "kind": "invalid",
+   "input": "Mont",
+   "pass": true,
+   "got": "known-elsewhere (Mont)",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-sahil",
+   "kind": "invalid",
+   "input": "Kar küreği",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-sahil",
+   "kind": "invalid",
+   "input": "Buzdolabı",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-sahil",
+   "kind": "ambiguous",
+   "input": "Gözlük",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-sahil",
+   "kind": "ambiguous",
+   "input": "Krem",
+   "pass": true,
+   "got": "hint",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-piknik",
+   "kind": "obvious",
+   "input": "Mangal",
+   "pass": true,
+   "got": "ok exact → Mangal",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-piknik",
+   "kind": "obvious",
+   "input": "Örtü",
+   "pass": true,
+   "got": "ok exact → Piknik örtüsü",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-piknik",
+   "kind": "obvious",
+   "input": "Sandviç",
+   "pass": true,
+   "got": "ok exact → Sandviç",
+   "tier": 4
+  },
+  {
+   "questionId": "sosyal-piknik",
+   "kind": "uncommon",
+   "input": "Termos",
+   "pass": true,
+   "got": "ok exact → Termos",
+   "tier": 3
+  },
+  {
+   "questionId": "sosyal-piknik",
+   "kind": "uncommon",
+   "input": "Hamak",
+   "pass": true,
+   "got": "ok exact → Hamak",
+   "tier": 3
+  },
+  {
+   "questionId": "sosyal-piknik",
+   "kind": "uncommon",
+   "input": "Karpuz",
+   "pass": true,
+   "got": "ok exact → Karpuz",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-piknik",
+   "kind": "creative",
+   "input": "Gitar",
+   "pass": true,
+   "got": "ok exact → Gitar",
+   "tier": 3
+  },
+  {
+   "questionId": "sosyal-piknik",
+   "kind": "creative",
+   "input": "Uçurtma",
+   "pass": true,
+   "got": "ok exact → Uçurtma",
+   "tier": 3
+  },
+  {
+   "questionId": "sosyal-piknik",
+   "kind": "invalid",
+   "input": "Buzdolabı",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-piknik",
+   "kind": "invalid",
+   "input": "Klozet",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-piknik",
+   "kind": "invalid",
+   "input": "Televizyon",
+   "pass": true,
+   "got": "known-elsewhere (Televizyon)",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-piknik",
+   "kind": "ambiguous",
+   "input": "Örtüsü",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-piknik",
+   "kind": "ambiguous",
+   "input": "Sepet",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-odunc",
+   "kind": "obvious",
+   "input": "Para",
+   "pass": true,
+   "got": "ok exact → Para",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-odunc",
+   "kind": "obvious",
+   "input": "Kitap",
+   "pass": true,
+   "got": "ok exact → Kitap",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-odunc",
+   "kind": "obvious",
+   "input": "Şarj aleti",
+   "pass": true,
+   "got": "ok exact → Şarj aleti",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-odunc",
+   "kind": "uncommon",
+   "input": "Matkap",
+   "pass": true,
+   "got": "ok exact → Matkap",
+   "tier": 3
+  },
+  {
+   "questionId": "sosyal-odunc",
+   "kind": "uncommon",
+   "input": "Takım elbise",
+   "pass": true,
+   "got": "ok exact → Takım elbise",
+   "tier": 3
+  },
+  {
+   "questionId": "sosyal-odunc",
+   "kind": "uncommon",
+   "input": "Araba",
+   "pass": true,
+   "got": "ok exact → Araba",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-odunc",
+   "kind": "creative",
+   "input": "Şeker",
+   "pass": true,
+   "got": "ok exact → Şeker",
+   "tier": 5
+  },
+  {
+   "questionId": "sosyal-odunc",
+   "kind": "creative",
+   "input": "Valiz",
+   "pass": true,
+   "got": "ok exact → Valiz",
+   "tier": 3
+  },
+  {
+   "questionId": "sosyal-odunc",
+   "kind": "invalid",
+   "input": "Bulut",
+   "pass": true,
+   "got": "known-elsewhere (Bulut)",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-odunc",
+   "kind": "invalid",
+   "input": "Güneş",
+   "pass": true,
+   "got": "known-elsewhere (Güneş)",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-odunc",
+   "kind": "invalid",
+   "input": "Ay",
+   "pass": true,
+   "got": "known-elsewhere (Ay)",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-odunc",
+   "kind": "ambiguous",
+   "input": "Şarj",
+   "pass": true,
+   "got": "hint",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-odunc",
+   "kind": "ambiguous",
+   "input": "Takım",
+   "pass": true,
+   "got": "hint",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-dogum-gunu",
+   "kind": "obvious",
+   "input": "Pasta",
+   "pass": true,
+   "got": "ok exact → Pasta",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-dogum-gunu",
+   "kind": "obvious",
+   "input": "Balon",
+   "pass": true,
+   "got": "ok exact → Balon",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-dogum-gunu",
+   "kind": "obvious",
+   "input": "Mum",
+   "pass": true,
+   "got": "ok exact → Doğum günü mumu",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-dogum-gunu",
+   "kind": "uncommon",
+   "input": "Konfeti",
+   "pass": true,
+   "got": "ok exact → Konfeti",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-dogum-gunu",
+   "kind": "uncommon",
+   "input": "Parti şapkası",
+   "pass": true,
+   "got": "ok exact → Parti şapkası",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-dogum-gunu",
+   "kind": "uncommon",
+   "input": "Hediye",
+   "pass": true,
+   "got": "ok exact → Hediye",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-dogum-gunu",
+   "kind": "creative",
+   "input": "Palyaço",
+   "pass": true,
+   "got": "ok exact → Hokkabaz",
+   "tier": 3
+  },
+  {
+   "questionId": "sosyal-dogum-gunu",
+   "kind": "creative",
+   "input": "Pinyata",
+   "pass": true,
+   "got": "ok exact → Pinyata",
+   "tier": 5
+  },
+  {
+   "questionId": "sosyal-dogum-gunu",
+   "kind": "invalid",
+   "input": "Traktör",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-dogum-gunu",
+   "kind": "invalid",
+   "input": "Sedye",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-dogum-gunu",
+   "kind": "invalid",
+   "input": "Halter",
+   "pass": true,
+   "got": "known-elsewhere (Halter)",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-dogum-gunu",
+   "kind": "ambiguous",
+   "input": "Şapka",
+   "pass": true,
+   "got": "known-elsewhere (Şapka)",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-dogum-gunu",
+   "kind": "ambiguous",
+   "input": "Kart",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-hediye",
+   "kind": "obvious",
+   "input": "Kitap",
+   "pass": true,
+   "got": "ok exact → Kitap",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-hediye",
+   "kind": "obvious",
+   "input": "Çiçek",
+   "pass": true,
+   "got": "ok exact → Çiçek",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-hediye",
+   "kind": "obvious",
+   "input": "Parfüm",
+   "pass": true,
+   "got": "ok exact → Parfüm",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-hediye",
+   "kind": "uncommon",
+   "input": "Kupa",
+   "pass": true,
+   "got": "ok exact → Kupa",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-hediye",
+   "kind": "uncommon",
+   "input": "Saat",
+   "pass": true,
+   "got": "ok exact → Kol saati",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-hediye",
+   "kind": "uncommon",
+   "input": "Cüzdan",
+   "pass": true,
+   "got": "ok exact → Cüzdan",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-hediye",
+   "kind": "creative",
+   "input": "Konser bileti",
+   "pass": true,
+   "got": "ok exact → Konser bileti",
+   "tier": 3
+  },
+  {
+   "questionId": "sosyal-hediye",
+   "kind": "creative",
+   "input": "Kendi yaptığın resim",
+   "pass": true,
+   "got": "ok exact → El yapımı resim",
+   "tier": 6
+  },
+  {
+   "questionId": "sosyal-hediye",
+   "kind": "invalid",
+   "input": "Çöp",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-hediye",
+   "kind": "invalid",
+   "input": "Bulut",
+   "pass": true,
+   "got": "known-elsewhere (Bulut)",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-hediye",
+   "kind": "invalid",
+   "input": "Güneş",
+   "pass": true,
+   "got": "known-elsewhere (Güneş)",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-hediye",
+   "kind": "ambiguous",
+   "input": "Kart",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-hediye",
+   "kind": "ambiguous",
+   "input": "Takı",
+   "pass": false,
+   "got": "ok exact → Takı",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-bayram",
+   "kind": "obvious",
+   "input": "El öpmek",
+   "pass": true,
+   "got": "ok exact → El öpmek",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-bayram",
+   "kind": "obvious",
+   "input": "Şeker",
+   "pass": true,
+   "got": "ok exact → Şeker",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-bayram",
+   "kind": "obvious",
+   "input": "Harçlık",
+   "pass": true,
+   "got": "ok exact → Harçlık",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-bayram",
+   "kind": "uncommon",
+   "input": "Bayramlık",
+   "pass": true,
+   "got": "ok exact → Bayramlık",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-bayram",
+   "kind": "uncommon",
+   "input": "Kurban",
+   "pass": true,
+   "got": "ok exact → Kurban",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-bayram",
+   "kind": "uncommon",
+   "input": "Kolonya",
+   "pass": true,
+   "got": "ok exact → Kolonya",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-bayram",
+   "kind": "creative",
+   "input": "Trafik",
+   "pass": true,
+   "got": "ok exact → Trafik",
+   "tier": 5
+  },
+  {
+   "questionId": "sosyal-bayram",
+   "kind": "creative",
+   "input": "Mezarlık ziyareti",
+   "pass": true,
+   "got": "ok exact → Mezarlık ziyareti",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-bayram",
+   "kind": "invalid",
+   "input": "Yılbaşı ağacı",
+   "pass": true,
+   "got": "known-elsewhere (Yılbaşı ağacı)",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-bayram",
+   "kind": "invalid",
+   "input": "Kostüm",
+   "pass": true,
+   "got": "known-elsewhere (Kostüm)",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-bayram",
+   "kind": "invalid",
+   "input": "Kabak feneri",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-bayram",
+   "kind": "ambiguous",
+   "input": "Ziyaret",
+   "pass": false,
+   "got": "ok exact → Bayramlaşma",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-bayram",
+   "kind": "ambiguous",
+   "input": "Kesmek",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-yilbasi",
+   "kind": "obvious",
+   "input": "Çam ağacı",
+   "pass": true,
+   "got": "ok exact → Çam ağacı",
+   "tier": 3
+  },
+  {
+   "questionId": "sosyal-yilbasi",
+   "kind": "obvious",
+   "input": "Hindi",
+   "pass": true,
+   "got": "ok exact → Hindi",
+   "tier": 2
+  },
+  {
+   "questionId": "sosyal-yilbasi",
+   "kind": "obvious",
+   "input": "Noel Baba",
+   "pass": true,
+   "got": "ok exact → Noel Baba",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-yilbasi",
+   "kind": "uncommon",
+   "input": "Milli Piyango",
+   "pass": true,
+   "got": "ok exact → Milli Piyango",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-yilbasi",
+   "kind": "uncommon",
+   "input": "Havai fişek",
+   "pass": true,
+   "got": "ok exact → Havai fişek",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-yilbasi",
+   "kind": "uncommon",
+   "input": "Geri sayım",
+   "pass": true,
+   "got": "ok exact → Geri sayım",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-yilbasi",
+   "kind": "creative",
+   "input": "Mandalina",
+   "pass": true,
+   "got": "ok exact → Mandalina",
+   "tier": 3
+  },
+  {
+   "questionId": "sosyal-yilbasi",
+   "kind": "creative",
+   "input": "Kırmızı iç çamaşırı",
+   "pass": true,
+   "got": "ok exact → Kırmızı iç çamaşırı",
+   "tier": 3
+  },
+  {
+   "questionId": "sosyal-yilbasi",
+   "kind": "invalid",
+   "input": "Kurban",
+   "pass": true,
+   "got": "known-elsewhere (Kurban)",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-yilbasi",
+   "kind": "invalid",
+   "input": "Kandil",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-yilbasi",
+   "kind": "invalid",
+   "input": "Harçlık",
+   "pass": true,
+   "got": "known-elsewhere (Harçlık)",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-yilbasi",
+   "kind": "ambiguous",
+   "input": "Ağaç",
+   "pass": true,
+   "got": "known-elsewhere (Ağaç)",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-yilbasi",
+   "kind": "ambiguous",
+   "input": "Bilet",
+   "pass": true,
+   "got": "known-elsewhere (Bilet)",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-mac",
+   "kind": "obvious",
+   "input": "Top",
+   "pass": true,
+   "got": "ok exact → Top",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-mac",
+   "kind": "obvious",
+   "input": "Hakem",
+   "pass": true,
+   "got": "ok exact → Hakem",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-mac",
+   "kind": "obvious",
+   "input": "Kale",
+   "pass": true,
+   "got": "ok exact → Kale",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-mac",
+   "kind": "uncommon",
+   "input": "Forma",
+   "pass": true,
+   "got": "ok exact → Futbol forması",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-mac",
+   "kind": "uncommon",
+   "input": "Atkı",
+   "pass": true,
+   "got": "ok exact → Taraftar atkısı",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-mac",
+   "kind": "uncommon",
+   "input": "Meşale",
+   "pass": true,
+   "got": "ok exact → Meşale",
+   "tier": 5
+  },
+  {
+   "questionId": "sosyal-mac",
+   "kind": "creative",
+   "input": "Simit",
+   "pass": true,
+   "got": "ok exact → Simit",
+   "tier": 3
+  },
+  {
+   "questionId": "sosyal-mac",
+   "kind": "creative",
+   "input": "Dürbün",
+   "pass": true,
+   "got": "ok exact → Dürbün",
+   "tier": 4
+  },
+  {
+   "questionId": "sosyal-mac",
+   "kind": "invalid",
+   "input": "Gelinlik",
+   "pass": true,
+   "got": "known-elsewhere (Gelinlik)",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-mac",
+   "kind": "invalid",
+   "input": "Yatak",
+   "pass": true,
+   "got": "known-elsewhere (Yatak)",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-mac",
+   "kind": "invalid",
+   "input": "Sedye",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-mac",
+   "kind": "ambiguous",
+   "input": "Kart",
+   "pass": true,
+   "got": "hint",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-mac",
+   "kind": "ambiguous",
+   "input": "Bayrak",
+   "pass": false,
+   "got": "ok exact → Takım bayrağı",
+   "tier": 3
+  },
+  {
+   "questionId": "sosyal-iftar",
+   "kind": "obvious",
+   "input": "Hurma",
+   "pass": true,
+   "got": "ok exact → Hurma",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-iftar",
+   "kind": "obvious",
+   "input": "Pide",
+   "pass": true,
+   "got": "ok exact → Ramazan pidesi",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-iftar",
+   "kind": "obvious",
+   "input": "Çorba",
+   "pass": true,
+   "got": "ok exact → Çorba",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-iftar",
+   "kind": "uncommon",
+   "input": "Güllaç",
+   "pass": true,
+   "got": "ok exact → Güllaç",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-iftar",
+   "kind": "uncommon",
+   "input": "Zeytin",
+   "pass": true,
+   "got": "ok exact → Zeytin",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-iftar",
+   "kind": "uncommon",
+   "input": "Şerbet",
+   "pass": true,
+   "got": "ok exact → Şerbet",
+   "tier": 3
+  },
+  {
+   "questionId": "sosyal-iftar",
+   "kind": "creative",
+   "input": "Ezan",
+   "pass": true,
+   "got": "ok exact → Ezan",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-iftar",
+   "kind": "creative",
+   "input": "Top atışı",
+   "pass": true,
+   "got": "ok exact → İftar topu",
+   "tier": 2
+  },
+  {
+   "questionId": "sosyal-iftar",
+   "kind": "invalid",
+   "input": "Hindi",
+   "pass": true,
+   "got": "known-elsewhere (Hindi)",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-iftar",
+   "kind": "invalid",
+   "input": "Alkol",
+   "pass": true,
+   "got": "known-elsewhere (Alkol)",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-iftar",
+   "kind": "invalid",
+   "input": "Kabak feneri",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-iftar",
+   "kind": "ambiguous",
+   "input": "Pidesi",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-iftar",
+   "kind": "ambiguous",
+   "input": "Tatlı",
+   "pass": false,
+   "got": "ok exact → Tatlı",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-misafir",
+   "kind": "obvious",
+   "input": "Çiçek",
+   "pass": true,
+   "got": "ok exact → Çiçek",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-misafir",
+   "kind": "obvious",
+   "input": "Tatlı",
+   "pass": true,
+   "got": "ok exact → Tatlı",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-misafir",
+   "kind": "obvious",
+   "input": "Çikolata",
+   "pass": true,
+   "got": "ok exact → Çikolata",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-misafir",
+   "kind": "uncommon",
+   "input": "Baklava",
+   "pass": true,
+   "got": "ok exact → Baklava",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-misafir",
+   "kind": "uncommon",
+   "input": "Kolonya",
+   "pass": true,
+   "got": "ok exact → Kolonya",
+   "tier": 3
+  },
+  {
+   "questionId": "sosyal-misafir",
+   "kind": "uncommon",
+   "input": "Pasta",
+   "pass": true,
+   "got": "ok exact → Pasta",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-misafir",
+   "kind": "creative",
+   "input": "Saksı",
+   "pass": true,
+   "got": "ok exact → Saksı çiçeği",
+   "tier": 3
+  },
+  {
+   "questionId": "sosyal-misafir",
+   "kind": "creative",
+   "input": "Kendi yaptığın kurabiye",
+   "pass": true,
+   "got": "ok exact → Ev yapımı kurabiye",
+   "tier": 4
+  },
+  {
+   "questionId": "sosyal-misafir",
+   "kind": "invalid",
+   "input": "Çöp",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-misafir",
+   "kind": "invalid",
+   "input": "Faraş",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-misafir",
+   "kind": "invalid",
+   "input": "Kar küreği",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-misafir",
+   "kind": "ambiguous",
+   "input": "Kutu",
+   "pass": true,
+   "got": "hint",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-misafir",
+   "kind": "ambiguous",
+   "input": "Tatlısı",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-oyun",
+   "kind": "obvious",
+   "input": "Tabu",
+   "pass": true,
+   "got": "ok exact → Tabu",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-oyun",
+   "kind": "obvious",
+   "input": "Okey",
+   "pass": true,
+   "got": "ok exact → Okey",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-oyun",
+   "kind": "obvious",
+   "input": "Monopoly",
+   "pass": true,
+   "got": "ok exact → Monopoly",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-oyun",
+   "kind": "uncommon",
+   "input": "Jenga",
+   "pass": true,
+   "got": "ok exact → Jenga",
+   "tier": 2
+  },
+  {
+   "questionId": "sosyal-oyun",
+   "kind": "uncommon",
+   "input": "Pişti",
+   "pass": true,
+   "got": "ok exact → Pişti",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-oyun",
+   "kind": "uncommon",
+   "input": "Catan",
+   "pass": true,
+   "got": "ok exact → Catan",
+   "tier": 5
+  },
+  {
+   "questionId": "sosyal-oyun",
+   "kind": "creative",
+   "input": "Vampir Köylü",
+   "pass": true,
+   "got": "ok exact → Vampir köylü",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-oyun",
+   "kind": "creative",
+   "input": "Şişe çevirmece",
+   "pass": true,
+   "got": "ok exact → Şişe çevirmece",
+   "tier": 3
+  },
+  {
+   "questionId": "sosyal-oyun",
+   "kind": "invalid",
+   "input": "Futbol",
+   "pass": true,
+   "got": "miss",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-oyun",
+   "kind": "invalid",
+   "input": "Minecraft",
+   "pass": true,
+   "got": "known-elsewhere (Minecraft)",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-oyun",
+   "kind": "invalid",
+   "input": "Saklambaç",
+   "pass": true,
+   "got": "known-elsewhere (Saklambaç)",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-oyun",
+   "kind": "ambiguous",
+   "input": "Kart",
+   "pass": true,
+   "got": "hint",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-oyun",
+   "kind": "ambiguous",
+   "input": "Kelime",
+   "pass": true,
+   "got": "hint",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-mangal",
+   "kind": "obvious",
+   "input": "Köfte",
+   "pass": true,
+   "got": "ok exact → Köfte",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-mangal",
+   "kind": "obvious",
+   "input": "Tavuk kanadı",
+   "pass": true,
+   "got": "ok exact → Tavuk kanadı",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-mangal",
+   "kind": "obvious",
+   "input": "Sucuk",
+   "pass": true,
+   "got": "ok exact → Sucuk",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-mangal",
+   "kind": "uncommon",
+   "input": "Mısır",
+   "pass": true,
+   "got": "ok exact → Mısır",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-mangal",
+   "kind": "uncommon",
+   "input": "Patlıcan",
+   "pass": true,
+   "got": "ok exact → Patlıcan",
+   "tier": 3
+  },
+  {
+   "questionId": "sosyal-mangal",
+   "kind": "uncommon",
+   "input": "Hellim",
+   "pass": true,
+   "got": "ok exact → Hellim",
+   "tier": 4
+  },
+  {
+   "questionId": "sosyal-mangal",
+   "kind": "creative",
+   "input": "Marshmallow",
+   "pass": true,
+   "got": "ok exact → Marshmallow",
+   "tier": 6
+  },
+  {
+   "questionId": "sosyal-mangal",
+   "kind": "creative",
+   "input": "Kestane",
+   "pass": true,
+   "got": "ok exact → Kestane",
+   "tier": 3
+  },
+  {
+   "questionId": "sosyal-mangal",
+   "kind": "invalid",
+   "input": "Çorba",
+   "pass": true,
+   "got": "known-elsewhere (Çorba)",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-mangal",
+   "kind": "invalid",
+   "input": "Pilav",
+   "pass": true,
+   "got": "known-elsewhere (Pilav)",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-mangal",
+   "kind": "invalid",
+   "input": "Dondurma",
+   "pass": true,
+   "got": "known-elsewhere (Dondurma)",
+   "tier": null
+  },
+  {
+   "questionId": "sosyal-mangal",
+   "kind": "ambiguous",
+   "input": "Kanat",
+   "pass": false,
+   "got": "ok exact → Tavuk kanadı",
+   "tier": 1
+  },
+  {
+   "questionId": "sosyal-mangal",
+   "kind": "ambiguous",
+   "input": "Et",
+   "pass": false,
+   "got": "ok exact → Et",
+   "tier": 1
+  }
+ ]
+}

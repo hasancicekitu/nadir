@@ -100,6 +100,34 @@
    "icon": "🌍",
    "file": "dunya.json",
    "count": 7
+  },
+  {
+   "id": "ev",
+   "name": "Ev & Gündelik Yaşam",
+   "icon": "🏠",
+   "file": "ev.json",
+   "count": 15
+  },
+  {
+   "id": "mekan",
+   "name": "Yerler & Ortamlar",
+   "icon": "🏙️",
+   "file": "mekan.json",
+   "count": 12
+  },
+  {
+   "id": "nesne",
+   "name": "Nesneler & Özellikler",
+   "icon": "🔍",
+   "file": "nesne.json",
+   "count": 10
+  },
+  {
+   "id": "sosyal",
+   "name": "Sosyal Hayat",
+   "icon": "🎉",
+   "file": "sosyal.json",
+   "count": 13
   }
  ],
  "staging": true,
@@ -114,5 +142,13 @@
   ],
   "count": 70,
   "note": "Task 6A: uluslararası ve popüler kültür soruları (staging)"
+ },
+ "everydayQuestions": {
+  "batch": "everyday-v1",
+  "count": 50,
+  "rarityBasis": "everyday-context",
+  "profileVersion": "0.2.1",
+  "provisional": true,
+  "note": "Task 6B: gündelik hayat ve çağrışım soruları (staging); kademeler editör ilişki düzeyinden türetilir, oyuncu verisi değildir"
  }
 }

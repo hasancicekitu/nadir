@@ -63,6 +63,8 @@ import { defaultProviders } from '../rarity/providers/index.mjs';
 import { readSnapshot } from '../rarity/runtime/build.mjs';
 import { newQuestionTier, deriveAliases, referenceCheck, namesOf, questionMeta, contextModel, contextOf, contextProfileKey, evidenceEcosystems, rotationOf, crossoverOf } from './stage-new.mjs';
 import { RULES as BANK_RULES } from './check-bank.mjs';
+import { buildEveryday } from './everyday.mjs';
+import { loadEval, runEval } from './everyday-eval.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const arg = (k, d) => process.argv.find((a) => a.startsWith(`--${k}=`))?.slice(k.length + 3) ?? d;
@@ -722,13 +724,37 @@ async function main() {
       ambiguityHints.push({ questionId: q.id, input: m.spelling, answers: present.map((a) => a.text) });
     }
   }
+  // ------------------------------------------------ Task 6B: everyday association questions
+  // Built from pipeline/everyday (concept registry + question relations + scoring rule), not
+  // from Wikidata. They are appended after every check above, so existing questions, their
+  // answers, aliases and matcher QC are computed exactly as before.
+  // --everyday=0 leaves them out; --everyday-order / --everyday-keep exist to prove that a tier
+  // never depends on answer order or pool size (tests build with them).
+  let everyday = null;
+  if (arg('everyday', '1') !== '0') {
+    everyday = await buildEveryday(path.join(ROOT, 'pipeline/everyday'), { order: arg('everyday-order', 'file'), keep: arg('everyday-keep') != null ? Number(arg('everyday-keep')) : undefined });
+    if (everyday.errors.length) throw new Error(`everyday: ${everyday.errors.slice(0, 5).join('; ')}`);
+    for (const c of everyday.categories) {
+      if (prod.manifest.categories.some((x) => x.id === c.id) || newCategories.some((x) => x.id === c.id)) throw new Error(`everyday: category ${c.id} already exists`);
+      newCategories.push(c);
+    }
+    for (const q of everyday.questions) {
+      if (questions.some((x) => x.id === q.id)) throw new Error(`everyday: question id ${q.id} already exists`);
+      questions.push(q);
+    }
+  }
+  const everydayIds = new Set(everyday?.questions.map((q) => q.id) ?? []);
+  const isEveryday = (q) => everydayIds.has(q.id);
   const categories = [...prod.manifest.categories, ...newCategories]
     .map((c) => ({ ...c, count: questions.filter((q) => q.category === c.id).length })).filter((c) => c.count > 0);
   const staged = { manifest: { ...prod.manifest, version: `${prod.manifest.version}-staging`, staging: true, matcher: matcherOptions,
     ...(isNew.size ? { newQuestions: { batches: NEW_BATCHES, count: isNew.size, note: 'Task 6A: uluslararası ve popüler kültür soruları (staging)' } } : {}),
+    ...(everyday ? { everydayQuestions: { batch: everyday.batch, count: everyday.questions.length, rarityBasis: everyday.profile.basis, profileVersion: everyday.profile.version, provisional: true,
+      note: 'Task 6B: gündelik hayat ve çağrışım soruları (staging); kademeler editör ilişki düzeyinden türetilir, oyuncu verisi değildir' } } : {}),
     categories,
     note: prod.manifest.note + ' Staging: yeni cevaplar yüzde taşımaz, kanıta dayalı kademe tahmini taşır.' }, questions, gazetteer: prod.gazetteer };
   const check = checkBank(staged);
+  const everydayEval = everyday ? runEval(staged, loadEval(path.join(ROOT, 'pipeline/everyday/eval.json')), everyday.evalRulings) : null;
   await rm(path.join(OUT, 'bank'), { recursive: true, force: true });
   await mkdir(path.join(OUT, 'bank/questions'), { recursive: true });
   await mkdir(path.join(OUT, 'meta'), { recursive: true });
@@ -748,7 +774,7 @@ async function main() {
   }
   const perQuestion = {};
   for (const q of questions) {
-    if (isNew.has(q.id)) continue; // reported under newQuestions
+    if (isNew.has(q.id) || isEveryday(q)) continue; // reported under newQuestions / everyday
     const n0 = byId.get(q.id).answers.length, added = q.answers.length - n0;
     if (!added && !discovered[q.id] && !(aliasAdds.get(q.id)?.length)) continue;
     perQuestion[q.id] = { category: q.category, before: n0, after: q.answers.length, added, aliasesAdded: aliasAdds.get(q.id)?.length ?? 0,
@@ -781,6 +807,23 @@ async function main() {
         .map((x) => ({ questionId: q.id, text: x.answer.text, tier: x.answer.estimate.tier, groups: x.meta.rarity.crossoverFame }))),
     };
   };
+  function everydaySummary() {
+    const qs = questions.filter(isEveryday);
+    const tiers = tierDist(qs, (q) => q.answers);
+    const byCategory = {};
+    for (const q of qs) { const c = (byCategory[q.category] ??= { questions: 0, answers: 0, tiers: Object.fromEntries(TIERS.map((t) => [t.id, 0])) }); c.questions++; c.answers += q.answers.length; for (const a of q.answers) c.tiers[a.estimate.tier]++; }
+    return { batch: everyday.batch, questions: qs.length, answers: qs.reduce((s, q) => s + q.answers.length, 0), spellings: qs.reduce((s, q) => s + q.answers.reduce((t, a) => t + 1 + a.aliases.length, 0), 0),
+      tiers, byCategory, registry: everyday.registry, profile: { version: everyday.profile.version, basis: everyday.profile.basis },
+      lexicalSource: everyday.lexicalSource, reviewQueue: everyday.reviewQueue.length, warnings: everyday.warnings.length,
+      reviewByRisk: everyday.reviewQueue.reduce((m, d) => ((m[d.risk] = (m[d.risk] ?? 0) + 1), m), {}),
+      decisions: everyday.decisions.reduce((m, d) => ((m[d.decision] = (m[d.decision] ?? 0) + 1), m), {}),
+      qc: { rules: everyday.rules, excludedByRule: everyday.decisions.reduce((m, d) => (d.decision === 'exclude' && d.rule ? ((m[d.rule] = (m[d.rule] ?? 0) + 1), m) : m), {}),
+        excludedByEditorial: everyday.decisions.filter((d) => d.decision === 'exclude' && d.editorial).length,
+        keptByEditorial: everyday.decisions.filter((d) => d.decision === 'include' && d.editorial).length,
+        reviewResolvedByRule: everyday.decisions.reduce((m, d) => (d.decision === 'review-resolved' ? ((m[d.rule] = (m[d.rule] ?? 0) + 1), m) : m), {}) },
+      eval: everydayEval ? { total: everydayEval.total, pass: everydayEval.pass, rate: everydayEval.rate, rulings: everydayEval.rulings, passWithRulings: everydayEval.passWithRulings, byKind: everydayEval.byKind } : null,
+      perQuestion: everyday.perQuestion };
+  }
   const reasons = {};
   for (const p of pending) reasons[p.reason] = (reasons[p.reason] ?? 0) + 1;
   const sum = (k) => Object.values(discovered).reduce((s, d) => s + d[k], 0);
@@ -790,11 +833,12 @@ async function main() {
     candidates: { validatedByPipeline: sum('validated'), uncertainInPipeline: sum('uncertain'), rejectedByPipeline: sum('rejected'),
       added: [...additions.values()].reduce((s, l) => s + l.length, 0), pending: pending.length, pendingByReason: reasons },
     aliases: { addedToExisting: [...aliasAdds.values()].reduce((s, l) => s + l.length, 0), conflicts: reasons['alias-matcher-conflict'] ?? 0 },
-    tiers: { existing: tierDist(prod.questions, (q) => q.answers), added: tierDist(questions.filter((q) => !isNew.has(q.id)), (q) => q.answers.slice(byId.get(q.id).answers.length)),
+    tiers: { existing: tierDist(prod.questions, (q) => q.answers), added: tierDist(questions.filter((q) => !isNew.has(q.id) && !isEveryday(q)), (q) => q.answers.slice(byId.get(q.id).answers.length)),
       addedRange: existingAdds().reduce((m, x) => ((m[x.meta.rarity.range] = (m[x.meta.rarity.range] ?? 0) + 1), m), {}) },
     tierBasis: { rule: 'min(clamp(model, reference ± window), ceiling)', policy, ceilings: model.confidence.maxTierByLevel,
       previousNeighbourBasis: existingAdds().reduce((m, x) => ((m[x.meta.rarity.neighbourTier] = (m[x.meta.rarity.neighbourTier] ?? 0) + 1), m), {}) },
     newQuestions: newSummary(),
+    everyday: everyday ? everydaySummary() : null,
     qc: qcApplied,
     preserved, matcherQC: { options: matcherOptions, rounds, probes: [...baseline.values()].reduce((s, l) => s + l.length, 0),
       probeCost: { ...probeCost, lostSamples: probeCost.lostSamples.length }, homonymsAllowed: homonyms.length, newAcceptances: newAccept },
@@ -814,6 +858,19 @@ async function main() {
     lostTypos: probeCost.lostSamples,
   };
   await writeFile(path.join(OUT, 'meta/review.json'), lines(reviewOut));
+  if (everyday) {
+    // every include / exclude / review decision with its level, score parts and provenance
+    const byQ = (l) => { const m = {}; for (const x of l) (m[x.questionId] ??= []).push((({ questionId, ...r }) => r)(x)); return m; };
+    await writeFile(path.join(OUT, 'meta/everyday-decisions.json'), lines(byQ(everyday.decisions)));
+    await writeFile(path.join(OUT, 'meta/everyday-review.json'), lines({ reviewQueue: everyday.reviewQueue,
+      resolvedByRule: everyday.decisions.filter((d) => d.decision === 'review-resolved'), authoringWarnings: everyday.warnings }));
+    // the frozen eval: the first run is kept as it was (before any tuning); each build adds its own run
+    const evFile = path.join(OUT, 'meta/everyday-eval.json');
+    const prev = existsSync(evFile) ? await readJson(evFile) : null;
+    const run = { profileVersion: everyday.profile.version, ...everydayEval, results: undefined };
+    const firstRun = prev?.firstRun ?? run;
+    await writeFile(evFile, JSON.stringify({ evalSha256: everydayEval.evalSha256, firstRun, currentRun: run, results: everydayEval.results }, null, 1) + '\n');
+  }
   console.log(`staging bank: ${summary.answers.before} -> ${summary.answers.after} answers; ${summary.candidates.added} added, ${pending.length} pending; ${summary.aliases.addedToExisting} aliases; bank check ${check.errors.length} errors`);
   if (check.errors.length) { console.log(check.errors.slice(0, 10).join('\n')); process.exitCode = 1; }
 }

@@ -1,0 +1,522 @@
+# Yiyecek ve içecek kavramları (Task 6B, editör listesi).
+# Biçim: README.md. "## grup | ad | kategori/alt | varsayılanlar", sonra satır başına bir kavram:
+#   Kanonik ad ~ eş anlamlı ~ yazım çeşidi {fam=1..3 spec=1..3 id=...}
+# fam: Türk oyuncular için gündelik tanınırlık (3 herkesin her gün gördüğü, 1 niş/bölgesel/yabancı)
+# spec: özgüllük (1 genel üst kavram, 2 olağan tür adı, 3 çok özel tür)
+
+## gida-genel | Genel yiyecek kavramları | gida/genel | fam=3 spec=1
+Yemek ~ Ev yemeği
+Buz ~ Buz küpü {fam=3 spec=2}
+Hamur ~ Ekmek hamuru ~ Hamur işi hamuru {fam=2 spec=2}
+Artık yemek ~ Yemek artığı ~ Dünkü yemek ~ Artan yemek {spec=2}
+Meyve
+Sebze
+İçecek
+Tatlı
+Salata
+Sos
+Baharat
+Kuruyemiş
+Çerez {fam=2}
+Atıştırmalık ~ Abur cubur {fam=2}
+Konserve {fam=2}
+Şarküteri ürünü ~ Şarküteri {fam=1 spec=2}
+Hazır yemek ~ Hazır gıda {fam=2 spec=2}
+Bebek maması ~ Mama {fam=2 spec=2}
+Kedi maması {fam=2 spec=3}
+Köpek maması {fam=2 spec=3}
+
+## sut-urunleri | Süt ürünleri | gida/süt ürünü | fam=3 spec=2
+Süt {spec=1}
+Yoğurt {spec=1}
+Ayran
+Peynir {spec=1}
+Beyaz peynir
+Kaşar ~ Kaşar peyniri
+Eski kaşar {fam=2 spec=3}
+Tulum peyniri {fam=2 spec=3}
+Lor {fam=2}
+Çökelek {fam=2 spec=3}
+Labne {fam=2}
+Krem peynir {fam=2}
+Dil peyniri {fam=2 spec=3}
+Çeçil peyniri ~ Çeçil {fam=1 spec=3}
+Örgü peyniri {fam=1 spec=3}
+Keçi peyniri {fam=1 spec=3}
+Mozzarella ~ Mozarella {fam=2 spec=3}
+Parmesan {fam=1 spec=3}
+Cheddar ~ Çedar {fam=1 spec=3}
+Hellim ~ Hellim peyniri {fam=2 spec=3}
+Kefir {fam=2}
+Kaymak
+Tereyağı
+Margarin {fam=2}
+Krema ~ Sıvı krema ~ Çiğ krema {fam=2}
+Süzme yoğurt {fam=2 spec=3}
+Sütlü tatlı {fam=2 spec=2}
+
+## yumurta | Yumurta | gida/yumurta | fam=3 spec=1
+Yumurta
+Haşlanmış yumurta ~ Haşlama yumurta {spec=2}
+Bıldırcın yumurtası {fam=1 spec=3}
+
+## et-urunleri | Et ve et ürünleri | gida/et | fam=3 spec=2
+Et {spec=1}
+Kırmızı et {fam=2}
+Kıyma
+Tavuk {spec=1}
+Tavuk göğsü ~ Göğüs eti {fam=2}
+Tavuk kanadı ~ Kanat ~ Kanatlar
+Tavuk but ~ But ~ Baget
+Pirzola ~ Kuzu pirzola
+Kuzu eti ~ Kuzu {fam=2}
+Dana eti ~ Dana {fam=2}
+Biftek {fam=2}
+Bonfile {fam=2 spec=3}
+Antrikot {fam=2 spec=3}
+Kuşbaşı ~ Kuşbaşı et
+Ciğer ~ Arnavut ciğeri ~ Kuzu ciğeri
+Köfte
+Sucuk
+Sosis
+Salam
+Pastırma
+Jambon ~ Hindi jambon {fam=2}
+Kavurma {fam=2}
+Hindi {fam=2}
+Hindi füme {fam=2 spec=3}
+Kaburga {fam=2}
+İncik ~ Kuzu incik {fam=2 spec=3}
+Kanat şiş ~ Kanat şişi {fam=2 spec=3}
+Tavuk şiş {fam=3}
+Çöp şiş {fam=2 spec=3}
+Şiş kebap ~ Kuzu şiş
+Adana kebap ~ Adana
+Urfa kebap ~ Urfa {fam=2}
+Kebap {spec=1}
+Döner
+Kokoreç {fam=2}
+Hamburger köftesi ~ Burger köftesi {fam=2}
+Nugget ~ Tavuk nugget {fam=2}
+Pirzola şiş {fam=1 spec=3}
+Böbrek {fam=1 spec=3}
+Yürek {fam=1 spec=3}
+Uykuluk {fam=1 spec=3}
+Sakatat {fam=2 spec=2}
+Kelle {fam=1 spec=3}
+Tavuk pirzola {fam=2 spec=3}
+Tavuk baget {fam=2 spec=3}
+
+## balik | Balık ve deniz ürünleri | gida/balık | fam=2 spec=2
+Balık {fam=3 spec=1}
+Hamsi {fam=3}
+Levrek
+Çipura
+Somon
+Uskumru
+Palamut
+Lüfer
+Sardalya
+İstavrit
+Alabalık
+Barbun ~ Barbunya balığı {spec=3}
+Ton balığı ~ Ton
+Karides
+Kalamar
+Midye ~ Midye dolma
+Ahtapot {spec=3}
+Balık ekmek {fam=3}
+
+## sebze | Sebzeler ve yeşillikler | gida/sebze | fam=3 spec=2
+Domates
+Salatalık ~ Hıyar
+Biber
+Sivri biber {spec=3}
+Kapya biber ~ Kapya {fam=2 spec=3}
+Dolmalık biber {fam=2 spec=3}
+Çarliston biber {fam=2 spec=3}
+Acı biber
+Patlıcan
+Kabak
+Havuç
+Patates
+Soğan
+Yeşil soğan ~ Taze soğan
+Sarımsak
+Pırasa
+Ispanak
+Lahana
+Kırmızı lahana ~ Mor lahana {fam=2 spec=3}
+Karnabahar
+Brokoli
+Bezelye
+Taze fasulye ~ Yeşil fasulye
+Bamya {fam=2}
+Enginar {fam=2}
+Kereviz {fam=2}
+Turp {fam=2}
+Pancar {fam=2}
+Mantar
+Mısır
+Marul
+Kıvırcık {fam=2}
+Roka
+Maydanoz
+Dereotu
+Nane
+Tere {fam=2}
+Semizotu {fam=2}
+Pazı {fam=1 spec=3}
+Bakla {fam=2}
+Börülce {fam=1 spec=3}
+Tatlı patates {fam=2 spec=3}
+Zencefil {fam=2}
+Kabak çiçeği {fam=1 spec=3}
+Asma yaprağı ~ Yaprak {fam=2}
+Ebegümeci {fam=1 spec=3}
+Reyhan ~ Fesleğen {fam=2}
+Taze baharat ~ Yeşillik {fam=2 spec=1}
+
+## meyve | Meyveler | gida/meyve | fam=3 spec=2
+Elma
+Yeşil elma {spec=3}
+Kırmızı elma {spec=3}
+Armut
+Muz
+Portakal
+Mandalina
+Limon
+Greyfurt {fam=2}
+Üzüm
+Çilek
+Kiraz
+Vişne
+Şeftali
+Kayısı
+Erik
+Can eriği {spec=3}
+Karpuz
+Kavun
+İncir
+Nar
+Ayva {fam=2}
+Kivi
+Ananas {fam=2}
+Mango {fam=2}
+Avokado {fam=2}
+Hurma
+Dut {fam=2}
+Böğürtlen {fam=2}
+Ahududu ~ Frambuaz {fam=2}
+Yaban mersini ~ Blueberry {fam=2 spec=3}
+Trabzon hurması {fam=2 spec=3}
+Muşmula {fam=1 spec=3}
+Yenidünya {fam=1 spec=3}
+Kestane
+Hindistan cevizi {fam=2}
+Ejder meyvesi {fam=1 spec=3}
+Kızılcık {fam=1 spec=3}
+Hünnap {fam=1 spec=3}
+Mürdüm eriği {fam=1 spec=3}
+Kuşburnu {fam=2 spec=3}
+Nektarin {fam=2 spec=3}
+Papaya {fam=1 spec=3}
+Kumkat {fam=1 spec=3}
+
+## kuruyemis | Kuruyemiş ve kuru meyve | gida/kuruyemiş | fam=3 spec=2
+Ceviz
+Fındık
+Badem
+Fıstık ~ Yer fıstığı
+Antep fıstığı
+Leblebi
+Kaju {fam=2}
+Ay çekirdeği ~ Çekirdek
+Kabak çekirdeği {fam=2}
+Kuru üzüm
+Kuru kayısı
+Kuru incir {fam=2}
+Kuru erik {fam=2}
+Kuru dut {fam=2 spec=3}
+Kuru meyve
+Pestil {fam=2 spec=3}
+Köme {fam=1 spec=3}
+Cevizli sucuk ~ Orcik {fam=2 spec=3}
+
+## firin | Fırın ve hamur işleri | gida/fırın | fam=3 spec=2
+Ekmek {spec=1}
+Simit
+Poğaça
+Açma
+Pide
+Ramazan pidesi {spec=3}
+Lavaş {fam=2}
+Bazlama {fam=2}
+Yufka
+Börek
+Su böreği {spec=3}
+Gözleme
+Pişi {fam=2}
+Tost ekmeği {fam=2 spec=3}
+Kruvasan {fam=2}
+Kek
+Kurabiye
+Donut ~ Halka tatlı {fam=2}
+Bisküvi
+Kraker
+Galeta {fam=2}
+Grisini {fam=2}
+Pasta {spec=1}
+Yaş pasta {spec=3}
+Doğum günü pastası {spec=3}
+Düğün pastası {spec=3}
+Sandviç
+Tost
+Hamburger ~ Burger
+Pizza
+Lahmacun
+Çörek {fam=2}
+Katmer {fam=2 spec=3}
+Kumpir {fam=2}
+Dürüm
+Pide çeşidi ~ Kıymalı pide {fam=2 spec=3}
+Ekmek arası {fam=2}
+Kuru pasta {fam=2 spec=3}
+Muffin {fam=2 spec=3}
+Ev yapımı kurabiye ~ Kendi yaptığın kurabiye {fam=2 spec=3}
+
+## tatli-seker | Tatlılar ve şekerlemeler | gida/tatlı | fam=3 spec=2
+Baklava
+Künefe
+Sütlaç
+Kazandibi {fam=2}
+Muhallebi
+Puding
+Lokum
+Helva
+Tahin helvası {fam=2}
+Revani {fam=2}
+Tulumba ~ Tulumba tatlısı
+Güllaç
+Aşure
+Kadayıf
+Dondurma
+Çikolata
+Gofret
+Şeker {spec=1}
+Akide şekeri ~ Akide {fam=2 spec=3}
+Bayram şekeri {spec=3}
+Pamuk şeker {fam=2}
+Elma şekeri {fam=2}
+Jöle {fam=2}
+Marshmallow {fam=2 spec=3}
+Profiterol {fam=2}
+Tiramisu {fam=2}
+Trileçe
+Supangle {fam=2}
+Keşkül {fam=2}
+Lokma
+Cezerye {fam=1 spec=3}
+Pişmaniye {fam=2 spec=3}
+Kestane şekeri {fam=2 spec=3}
+Badem ezmesi {fam=2 spec=3}
+Sakız
+Lolipop {fam=2}
+Sufle {fam=2}
+Waffle ~ Vafıl {fam=2}
+Krep {fam=2}
+Brownie {fam=2 spec=3}
+Cheesecake {fam=2}
+Çikolatalı pasta {spec=3}
+Kutu çikolata ~ Çikolata kutusu {fam=2 spec=3}
+Lokum kutusu {fam=2 spec=3}
+Şerbetli tatlı {spec=2}
+Kalburabastı {fam=1 spec=3}
+Şekerpare {fam=2 spec=3}
+Dondurmalı irmik helvası ~ İrmik helvası {fam=2 spec=3}
+Un helvası {fam=2 spec=3}
+Kandil simidi {fam=2 spec=3}
+
+## icecek | İçecekler | gida/içecek | fam=3 spec=2
+Su {spec=1}
+Maden suyu ~ Soda
+Meyve suyu
+Portakal suyu
+Limonata
+Kola
+Gazoz
+Soğuk çay ~ Ice tea {fam=2}
+Çay {spec=1}
+Kahve {spec=1}
+Türk kahvesi
+Hazır kahve ~ Neskafe {fam=2}
+Şalgam ~ Şalgam suyu {fam=2}
+Boza {fam=2}
+Sahlep {fam=2}
+Şerbet {fam=2}
+Enerji içeceği {fam=2}
+Bira {fam=2}
+Şarap {fam=2}
+Rakı {fam=2}
+Ihlamur
+Adaçayı
+Nane limon ~ Nane limon çayı
+Papatya çayı {fam=2}
+Yeşil çay {fam=2}
+Bitki çayı {fam=2}
+Kakao {fam=2}
+Sıcak çikolata {fam=2}
+Ballı süt {fam=2 spec=3}
+Kuşburnu çayı {fam=2 spec=3}
+Smoothie {fam=1 spec=3}
+Milkshake {fam=2 spec=3}
+Tavuk suyu {fam=2}
+Kemik suyu {fam=1 spec=3}
+Şampanya {fam=2 spec=3}
+Alkol {fam=2 spec=1}
+Demleme kahve ~ Filtre kahve {fam=2 spec=3}
+
+## sos-kahvalti | Soslar, sürülebilirler ve kahvaltılıklar | gida/sos | fam=3 spec=2
+Ketçap
+Mayonez
+Hardal
+Salça
+Domates salçası {spec=3}
+Biber salçası {spec=3}
+Nar ekşisi {fam=2}
+Soya sosu {fam=2}
+Barbekü sosu {fam=2 spec=3}
+Acı sos {fam=2}
+Pesto {fam=1 spec=3}
+Sirke
+Zeytinyağı
+Ayçiçek yağı ~ Sıvı yağ ~ Yağ
+Tahin
+Pekmez
+Bal
+Reçel
+Kakaolu fındık kreması ~ Nutella ~ Fındık kreması
+Fıstık ezmesi {fam=2}
+Zeytin ezmesi {fam=2 spec=3}
+Acuka {fam=1 spec=3}
+Zeytin
+Siyah zeytin {spec=3}
+Yeşil zeytin {spec=3}
+Turşu
+Kapari {fam=1 spec=3}
+Maya
+Kabartma tozu {fam=2}
+Tahin pekmez {fam=2 spec=3}
+Kahvaltılık {fam=2 spec=1}
+Menemen
+Omlet
+Sahanda yumurta {fam=2 spec=3}
+Kaymaklı bal {fam=2 spec=3}
+
+## kuru-gida | Kuru gıda ve bakliyat | gida/kuru | fam=3 spec=2
+Un
+Toz şeker {fam=2 spec=3}
+Tuz
+Pirinç
+Bulgur
+Mercimek
+Nohut
+Kuru fasulye
+Barbunya {fam=2}
+Makarna
+Erişte {fam=2}
+Şehriye {fam=2}
+İrmik {fam=2}
+Mısır gevreği
+Yulaf ~ Yulaf ezmesi {fam=2}
+Kuskus {fam=2}
+Kinoa {fam=1 spec=3}
+Karabiber
+Pul biber
+Kimyon
+Kekik
+Tarçın
+Zerdeçal {fam=2}
+Sumak {fam=2}
+Hazır çorba {fam=2}
+Bulyon ~ Et suyu tablet {fam=2 spec=3}
+Jelatin {fam=1 spec=3}
+Vanilin {fam=2 spec=3}
+Nişasta {fam=2 spec=3}
+Patlamış mısır ~ Popcorn
+Cips
+Kraker paketi ~ Paket kraker {fam=2 spec=3}
+Kurutulmuş domates {fam=2 spec=3}
+Tarhana {fam=2}
+
+## yemekler | Yemekler, çorbalar ve mezeler | gida/yemek | fam=3 spec=2
+Çorba {spec=1}
+Mercimek çorbası
+Ezogelin ~ Ezogelin çorbası
+Yayla çorbası {fam=2}
+Domates çorbası {fam=2}
+Tarhana çorbası {fam=2}
+İşkembe çorbası ~ İşkembe {fam=2 spec=3}
+Pilav
+Bulgur pilavı
+Mantı
+Sarma ~ Yaprak sarma ~ Yaprak sarması
+Dolma
+Biber dolması {spec=3}
+Kuru fasulye pilav {fam=2 spec=3}
+Karnıyarık {fam=2}
+İmam bayıldı {fam=2}
+Musakka {fam=2}
+Haydari {fam=2}
+Humus {fam=2}
+Cacık
+Ezme
+Patlıcan salatası {fam=2}
+Rus salatası {fam=2}
+Şakşuka {fam=2}
+Fava {fam=2}
+Atom {fam=1 spec=3}
+Muhammara {fam=1 spec=3}
+Babagannuş {fam=1 spec=3}
+Çiğ köfte
+İçli köfte {fam=2}
+Kısır
+Çoban salatası
+Zeytinyağlı {fam=2 spec=1}
+Tavuk sote {fam=2}
+Et sote {fam=2}
+Etli nohut {fam=2 spec=3}
+Hünkar beğendi {fam=2 spec=3}
+Patates kızartması
+Kızarmış patates ~ Közde patates {fam=2 spec=3}
+Patates salatası {fam=2}
+Makarna salatası {fam=2 spec=3}
+Meze
+Kebap tabağı {fam=2 spec=3}
+Salçalı köfte {fam=2 spec=3}
+Ekmek kadayıfı {fam=2 spec=3}
+Hoşaf ~ Komposto {fam=2}
+Tavuk döner {fam=2 spec=3}
+Et döner {fam=2 spec=3}
+Kuzu tandır ~ Tandır kebabı {fam=2 spec=3}
+Ciğer şiş {fam=2 spec=3}
+Kelle paça ~ Paça çorbası {fam=1 spec=3}
+
+## mangal-ek | Mangalda pişenler (et dışı) | gida/mangal | fam=2 spec=3
+Közlenmiş biber ~ Köz biber {fam=2}
+Közlenmiş patlıcan ~ Köz patlıcan {fam=2}
+Közde mısır ~ Mısır koçanı {fam=2}
+Közlenmiş soğan {fam=1}
+Közlenmiş domates {fam=1}
+Közde kestane {fam=1}
+Izgara hellim {fam=2}
+Izgara mantar {fam=2}
+Izgara sebze {fam=2 spec=2}
+Izgara ekmek ~ Mangal ekmeği {fam=2}
+Tavuk pirzola şiş {fam=1}
+Közde pancar {fam=1}
+Közde ananas ~ Izgara ananas {fam=1}
+Izgara şeftali {fam=1}
+Sucuk ekmek {fam=2}
+Köfte ekmek {fam=3 spec=2}
+Kuzu şiş tabağı {fam=1}

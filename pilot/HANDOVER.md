@@ -44,6 +44,23 @@ Written 2026-12-18 at the end of the session.
 - **Creator/streamer answers that are also famous elsewhere are flagged** (`crossover-fame`), never excluded.
 - Next task: Task 6B (everyday-life and association questions).
 
+**Task 6B status (2026-12-21):** final QC done; committed to `claude/wizardly-knuth-4sml24` (staging only). See `staging/RAPOR-6B.md`.
+
+- 50 everyday questions (ev 15, mekan 12, nesne 10, sosyal 13) with 8,387 answers (84-381 per question). Staging: 231 questions, 30,796 answers. The 181 older questions (22,409 answers) are byte-identical; production `data/` and defaults are unchanged.
+- Answers come from a shared concept registry and per-question relation files (`pipeline/everyday/`), compiled by `tools/everyday.mjs`. See `pipeline/everyday/README.md`.
+- Final QC layer:
+  - `rules.json`: reusable question rules (50 implausible relations out, e.g. Elektrik sayacı in taşınma, Ölüm sessizliği in maç) and review rules (103 review records resolved);
+  - `editorial-decisions.json`: the owner kept Buzdolabı (balkon), Masa (yuvarlak), Cetvel (ahşap) plus 12 editorial exclusions; every decision has provenance.
+  - A seeded, stratified sample of 115 creative/remote relations is recorded in `qc/sample-2026-12-20.json`.
+- Eval: frozen set unchanged. First run 580/650; now 618/650 raw, 621/650 with the three owner rulings. The rulings are recorded next to the expectation, never instead of it.
+- Rarity: contextual and provisional (profile v0.2.1). The T3 threshold moved 58 → 56 to remove a knife-edge at the typical base; no target distribution was forced. Distribution: T1 7.1, T2 2.1, T3 33.2, T4 30.7, T5 25.1, T6 1.9 %. There is no player data.
+- Matcher additions are opt-in per question: `inflection: 'tr'` and `knownScope: 'category'`. Guard: 204,035 probes, 0 changes; Classic fingerprint `c43132ef1dd7116e`.
+- Rebuilds:
+  - The everyday questions rebuild from committed files alone.
+  - The full staging bank also needs gitignored, regenerable 6A/6A.1 outputs (`pipeline/out/staging`, `pipeline/content/signals`) that are deliberately not committed.
+- Open: a review queue of 101 records (by risk class), staging load cost (about 0.48 MB gzip; matcher build about 0.6 s on a 4× slowed CPU), and calibration with real player answers.
+- Next task: Task 7 (not started).
+
 6. **The next priority is the reusable automated content pipeline** (Wikidata, Wikipedia, domain-specific sources).
 7. Keep the rarity principles: anchored values, youth recognition, media visibility, question-specific parameters.
 

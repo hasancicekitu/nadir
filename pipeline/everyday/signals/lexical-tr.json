@@ -1,0 +1,5698 @@
+{
+ "source": {
+  "name": "hermitdave/FrequencyWords, content/2018/tr/tr_50k.txt",
+  "corpus": "OpenSubtitles 2018 (Turkish subtitles)",
+  "license": "word lists CC BY-SA 4.0; code MIT",
+  "url": "https://github.com/hermitdave/FrequencyWords",
+  "entries": 50000
+ },
+ "method": "Whole-word count of the lowercased canonical name of single-word concepts. Base form only; multi-word concepts are not measured; a word outside the list has count null (unmeasured, contributes 0).",
+ "stats": {
+  "concepts": 3067,
+  "measured": 884,
+  "absent": 536,
+  "multiWordNotMeasured": 1647
+ },
+ "concepts": {
+  "kv:abajur": {
+   "word": "abajur",
+   "count": null
+  },
+  "kv:abaküs": {
+   "word": "abaküs",
+   "count": null
+  },
+  "kv:abiye": {
+   "word": "abiye",
+   "count": null
+  },
+  "kv:abonelik": {
+   "word": "abonelik",
+   "count": null
+  },
+  "kv:activity": {
+   "word": "activity",
+   "count": null
+  },
+  "kv:acuka": {
+   "word": "acuka",
+   "count": null
+  },
+  "kv:adaçayı": {
+   "word": "adaçayı",
+   "count": null
+  },
+  "kv:ahtapot": {
+   "word": "ahtapot",
+   "count": 825
+  },
+  "kv:ahududu": {
+   "word": "ahududu",
+   "count": 260
+  },
+  "kv:ahır": {
+   "word": "ahır",
+   "count": 962
+  },
+  "kv:aile": {
+   "word": "aile",
+   "count": 36215
+  },
+  "kv:airfryer": {
+   "word": "airfryer",
+   "count": null
+  },
+  "kv:ajanda": {
+   "word": "ajanda",
+   "count": null
+  },
+  "kv:akordeon": {
+   "word": "akordeon",
+   "count": null
+  },
+  "kv:akraba": {
+   "word": "akraba",
+   "count": 1739
+  },
+  "kv:akrep": {
+   "word": "akrep",
+   "count": 999
+  },
+  "kv:aktar": {
+   "word": "aktar",
+   "count": 374
+  },
+  "kv:akvaryum": {
+   "word": "akvaryum",
+   "count": 462
+  },
+  "kv:akü": {
+   "word": "akü",
+   "count": 463
+  },
+  "kv:alabalık": {
+   "word": "alabalık",
+   "count": 543
+  },
+  "kv:alez": {
+   "word": "alez",
+   "count": null
+  },
+  "kv:alkol": {
+   "word": "alkol",
+   "count": 7082
+  },
+  "kv:allık": {
+   "word": "allık",
+   "count": null
+  },
+  "kv:alyans": {
+   "word": "alyans",
+   "count": null
+  },
+  "kv:alçı": {
+   "word": "alçı",
+   "count": 443
+  },
+  "kv:ambar": {
+   "word": "ambar",
+   "count": 518
+  },
+  "kv:ambulans": {
+   "word": "ambulans",
+   "count": 6065
+  },
+  "kv:amca": {
+   "word": "amca",
+   "count": 16906
+  },
+  "kv:ameliyathane": {
+   "word": "ameliyathane",
+   "count": 695
+  },
+  "kv:ampul": {
+   "word": "ampul",
+   "count": 880
+  },
+  "kv:anahtar": {
+   "word": "anahtar",
+   "count": 9706
+  },
+  "kv:anahtarcı": {
+   "word": "anahtarcı",
+   "count": null
+  },
+  "kv:anahtarlık": {
+   "word": "anahtarlık",
+   "count": null
+  },
+  "kv:ananas": {
+   "word": "ananas",
+   "count": 655
+  },
+  "kv:animatör": {
+   "word": "animatör",
+   "count": null
+  },
+  "kv:anne": {
+   "word": "anne",
+   "count": 151890
+  },
+  "kv:ansiklopedi": {
+   "word": "ansiklopedi",
+   "count": null
+  },
+  "kv:antibiyotik": {
+   "word": "antibiyotik",
+   "count": 975
+  },
+  "kv:antika": {
+   "word": "antika",
+   "count": 2046
+  },
+  "kv:antrenör": {
+   "word": "antrenör",
+   "count": 500
+  },
+  "kv:antrikot": {
+   "word": "antrikot",
+   "count": null
+  },
+  "kv:anıt": {
+   "word": "anıt",
+   "count": 563
+  },
+  "kv:araba": {
+   "word": "araba",
+   "count": 49407
+  },
+  "kv:arife": {
+   "word": "arife",
+   "count": null
+  },
+  "kv:arkadaş": {
+   "word": "arkadaş",
+   "count": 33703
+  },
+  "kv:armut": {
+   "word": "armut",
+   "count": 939
+  },
+  "kv:arp": {
+   "word": "arp",
+   "count": null
+  },
+  "kv:arpa": {
+   "word": "arpa",
+   "count": 327
+  },
+  "kv:arı": {
+   "word": "arı",
+   "count": 2886
+  },
+  "kv:arşiv": {
+   "word": "arşiv",
+   "count": 584
+  },
+  "kv:asansör": {
+   "word": "asansör",
+   "count": 2659
+  },
+  "kv:aseton": {
+   "word": "aseton",
+   "count": null
+  },
+  "kv:asker": {
+   "word": "asker",
+   "count": 16085
+  },
+  "kv:asma": {
+   "word": "asma",
+   "count": 1525
+  },
+  "kv:astar": {
+   "word": "astar",
+   "count": null
+  },
+  "kv:at": {
+   "word": "at",
+   "count": 33809
+  },
+  "kv:ataş": {
+   "word": "ataş",
+   "count": null
+  },
+  "kv:ateş": {
+   "word": "ateş",
+   "count": 55608
+  },
+  "kv:atkı": {
+   "word": "atkı",
+   "count": 341
+  },
+  "kv:atlas": {
+   "word": "atlas",
+   "count": 609
+  },
+  "kv:atlet": {
+   "word": "atlet",
+   "count": 637
+  },
+  "kv:atm": {
+   "word": "atm",
+   "count": 1161
+  },
+  "kv:atom": {
+   "word": "atom",
+   "count": 2413
+  },
+  "kv:atv": {
+   "word": "atv",
+   "count": null
+  },
+  "kv:atıştırmalık": {
+   "word": "atıştırmalık",
+   "count": 798
+  },
+  "kv:avize": {
+   "word": "avize",
+   "count": null
+  },
+  "kv:avokado": {
+   "word": "avokado",
+   "count": 258
+  },
+  "kv:ay": {
+   "word": "ay",
+   "count": 68373
+  },
+  "kv:ayakkabı": {
+   "word": "ayakkabı",
+   "count": 7704
+  },
+  "kv:ayakkabılık": {
+   "word": "ayakkabılık",
+   "count": null
+  },
+  "kv:ayna": {
+   "word": "ayna",
+   "count": 2703
+  },
+  "kv:ayran": {
+   "word": "ayran",
+   "count": null
+  },
+  "kv:ayva": {
+   "word": "ayva",
+   "count": null
+  },
+  "kv:azul": {
+   "word": "azul",
+   "count": null
+  },
+  "kv:açma": {
+   "word": "açma",
+   "count": 4231
+  },
+  "kv:ağaç": {
+   "word": "ağaç",
+   "count": 8251
+  },
+  "kv:ağda": {
+   "word": "ağda",
+   "count": 577
+  },
+  "kv:ağlar": {
+   "word": "ağlar",
+   "count": 1054
+  },
+  "kv:ağıl": {
+   "word": "ağıl",
+   "count": null
+  },
+  "kv:aşure": {
+   "word": "aşure",
+   "count": null
+  },
+  "kv:aşçı": {
+   "word": "aşçı",
+   "count": 2423
+  },
+  "kv:aşı": {
+   "word": "aşı",
+   "count": 1611
+  },
+  "kv:baba": {
+   "word": "baba",
+   "count": 145174
+  },
+  "kv:babagannuş": {
+   "word": "babagannuş",
+   "count": null
+  },
+  "kv:babet": {
+   "word": "babet",
+   "count": null
+  },
+  "kv:baca": {
+   "word": "baca",
+   "count": 554
+  },
+  "kv:badem": {
+   "word": "badem",
+   "count": 613
+  },
+  "kv:bagaj": {
+   "word": "bagaj",
+   "count": 949
+  },
+  "kv:baharat": {
+   "word": "baharat",
+   "count": 831
+  },
+  "kv:baharatlık": {
+   "word": "baharatlık",
+   "count": null
+  },
+  "kv:bahçe": {
+   "word": "bahçe",
+   "count": 3689
+  },
+  "kv:bahçıvan": {
+   "word": "bahçıvan",
+   "count": 728
+  },
+  "kv:bakkal": {
+   "word": "bakkal",
+   "count": 499
+  },
+  "kv:bakla": {
+   "word": "bakla",
+   "count": null
+  },
+  "kv:baklava": {
+   "word": "baklava",
+   "count": null
+  },
+  "kv:bal": {
+   "word": "bal",
+   "count": 3861
+  },
+  "kv:balkon": {
+   "word": "balkon",
+   "count": 358
+  },
+  "kv:balon": {
+   "word": "balon",
+   "count": 2182
+  },
+  "kv:baloncuk": {
+   "word": "baloncuk",
+   "count": 317
+  },
+  "kv:balonçu": {
+   "word": "balonçu",
+   "count": null
+  },
+  "kv:balta": {
+   "word": "balta",
+   "count": 1330
+  },
+  "kv:balık": {
+   "word": "balık",
+   "count": 19068
+  },
+  "kv:bamya": {
+   "word": "bamya",
+   "count": null
+  },
+  "kv:bank": {
+   "word": "bank",
+   "count": 1010
+  },
+  "kv:banka": {
+   "word": "banka",
+   "count": 11475
+  },
+  "kv:banner": {
+   "word": "banner",
+   "count": 439
+  },
+  "kv:bant": {
+   "word": "bant",
+   "count": 1668
+  },
+  "kv:banyo": {
+   "word": "banyo",
+   "count": 8396
+  },
+  "kv:barbun": {
+   "word": "barbun",
+   "count": null
+  },
+  "kv:barbunya": {
+   "word": "barbunya",
+   "count": null
+  },
+  "kv:bardak": {
+   "word": "bardak",
+   "count": 8973
+  },
+  "kv:batak": {
+   "word": "batak",
+   "count": null
+  },
+  "kv:bateri": {
+   "word": "bateri",
+   "count": 270
+  },
+  "kv:battaniye": {
+   "word": "battaniye",
+   "count": 2201
+  },
+  "kv:baykuş": {
+   "word": "baykuş",
+   "count": 1060
+  },
+  "kv:bayrak": {
+   "word": "bayrak",
+   "count": 2380
+  },
+  "kv:bayramlaşma": {
+   "word": "bayramlaşma",
+   "count": null
+  },
+  "kv:bayramlık": {
+   "word": "bayramlık",
+   "count": null
+  },
+  "kv:baza": {
+   "word": "baza",
+   "count": null
+  },
+  "kv:bazlama": {
+   "word": "bazlama",
+   "count": null
+  },
+  "kv:bağ": {
+   "word": "bağ",
+   "count": 5318
+  },
+  "kv:bağlama": {
+   "word": "bağlama",
+   "count": 769
+  },
+  "kv:bebek": {
+   "word": "bebek",
+   "count": 45204
+  },
+  "kv:begonvil": {
+   "word": "begonvil",
+   "count": null
+  },
+  "kv:bel": {
+   "word": "bel",
+   "count": 3206
+  },
+  "kv:bench": {
+   "word": "bench",
+   "count": null
+  },
+  "kv:benzinlik": {
+   "word": "benzinlik",
+   "count": null
+  },
+  "kv:bere": {
+   "word": "bere",
+   "count": 539
+  },
+  "kv:berjer": {
+   "word": "berjer",
+   "count": null
+  },
+  "kv:bezelye": {
+   "word": "bezelye",
+   "count": 1074
+  },
+  "kv:bezik": {
+   "word": "bezik",
+   "count": null
+  },
+  "kv:biber": {
+   "word": "biber",
+   "count": 2352
+  },
+  "kv:biberiye": {
+   "word": "biberiye",
+   "count": null
+  },
+  "kv:biberlik": {
+   "word": "biberlik",
+   "count": null
+  },
+  "kv:biberon": {
+   "word": "biberon",
+   "count": null
+  },
+  "kv:biblo": {
+   "word": "biblo",
+   "count": null
+  },
+  "kv:bide": {
+   "word": "bide",
+   "count": null
+  },
+  "kv:bidon": {
+   "word": "bidon",
+   "count": null
+  },
+  "kv:biftek": {
+   "word": "biftek",
+   "count": 3647
+  },
+  "kv:bigudi": {
+   "word": "bigudi",
+   "count": null
+  },
+  "kv:bikini": {
+   "word": "bikini",
+   "count": 865
+  },
+  "kv:bilardo": {
+   "word": "bilardo",
+   "count": 1572
+  },
+  "kv:bileklik": {
+   "word": "bileklik",
+   "count": 436
+  },
+  "kv:bilet": {
+   "word": "bilet",
+   "count": 7706
+  },
+  "kv:bilgisayar": {
+   "word": "bilgisayar",
+   "count": 13483
+  },
+  "kv:bilye": {
+   "word": "bilye",
+   "count": null
+  },
+  "kv:bingo": {
+   "word": "bingo",
+   "count": 2337
+  },
+  "kv:bira": {
+   "word": "bira",
+   "count": 21339
+  },
+  "kv:bisiklet": {
+   "word": "bisiklet",
+   "count": 3874
+  },
+  "kv:bisikletli": {
+   "word": "bisikletli",
+   "count": 380
+  },
+  "kv:bisküvi": {
+   "word": "bisküvi",
+   "count": 1423
+  },
+  "kv:bitki": {
+   "word": "bitki",
+   "count": 3476
+  },
+  "kv:biçerdöver": {
+   "word": "biçerdöver",
+   "count": null
+  },
+  "kv:blackjack": {
+   "word": "blackjack",
+   "count": 310
+  },
+  "kv:blender": {
+   "word": "blender",
+   "count": null
+  },
+  "kv:bluz": {
+   "word": "bluz",
+   "count": 490
+  },
+  "kv:blöf": {
+   "word": "blöf",
+   "count": 2264
+  },
+  "kv:boks": {
+   "word": "boks",
+   "count": 2845
+  },
+  "kv:bone": {
+   "word": "bone",
+   "count": 354
+  },
+  "kv:bonfile": {
+   "word": "bonfile",
+   "count": null
+  },
+  "kv:bonsai": {
+   "word": "bonsai",
+   "count": null
+  },
+  "kv:borcam": {
+   "word": "borcam",
+   "count": null
+  },
+  "kv:bordro": {
+   "word": "bordro",
+   "count": null
+  },
+  "kv:bornoz": {
+   "word": "bornoz",
+   "count": 333
+  },
+  "kv:bornozluk": {
+   "word": "bornozluk",
+   "count": null
+  },
+  "kv:bostan": {
+   "word": "bostan",
+   "count": null
+  },
+  "kv:bot": {
+   "word": "bot",
+   "count": 1593
+  },
+  "kv:bowling": {
+   "word": "bowling",
+   "count": 1807
+  },
+  "kv:boxer": {
+   "word": "boxer",
+   "count": 358
+  },
+  "kv:boya": {
+   "word": "boya",
+   "count": 5254
+  },
+  "kv:boynuz": {
+   "word": "boynuz",
+   "count": 599
+  },
+  "kv:boyunluk": {
+   "word": "boyunluk",
+   "count": null
+  },
+  "kv:boza": {
+   "word": "boza",
+   "count": null
+  },
+  "kv:boğa": {
+   "word": "boğa",
+   "count": 2594
+  },
+  "kv:branda": {
+   "word": "branda",
+   "count": null
+  },
+  "kv:briç": {
+   "word": "briç",
+   "count": 483
+  },
+  "kv:brokoli": {
+   "word": "brokoli",
+   "count": 412
+  },
+  "kv:brownie": {
+   "word": "brownie",
+   "count": 322
+  },
+  "kv:broş": {
+   "word": "broş",
+   "count": null
+  },
+  "kv:broşür": {
+   "word": "broşür",
+   "count": 622
+  },
+  "kv:bulgur": {
+   "word": "bulgur",
+   "count": null
+  },
+  "kv:bulut": {
+   "word": "bulut",
+   "count": 1858
+  },
+  "kv:bulyon": {
+   "word": "bulyon",
+   "count": null
+  },
+  "kv:butik": {
+   "word": "butik",
+   "count": null
+  },
+  "kv:buz": {
+   "word": "buz",
+   "count": 15272
+  },
+  "kv:buzağı": {
+   "word": "buzağı",
+   "count": 287
+  },
+  "kv:buzdolabı": {
+   "word": "buzdolabı",
+   "count": 1175
+  },
+  "kv:buzluk": {
+   "word": "buzluk",
+   "count": null
+  },
+  "kv:buğday": {
+   "word": "buğday",
+   "count": 1225
+  },
+  "kv:böbrek": {
+   "word": "böbrek",
+   "count": 1954
+  },
+  "kv:böcek": {
+   "word": "böcek",
+   "count": 5809
+  },
+  "kv:börek": {
+   "word": "börek",
+   "count": 854
+  },
+  "kv:börülce": {
+   "word": "börülce",
+   "count": null
+  },
+  "kv:böğürtlen": {
+   "word": "böğürtlen",
+   "count": 374
+  },
+  "kv:büyüteç": {
+   "word": "büyüteç",
+   "count": null
+  },
+  "kv:bıldırcın": {
+   "word": "bıldırcın",
+   "count": 264
+  },
+  "kv:bıçak": {
+   "word": "bıçak",
+   "count": 9438
+  },
+  "kv:cacık": {
+   "word": "cacık",
+   "count": null
+  },
+  "kv:cami": {
+   "word": "cami",
+   "count": 604
+  },
+  "kv:carcassonne": {
+   "word": "carcassonne",
+   "count": null
+  },
+  "kv:catan": {
+   "word": "catan",
+   "count": null
+  },
+  "kv:ceket": {
+   "word": "ceket",
+   "count": 3017
+  },
+  "kv:cerrah": {
+   "word": "cerrah",
+   "count": 2480
+  },
+  "kv:cetvel": {
+   "word": "cetvel",
+   "count": null
+  },
+  "kv:ceviz": {
+   "word": "ceviz",
+   "count": 1279
+  },
+  "kv:cezerye": {
+   "word": "cezerye",
+   "count": null
+  },
+  "kv:cezve": {
+   "word": "cezve",
+   "count": null
+  },
+  "kv:check-in": {
+   "word": "check-in",
+   "count": null
+  },
+  "kv:cheddar": {
+   "word": "cheddar",
+   "count": null
+  },
+  "kv:cheesecake": {
+   "word": "cheesecake",
+   "count": 258
+  },
+  "kv:cips": {
+   "word": "cips",
+   "count": 1579
+  },
+  "kv:civciv": {
+   "word": "civciv",
+   "count": 390
+  },
+  "kv:ciğer": {
+   "word": "ciğer",
+   "count": 656
+  },
+  "kv:cluedo": {
+   "word": "cluedo",
+   "count": null
+  },
+  "kv:clutch": {
+   "word": "clutch",
+   "count": null
+  },
+  "kv:codenames": {
+   "word": "codenames",
+   "count": null
+  },
+  "kv:conta": {
+   "word": "conta",
+   "count": null
+  },
+  "kv:cüzdan": {
+   "word": "cüzdan",
+   "count": 1243
+  },
+  "kv:cımbız": {
+   "word": "cımbız",
+   "count": null
+  },
+  "kv:daksil": {
+   "word": "daksil",
+   "count": null
+  },
+  "kv:dal": {
+   "word": "dal",
+   "count": 2090
+  },
+  "kv:dalga": {
+   "word": "dalga",
+   "count": 29876
+  },
+  "kv:dalış": {
+   "word": "dalış",
+   "count": 1536
+  },
+  "kv:dama": {
+   "word": "dama",
+   "count": 493
+  },
+  "kv:damacana": {
+   "word": "damacana",
+   "count": null
+  },
+  "kv:damat": {
+   "word": "damat",
+   "count": 1945
+  },
+  "kv:damatlık": {
+   "word": "damatlık",
+   "count": null
+  },
+  "kv:dambıl": {
+   "word": "dambıl",
+   "count": null
+  },
+  "kv:damla": {
+   "word": "damla",
+   "count": 3034
+  },
+  "kv:dans": {
+   "word": "dans",
+   "count": 42093
+  },
+  "kv:dantel": {
+   "word": "dantel",
+   "count": 295
+  },
+  "kv:danışma": {
+   "word": "danışma",
+   "count": 696
+  },
+  "kv:darbuka": {
+   "word": "darbuka",
+   "count": null
+  },
+  "kv:dart": {
+   "word": "dart",
+   "count": 722
+  },
+  "kv:davetiye": {
+   "word": "davetiye",
+   "count": 1640
+  },
+  "kv:davlumbaz": {
+   "word": "davlumbaz",
+   "count": null
+  },
+  "kv:davul": {
+   "word": "davul",
+   "count": 1413
+  },
+  "kv:davulcu": {
+   "word": "davulcu",
+   "count": 290
+  },
+  "kv:dağ": {
+   "word": "dağ",
+   "count": 5263
+  },
+  "kv:dede": {
+   "word": "dede",
+   "count": 3632
+  },
+  "kv:defibrilatör": {
+   "word": "defibrilatör",
+   "count": null
+  },
+  "kv:defter": {
+   "word": "defter",
+   "count": 1295
+  },
+  "kv:delgeç": {
+   "word": "delgeç",
+   "count": null
+  },
+  "kv:demlik": {
+   "word": "demlik",
+   "count": null
+  },
+  "kv:deniz": {
+   "word": "deniz",
+   "count": 20664
+  },
+  "kv:deodorant": {
+   "word": "deodorant",
+   "count": 347
+  },
+  "kv:dere": {
+   "word": "dere",
+   "count": 716
+  },
+  "kv:dereotu": {
+   "word": "dereotu",
+   "count": null
+  },
+  "kv:dergi": {
+   "word": "dergi",
+   "count": 2275
+  },
+  "kv:deterjan": {
+   "word": "deterjan",
+   "count": 297
+  },
+  "kv:deve": {
+   "word": "deve",
+   "count": 1437
+  },
+  "kv:dezenfektan": {
+   "word": "dezenfektan",
+   "count": null
+  },
+  "kv:değirmen": {
+   "word": "değirmen",
+   "count": 317
+  },
+  "kv:diken": {
+   "word": "diken",
+   "count": 2543
+  },
+  "kv:diploma": {
+   "word": "diploma",
+   "count": 517
+  },
+  "kv:direksiyon": {
+   "word": "direksiyon",
+   "count": 988
+  },
+  "kv:dixit": {
+   "word": "dixit",
+   "count": null
+  },
+  "kv:dişçi": {
+   "word": "dişçi",
+   "count": 1221
+  },
+  "kv:dj": {
+   "word": "dj",
+   "count": 2566
+  },
+  "kv:dobble": {
+   "word": "dobble",
+   "count": null
+  },
+  "kv:doktor": {
+   "word": "doktor",
+   "count": 87634
+  },
+  "kv:dolap": {
+   "word": "dolap",
+   "count": 2386
+  },
+  "kv:dolma": {
+   "word": "dolma",
+   "count": 448
+  },
+  "kv:domates": {
+   "word": "domates",
+   "count": 2059
+  },
+  "kv:dondurma": {
+   "word": "dondurma",
+   "count": 7335
+  },
+  "kv:donut": {
+   "word": "donut",
+   "count": 736
+  },
+  "kv:dosya": {
+   "word": "dosya",
+   "count": 5626
+  },
+  "kv:doğrayıcı": {
+   "word": "doğrayıcı",
+   "count": null
+  },
+  "kv:doğumhane": {
+   "word": "doğumhane",
+   "count": null
+  },
+  "kv:dresuar": {
+   "word": "dresuar",
+   "count": null
+  },
+  "kv:drone": {
+   "word": "drone",
+   "count": 306
+  },
+  "kv:dudak": {
+   "word": "dudak",
+   "count": 1739
+  },
+  "kv:duman": {
+   "word": "duman",
+   "count": 4806
+  },
+  "kv:dut": {
+   "word": "dut",
+   "count": 276
+  },
+  "kv:duvak": {
+   "word": "duvak",
+   "count": null
+  },
+  "kv:duvar": {
+   "word": "duvar",
+   "count": 5982
+  },
+  "kv:duy": {
+   "word": "duy",
+   "count": 1486
+  },
+  "kv:duş": {
+   "word": "duş",
+   "count": 7992
+  },
+  "kv:duşakabin": {
+   "word": "duşakabin",
+   "count": null
+  },
+  "kv:dvd": {
+   "word": "dvd",
+   "count": 2470
+  },
+  "kv:döner": {
+   "word": "döner",
+   "count": 7178
+  },
+  "kv:dönerci": {
+   "word": "dönerci",
+   "count": null
+  },
+  "kv:dübel": {
+   "word": "dübel",
+   "count": null
+  },
+  "kv:dürbün": {
+   "word": "dürbün",
+   "count": 312
+  },
+  "kv:dürüm": {
+   "word": "dürüm",
+   "count": 423
+  },
+  "kv:düğme": {
+   "word": "düğme",
+   "count": 1705
+  },
+  "kv:e-posta": {
+   "word": "e-posta",
+   "count": 3213
+  },
+  "kv:ebe": {
+   "word": "ebe",
+   "count": 544
+  },
+  "kv:ebegümeci": {
+   "word": "ebegümeci",
+   "count": null
+  },
+  "kv:eczacı": {
+   "word": "eczacı",
+   "count": 403
+  },
+  "kv:eczane": {
+   "word": "eczane",
+   "count": 630
+  },
+  "kv:ehliyet": {
+   "word": "ehliyet",
+   "count": 1669
+  },
+  "kv:ekin": {
+   "word": "ekin",
+   "count": 395
+  },
+  "kv:ekinezya": {
+   "word": "ekinezya",
+   "count": null
+  },
+  "kv:ekmek": {
+   "word": "ekmek",
+   "count": 8715
+  },
+  "kv:elbise": {
+   "word": "elbise",
+   "count": 10034
+  },
+  "kv:eldiven": {
+   "word": "eldiven",
+   "count": 2241
+  },
+  "kv:elma": {
+   "word": "elma",
+   "count": 4925
+  },
+  "kv:emzik": {
+   "word": "emzik",
+   "count": null
+  },
+  "kv:enginar": {
+   "word": "enginar",
+   "count": null
+  },
+  "kv:epilatör": {
+   "word": "epilatör",
+   "count": null
+  },
+  "kv:erik": {
+   "word": "erik",
+   "count": 2622
+  },
+  "kv:erişte": {
+   "word": "erişte",
+   "count": 1026
+  },
+  "kv:et": {
+   "word": "et",
+   "count": 198892
+  },
+  "kv:etek": {
+   "word": "etek",
+   "count": 1443
+  },
+  "kv:etiket": {
+   "word": "etiket",
+   "count": 919
+  },
+  "kv:evrak": {
+   "word": "evrak",
+   "count": 3174
+  },
+  "kv:ezan": {
+   "word": "ezan",
+   "count": null
+  },
+  "kv:ezme": {
+   "word": "ezme",
+   "count": 332
+  },
+  "kv:ezogelin": {
+   "word": "ezogelin",
+   "count": null
+  },
+  "kv:eğe": {
+   "word": "eğe",
+   "count": null
+  },
+  "kv:eşek": {
+   "word": "eşek",
+   "count": 4315
+  },
+  "kv:eşofman": {
+   "word": "eşofman",
+   "count": 402
+  },
+  "kv:faks": {
+   "word": "faks",
+   "count": 903
+  },
+  "kv:fanus": {
+   "word": "fanus",
+   "count": null
+  },
+  "kv:far": {
+   "word": "far",
+   "count": 478
+  },
+  "kv:faraş": {
+   "word": "faraş",
+   "count": null
+  },
+  "kv:fare": {
+   "word": "fare",
+   "count": 7080
+  },
+  "kv:fatura": {
+   "word": "fatura",
+   "count": 1904
+  },
+  "kv:faul": {
+   "word": "faul",
+   "count": 1060
+  },
+  "kv:fava": {
+   "word": "fava",
+   "count": null
+  },
+  "kv:fayans": {
+   "word": "fayans",
+   "count": null
+  },
+  "kv:fermuar": {
+   "word": "fermuar",
+   "count": 341
+  },
+  "kv:ficus": {
+   "word": "ficus",
+   "count": null
+  },
+  "kv:fide": {
+   "word": "fide",
+   "count": null
+  },
+  "kv:file": {
+   "word": "file",
+   "count": 368
+  },
+  "kv:fitre": {
+   "word": "fitre",
+   "count": null
+  },
+  "kv:fiş": {
+   "word": "fiş",
+   "count": 893
+  },
+  "kv:flipchart": {
+   "word": "flipchart",
+   "count": null
+  },
+  "kv:floresan": {
+   "word": "floresan",
+   "count": null
+  },
+  "kv:flüt": {
+   "word": "flüt",
+   "count": 658
+  },
+  "kv:fondöten": {
+   "word": "fondöten",
+   "count": null
+  },
+  "kv:forklift": {
+   "word": "forklift",
+   "count": null
+  },
+  "kv:fotoğraf": {
+   "word": "fotoğraf",
+   "count": 14973
+  },
+  "kv:fotoğrafçı": {
+   "word": "fotoğrafçı",
+   "count": 1637
+  },
+  "kv:frizbi": {
+   "word": "frizbi",
+   "count": 290
+  },
+  "kv:fuar": {
+   "word": "fuar",
+   "count": 334
+  },
+  "kv:fular": {
+   "word": "fular",
+   "count": null
+  },
+  "kv:futbolcu": {
+   "word": "futbolcu",
+   "count": 696
+  },
+  "kv:füniküler": {
+   "word": "füniküler",
+   "count": null
+  },
+  "kv:fındık": {
+   "word": "fındık",
+   "count": 1140
+  },
+  "kv:fırın": {
+   "word": "fırın",
+   "count": 1423
+  },
+  "kv:fırıncı": {
+   "word": "fırıncı",
+   "count": 339
+  },
+  "kv:fıstık": {
+   "word": "fıstık",
+   "count": 4257
+  },
+  "kv:fıçı": {
+   "word": "fıçı",
+   "count": 1028
+  },
+  "kv:galeta": {
+   "word": "galeta",
+   "count": null
+  },
+  "kv:galoş": {
+   "word": "galoş",
+   "count": null
+  },
+  "kv:gardırop": {
+   "word": "gardırop",
+   "count": null
+  },
+  "kv:garson": {
+   "word": "garson",
+   "count": 4775
+  },
+  "kv:gazete": {
+   "word": "gazete",
+   "count": 5872
+  },
+  "kv:gazoz": {
+   "word": "gazoz",
+   "count": 1483
+  },
+  "kv:gecelik": {
+   "word": "gecelik",
+   "count": 3183
+  },
+  "kv:gecikme": {
+   "word": "gecikme",
+   "count": 1643
+  },
+  "kv:gelin": {
+   "word": "gelin",
+   "count": 39879
+  },
+  "kv:gelinlik": {
+   "word": "gelinlik",
+   "count": 902
+  },
+  "kv:gemi": {
+   "word": "gemi",
+   "count": 14917
+  },
+  "kv:genç": {
+   "word": "genç",
+   "count": 56750
+  },
+  "kv:geyik": {
+   "word": "geyik",
+   "count": 3177
+  },
+  "kv:gezegen": {
+   "word": "gezegen",
+   "count": 5398
+  },
+  "kv:gider": {
+   "word": "gider",
+   "count": 21897
+  },
+  "kv:gitar": {
+   "word": "gitar",
+   "count": 2803
+  },
+  "kv:gofret": {
+   "word": "gofret",
+   "count": null
+  },
+  "kv:gokart": {
+   "word": "gokart",
+   "count": null
+  },
+  "kv:gol": {
+   "word": "gol",
+   "count": 2999
+  },
+  "kv:greyfurt": {
+   "word": "greyfurt",
+   "count": 357
+  },
+  "kv:grisini": {
+   "word": "grisini",
+   "count": null
+  },
+  "kv:gökdelen": {
+   "word": "gökdelen",
+   "count": null
+  },
+  "kv:gökkuşağı": {
+   "word": "gökkuşağı",
+   "count": 1162
+  },
+  "kv:göl": {
+   "word": "göl",
+   "count": 3145
+  },
+  "kv:gölet": {
+   "word": "gölet",
+   "count": 249
+  },
+  "kv:gölge": {
+   "word": "gölge",
+   "count": 3870
+  },
+  "kv:gölgelik": {
+   "word": "gölgelik",
+   "count": null
+  },
+  "kv:gömlek": {
+   "word": "gömlek",
+   "count": 2924
+  },
+  "kv:gönye": {
+   "word": "gönye",
+   "count": null
+  },
+  "kv:gönüllü": {
+   "word": "gönüllü",
+   "count": 8035
+  },
+  "kv:görümce": {
+   "word": "görümce",
+   "count": null
+  },
+  "kv:göz": {
+   "word": "göz",
+   "count": 52835
+  },
+  "kv:gözleme": {
+   "word": "gözleme",
+   "count": 964
+  },
+  "kv:gözlük": {
+   "word": "gözlük",
+   "count": 1968
+  },
+  "kv:gözlükçü": {
+   "word": "gözlükçü",
+   "count": null
+  },
+  "kv:gübre": {
+   "word": "gübre",
+   "count": 1118
+  },
+  "kv:gül": {
+   "word": "gül",
+   "count": 4757
+  },
+  "kv:güllaç": {
+   "word": "güllaç",
+   "count": null
+  },
+  "kv:gümrük": {
+   "word": "gümrük",
+   "count": 1060
+  },
+  "kv:güneş": {
+   "word": "güneş",
+   "count": 23394
+  },
+  "kv:güneşlenmek": {
+   "word": "güneşlenmek",
+   "count": null
+  },
+  "kv:günlük": {
+   "word": "günlük",
+   "count": 10596
+  },
+  "kv:güvercin": {
+   "word": "güvercin",
+   "count": 1665
+  },
+  "kv:güveç": {
+   "word": "güveç",
+   "count": 688
+  },
+  "kv:haber": {
+   "word": "haber",
+   "count": 76328
+  },
+  "kv:hacı": {
+   "word": "hacı",
+   "count": 1329
+  },
+  "kv:hademe": {
+   "word": "hademe",
+   "count": 677
+  },
+  "kv:hakem": {
+   "word": "hakem",
+   "count": 1355
+  },
+  "kv:hala": {
+   "word": "hala",
+   "count": 142402
+  },
+  "kv:halay": {
+   "word": "halay",
+   "count": null
+  },
+  "kv:halhal": {
+   "word": "halhal",
+   "count": null
+  },
+  "kv:halter": {
+   "word": "halter",
+   "count": null
+  },
+  "kv:halı": {
+   "word": "halı",
+   "count": 1923
+  },
+  "kv:hamak": {
+   "word": "hamak",
+   "count": null
+  },
+  "kv:hamal": {
+   "word": "hamal",
+   "count": null
+  },
+  "kv:hamamböceği": {
+   "word": "hamamböceği",
+   "count": 623
+  },
+  "kv:hamburger": {
+   "word": "hamburger",
+   "count": 2758
+  },
+  "kv:hamsi": {
+   "word": "hamsi",
+   "count": null
+  },
+  "kv:hamster": {
+   "word": "hamster",
+   "count": 470
+  },
+  "kv:hamur": {
+   "word": "hamur",
+   "count": 1146
+  },
+  "kv:hançer": {
+   "word": "hançer",
+   "count": 1005
+  },
+  "kv:hap": {
+   "word": "hap",
+   "count": 4079
+  },
+  "kv:haplık": {
+   "word": "haplık",
+   "count": null
+  },
+  "kv:hardal": {
+   "word": "hardal",
+   "count": 1038
+  },
+  "kv:harita": {
+   "word": "harita",
+   "count": 3680
+  },
+  "kv:harçlık": {
+   "word": "harçlık",
+   "count": 371
+  },
+  "kv:hasta": {
+   "word": "hasta",
+   "count": 37567
+  },
+  "kv:hastabakıcı": {
+   "word": "hastabakıcı",
+   "count": null
+  },
+  "kv:hastane": {
+   "word": "hastane",
+   "count": 7902
+  },
+  "kv:havalandırma": {
+   "word": "havalandırma",
+   "count": 1706
+  },
+  "kv:havan": {
+   "word": "havan",
+   "count": 704
+  },
+  "kv:havlu": {
+   "word": "havlu",
+   "count": 3236
+  },
+  "kv:havluluk": {
+   "word": "havluluk",
+   "count": null
+  },
+  "kv:havlupan": {
+   "word": "havlupan",
+   "count": null
+  },
+  "kv:havuz": {
+   "word": "havuz",
+   "count": 2941
+  },
+  "kv:havuç": {
+   "word": "havuç",
+   "count": 1545
+  },
+  "kv:havya": {
+   "word": "havya",
+   "count": null
+  },
+  "kv:haydari": {
+   "word": "haydari",
+   "count": null
+  },
+  "kv:haşema": {
+   "word": "haşema",
+   "count": null
+  },
+  "kv:hediye": {
+   "word": "hediye",
+   "count": 20125
+  },
+  "kv:helikopter": {
+   "word": "helikopter",
+   "count": 3681
+  },
+  "kv:hellim": {
+   "word": "hellim",
+   "count": null
+  },
+  "kv:helva": {
+   "word": "helva",
+   "count": null
+  },
+  "kv:hemşire": {
+   "word": "hemşire",
+   "count": 9035
+  },
+  "kv:heykel": {
+   "word": "heykel",
+   "count": 1796
+  },
+  "kv:hgs": {
+   "word": "hgs",
+   "count": null
+  },
+  "kv:hindi": {
+   "word": "hindi",
+   "count": 2727
+  },
+  "kv:hokkabaz": {
+   "word": "hokkabaz",
+   "count": null
+  },
+  "kv:hoparlör": {
+   "word": "hoparlör",
+   "count": 295
+  },
+  "kv:horon": {
+   "word": "horon",
+   "count": null
+  },
+  "kv:horoz": {
+   "word": "horoz",
+   "count": 1445
+  },
+  "kv:hostes": {
+   "word": "hostes",
+   "count": 596
+  },
+  "kv:hoşaf": {
+   "word": "hoşaf",
+   "count": null
+  },
+  "kv:hulahop": {
+   "word": "hulahop",
+   "count": null
+  },
+  "kv:humus": {
+   "word": "humus",
+   "count": null
+  },
+  "kv:huni": {
+   "word": "huni",
+   "count": null
+  },
+  "kv:hurma": {
+   "word": "hurma",
+   "count": null
+  },
+  "kv:hünnap": {
+   "word": "hünnap",
+   "count": null
+  },
+  "kv:hırka": {
+   "word": "hırka",
+   "count": null
+  },
+  "kv:iftariyelik": {
+   "word": "iftariyelik",
+   "count": null
+  },
+  "kv:ikramiye": {
+   "word": "ikramiye",
+   "count": 860
+  },
+  "kv:ilaç": {
+   "word": "ilaç",
+   "count": 12836
+  },
+  "kv:iletki": {
+   "word": "iletki",
+   "count": null
+  },
+  "kv:imam": {
+   "word": "imam",
+   "count": null
+  },
+  "kv:imsakiye": {
+   "word": "imsakiye",
+   "count": null
+  },
+  "kv:inci": {
+   "word": "inci",
+   "count": 1867
+  },
+  "kv:incik": {
+   "word": "incik",
+   "count": null
+  },
+  "kv:incil": {
+   "word": "incil",
+   "count": null
+  },
+  "kv:incir": {
+   "word": "incir",
+   "count": 370
+  },
+  "kv:indirim": {
+   "word": "indirim",
+   "count": 2126
+  },
+  "kv:inek": {
+   "word": "inek",
+   "count": 4031
+  },
+  "kv:insülin": {
+   "word": "insülin",
+   "count": 327
+  },
+  "kv:invertör": {
+   "word": "invertör",
+   "count": null
+  },
+  "kv:ipek": {
+   "word": "ipek",
+   "count": 1429
+  },
+  "kv:iplik": {
+   "word": "iplik",
+   "count": 690
+  },
+  "kv:irmik": {
+   "word": "irmik",
+   "count": null
+  },
+  "kv:isimlik": {
+   "word": "isimlik",
+   "count": null
+  },
+  "kv:istavrit": {
+   "word": "istavrit",
+   "count": null
+  },
+  "kv:itfaiyeci": {
+   "word": "itfaiyeci",
+   "count": 932
+  },
+  "kv:içecek": {
+   "word": "içecek",
+   "count": 5045
+  },
+  "kv:iğne": {
+   "word": "iğne",
+   "count": 3985
+  },
+  "kv:jakuzi": {
+   "word": "jakuzi",
+   "count": 525
+  },
+  "kv:jambon": {
+   "word": "jambon",
+   "count": 1266
+  },
+  "kv:jelatin": {
+   "word": "jelatin",
+   "count": null
+  },
+  "kv:jeneratör": {
+   "word": "jeneratör",
+   "count": 876
+  },
+  "kv:jenga": {
+   "word": "jenga",
+   "count": null
+  },
+  "kv:jet": {
+   "word": "jet",
+   "count": 2301
+  },
+  "kv:jöle": {
+   "word": "jöle",
+   "count": 1036
+  },
+  "kv:kabak": {
+   "word": "kabak",
+   "count": 1106
+  },
+  "kv:kaban": {
+   "word": "kaban",
+   "count": null
+  },
+  "kv:kablo": {
+   "word": "kablo",
+   "count": 2332
+  },
+  "kv:kaburga": {
+   "word": "kaburga",
+   "count": 1017
+  },
+  "kv:kadayıf": {
+   "word": "kadayıf",
+   "count": null
+  },
+  "kv:kadife": {
+   "word": "kadife",
+   "count": 895
+  },
+  "kv:kafe": {
+   "word": "kafe",
+   "count": 1187
+  },
+  "kv:kafeterya": {
+   "word": "kafeterya",
+   "count": 336
+  },
+  "kv:kahkaha": {
+   "word": "kahkaha",
+   "count": 1335
+  },
+  "kv:kahvaltılık": {
+   "word": "kahvaltılık",
+   "count": 342
+  },
+  "kv:kahve": {
+   "word": "kahve",
+   "count": 33002
+  },
+  "kv:kahveci": {
+   "word": "kahveci",
+   "count": null
+  },
+  "kv:kaju": {
+   "word": "kaju",
+   "count": null
+  },
+  "kv:kakao": {
+   "word": "kakao",
+   "count": 641
+  },
+  "kv:kaktüs": {
+   "word": "kaktüs",
+   "count": 464
+  },
+  "kv:kalabalık": {
+   "word": "kalabalık",
+   "count": 6867
+  },
+  "kv:kalamar": {
+   "word": "kalamar",
+   "count": 442
+  },
+  "kv:kalas": {
+   "word": "kalas",
+   "count": null
+  },
+  "kv:kalburabastı": {
+   "word": "kalburabastı",
+   "count": null
+  },
+  "kv:kale": {
+   "word": "kale",
+   "count": 3696
+  },
+  "kv:kaleci": {
+   "word": "kaleci",
+   "count": 350
+  },
+  "kv:kalem": {
+   "word": "kalem",
+   "count": 4832
+  },
+  "kv:kalemtıraş": {
+   "word": "kalemtıraş",
+   "count": null
+  },
+  "kv:kalorifer": {
+   "word": "kalorifer",
+   "count": 275
+  },
+  "kv:kalp": {
+   "word": "kalp",
+   "count": 22383
+  },
+  "kv:kamelya": {
+   "word": "kamelya",
+   "count": null
+  },
+  "kv:kameraman": {
+   "word": "kameraman",
+   "count": 515
+  },
+  "kv:kampanya": {
+   "word": "kampanya",
+   "count": 2354
+  },
+  "kv:kamyon": {
+   "word": "kamyon",
+   "count": 5348
+  },
+  "kv:kamyonet": {
+   "word": "kamyonet",
+   "count": 1876
+  },
+  "kv:kanarya": {
+   "word": "kanarya",
+   "count": 480
+  },
+  "kv:kandil": {
+   "word": "kandil",
+   "count": null
+  },
+  "kv:kanepe": {
+   "word": "kanepe",
+   "count": 1266
+  },
+  "kv:kano": {
+   "word": "kano",
+   "count": 582
+  },
+  "kv:kantinci": {
+   "word": "kantinci",
+   "count": null
+  },
+  "kv:kanun": {
+   "word": "kanun",
+   "count": 6730
+  },
+  "kv:kapari": {
+   "word": "kapari",
+   "count": null
+  },
+  "kv:kapatıcı": {
+   "word": "kapatıcı",
+   "count": null
+  },
+  "kv:kaplumbağa": {
+   "word": "kaplumbağa",
+   "count": 2232
+  },
+  "kv:kapüşonlu": {
+   "word": "kapüşonlu",
+   "count": 345
+  },
+  "kv:kapı": {
+   "word": "kapı",
+   "count": 23784
+  },
+  "kv:kar": {
+   "word": "kar",
+   "count": 12031
+  },
+  "kv:karabiber": {
+   "word": "karabiber",
+   "count": null
+  },
+  "kv:karaf": {
+   "word": "karaf",
+   "count": null
+  },
+  "kv:karanfil": {
+   "word": "karanfil",
+   "count": 262
+  },
+  "kv:karaoke": {
+   "word": "karaoke",
+   "count": 919
+  },
+  "kv:karavan": {
+   "word": "karavan",
+   "count": 1354
+  },
+  "kv:karbonat": {
+   "word": "karbonat",
+   "count": null
+  },
+  "kv:kardeş": {
+   "word": "kardeş",
+   "count": 13940
+  },
+  "kv:karga": {
+   "word": "karga",
+   "count": 1024
+  },
+  "kv:kargaburun": {
+   "word": "kargaburun",
+   "count": null
+  },
+  "kv:karides": {
+   "word": "karides",
+   "count": 1939
+  },
+  "kv:karnabahar": {
+   "word": "karnabahar",
+   "count": null
+  },
+  "kv:karne": {
+   "word": "karne",
+   "count": null
+  },
+  "kv:karnıyarık": {
+   "word": "karnıyarık",
+   "count": null
+  },
+  "kv:karpuz": {
+   "word": "karpuz",
+   "count": 741
+  },
+  "kv:karton": {
+   "word": "karton",
+   "count": 804
+  },
+  "kv:kartpostal": {
+   "word": "kartpostal",
+   "count": 680
+  },
+  "kv:kartvizit": {
+   "word": "kartvizit",
+   "count": null
+  },
+  "kv:kartvizitlik": {
+   "word": "kartvizitlik",
+   "count": null
+  },
+  "kv:karyola": {
+   "word": "karyola",
+   "count": null
+  },
+  "kv:karınca": {
+   "word": "karınca",
+   "count": 1714
+  },
+  "kv:karşılayıcılar": {
+   "word": "karşılayıcılar",
+   "count": null
+  },
+  "kv:kas": {
+   "word": "kas",
+   "count": 2857
+  },
+  "kv:kasa": {
+   "word": "kasa",
+   "count": 4120
+  },
+  "kv:kasap": {
+   "word": "kasap",
+   "count": 1807
+  },
+  "kv:kase": {
+   "word": "kase",
+   "count": 1615
+  },
+  "kv:kasiyer": {
+   "word": "kasiyer",
+   "count": 317
+  },
+  "kv:kask": {
+   "word": "kask",
+   "count": 826
+  },
+  "kv:kasket": {
+   "word": "kasket",
+   "count": null
+  },
+  "kv:kastanyet": {
+   "word": "kastanyet",
+   "count": null
+  },
+  "kv:kat": {
+   "word": "kat",
+   "count": 16452
+  },
+  "kv:katmer": {
+   "word": "katmer",
+   "count": null
+  },
+  "kv:katır": {
+   "word": "katır",
+   "count": 746
+  },
+  "kv:kavak": {
+   "word": "kavak",
+   "count": null
+  },
+  "kv:kaval": {
+   "word": "kaval",
+   "count": 372
+  },
+  "kv:kavanoz": {
+   "word": "kavanoz",
+   "count": 722
+  },
+  "kv:kavun": {
+   "word": "kavun",
+   "count": 587
+  },
+  "kv:kavurma": {
+   "word": "kavurma",
+   "count": null
+  },
+  "kv:kaya": {
+   "word": "kaya",
+   "count": 4378
+  },
+  "kv:kaydırak": {
+   "word": "kaydırak",
+   "count": null
+  },
+  "kv:kaykay": {
+   "word": "kaykay",
+   "count": 558
+  },
+  "kv:kaymak": {
+   "word": "kaymak",
+   "count": 693
+  },
+  "kv:kaynata": {
+   "word": "kaynata",
+   "count": null
+  },
+  "kv:kayınvalide": {
+   "word": "kayınvalide",
+   "count": null
+  },
+  "kv:kayısı": {
+   "word": "kayısı",
+   "count": 315
+  },
+  "kv:kaz": {
+   "word": "kaz",
+   "count": 2325
+  },
+  "kv:kazak": {
+   "word": "kazak",
+   "count": 1459
+  },
+  "kv:kazan": {
+   "word": "kazan",
+   "count": 2669
+  },
+  "kv:kazandibi": {
+   "word": "kazandibi",
+   "count": null
+  },
+  "kv:kağnı": {
+   "word": "kağnı",
+   "count": null
+  },
+  "kv:kağıt": {
+   "word": "kağıt",
+   "count": 9543
+  },
+  "kv:kaşar": {
+   "word": "kaşar",
+   "count": 659
+  },
+  "kv:kaşmir": {
+   "word": "kaşmir",
+   "count": 467
+  },
+  "kv:kaşık": {
+   "word": "kaşık",
+   "count": 1844
+  },
+  "kv:kebap": {
+   "word": "kebap",
+   "count": 407
+  },
+  "kv:kedi": {
+   "word": "kedi",
+   "count": 12923
+  },
+  "kv:kefir": {
+   "word": "kefir",
+   "count": null
+  },
+  "kv:kek": {
+   "word": "kek",
+   "count": 5942
+  },
+  "kv:kekik": {
+   "word": "kekik",
+   "count": null
+  },
+  "kv:kelebek": {
+   "word": "kelebek",
+   "count": 2237
+  },
+  "kv:kelle": {
+   "word": "kelle",
+   "count": 954
+  },
+  "kv:keman": {
+   "word": "keman",
+   "count": 1346
+  },
+  "kv:kemençe": {
+   "word": "kemençe",
+   "count": null
+  },
+  "kv:kemer": {
+   "word": "kemer",
+   "count": 1627
+  },
+  "kv:kepçe": {
+   "word": "kepçe",
+   "count": 370
+  },
+  "kv:kereviz": {
+   "word": "kereviz",
+   "count": 312
+  },
+  "kv:kermes": {
+   "word": "kermes",
+   "count": null
+  },
+  "kv:kerpeten": {
+   "word": "kerpeten",
+   "count": null
+  },
+  "kv:kertenkele": {
+   "word": "kertenkele",
+   "count": 1149
+  },
+  "kv:kese": {
+   "word": "kese",
+   "count": 613
+  },
+  "kv:keser": {
+   "word": "keser",
+   "count": 4895
+  },
+  "kv:keski": {
+   "word": "keski",
+   "count": null
+  },
+  "kv:kestane": {
+   "word": "kestane",
+   "count": 506
+  },
+  "kv:kettlebell": {
+   "word": "kettlebell",
+   "count": null
+  },
+  "kv:ketçap": {
+   "word": "ketçap",
+   "count": 967
+  },
+  "kv:kevgir": {
+   "word": "kevgir",
+   "count": null
+  },
+  "kv:keçi": {
+   "word": "keçi",
+   "count": 3249
+  },
+  "kv:keşkül": {
+   "word": "keşkül",
+   "count": null
+  },
+  "kv:kibrit": {
+   "word": "kibrit",
+   "count": 1455
+  },
+  "kv:kilim": {
+   "word": "kilim",
+   "count": null
+  },
+  "kv:kilit": {
+   "word": "kilit",
+   "count": 4682
+  },
+  "kv:kimlik": {
+   "word": "kimlik",
+   "count": 7300
+  },
+  "kv:kimyon": {
+   "word": "kimyon",
+   "count": null
+  },
+  "kv:king": {
+   "word": "king",
+   "count": 5753
+  },
+  "kv:kinoa": {
+   "word": "kinoa",
+   "count": null
+  },
+  "kv:kiraz": {
+   "word": "kiraz",
+   "count": 1329
+  },
+  "kv:kirpi": {
+   "word": "kirpi",
+   "count": 508
+  },
+  "kv:kitap": {
+   "word": "kitap",
+   "count": 21814
+  },
+  "kv:kitaplık": {
+   "word": "kitaplık",
+   "count": null
+  },
+  "kv:kitapçı": {
+   "word": "kitapçı",
+   "count": 263
+  },
+  "kv:kivi": {
+   "word": "kivi",
+   "count": null
+  },
+  "kv:klarnet": {
+   "word": "klarnet",
+   "count": 264
+  },
+  "kv:klavye": {
+   "word": "klavye",
+   "count": 340
+  },
+  "kv:klima": {
+   "word": "klima",
+   "count": 806
+  },
+  "kv:klozet": {
+   "word": "klozet",
+   "count": 442
+  },
+  "kv:kokoreç": {
+   "word": "kokoreç",
+   "count": null
+  },
+  "kv:kola": {
+   "word": "kola",
+   "count": 3446
+  },
+  "kv:kolaj": {
+   "word": "kolaj",
+   "count": null
+  },
+  "kv:koli": {
+   "word": "koli",
+   "count": 681
+  },
+  "kv:kolluk": {
+   "word": "kolluk",
+   "count": 443
+  },
+  "kv:kolonya": {
+   "word": "kolonya",
+   "count": 325
+  },
+  "kv:koltuk": {
+   "word": "koltuk",
+   "count": 4432
+  },
+  "kv:kolye": {
+   "word": "kolye",
+   "count": 2154
+  },
+  "kv:kombi": {
+   "word": "kombi",
+   "count": null
+  },
+  "kv:komodin": {
+   "word": "komodin",
+   "count": null
+  },
+  "kv:kompres": {
+   "word": "kompres",
+   "count": null
+  },
+  "kv:kompresör": {
+   "word": "kompresör",
+   "count": null
+  },
+  "kv:komşu": {
+   "word": "komşu",
+   "count": 3427
+  },
+  "kv:konfeti": {
+   "word": "konfeti",
+   "count": null
+  },
+  "kv:konken": {
+   "word": "konken",
+   "count": null
+  },
+  "kv:konser": {
+   "word": "konser",
+   "count": 3283
+  },
+  "kv:konserve": {
+   "word": "konserve",
+   "count": 1359
+  },
+  "kv:kontrbas": {
+   "word": "kontrbas",
+   "count": null
+  },
+  "kv:kontrplak": {
+   "word": "kontrplak",
+   "count": null
+  },
+  "kv:konuşma": {
+   "word": "konuşma",
+   "count": 27405
+  },
+  "kv:koreografi": {
+   "word": "koreografi",
+   "count": null
+  },
+  "kv:koridor": {
+   "word": "koridor",
+   "count": 1210
+  },
+  "kv:korkuluk": {
+   "word": "korkuluk",
+   "count": 432
+  },
+  "kv:korniş": {
+   "word": "korniş",
+   "count": null
+  },
+  "kv:kostüm": {
+   "word": "kostüm",
+   "count": 2526
+  },
+  "kv:koyun": {
+   "word": "koyun",
+   "count": 8191
+  },
+  "kv:koç": {
+   "word": "koç",
+   "count": 10189
+  },
+  "kv:koşucu": {
+   "word": "koşucu",
+   "count": 567
+  },
+  "kv:kraker": {
+   "word": "kraker",
+   "count": 1185
+  },
+  "kv:krampon": {
+   "word": "krampon",
+   "count": null
+  },
+  "kv:kravat": {
+   "word": "kravat",
+   "count": 2123
+  },
+  "kv:kreatin": {
+   "word": "kreatin",
+   "count": null
+  },
+  "kv:krema": {
+   "word": "krema",
+   "count": 1539
+  },
+  "kv:krep": {
+   "word": "krep",
+   "count": 1581
+  },
+  "kv:kriko": {
+   "word": "kriko",
+   "count": null
+  },
+  "kv:kristal": {
+   "word": "kristal",
+   "count": 2444
+  },
+  "kv:kronometre": {
+   "word": "kronometre",
+   "count": null
+  },
+  "kv:kruvasan": {
+   "word": "kruvasan",
+   "count": null
+  },
+  "kv:ksilofon": {
+   "word": "ksilofon",
+   "count": null
+  },
+  "kv:kuaför": {
+   "word": "kuaför",
+   "count": 675
+  },
+  "kv:kubbe": {
+   "word": "kubbe",
+   "count": 955
+  },
+  "kv:kukla": {
+   "word": "kukla",
+   "count": 2064
+  },
+  "kv:kulaklık": {
+   "word": "kulaklık",
+   "count": 515
+  },
+  "kv:kule": {
+   "word": "kule",
+   "count": 1811
+  },
+  "kv:kum": {
+   "word": "kum",
+   "count": 4990
+  },
+  "kv:kumkat": {
+   "word": "kumkat",
+   "count": null
+  },
+  "kv:kumpir": {
+   "word": "kumpir",
+   "count": null
+  },
+  "kv:kumru": {
+   "word": "kumru",
+   "count": null
+  },
+  "kv:kupa": {
+   "word": "kupa",
+   "count": 1880
+  },
+  "kv:kurabiye": {
+   "word": "kurabiye",
+   "count": 4461
+  },
+  "kv:kuran": {
+   "word": "kuran",
+   "count": 1820
+  },
+  "kv:kurban": {
+   "word": "kurban",
+   "count": 15308
+  },
+  "kv:kurbağa": {
+   "word": "kurbağa",
+   "count": 3155
+  },
+  "kv:kurdele": {
+   "word": "kurdele",
+   "count": 601
+  },
+  "kv:kurna": {
+   "word": "kurna",
+   "count": null
+  },
+  "kv:kurt": {
+   "word": "kurt",
+   "count": 12773
+  },
+  "kv:kurutmalık": {
+   "word": "kurutmalık",
+   "count": null
+  },
+  "kv:kuruyemiş": {
+   "word": "kuruyemiş",
+   "count": null
+  },
+  "kv:kuruyemişçi": {
+   "word": "kuruyemişçi",
+   "count": null
+  },
+  "kv:kurye": {
+   "word": "kurye",
+   "count": 1067
+  },
+  "kv:kuskus": {
+   "word": "kuskus",
+   "count": null
+  },
+  "kv:kutu": {
+   "word": "kutu",
+   "count": 8756
+  },
+  "kv:kuvöz": {
+   "word": "kuvöz",
+   "count": null
+  },
+  "kv:kuyruk": {
+   "word": "kuyruk",
+   "count": 1964
+  },
+  "kv:kuyu": {
+   "word": "kuyu",
+   "count": 1017
+  },
+  "kv:kuzen": {
+   "word": "kuzen",
+   "count": 3437
+  },
+  "kv:kuzucuk": {
+   "word": "kuzucuk",
+   "count": null
+  },
+  "kv:kuğu": {
+   "word": "kuğu",
+   "count": 970
+  },
+  "kv:kuşbaşı": {
+   "word": "kuşbaşı",
+   "count": null
+  },
+  "kv:kuşburnu": {
+   "word": "kuşburnu",
+   "count": null
+  },
+  "kv:köfte": {
+   "word": "köfte",
+   "count": 1476
+  },
+  "kv:köme": {
+   "word": "köme",
+   "count": null
+  },
+  "kv:kömür": {
+   "word": "kömür",
+   "count": 2224
+  },
+  "kv:köpek": {
+   "word": "köpek",
+   "count": 30939
+  },
+  "kv:köprü": {
+   "word": "köprü",
+   "count": 4773
+  },
+  "kv:körebe": {
+   "word": "körebe",
+   "count": null
+  },
+  "kv:körük": {
+   "word": "körük",
+   "count": null
+  },
+  "kv:köylü": {
+   "word": "köylü",
+   "count": 2086
+  },
+  "kv:kümes": {
+   "word": "kümes",
+   "count": 321
+  },
+  "kv:künefe": {
+   "word": "künefe",
+   "count": null
+  },
+  "kv:küpe": {
+   "word": "küpe",
+   "count": 906
+  },
+  "kv:kürdan": {
+   "word": "kürdan",
+   "count": 333
+  },
+  "kv:kürdanlık": {
+   "word": "kürdanlık",
+   "count": null
+  },
+  "kv:kürek": {
+   "word": "kürek",
+   "count": 2848
+  },
+  "kv:kürk": {
+   "word": "kürk",
+   "count": 1140
+  },
+  "kv:kürsü": {
+   "word": "kürsü",
+   "count": null
+  },
+  "kv:kütük": {
+   "word": "kütük",
+   "count": 949
+  },
+  "kv:kütüphane": {
+   "word": "kütüphane",
+   "count": 1995
+  },
+  "kv:küvet": {
+   "word": "küvet",
+   "count": 616
+  },
+  "kv:kılçık": {
+   "word": "kılçık",
+   "count": null
+  },
+  "kv:kılıç": {
+   "word": "kılıç",
+   "count": 6789
+  },
+  "kv:kına": {
+   "word": "kına",
+   "count": 272
+  },
+  "kv:kırlangıç": {
+   "word": "kırlangıç",
+   "count": null
+  },
+  "kv:kırlent": {
+   "word": "kırlent",
+   "count": null
+  },
+  "kv:kırmızı": {
+   "word": "kırmızı",
+   "count": 26247
+  },
+  "kv:kırtasiye": {
+   "word": "kırtasiye",
+   "count": null
+  },
+  "kv:kıskaç": {
+   "word": "kıskaç",
+   "count": 287
+  },
+  "kv:kısır": {
+   "word": "kısır",
+   "count": 819
+  },
+  "kv:kıvırcık": {
+   "word": "kıvırcık",
+   "count": 1098
+  },
+  "kv:kıyafet": {
+   "word": "kıyafet",
+   "count": 5448
+  },
+  "kv:kıyma": {
+   "word": "kıyma",
+   "count": 399
+  },
+  "kv:kızak": {
+   "word": "kızak",
+   "count": 561
+  },
+  "kv:kızılcık": {
+   "word": "kızılcık",
+   "count": 299
+  },
+  "kv:labne": {
+   "word": "labne",
+   "count": null
+  },
+  "kv:laborant": {
+   "word": "laborant",
+   "count": null
+  },
+  "kv:laboratuvar": {
+   "word": "laboratuvar",
+   "count": 2239
+  },
+  "kv:lahana": {
+   "word": "lahana",
+   "count": 1287
+  },
+  "kv:lahmacun": {
+   "word": "lahmacun",
+   "count": null
+  },
+  "kv:lale": {
+   "word": "lale",
+   "count": 320
+  },
+  "kv:lamba": {
+   "word": "lamba",
+   "count": 1494
+  },
+  "kv:lambader": {
+   "word": "lambader",
+   "count": null
+  },
+  "kv:langırt": {
+   "word": "langırt",
+   "count": null
+  },
+  "kv:lastik": {
+   "word": "lastik",
+   "count": 3422
+  },
+  "kv:lav": {
+   "word": "lav",
+   "count": 791
+  },
+  "kv:lavabo": {
+   "word": "lavabo",
+   "count": 883
+  },
+  "kv:lavanta": {
+   "word": "lavanta",
+   "count": 427
+  },
+  "kv:lavaş": {
+   "word": "lavaş",
+   "count": null
+  },
+  "kv:leblebi": {
+   "word": "leblebi",
+   "count": null
+  },
+  "kv:lego": {
+   "word": "lego",
+   "count": null
+  },
+  "kv:levrek": {
+   "word": "levrek",
+   "count": 349
+  },
+  "kv:leylek": {
+   "word": "leylek",
+   "count": null
+  },
+  "kv:lif": {
+   "word": "lif",
+   "count": null
+  },
+  "kv:ligretto": {
+   "word": "ligretto",
+   "count": null
+  },
+  "kv:limon": {
+   "word": "limon",
+   "count": 2148
+  },
+  "kv:limonata": {
+   "word": "limonata",
+   "count": 1363
+  },
+  "kv:loca": {
+   "word": "loca",
+   "count": 365
+  },
+  "kv:lokma": {
+   "word": "lokma",
+   "count": 1727
+  },
+  "kv:lokum": {
+   "word": "lokum",
+   "count": null
+  },
+  "kv:lolipop": {
+   "word": "lolipop",
+   "count": 492
+  },
+  "kv:lor": {
+   "word": "lor",
+   "count": null
+  },
+  "kv:lounge": {
+   "word": "lounge",
+   "count": null
+  },
+  "kv:lüfer": {
+   "word": "lüfer",
+   "count": null
+  },
+  "kv:macun": {
+   "word": "macun",
+   "count": null
+  },
+  "kv:madalya": {
+   "word": "madalya",
+   "count": 2320
+  },
+  "kv:mafya": {
+   "word": "mafya",
+   "count": 2666
+  },
+  "kv:mahjong": {
+   "word": "mahjong",
+   "count": null
+  },
+  "kv:mahya": {
+   "word": "mahya",
+   "count": null
+  },
+  "kv:makarna": {
+   "word": "makarna",
+   "count": 2289
+  },
+  "kv:makas": {
+   "word": "makas",
+   "count": 1687
+  },
+  "kv:mala": {
+   "word": "mala",
+   "count": 1140
+  },
+  "kv:manav": {
+   "word": "manav",
+   "count": 357
+  },
+  "kv:manda": {
+   "word": "manda",
+   "count": null
+  },
+  "kv:mandal": {
+   "word": "mandal",
+   "count": null
+  },
+  "kv:mandalina": {
+   "word": "mandalina",
+   "count": null
+  },
+  "kv:mangal": {
+   "word": "mangal",
+   "count": 988
+  },
+  "kv:mangala": {
+   "word": "mangala",
+   "count": null
+  },
+  "kv:mango": {
+   "word": "mango",
+   "count": 541
+  },
+  "kv:manken": {
+   "word": "manken",
+   "count": 1273
+  },
+  "kv:mantar": {
+   "word": "mantar",
+   "count": 2729
+  },
+  "kv:mantı": {
+   "word": "mantı",
+   "count": null
+  },
+  "kv:manzara": {
+   "word": "manzara",
+   "count": 3285
+  },
+  "kv:marakas": {
+   "word": "marakas",
+   "count": null
+  },
+  "kv:margarin": {
+   "word": "margarin",
+   "count": null
+  },
+  "kv:market": {
+   "word": "market",
+   "count": 1808
+  },
+  "kv:mars": {
+   "word": "mars",
+   "count": 4942
+  },
+  "kv:marshmallow": {
+   "word": "marshmallow",
+   "count": null
+  },
+  "kv:martı": {
+   "word": "martı",
+   "count": 527
+  },
+  "kv:marul": {
+   "word": "marul",
+   "count": 484
+  },
+  "kv:masa": {
+   "word": "masa",
+   "count": 7643
+  },
+  "kv:maske": {
+   "word": "maske",
+   "count": 2794
+  },
+  "kv:maskot": {
+   "word": "maskot",
+   "count": 364
+  },
+  "kv:mastermind": {
+   "word": "mastermind",
+   "count": null
+  },
+  "kv:mastik": {
+   "word": "mastik",
+   "count": null
+  },
+  "kv:matara": {
+   "word": "matara",
+   "count": null
+  },
+  "kv:matkap": {
+   "word": "matkap",
+   "count": 643
+  },
+  "kv:maya": {
+   "word": "maya",
+   "count": 4984
+  },
+  "kv:maydanoz": {
+   "word": "maydanoz",
+   "count": 271
+  },
+  "kv:mayo": {
+   "word": "mayo",
+   "count": 1244
+  },
+  "kv:mayonez": {
+   "word": "mayonez",
+   "count": 607
+  },
+  "kv:maytap": {
+   "word": "maytap",
+   "count": null
+  },
+  "kv:mağaza": {
+   "word": "mağaza",
+   "count": 1612
+  },
+  "kv:maşa": {
+   "word": "maşa",
+   "count": null
+  },
+  "kv:megafon": {
+   "word": "megafon",
+   "count": null
+  },
+  "kv:mektup": {
+   "word": "mektup",
+   "count": 14994
+  },
+  "kv:melodika": {
+   "word": "melodika",
+   "count": null
+  },
+  "kv:memleket": {
+   "word": "memleket",
+   "count": 372
+  },
+  "kv:menekşe": {
+   "word": "menekşe",
+   "count": 290
+  },
+  "kv:menemen": {
+   "word": "menemen",
+   "count": null
+  },
+  "kv:mengene": {
+   "word": "mengene",
+   "count": null
+  },
+  "kv:menteşe": {
+   "word": "menteşe",
+   "count": null
+  },
+  "kv:mercimek": {
+   "word": "mercimek",
+   "count": null
+  },
+  "kv:merdiven": {
+   "word": "merdiven",
+   "count": 2642
+  },
+  "kv:merhem": {
+   "word": "merhem",
+   "count": 575
+  },
+  "kv:mesai": {
+   "word": "mesai",
+   "count": 2704
+  },
+  "kv:mescit": {
+   "word": "mescit",
+   "count": null
+  },
+  "kv:metro": {
+   "word": "metro",
+   "count": 2735
+  },
+  "kv:metronom": {
+   "word": "metronom",
+   "count": null
+  },
+  "kv:mevlit": {
+   "word": "mevlit",
+   "count": null
+  },
+  "kv:meyve": {
+   "word": "meyve",
+   "count": 7317
+  },
+  "kv:mezarlık": {
+   "word": "mezarlık",
+   "count": 1103
+  },
+  "kv:meze": {
+   "word": "meze",
+   "count": 335
+  },
+  "kv:mezura": {
+   "word": "mezura",
+   "count": null
+  },
+  "kv:meşale": {
+   "word": "meşale",
+   "count": 459
+  },
+  "kv:meşe": {
+   "word": "meşe",
+   "count": 1113
+  },
+  "kv:midye": {
+   "word": "midye",
+   "count": 563
+  },
+  "kv:mikrofon": {
+   "word": "mikrofon",
+   "count": 1568
+  },
+  "kv:mikroskop": {
+   "word": "mikroskop",
+   "count": 327
+  },
+  "kv:mikser": {
+   "word": "mikser",
+   "count": null
+  },
+  "kv:milkshake": {
+   "word": "milkshake",
+   "count": 616
+  },
+  "kv:minare": {
+   "word": "minare",
+   "count": null
+  },
+  "kv:minder": {
+   "word": "minder",
+   "count": null
+  },
+  "kv:minibar": {
+   "word": "minibar",
+   "count": null
+  },
+  "kv:minibüs": {
+   "word": "minibüs",
+   "count": 1384
+  },
+  "kv:misafir": {
+   "word": "misafir",
+   "count": 5478
+  },
+  "kv:mobilyacı": {
+   "word": "mobilyacı",
+   "count": null
+  },
+  "kv:modem": {
+   "word": "modem",
+   "count": null
+  },
+  "kv:mokasen": {
+   "word": "mokasen",
+   "count": null
+  },
+  "kv:mola": {
+   "word": "mola",
+   "count": 5497
+  },
+  "kv:monitör": {
+   "word": "monitör",
+   "count": 337
+  },
+  "kv:monopoly": {
+   "word": "monopoly",
+   "count": 250
+  },
+  "kv:mont": {
+   "word": "mont",
+   "count": 504
+  },
+  "kv:moped": {
+   "word": "moped",
+   "count": null
+  },
+  "kv:morg": {
+   "word": "morg",
+   "count": 697
+  },
+  "kv:motosiklet": {
+   "word": "motosiklet",
+   "count": 1800
+  },
+  "kv:mouse": {
+   "word": "mouse",
+   "count": 474
+  },
+  "kv:mozzarella": {
+   "word": "mozzarella",
+   "count": null
+  },
+  "kv:muffin": {
+   "word": "muffin",
+   "count": null
+  },
+  "kv:muhabir": {
+   "word": "muhabir",
+   "count": 2165
+  },
+  "kv:muhallebi": {
+   "word": "muhallebi",
+   "count": 395
+  },
+  "kv:muhammara": {
+   "word": "muhammara",
+   "count": null
+  },
+  "kv:muhasebeci": {
+   "word": "muhasebeci",
+   "count": 1034
+  },
+  "kv:muhtar": {
+   "word": "muhtar",
+   "count": 443
+  },
+  "kv:muhtarlık": {
+   "word": "muhtarlık",
+   "count": null
+  },
+  "kv:multimetre": {
+   "word": "multimetre",
+   "count": null
+  },
+  "kv:mum": {
+   "word": "mum",
+   "count": 2928
+  },
+  "kv:musakka": {
+   "word": "musakka",
+   "count": null
+  },
+  "kv:muska": {
+   "word": "muska",
+   "count": null
+  },
+  "kv:musluk": {
+   "word": "musluk",
+   "count": 599
+  },
+  "kv:muz": {
+   "word": "muz",
+   "count": 2782
+  },
+  "kv:muşmula": {
+   "word": "muşmula",
+   "count": null
+  },
+  "kv:müdür": {
+   "word": "müdür",
+   "count": 13867
+  },
+  "kv:müfettiş": {
+   "word": "müfettiş",
+   "count": 7312
+  },
+  "kv:mühür": {
+   "word": "mühür",
+   "count": 924
+  },
+  "kv:müşteri": {
+   "word": "müşteri",
+   "count": 7591
+  },
+  "kv:mısır": {
+   "word": "mısır",
+   "count": 9539
+  },
+  "kv:mısırcı": {
+   "word": "mısırcı",
+   "count": null
+  },
+  "kv:mızrak": {
+   "word": "mızrak",
+   "count": 1020
+  },
+  "kv:mızrap": {
+   "word": "mızrap",
+   "count": null
+  },
+  "kv:mızıka": {
+   "word": "mızıka",
+   "count": null
+  },
+  "kv:nakliyeci": {
+   "word": "nakliyeci",
+   "count": null
+  },
+  "kv:nalbur": {
+   "word": "nalbur",
+   "count": null
+  },
+  "kv:nane": {
+   "word": "nane",
+   "count": 1294
+  },
+  "kv:nar": {
+   "word": "nar",
+   "count": 317
+  },
+  "kv:nargile": {
+   "word": "nargile",
+   "count": null
+  },
+  "kv:nebülizatör": {
+   "word": "nebülizatör",
+   "count": null
+  },
+  "kv:nehir": {
+   "word": "nehir",
+   "count": 4644
+  },
+  "kv:nektarin": {
+   "word": "nektarin",
+   "count": null
+  },
+  "kv:nevresim": {
+   "word": "nevresim",
+   "count": null
+  },
+  "kv:ney": {
+   "word": "ney",
+   "count": 1011
+  },
+  "kv:neşter": {
+   "word": "neşter",
+   "count": 892
+  },
+  "kv:nikah": {
+   "word": "nikah",
+   "count": 990
+  },
+  "kv:nine": {
+   "word": "nine",
+   "count": 2249
+  },
+  "kv:nişasta": {
+   "word": "nişasta",
+   "count": null
+  },
+  "kv:nohut": {
+   "word": "nohut",
+   "count": null
+  },
+  "kv:nugget": {
+   "word": "nugget",
+   "count": null
+  },
+  "kv:ocak": {
+   "word": "ocak",
+   "count": 3327
+  },
+  "kv:odun": {
+   "word": "odun",
+   "count": 2352
+  },
+  "kv:ofsayt": {
+   "word": "ofsayt",
+   "count": null
+  },
+  "kv:oje": {
+   "word": "oje",
+   "count": 350
+  },
+  "kv:ok": {
+   "word": "ok",
+   "count": 4805
+  },
+  "kv:okaliptüs": {
+   "word": "okaliptüs",
+   "count": null
+  },
+  "kv:okey": {
+   "word": "okey",
+   "count": 508
+  },
+  "kv:oklava": {
+   "word": "oklava",
+   "count": null
+  },
+  "kv:olta": {
+   "word": "olta",
+   "count": 612
+  },
+  "kv:omlet": {
+   "word": "omlet",
+   "count": 1176
+  },
+  "kv:orak": {
+   "word": "orak",
+   "count": null
+  },
+  "kv:org": {
+   "word": "org",
+   "count": 294
+  },
+  "kv:origami": {
+   "word": "origami",
+   "count": null
+  },
+  "kv:orkestra": {
+   "word": "orkestra",
+   "count": 1468
+  },
+  "kv:orkide": {
+   "word": "orkide",
+   "count": 524
+  },
+  "kv:orman": {
+   "word": "orman",
+   "count": 4932
+  },
+  "kv:ortanca": {
+   "word": "ortanca",
+   "count": 295
+  },
+  "kv:oruç": {
+   "word": "oruç",
+   "count": 397
+  },
+  "kv:ot": {
+   "word": "ot",
+   "count": 5614
+  },
+  "kv:othello": {
+   "word": "othello",
+   "count": null
+  },
+  "kv:otobüs": {
+   "word": "otobüs",
+   "count": 7681
+  },
+  "kv:otopark": {
+   "word": "otopark",
+   "count": 722
+  },
+  "kv:outlet": {
+   "word": "outlet",
+   "count": null
+  },
+  "kv:oya": {
+   "word": "oya",
+   "count": 265
+  },
+  "kv:oyuncak": {
+   "word": "oyuncak",
+   "count": 7259
+  },
+  "kv:oyuncakçı": {
+   "word": "oyuncakçı",
+   "count": null
+  },
+  "kv:oğlak": {
+   "word": "oğlak",
+   "count": null
+  },
+  "kv:palamut": {
+   "word": "palamut",
+   "count": null
+  },
+  "kv:palet": {
+   "word": "palet",
+   "count": null
+  },
+  "kv:palmiye": {
+   "word": "palmiye",
+   "count": 521
+  },
+  "kv:palto": {
+   "word": "palto",
+   "count": 761
+  },
+  "kv:pamuk": {
+   "word": "pamuk",
+   "count": 3299
+  },
+  "kv:pancar": {
+   "word": "pancar",
+   "count": 381
+  },
+  "kv:panjur": {
+   "word": "panjur",
+   "count": null
+  },
+  "kv:pankart": {
+   "word": "pankart",
+   "count": null
+  },
+  "kv:pano": {
+   "word": "pano",
+   "count": null
+  },
+  "kv:pantolon": {
+   "word": "pantolon",
+   "count": 3927
+  },
+  "kv:pantomim": {
+   "word": "pantomim",
+   "count": null
+  },
+  "kv:panço": {
+   "word": "panço",
+   "count": null
+  },
+  "kv:papatya": {
+   "word": "papatya",
+   "count": 626
+  },
+  "kv:papaya": {
+   "word": "papaya",
+   "count": 252
+  },
+  "kv:papağan": {
+   "word": "papağan",
+   "count": 763
+  },
+  "kv:papyon": {
+   "word": "papyon",
+   "count": 306
+  },
+  "kv:para": {
+   "word": "para",
+   "count": 132949
+  },
+  "kv:paravan": {
+   "word": "paravan",
+   "count": 801
+  },
+  "kv:parfüm": {
+   "word": "parfüm",
+   "count": 1951
+  },
+  "kv:parlatıcı": {
+   "word": "parlatıcı",
+   "count": null
+  },
+  "kv:parmesan": {
+   "word": "parmesan",
+   "count": null
+  },
+  "kv:parti": {
+   "word": "parti",
+   "count": 28975
+  },
+  "kv:pasaport": {
+   "word": "pasaport",
+   "count": 1849
+  },
+  "kv:paspas": {
+   "word": "paspas",
+   "count": 633
+  },
+  "kv:pasta": {
+   "word": "pasta",
+   "count": 6864
+  },
+  "kv:pastacı": {
+   "word": "pastacı",
+   "count": null
+  },
+  "kv:pastane": {
+   "word": "pastane",
+   "count": null
+  },
+  "kv:pastil": {
+   "word": "pastil",
+   "count": null
+  },
+  "kv:pastırma": {
+   "word": "pastırma",
+   "count": 1226
+  },
+  "kv:patates": {
+   "word": "patates",
+   "count": 7155
+  },
+  "kv:paten": {
+   "word": "paten",
+   "count": 1120
+  },
+  "kv:patlıcan": {
+   "word": "patlıcan",
+   "count": 350
+  },
+  "kv:patron": {
+   "word": "patron",
+   "count": 26659
+  },
+  "kv:pazarlık": {
+   "word": "pazarlık",
+   "count": 4917
+  },
+  "kv:pazı": {
+   "word": "pazı",
+   "count": null
+  },
+  "kv:pekmez": {
+   "word": "pekmez",
+   "count": null
+  },
+  "kv:pencere": {
+   "word": "pencere",
+   "count": 3856
+  },
+  "kv:pense": {
+   "word": "pense",
+   "count": null
+  },
+  "kv:perde": {
+   "word": "perde",
+   "count": 2406
+  },
+  "kv:pergel": {
+   "word": "pergel",
+   "count": null
+  },
+  "kv:pestil": {
+   "word": "pestil",
+   "count": null
+  },
+  "kv:pesto": {
+   "word": "pesto",
+   "count": null
+  },
+  "kv:petshop": {
+   "word": "petshop",
+   "count": null
+  },
+  "kv:peynir": {
+   "word": "peynir",
+   "count": 6049
+  },
+  "kv:peçete": {
+   "word": "peçete",
+   "count": 1048
+  },
+  "kv:peçetelik": {
+   "word": "peçetelik",
+   "count": null
+  },
+  "kv:peştemal": {
+   "word": "peştemal",
+   "count": null
+  },
+  "kv:pictionary": {
+   "word": "pictionary",
+   "count": null
+  },
+  "kv:pide": {
+   "word": "pide",
+   "count": null
+  },
+  "kv:pijama": {
+   "word": "pijama",
+   "count": 1117
+  },
+  "kv:pikap": {
+   "word": "pikap",
+   "count": 339
+  },
+  "kv:pike": {
+   "word": "pike",
+   "count": 1137
+  },
+  "kv:pil": {
+   "word": "pil",
+   "count": 1142
+  },
+  "kv:pilav": {
+   "word": "pilav",
+   "count": 1220
+  },
+  "kv:pilot": {
+   "word": "pilot",
+   "count": 5780
+  },
+  "kv:pinyata": {
+   "word": "pinyata",
+   "count": null
+  },
+  "kv:pipet": {
+   "word": "pipet",
+   "count": null
+  },
+  "kv:piramit": {
+   "word": "piramit",
+   "count": 706
+  },
+  "kv:pirinç": {
+   "word": "pirinç",
+   "count": 3620
+  },
+  "kv:pirzola": {
+   "word": "pirzola",
+   "count": 794
+  },
+  "kv:pist": {
+   "word": "pist",
+   "count": 717
+  },
+  "kv:piyano": {
+   "word": "piyano",
+   "count": 4225
+  },
+  "kv:pizza": {
+   "word": "pizza",
+   "count": 8181
+  },
+  "kv:pizzacı": {
+   "word": "pizzacı",
+   "count": 535
+  },
+  "kv:pişi": {
+   "word": "pişi",
+   "count": null
+  },
+  "kv:pişmaniye": {
+   "word": "pişmaniye",
+   "count": null
+  },
+  "kv:pişti": {
+   "word": "pişti",
+   "count": 313
+  },
+  "kv:plak": {
+   "word": "plak",
+   "count": 2055
+  },
+  "kv:plaka": {
+   "word": "plaka",
+   "count": 1329
+  },
+  "kv:poker": {
+   "word": "poker",
+   "count": 3304
+  },
+  "kv:polar": {
+   "word": "polar",
+   "count": null
+  },
+  "kv:polaroid": {
+   "word": "polaroid",
+   "count": null
+  },
+  "kv:poliklinik": {
+   "word": "poliklinik",
+   "count": null
+  },
+  "kv:polis": {
+   "word": "polis",
+   "count": 78094
+  },
+  "kv:portakal": {
+   "word": "portakal",
+   "count": 3161
+  },
+  "kv:portmanto": {
+   "word": "portmanto",
+   "count": null
+  },
+  "kv:poster": {
+   "word": "poster",
+   "count": 615
+  },
+  "kv:powerbank": {
+   "word": "powerbank",
+   "count": null
+  },
+  "kv:poğaça": {
+   "word": "poğaça",
+   "count": null
+  },
+  "kv:prezident": {
+   "word": "prezident",
+   "count": null
+  },
+  "kv:priz": {
+   "word": "priz",
+   "count": null
+  },
+  "kv:probiyotik": {
+   "word": "probiyotik",
+   "count": null
+  },
+  "kv:profiterol": {
+   "word": "profiterol",
+   "count": null
+  },
+  "kv:ptt": {
+   "word": "ptt",
+   "count": null
+  },
+  "kv:puding": {
+   "word": "puding",
+   "count": 1115
+  },
+  "kv:pudra": {
+   "word": "pudra",
+   "count": 569
+  },
+  "kv:puf": {
+   "word": "puf",
+   "count": 559
+  },
+  "kv:pul": {
+   "word": "pul",
+   "count": 1073
+  },
+  "kv:pulluk": {
+   "word": "pulluk",
+   "count": null
+  },
+  "kv:puset": {
+   "word": "puset",
+   "count": null
+  },
+  "kv:pusula": {
+   "word": "pusula",
+   "count": 722
+  },
+  "kv:pınar": {
+   "word": "pınar",
+   "count": 568
+  },
+  "kv:pırasa": {
+   "word": "pırasa",
+   "count": null
+  },
+  "kv:radyo": {
+   "word": "radyo",
+   "count": 6295
+  },
+  "kv:raf": {
+   "word": "raf",
+   "count": 707
+  },
+  "kv:raket": {
+   "word": "raket",
+   "count": null
+  },
+  "kv:rakı": {
+   "word": "rakı",
+   "count": null
+  },
+  "kv:randevu": {
+   "word": "randevu",
+   "count": 8499
+  },
+  "kv:ranza": {
+   "word": "ranza",
+   "count": 278
+  },
+  "kv:rapor": {
+   "word": "rapor",
+   "count": 12799
+  },
+  "kv:raptiye": {
+   "word": "raptiye",
+   "count": null
+  },
+  "kv:rende": {
+   "word": "rende",
+   "count": null
+  },
+  "kv:resepsiyon": {
+   "word": "resepsiyon",
+   "count": 713
+  },
+  "kv:ressam": {
+   "word": "ressam",
+   "count": 1833
+  },
+  "kv:restoran": {
+   "word": "restoran",
+   "count": 3445
+  },
+  "kv:revani": {
+   "word": "revani",
+   "count": null
+  },
+  "kv:reyhan": {
+   "word": "reyhan",
+   "count": null
+  },
+  "kv:rezervuar": {
+   "word": "rezervuar",
+   "count": null
+  },
+  "kv:reçel": {
+   "word": "reçel",
+   "count": 824
+  },
+  "kv:reçellik": {
+   "word": "reçellik",
+   "count": null
+  },
+  "kv:reçete": {
+   "word": "reçete",
+   "count": 1090
+  },
+  "kv:rimel": {
+   "word": "rimel",
+   "count": null
+  },
+  "kv:risk": {
+   "word": "risk",
+   "count": 7100
+  },
+  "kv:roka": {
+   "word": "roka",
+   "count": null
+  },
+  "kv:roman": {
+   "word": "roman",
+   "count": 6703
+  },
+  "kv:rozet": {
+   "word": "rozet",
+   "count": 1169
+  },
+  "kv:ruhsat": {
+   "word": "ruhsat",
+   "count": 985
+  },
+  "kv:ruj": {
+   "word": "ruj",
+   "count": 1531
+  },
+  "kv:rulman": {
+   "word": "rulman",
+   "count": null
+  },
+  "kv:rulo": {
+   "word": "rulo",
+   "count": 594
+  },
+  "kv:rummikub": {
+   "word": "rummikub",
+   "count": null
+  },
+  "kv:römork": {
+   "word": "römork",
+   "count": null
+  },
+  "kv:rüzgarlık": {
+   "word": "rüzgarlık",
+   "count": null
+  },
+  "kv:saatçi": {
+   "word": "saatçi",
+   "count": null
+  },
+  "kv:sabahlık": {
+   "word": "sabahlık",
+   "count": null
+  },
+  "kv:sabun": {
+   "word": "sabun",
+   "count": 1829
+  },
+  "kv:sabunluk": {
+   "word": "sabunluk",
+   "count": null
+  },
+  "kv:sahan": {
+   "word": "sahan",
+   "count": null
+  },
+  "kv:sahlep": {
+   "word": "sahlep",
+   "count": null
+  },
+  "kv:sahne": {
+   "word": "sahne",
+   "count": 9157
+  },
+  "kv:sahur": {
+   "word": "sahur",
+   "count": null
+  },
+  "kv:sakal": {
+   "word": "sakal",
+   "count": 1473
+  },
+  "kv:sakatat": {
+   "word": "sakatat",
+   "count": null
+  },
+  "kv:saklambaç": {
+   "word": "saklambaç",
+   "count": 868
+  },
+  "kv:saksafon": {
+   "word": "saksafon",
+   "count": 372
+  },
+  "kv:saksı": {
+   "word": "saksı",
+   "count": 332
+  },
+  "kv:sakız": {
+   "word": "sakız",
+   "count": 2313
+  },
+  "kv:salam": {
+   "word": "salam",
+   "count": 608
+  },
+  "kv:salata": {
+   "word": "salata",
+   "count": 2676
+  },
+  "kv:salatalık": {
+   "word": "salatalık",
+   "count": 475
+  },
+  "kv:salyangoz": {
+   "word": "salyangoz",
+   "count": 593
+  },
+  "kv:salça": {
+   "word": "salça",
+   "count": null
+  },
+  "kv:salıncak": {
+   "word": "salıncak",
+   "count": 298
+  },
+  "kv:saman": {
+   "word": "saman",
+   "count": 1180
+  },
+  "kv:samanlık": {
+   "word": "samanlık",
+   "count": null
+  },
+  "kv:sandalet": {
+   "word": "sandalet",
+   "count": null
+  },
+  "kv:sandalye": {
+   "word": "sandalye",
+   "count": 4284
+  },
+  "kv:sandviç": {
+   "word": "sandviç",
+   "count": 6501
+  },
+  "kv:sandık": {
+   "word": "sandık",
+   "count": 2065
+  },
+  "kv:sardalya": {
+   "word": "sardalya",
+   "count": 281
+  },
+  "kv:sardunya": {
+   "word": "sardunya",
+   "count": null
+  },
+  "kv:sarma": {
+   "word": "sarma",
+   "count": 365
+  },
+  "kv:sarılma": {
+   "word": "sarılma",
+   "count": 551
+  },
+  "kv:sarımsak": {
+   "word": "sarımsak",
+   "count": 854
+  },
+  "kv:saten": {
+   "word": "saten",
+   "count": 377
+  },
+  "kv:satranç": {
+   "word": "satranç",
+   "count": 2754
+  },
+  "kv:satıcı": {
+   "word": "satıcı",
+   "count": 1985
+  },
+  "kv:satır": {
+   "word": "satır",
+   "count": 1087
+  },
+  "kv:sauna": {
+   "word": "sauna",
+   "count": 347
+  },
+  "kv:saç": {
+   "word": "saç",
+   "count": 10895
+  },
+  "kv:sağdıç": {
+   "word": "sağdıç",
+   "count": 588
+  },
+  "kv:scooter": {
+   "word": "scooter",
+   "count": 600
+  },
+  "kv:scrabble": {
+   "word": "scrabble",
+   "count": 329
+  },
+  "kv:sebze": {
+   "word": "sebze",
+   "count": 2375
+  },
+  "kv:seccade": {
+   "word": "seccade",
+   "count": null
+  },
+  "kv:sedye": {
+   "word": "sedye",
+   "count": 643
+  },
+  "kv:segway": {
+   "word": "segway",
+   "count": null
+  },
+  "kv:sehpa": {
+   "word": "sehpa",
+   "count": null
+  },
+  "kv:sekreter": {
+   "word": "sekreter",
+   "count": 2276
+  },
+  "kv:selfie": {
+   "word": "selfie",
+   "count": 260
+  },
+  "kv:semaver": {
+   "word": "semaver",
+   "count": null
+  },
+  "kv:semizotu": {
+   "word": "semizotu",
+   "count": null
+  },
+  "kv:sera": {
+   "word": "sera",
+   "count": 752
+  },
+  "kv:serpantin": {
+   "word": "serpantin",
+   "count": null
+  },
+  "kv:serum": {
+   "word": "serum",
+   "count": 1676
+  },
+  "kv:serçe": {
+   "word": "serçe",
+   "count": 968
+  },
+  "kv:sevgili": {
+   "word": "sevgili",
+   "count": 27117
+  },
+  "kv:shaker": {
+   "word": "shaker",
+   "count": null
+  },
+  "kv:sigara": {
+   "word": "sigara",
+   "count": 20149
+  },
+  "kv:silgi": {
+   "word": "silgi",
+   "count": null
+  },
+  "kv:silikon": {
+   "word": "silikon",
+   "count": 835
+  },
+  "kv:silindir": {
+   "word": "silindir",
+   "count": 549
+  },
+  "kv:simit": {
+   "word": "simit",
+   "count": 580
+  },
+  "kv:sincap": {
+   "word": "sincap",
+   "count": 1563
+  },
+  "kv:sinek": {
+   "word": "sinek",
+   "count": 2372
+  },
+  "kv:sineklik": {
+   "word": "sineklik",
+   "count": null
+  },
+  "kv:sinema": {
+   "word": "sinema",
+   "count": 3672
+  },
+  "kv:sini": {
+   "word": "sini",
+   "count": 1511
+  },
+  "kv:sirke": {
+   "word": "sirke",
+   "count": 1073
+  },
+  "kv:sivrisinek": {
+   "word": "sivrisinek",
+   "count": 612
+  },
+  "kv:smoothie": {
+   "word": "smoothie",
+   "count": null
+  },
+  "kv:snowboard": {
+   "word": "snowboard",
+   "count": 271
+  },
+  "kv:soba": {
+   "word": "soba",
+   "count": 486
+  },
+  "kv:sohbet": {
+   "word": "sohbet",
+   "count": 7468
+  },
+  "kv:solitaire": {
+   "word": "solitaire",
+   "count": null
+  },
+  "kv:solucan": {
+   "word": "solucan",
+   "count": 3791
+  },
+  "kv:somon": {
+   "word": "somon",
+   "count": 1086
+  },
+  "kv:somun": {
+   "word": "somun",
+   "count": 336
+  },
+  "kv:sorular": {
+   "word": "sorular",
+   "count": 7908
+  },
+  "kv:sos": {
+   "word": "sos",
+   "count": 2411
+  },
+  "kv:sosis": {
+   "word": "sosis",
+   "count": 2587
+  },
+  "kv:soyacak": {
+   "word": "soyacak",
+   "count": null
+  },
+  "kv:soğan": {
+   "word": "soğan",
+   "count": 1840
+  },
+  "kv:spatula": {
+   "word": "spatula",
+   "count": null
+  },
+  "kv:spiker": {
+   "word": "spiker",
+   "count": null
+  },
+  "kv:splendor": {
+   "word": "splendor",
+   "count": null
+  },
+  "kv:sporcu": {
+   "word": "sporcu",
+   "count": 1135
+  },
+  "kv:stajyer": {
+   "word": "stajyer",
+   "count": 1487
+  },
+  "kv:stant": {
+   "word": "stant",
+   "count": null
+  },
+  "kv:steteskop": {
+   "word": "steteskop",
+   "count": null
+  },
+  "kv:sticker": {
+   "word": "sticker",
+   "count": null
+  },
+  "kv:su": {
+   "word": "su",
+   "count": 65882
+  },
+  "kv:sucuk": {
+   "word": "sucuk",
+   "count": 311
+  },
+  "kv:sudoku": {
+   "word": "sudoku",
+   "count": null
+  },
+  "kv:sufle": {
+   "word": "sufle",
+   "count": 323
+  },
+  "kv:sukulent": {
+   "word": "sukulent",
+   "count": null
+  },
+  "kv:sumak": {
+   "word": "sumak",
+   "count": null
+  },
+  "kv:sundurma": {
+   "word": "sundurma",
+   "count": null
+  },
+  "kv:supangle": {
+   "word": "supangle",
+   "count": null
+  },
+  "kv:sweatshirt": {
+   "word": "sweatshirt",
+   "count": null
+  },
+  "kv:sözlük": {
+   "word": "sözlük",
+   "count": 437
+  },
+  "kv:söğüt": {
+   "word": "söğüt",
+   "count": 297
+  },
+  "kv:sürahi": {
+   "word": "sürahi",
+   "count": 357
+  },
+  "kv:sürpriz": {
+   "word": "sürpriz",
+   "count": 16985
+  },
+  "kv:süs": {
+   "word": "süs",
+   "count": 955
+  },
+  "kv:süt": {
+   "word": "süt",
+   "count": 9423
+  },
+  "kv:sütlaç": {
+   "word": "sütlaç",
+   "count": null
+  },
+  "kv:sütyen": {
+   "word": "sütyen",
+   "count": 763
+  },
+  "kv:süzgeç": {
+   "word": "süzgeç",
+   "count": null
+  },
+  "kv:sıcak": {
+   "word": "sıcak",
+   "count": 31832
+  },
+  "kv:sıra": {
+   "word": "sıra",
+   "count": 24720
+  },
+  "kv:tabak": {
+   "word": "tabak",
+   "count": 2563
+  },
+  "kv:tabanlık": {
+   "word": "tabanlık",
+   "count": null
+  },
+  "kv:tabela": {
+   "word": "tabela",
+   "count": 989
+  },
+  "kv:tablet": {
+   "word": "tablet",
+   "count": 500
+  },
+  "kv:tablo": {
+   "word": "tablo",
+   "count": 2152
+  },
+  "kv:tabu": {
+   "word": "tabu",
+   "count": null
+  },
+  "kv:tabure": {
+   "word": "tabure",
+   "count": null
+  },
+  "kv:tadımlık": {
+   "word": "tadımlık",
+   "count": null
+  },
+  "kv:tahin": {
+   "word": "tahin",
+   "count": null
+  },
+  "kv:tahra": {
+   "word": "tahra",
+   "count": null
+  },
+  "kv:tahta": {
+   "word": "tahta",
+   "count": 4602
+  },
+  "kv:tahterevalli": {
+   "word": "tahterevalli",
+   "count": null
+  },
+  "kv:taksi": {
+   "word": "taksi",
+   "count": 10255
+  },
+  "kv:taksici": {
+   "word": "taksici",
+   "count": 403
+  },
+  "kv:taksim": {
+   "word": "taksim",
+   "count": 277
+  },
+  "kv:takvim": {
+   "word": "takvim",
+   "count": 588
+  },
+  "kv:takı": {
+   "word": "takı",
+   "count": 398
+  },
+  "kv:talaş": {
+   "word": "talaş",
+   "count": null
+  },
+  "kv:tampon": {
+   "word": "tampon",
+   "count": 1186
+  },
+  "kv:tandır": {
+   "word": "tandır",
+   "count": null
+  },
+  "kv:tank": {
+   "word": "tank",
+   "count": 1834
+  },
+  "kv:tapu": {
+   "word": "tapu",
+   "count": 363
+  },
+  "kv:taraftar": {
+   "word": "taraftar",
+   "count": 306
+  },
+  "kv:tarak": {
+   "word": "tarak",
+   "count": 484
+  },
+  "kv:tarayıcı": {
+   "word": "tarayıcı",
+   "count": 609
+  },
+  "kv:tarhana": {
+   "word": "tarhana",
+   "count": null
+  },
+  "kv:tarla": {
+   "word": "tarla",
+   "count": 796
+  },
+  "kv:tarçın": {
+   "word": "tarçın",
+   "count": 616
+  },
+  "kv:tasma": {
+   "word": "tasma",
+   "count": 676
+  },
+  "kv:tatlı": {
+   "word": "tatlı",
+   "count": 35833
+  },
+  "kv:tatlıcı": {
+   "word": "tatlıcı",
+   "count": null
+  },
+  "kv:tava": {
+   "word": "tava",
+   "count": 456
+  },
+  "kv:tavan": {
+   "word": "tavan",
+   "count": 3234
+  },
+  "kv:tavla": {
+   "word": "tavla",
+   "count": null
+  },
+  "kv:tavuk": {
+   "word": "tavuk",
+   "count": 11496
+  },
+  "kv:tavuklar": {
+   "word": "tavuklar",
+   "count": 821
+  },
+  "kv:tavşan": {
+   "word": "tavşan",
+   "count": 5700
+  },
+  "kv:tayt": {
+   "word": "tayt",
+   "count": 343
+  },
+  "kv:taş": {
+   "word": "taş",
+   "count": 12911
+  },
+  "kv:tebeşir": {
+   "word": "tebeşir",
+   "count": 372
+  },
+  "kv:tef": {
+   "word": "tef",
+   "count": null
+  },
+  "kv:tekbir": {
+   "word": "tekbir",
+   "count": null
+  },
+  "kv:tekerlek": {
+   "word": "tekerlek",
+   "count": 1165
+  },
+  "kv:tekmelik": {
+   "word": "tekmelik",
+   "count": null
+  },
+  "kv:tekne": {
+   "word": "tekne",
+   "count": 5636
+  },
+  "kv:tektaş": {
+   "word": "tektaş",
+   "count": null
+  },
+  "kv:teleferik": {
+   "word": "teleferik",
+   "count": null
+  },
+  "kv:teleskop": {
+   "word": "teleskop",
+   "count": 515
+  },
+  "kv:televizyon": {
+   "word": "televizyon",
+   "count": 10900
+  },
+  "kv:telsiz": {
+   "word": "telsiz",
+   "count": 3251
+  },
+  "kv:tencere": {
+   "word": "tencere",
+   "count": 618
+  },
+  "kv:tentürdiyot": {
+   "word": "tentürdiyot",
+   "count": null
+  },
+  "kv:tepe": {
+   "word": "tepe",
+   "count": 1654
+  },
+  "kv:tepsi": {
+   "word": "tepsi",
+   "count": 440
+  },
+  "kv:ter": {
+   "word": "ter",
+   "count": 2342
+  },
+  "kv:teravih": {
+   "word": "teravih",
+   "count": null
+  },
+  "kv:terazi": {
+   "word": "terazi",
+   "count": null
+  },
+  "kv:tere": {
+   "word": "tere",
+   "count": null
+  },
+  "kv:tereyağı": {
+   "word": "tereyağı",
+   "count": 1465
+  },
+  "kv:terlik": {
+   "word": "terlik",
+   "count": 464
+  },
+  "kv:terminal": {
+   "word": "terminal",
+   "count": 438
+  },
+  "kv:termofor": {
+   "word": "termofor",
+   "count": null
+  },
+  "kv:termometre": {
+   "word": "termometre",
+   "count": null
+  },
+  "kv:termos": {
+   "word": "termos",
+   "count": null
+  },
+  "kv:termosifon": {
+   "word": "termosifon",
+   "count": null
+  },
+  "kv:terzi": {
+   "word": "terzi",
+   "count": 715
+  },
+  "kv:tespih": {
+   "word": "tespih",
+   "count": null
+  },
+  "kv:testere": {
+   "word": "testere",
+   "count": 1241
+  },
+  "kv:teyze": {
+   "word": "teyze",
+   "count": 7530
+  },
+  "kv:tezahürat": {
+   "word": "tezahürat",
+   "count": 979
+  },
+  "kv:tezahüratçı": {
+   "word": "tezahüratçı",
+   "count": null
+  },
+  "kv:tezek": {
+   "word": "tezek",
+   "count": null
+  },
+  "kv:tezgah": {
+   "word": "tezgah",
+   "count": 531
+  },
+  "kv:tilki": {
+   "word": "tilki",
+   "count": 2234
+  },
+  "kv:tiner": {
+   "word": "tiner",
+   "count": null
+  },
+  "kv:tiramisu": {
+   "word": "tiramisu",
+   "count": null
+  },
+  "kv:tirbuşon": {
+   "word": "tirbuşon",
+   "count": null
+  },
+  "kv:tişört": {
+   "word": "tişört",
+   "count": 2091
+  },
+  "kv:tohum": {
+   "word": "tohum",
+   "count": 1172
+  },
+  "kv:toka": {
+   "word": "toka",
+   "count": 288
+  },
+  "kv:tombala": {
+   "word": "tombala",
+   "count": 631
+  },
+  "kv:tonik": {
+   "word": "tonik",
+   "count": 722
+  },
+  "kv:top": {
+   "word": "top",
+   "count": 12377
+  },
+  "kv:topaç": {
+   "word": "topaç",
+   "count": null
+  },
+  "kv:toplantı": {
+   "word": "toplantı",
+   "count": 8859
+  },
+  "kv:toprak": {
+   "word": "toprak",
+   "count": 7243
+  },
+  "kv:tornavida": {
+   "word": "tornavida",
+   "count": 551
+  },
+  "kv:tost": {
+   "word": "tost",
+   "count": 2007
+  },
+  "kv:trafik": {
+   "word": "trafik",
+   "count": 7547
+  },
+  "kv:trafo": {
+   "word": "trafo",
+   "count": null
+  },
+  "kv:traktör": {
+   "word": "traktör",
+   "count": 537
+  },
+  "kv:tramvay": {
+   "word": "tramvay",
+   "count": 296
+  },
+  "kv:tren": {
+   "word": "tren",
+   "count": 10468
+  },
+  "kv:trençkot": {
+   "word": "trençkot",
+   "count": null
+  },
+  "kv:tribün": {
+   "word": "tribün",
+   "count": null
+  },
+  "kv:trileçe": {
+   "word": "trileçe",
+   "count": null
+  },
+  "kv:trompet": {
+   "word": "trompet",
+   "count": 410
+  },
+  "kv:trx": {
+   "word": "trx",
+   "count": null
+  },
+  "kv:tulumba": {
+   "word": "tulumba",
+   "count": null
+  },
+  "kv:turist": {
+   "word": "turist",
+   "count": 1587
+  },
+  "kv:turnike": {
+   "word": "turnike",
+   "count": 279
+  },
+  "kv:turp": {
+   "word": "turp",
+   "count": 735
+  },
+  "kv:turşu": {
+   "word": "turşu",
+   "count": 1214
+  },
+  "kv:tutkal": {
+   "word": "tutkal",
+   "count": 489
+  },
+  "kv:tutuşturucu": {
+   "word": "tutuşturucu",
+   "count": null
+  },
+  "kv:tuval": {
+   "word": "tuval",
+   "count": null
+  },
+  "kv:tuz": {
+   "word": "tuz",
+   "count": 3273
+  },
+  "kv:tuzluk": {
+   "word": "tuzluk",
+   "count": null
+  },
+  "kv:twister": {
+   "word": "twister",
+   "count": null
+  },
+  "kv:tül": {
+   "word": "tül",
+   "count": null
+  },
+  "kv:tünel": {
+   "word": "tünel",
+   "count": 2434
+  },
+  "kv:tüp": {
+   "word": "tüp",
+   "count": 1943
+  },
+  "kv:tütsü": {
+   "word": "tütsü",
+   "count": 389
+  },
+  "kv:tütüncü": {
+   "word": "tütüncü",
+   "count": null
+  },
+  "kv:tüy": {
+   "word": "tüy",
+   "count": 1807
+  },
+  "kv:tır": {
+   "word": "tır",
+   "count": 825
+  },
+  "kv:tırmık": {
+   "word": "tırmık",
+   "count": 358
+  },
+  "kv:tırpan": {
+   "word": "tırpan",
+   "count": null
+  },
+  "kv:ud": {
+   "word": "ud",
+   "count": null
+  },
+  "kv:ukulele": {
+   "word": "ukulele",
+   "count": null
+  },
+  "kv:ultrason": {
+   "word": "ultrason",
+   "count": 640
+  },
+  "kv:un": {
+   "word": "un",
+   "count": 113453
+  },
+  "kv:uno": {
+   "word": "uno",
+   "count": null
+  },
+  "kv:uskumru": {
+   "word": "uskumru",
+   "count": null
+  },
+  "kv:usta": {
+   "word": "usta",
+   "count": 9923
+  },
+  "kv:uyku": {
+   "word": "uyku",
+   "count": 9231
+  },
+  "kv:uykuluk": {
+   "word": "uykuluk",
+   "count": null
+  },
+  "kv:uçak": {
+   "word": "uçak",
+   "count": 13087
+  },
+  "kv:uçurtma": {
+   "word": "uçurtma",
+   "count": 695
+  },
+  "kv:valiz": {
+   "word": "valiz",
+   "count": 550
+  },
+  "kv:vanilin": {
+   "word": "vanilin",
+   "count": null
+  },
+  "kv:vantilatör": {
+   "word": "vantilatör",
+   "count": null
+  },
+  "kv:vantuz": {
+   "word": "vantuz",
+   "count": null
+  },
+  "kv:vapur": {
+   "word": "vapur",
+   "count": null
+  },
+  "kv:var": {
+   "word": "var",
+   "count": 1390158
+  },
+  "kv:vazo": {
+   "word": "vazo",
+   "count": 689
+  },
+  "kv:vedalaşma": {
+   "word": "vedalaşma",
+   "count": null
+  },
+  "kv:ventilatör": {
+   "word": "ventilatör",
+   "count": null
+  },
+  "kv:vezne": {
+   "word": "vezne",
+   "count": null
+  },
+  "kv:vida": {
+   "word": "vida",
+   "count": 602
+  },
+  "kv:vinç": {
+   "word": "vinç",
+   "count": 546
+  },
+  "kv:vitamin": {
+   "word": "vitamin",
+   "count": 951
+  },
+  "kv:vitray": {
+   "word": "vitray",
+   "count": null
+  },
+  "kv:vitrin": {
+   "word": "vitrin",
+   "count": 285
+  },
+  "kv:vize": {
+   "word": "vize",
+   "count": 720
+  },
+  "kv:vişne": {
+   "word": "vişne",
+   "count": 345
+  },
+  "kv:waffle": {
+   "word": "waffle",
+   "count": 970
+  },
+  "kv:wd-40": {
+   "word": "wd-40",
+   "count": null
+  },
+  "kv:yanak": {
+   "word": "yanak",
+   "count": 322
+  },
+  "kv:yapboz": {
+   "word": "yapboz",
+   "count": 357
+  },
+  "kv:yasemin": {
+   "word": "yasemin",
+   "count": 573
+  },
+  "kv:yastık": {
+   "word": "yastık",
+   "count": 1977
+  },
+  "kv:yat": {
+   "word": "yat",
+   "count": 10067
+  },
+  "kv:yatak": {
+   "word": "yatak",
+   "count": 16192
+  },
+  "kv:yayla": {
+   "word": "yayla",
+   "count": null
+  },
+  "kv:yayık": {
+   "word": "yayık",
+   "count": null
+  },
+  "kv:yazma": {
+   "word": "yazma",
+   "count": 1929
+  },
+  "kv:yazıcı": {
+   "word": "yazıcı",
+   "count": 460
+  },
+  "kv:yağdanlık": {
+   "word": "yağdanlık",
+   "count": null
+  },
+  "kv:yağmur": {
+   "word": "yağmur",
+   "count": 14338
+  },
+  "kv:yağmurluk": {
+   "word": "yağmurluk",
+   "count": 276
+  },
+  "kv:yaşlı": {
+   "word": "yaşlı",
+   "count": 39652
+  },
+  "kv:yelek": {
+   "word": "yelek",
+   "count": 1062
+  },
+  "kv:yelpaze": {
+   "word": "yelpaze",
+   "count": null
+  },
+  "kv:yemek": {
+   "word": "yemek",
+   "count": 86534
+  },
+  "kv:yemeni": {
+   "word": "yemeni",
+   "count": 335
+  },
+  "kv:yengeç": {
+   "word": "yengeç",
+   "count": 1973
+  },
+  "kv:yenidünya": {
+   "word": "yenidünya",
+   "count": null
+  },
+  "kv:yo-yo": {
+   "word": "yo-yo",
+   "count": null
+  },
+  "kv:yoga": {
+   "word": "yoga",
+   "count": 1996
+  },
+  "kv:yoklama": {
+   "word": "yoklama",
+   "count": 479
+  },
+  "kv:yolcu": {
+   "word": "yolcu",
+   "count": 4222
+  },
+  "kv:yorgan": {
+   "word": "yorgan",
+   "count": 360
+  },
+  "kv:yosun": {
+   "word": "yosun",
+   "count": 695
+  },
+  "kv:yoğurt": {
+   "word": "yoğurt",
+   "count": 1287
+  },
+  "kv:yufka": {
+   "word": "yufka",
+   "count": 335
+  },
+  "kv:yulaf": {
+   "word": "yulaf",
+   "count": 1153
+  },
+  "kv:yumurta": {
+   "word": "yumurta",
+   "count": 9027
+  },
+  "kv:yumuşatıcı": {
+   "word": "yumuşatıcı",
+   "count": null
+  },
+  "kv:yöneticiler": {
+   "word": "yöneticiler",
+   "count": 474
+  },
+  "kv:yüksük": {
+   "word": "yüksük",
+   "count": null
+  },
+  "kv:yün": {
+   "word": "yün",
+   "count": 764
+  },
+  "kv:yürek": {
+   "word": "yürek",
+   "count": 1647
+  },
+  "kv:yürüteç": {
+   "word": "yürüteç",
+   "count": null
+  },
+  "kv:yüzmek": {
+   "word": "yüzmek",
+   "count": 1330
+  },
+  "kv:yüzük": {
+   "word": "yüzük",
+   "count": 5796
+  },
+  "kv:yılan": {
+   "word": "yılan",
+   "count": 7089
+  },
+  "kv:yıldız": {
+   "word": "yıldız",
+   "count": 17882
+  },
+  "kv:zabıta": {
+   "word": "zabıta",
+   "count": null
+  },
+  "kv:zaman": {
+   "word": "zaman",
+   "count": 596373
+  },
+  "kv:zambak": {
+   "word": "zambak",
+   "count": 469
+  },
+  "kv:zarf": {
+   "word": "zarf",
+   "count": 1262
+  },
+  "kv:zemin": {
+   "word": "zemin",
+   "count": 2337
+  },
+  "kv:zencefil": {
+   "word": "zencefil",
+   "count": 406
+  },
+  "kv:zerdeçal": {
+   "word": "zerdeçal",
+   "count": null
+  },
+  "kv:zeybek": {
+   "word": "zeybek",
+   "count": null
+  },
+  "kv:zeytin": {
+   "word": "zeytin",
+   "count": 1187
+  },
+  "kv:zeytinlik": {
+   "word": "zeytinlik",
+   "count": null
+  },
+  "kv:zeytinyağlı": {
+   "word": "zeytinyağlı",
+   "count": null
+  },
+  "kv:zeytinyağı": {
+   "word": "zeytinyağı",
+   "count": null
+  },
+  "kv:zurna": {
+   "word": "zurna",
+   "count": 539
+  },
+  "kv:zurnacı": {
+   "word": "zurnacı",
+   "count": null
+  },
+  "kv:zımba": {
+   "word": "zımba",
+   "count": 427
+  },
+  "kv:zımpara": {
+   "word": "zımpara",
+   "count": null
+  },
+  "kv:çakmak": {
+   "word": "çakmak",
+   "count": 1415
+  },
+  "kv:çakı": {
+   "word": "çakı",
+   "count": 320
+  },
+  "kv:çakıl": {
+   "word": "çakıl",
+   "count": 635
+  },
+  "kv:çalı": {
+   "word": "çalı",
+   "count": 648
+  },
+  "kv:çalışan": {
+   "word": "çalışan",
+   "count": 20889
+  },
+  "kv:çamaşır": {
+   "word": "çamaşır",
+   "count": 4430
+  },
+  "kv:çamur": {
+   "word": "çamur",
+   "count": 3036
+  },
+  "kv:çan": {
+   "word": "çan",
+   "count": 1547
+  },
+  "kv:çanta": {
+   "word": "çanta",
+   "count": 5645
+  },
+  "kv:çapa": {
+   "word": "çapa",
+   "count": 317
+  },
+  "kv:çarkıfelek": {
+   "word": "çarkıfelek",
+   "count": null
+  },
+  "kv:çarşaf": {
+   "word": "çarşaf",
+   "count": 826
+  },
+  "kv:çatal": {
+   "word": "çatal",
+   "count": 1430
+  },
+  "kv:çatı": {
+   "word": "çatı",
+   "count": 4177
+  },
+  "kv:çay": {
+   "word": "çay",
+   "count": 17333
+  },
+  "kv:çaycı": {
+   "word": "çaycı",
+   "count": null
+  },
+  "kv:çaydanlık": {
+   "word": "çaydanlık",
+   "count": 274
+  },
+  "kv:çayır": {
+   "word": "çayır",
+   "count": 362
+  },
+  "kv:çekici": {
+   "word": "çekici",
+   "count": 14637
+  },
+  "kv:çekirdekçi": {
+   "word": "çekirdekçi",
+   "count": null
+  },
+  "kv:çekiç": {
+   "word": "çekiç",
+   "count": 1641
+  },
+  "kv:çello": {
+   "word": "çello",
+   "count": 419
+  },
+  "kv:çerez": {
+   "word": "çerez",
+   "count": 628
+  },
+  "kv:çerçeve": {
+   "word": "çerçeve",
+   "count": 454
+  },
+  "kv:çeyiz": {
+   "word": "çeyiz",
+   "count": 371
+  },
+  "kv:çeşme": {
+   "word": "çeşme",
+   "count": 433
+  },
+  "kv:çiftetelli": {
+   "word": "çiftetelli",
+   "count": null
+  },
+  "kv:çiftçi": {
+   "word": "çiftçi",
+   "count": 2341
+  },
+  "kv:çikolata": {
+   "word": "çikolata",
+   "count": 6519
+  },
+  "kv:çikolatacı": {
+   "word": "çikolatacı",
+   "count": null
+  },
+  "kv:çilek": {
+   "word": "çilek",
+   "count": 1335
+  },
+  "kv:çim": {
+   "word": "çim",
+   "count": 1430
+  },
+  "kv:çimenlik": {
+   "word": "çimenlik",
+   "count": null
+  },
+  "kv:çipura": {
+   "word": "çipura",
+   "count": null
+  },
+  "kv:çit": {
+   "word": "çit",
+   "count": 718
+  },
+  "kv:çivi": {
+   "word": "çivi",
+   "count": 1567
+  },
+  "kv:çizgi": {
+   "word": "çizgi",
+   "count": 7393
+  },
+  "kv:çizme": {
+   "word": "çizme",
+   "count": 677
+  },
+  "kv:çiçek": {
+   "word": "çiçek",
+   "count": 10455
+  },
+  "kv:çiçekçi": {
+   "word": "çiçekçi",
+   "count": 607
+  },
+  "kv:çoban": {
+   "word": "çoban",
+   "count": 1214
+  },
+  "kv:çocuk": {
+   "word": "çocuk",
+   "count": 122690
+  },
+  "kv:çorap": {
+   "word": "çorap",
+   "count": 2515
+  },
+  "kv:çorba": {
+   "word": "çorba",
+   "count": 4099
+  },
+  "kv:çuval": {
+   "word": "çuval",
+   "count": 1249
+  },
+  "kv:çökelek": {
+   "word": "çökelek",
+   "count": null
+  },
+  "kv:çörek": {
+   "word": "çörek",
+   "count": 3100
+  },
+  "kv:çınar": {
+   "word": "çınar",
+   "count": null
+  },
+  "kv:ödev": {
+   "word": "ödev",
+   "count": 1525
+  },
+  "kv:öküz": {
+   "word": "öküz",
+   "count": 1391
+  },
+  "kv:ördek": {
+   "word": "ördek",
+   "count": 3095
+  },
+  "kv:örtü": {
+   "word": "örtü",
+   "count": 613
+  },
+  "kv:örümcek": {
+   "word": "örümcek",
+   "count": 5326
+  },
+  "kv:öğrenci": {
+   "word": "öğrenci",
+   "count": 9496
+  },
+  "kv:öğretmen": {
+   "word": "öğretmen",
+   "count": 7640
+  },
+  "kv:ünlü": {
+   "word": "ünlü",
+   "count": 14950
+  },
+  "kv:ütü": {
+   "word": "ütü",
+   "count": 495
+  },
+  "kv:üzüm": {
+   "word": "üzüm",
+   "count": 2156
+  },
+  "kv:ıhlamur": {
+   "word": "ıhlamur",
+   "count": null
+  },
+  "kv:ıslık": {
+   "word": "ıslık",
+   "count": 1024
+  },
+  "kv:ıspanak": {
+   "word": "ıspanak",
+   "count": 277
+  },
+  "kv:ıstaka": {
+   "word": "ıstaka",
+   "count": null
+  },
+  "kv:ıstakoz": {
+   "word": "ıstakoz",
+   "count": 916
+  },
+  "kv:ıstampa": {
+   "word": "ıstampa",
+   "count": null
+  },
+  "kv:ısınma": {
+   "word": "ısınma",
+   "count": 919
+  },
+  "kv:şakşuka": {
+   "word": "şakşuka",
+   "count": null
+  },
+  "kv:şal": {
+   "word": "şal",
+   "count": 301
+  },
+  "kv:şalgam": {
+   "word": "şalgam",
+   "count": 271
+  },
+  "kv:şalvar": {
+   "word": "şalvar",
+   "count": null
+  },
+  "kv:şamdan": {
+   "word": "şamdan",
+   "count": null
+  },
+  "kv:şampanya": {
+   "word": "şampanya",
+   "count": 5941
+  },
+  "kv:şampuan": {
+   "word": "şampuan",
+   "count": 663
+  },
+  "kv:şapka": {
+   "word": "şapka",
+   "count": 5401
+  },
+  "kv:şarap": {
+   "word": "şarap",
+   "count": 16189
+  },
+  "kv:şeftali": {
+   "word": "şeftali",
+   "count": 1299
+  },
+  "kv:şehriye": {
+   "word": "şehriye",
+   "count": 250
+  },
+  "kv:şeker": {
+   "word": "şeker",
+   "count": 16191
+  },
+  "kv:şekerlik": {
+   "word": "şekerlik",
+   "count": null
+  },
+  "kv:şekerpare": {
+   "word": "şekerpare",
+   "count": null
+  },
+  "kv:şemsiye": {
+   "word": "şemsiye",
+   "count": 893
+  },
+  "kv:şerbet": {
+   "word": "şerbet",
+   "count": null
+  },
+  "kv:şezlong": {
+   "word": "şezlong",
+   "count": null
+  },
+  "kv:şifonyer": {
+   "word": "şifonyer",
+   "count": null
+  },
+  "kv:şiir": {
+   "word": "şiir",
+   "count": 4474
+  },
+  "kv:şiş": {
+   "word": "şiş",
+   "count": 710
+  },
+  "kv:şişe": {
+   "word": "şişe",
+   "count": 9671
+  },
+  "kv:şnorkel": {
+   "word": "şnorkel",
+   "count": null
+  },
+  "kv:şofben": {
+   "word": "şofben",
+   "count": null
+  },
+  "kv:şoför": {
+   "word": "şoför",
+   "count": 2981
+  },
+  "kv:şort": {
+   "word": "şort",
+   "count": 741
+  },
+  "kv:şurup": {
+   "word": "şurup",
+   "count": 311
+  },
+  "kv:şömine": {
+   "word": "şömine",
+   "count": 695
+  },
+  "kv:şövale": {
+   "word": "şövale",
+   "count": null
+  },
+  "kv:şırınga": {
+   "word": "şırınga",
+   "count": 710
+  }
+ }
+}

@@ -1,0 +1,1405 @@
+# Ev eşyaları, aletler ve kişisel eşyalar (Task 6B, editör listesi). Biçim: ../README.md
+
+## mutfak-gerec | Mutfak gereçleri | ev/mutfak | fam=3 spec=2
+Çatal
+Bıçak
+Kaşık
+Çay kaşığı
+Tatlı kaşığı {fam=2 spec=3}
+Yemek kaşığı {spec=3}
+Tatlı çatalı {fam=2 spec=3}
+Çatal bıçak takımı ~ Çatal bıçak {spec=1}
+Ekmek bıçağı {fam=2 spec=3}
+Meyve bıçağı {fam=2 spec=3}
+Satır {fam=2}
+Kepçe
+Servis kaşığı {fam=2 spec=3}
+Spatula
+Tahta kaşık
+Kevgir
+Süzgeç
+Çay süzgeci {fam=2 spec=3}
+Rende
+Soyacak ~ Patates soyacağı ~ Soyma bıçağı
+Tirbuşon {fam=2}
+Konserve açacağı
+Şişe açacağı ~ Açacak
+Şişe kapağı {fam=2 spec=3}
+Oklava
+Hamur fırçası ~ Yağ fırçası {fam=2 spec=3}
+Mutfak makası {fam=2 spec=3}
+Sarımsak ezici ~ Sarımsak presi {fam=2 spec=3}
+Limon sıkacağı ~ Narenciye sıkacağı
+Çırpma teli ~ Tel çırpıcı
+Maşa ~ Mutfak maşası
+Kesme tahtası ~ Doğrama tahtası
+Ölçü kabı ~ Ölçü kaşığı {fam=2}
+Mutfak tartısı {fam=2}
+Huni {fam=2}
+Pasta kalıbı ~ Kek kalıbı {fam=2}
+Kurabiye kalıbı {fam=2 spec=3}
+Buz kalıbı ~ Buzluk kalıbı {fam=2}
+Patates ezici {fam=2 spec=3}
+Pizza bıçağı ~ Pizza kesici {fam=1 spec=3}
+Dondurma kaşığı {fam=1 spec=3}
+Dondurma çubuğu {fam=2 spec=3}
+Silikon spatula {fam=1 spec=3}
+Bıçak bileyici ~ Bileği taşı ~ Bileme taşı {fam=2}
+Fındık kırıcı ~ Ceviz kırıcı {fam=1 spec=3}
+Yumurta kesici {fam=1 spec=3}
+Havan ~ Havan eli {fam=2}
+Mutfak termometresi ~ Et termometresi {fam=1 spec=3}
+Pipet
+Kürdan
+Şiş ~ Şiş çubuğu ~ Kebap şişi
+Mutfak ipi ~ Kasap ipi {fam=1 spec=3}
+
+## sofra | Sofra ve servis | ev/mutfak | fam=3 spec=2
+Tabak
+Servis tabağı {fam=2 spec=3}
+Çay tabağı {fam=2 spec=3}
+Bardak
+Çay bardağı
+Su bardağı
+Kahve fincanı ~ Fincan
+Kupa ~ Kupa bardak ~ Mug
+Kase ~ Çorba kasesi
+Tepsi
+Sürahi
+Karaf {fam=1 spec=3}
+Tuzluk
+Biberlik {fam=2}
+Yağdanlık {fam=2 spec=3}
+Peçetelik {fam=2}
+Ekmek sepeti {fam=2}
+Şekerlik {fam=2}
+Kahvaltılık takımı ~ Kahvaltı tabağı {fam=2 spec=3}
+Reçellik {fam=2 spec=3}
+Zeytinlik {fam=1 spec=3}
+Sos kabı ~ Sosluk {fam=1 spec=3}
+Kürdanlık {fam=2 spec=3}
+Masa örtüsü ~ Sofra örtüsü
+Sofra bezi {fam=2}
+Amerikan servis {fam=2}
+Bardak altlığı ~ Altlık {fam=2}
+Yer sofrası {fam=2 spec=3}
+Sini {fam=1 spec=3}
+Kristal kase {fam=1 spec=3}
+Çay takımı {fam=2}
+Yemek takımı {fam=2}
+Fincan takımı ~ Kahve takımı {fam=2 spec=3}
+
+## pisirme | Pişirme kapları | ev/mutfak | fam=3 spec=2
+Tencere
+Tava
+Düdüklü tencere
+Çaydanlık
+Demlik {fam=2}
+Cezve
+Fırın tepsisi
+Borcam ~ Cam fırın kabı ~ Fırın kabı
+Güveç {fam=2}
+Sahan {fam=2}
+Wok tava {fam=1 spec=3}
+Döküm tava {fam=1 spec=3}
+Izgara tava {fam=2 spec=3}
+Kazan {fam=2}
+Semaver {fam=1 spec=3}
+Tandır kabı {fam=1 spec=3}
+Buharlı pişirici {fam=1 spec=3}
+
+## saklama | Saklama kapları ve şişeler | ev/mutfak | fam=3 spec=2
+Saklama kabı ~ Plastik kap ~ Tupperware
+Yumurta kolisi ~ Yumurta viyolü {fam=2 spec=3}
+Pizza kutusu {fam=2 spec=3}
+Fıçı ~ Varil {fam=2}
+Şarap tıpası ~ Mantar tıpa {fam=2 spec=3}
+Kavanoz
+Cam kavanoz {spec=3}
+Turşu kavanozu {fam=2 spec=3}
+Şişe {spec=1}
+Cam şişe {spec=3}
+Su şişesi ~ Pet şişe
+Matara ~ Suluk
+Termos
+Termos bardak ~ Termos kupa {fam=2 spec=3}
+Kutu ~ Karton kutu {spec=1}
+Koli ~ Taşıma kolisi ~ Koli kutusu
+Ayakkabı kutusu {fam=2 spec=3}
+Çuval ~ Pirinç çuvalı ~ Un çuvalı {fam=2}
+Tencere kapağı ~ Kapak {fam=2 spec=3}
+Damacana {fam=2}
+Bidon {fam=2}
+Beslenme çantası ~ Beslenme kutusu ~ Beslenme
+Sefer tası {fam=2 spec=3}
+Buzdolabı poşeti ~ Saklama poşeti ~ Kilitli poşet {fam=2}
+Baharatlık ~ Baharat kavanozu {fam=2}
+Ekmek kutusu {fam=2 spec=3}
+Kurabiye kutusu
+Teneke kutu {fam=2}
+Hasır sepet ~ Sepet {spec=1}
+Bakkal poşeti ~ Poşet ~ Naylon poşet ~ Alışveriş poşeti
+Bez çanta ~ Bez torba ~ Pazar çantası
+File ~ Pazar filesi {fam=2}
+Pazar arabası ~ Çekçek {fam=2}
+
+## mutfak-sarf | Mutfak sarf malzemeleri | ev/mutfak | fam=3 spec=2
+Streç film
+Alüminyum folyo ~ Folyo
+Pişirme kağıdı ~ Yağlı kağıt
+Kağıt havlu ~ Havlu kağıt
+Peçete
+Islak mendil ~ Islak havlu
+Kağıt mendil ~ Mendil ~ Selpak
+Çöp poşeti ~ Çöp torbası
+Lastik ~ Paket lastiği ~ Lastik bant
+Poşet klipsi ~ Poşet mandalı ~ Klips {fam=2}
+Kibrit
+Çakmak
+Mum
+Doğum günü mumu ~ Pasta mumu {spec=3}
+Kağıt bardak ~ Karton bardak {fam=2}
+Plastik bardak
+Plastik çatal ~ Plastik kaşık ~ Tek kullanımlık çatal
+Karton tabak ~ Kağıt tabak ~ Plastik tabak
+Paket servis menüsü ~ Menü {fam=2}
+Buzdolabı magneti ~ Buzdolabı mıknatısı ~ Magnet ~ Mıknatıs
+Lastik eldiven ~ Bulaşık eldiveni ~ Temizlik eldiveni
+Fırın eldiveni ~ Tutacak ~ Fırın tutacağı
+Mutfak önlüğü ~ Önlük
+Kurulama bezi ~ Mutfak bezi ~ Kurulama havlusu
+Bulaşık süngeri ~ Sünger
+Bulaşık teli ~ Tel ~ Çelik tel {fam=2}
+
+## beyaz-esya | Beyaz eşya ve büyük ev aletleri | ev/elektrikli | fam=3 spec=2
+Buzdolabı
+Derin dondurucu ~ Dondurucu {fam=2}
+Çamaşır makinesi
+Kurutma makinesi {fam=2}
+Bulaşık makinesi
+Fırın ~ Ankastre fırın
+Ocak ~ Set üstü ocak
+Mikrodalga fırın ~ Mikrodalga
+Mini fırın ~ Midi fırın {fam=2}
+Davlumbaz ~ Aspiratör {fam=2}
+Kombi
+Şofben {fam=2}
+Termosifon {fam=2}
+Su sebili ~ Sebil {fam=2}
+Su arıtma cihazı ~ Su arıtma {fam=2}
+Klima
+Vantilatör ~ Pervane
+Elektrikli ısıtıcı ~ Isıtıcı ~ Elektrikli soba ~ Fanlı ısıtıcı
+Yağlı radyatör {fam=2 spec=3}
+Nem alma cihazı ~ Nem alma makinesi {fam=1 spec=3}
+Hava temizleyici ~ Hava temizleme cihazı {fam=1 spec=3}
+Buhar makinesi ~ Buhar cihazı ~ Hava nemlendirici {fam=2}
+
+## kucuk-ev-aleti | Küçük ev aletleri | ev/elektrikli | fam=3 spec=2
+Su ısıtıcısı ~ Kettle ~ Elektrikli su ısıtıcısı
+Çay makinesi
+Kahve makinesi
+Kahve filtresi ~ Filtre kağıdı {fam=2 spec=3}
+Türk kahvesi makinesi {spec=3}
+Filtre kahve makinesi {fam=2 spec=3}
+Espresso makinesi {fam=2 spec=3}
+Tost makinesi
+Ekmek kızartma makinesi {fam=2}
+Ekmek yapma makinesi {fam=1 spec=3}
+Blender ~ Smoothie blender
+El blenderi ~ Çubuk blender
+Mikser
+Mutfak robotu ~ Rondo
+Doğrayıcı ~ Elektrikli doğrayıcı {fam=2}
+Meyve sıkacağı ~ Katı meyve sıkacağı ~ Narenciye makinesi {fam=2}
+Airfryer ~ Hava fritözü ~ Fritöz
+Waffle makinesi {fam=1 spec=3}
+Krep makinesi {fam=1 spec=3}
+Yoğurt makinesi {fam=1 spec=3}
+Kıyma makinesi {fam=2 spec=3}
+Elektrikli ızgara ~ Izgara makinesi {fam=2}
+Pilav pişirici ~ Rice cooker {fam=1 spec=3}
+Patlamış mısır makinesi {fam=1 spec=3}
+Dondurma makinesi {fam=1 spec=3}
+Elektrikli ocak ~ Tek gözlü ocak {fam=2 spec=3}
+Ütü
+Buharlı ütü ~ Kazanlı ütü {fam=2 spec=3}
+Elektrikli süpürge ~ Süpürge
+Robot süpürge
+Şarjlı süpürge ~ Dikey süpürge ~ Kablosuz süpürge
+Buharlı temizleyici ~ Buharlı mop {fam=2}
+Halı yıkama makinesi {fam=2}
+Saç kurutma makinesi ~ Fön makinesi ~ Fön
+Saç düzleştirici ~ Düzleştirici ~ Saç maşası
+Tıraş makinesi ~ Traş makinesi ~ Tıraş aleti
+Epilatör {fam=2}
+Elektrikli diş fırçası
+Dikiş makinesi
+Elektrikli battaniye {fam=2}
+Ayak ısıtıcı ~ Elektrikli termofor {fam=1 spec=3}
+Masaj aleti ~ Masaj cihazı {fam=2}
+
+## elektronik | Elektronik cihazlar | ev/elektronik | fam=3 spec=2
+Televizyon ~ TV
+Uydu alıcısı ~ Uydu cihazı ~ Receiver {fam=2}
+Modem ~ Router ~ Wifi modem
+Bilgisayar {spec=1}
+Masaüstü bilgisayar {spec=3}
+Dizüstü bilgisayar ~ Laptop ~ Notebook
+Monitör ~ Ekran
+Klavye
+Mouse ~ Bilgisayar faresi
+Yazıcı
+Tarayıcı ~ Scanner {fam=2}
+Hoparlör
+Bluetooth hoparlör ~ Taşınabilir hoparlör
+Ses sistemi ~ Müzik seti ~ Ev sinema sistemi {fam=2}
+Pikap ~ Plak çalar {fam=2}
+Radyo
+Pilli radyo ~ El radyosu {spec=3}
+Oyun konsolu ~ Konsol ~ PlayStation
+Oyun kolu ~ Gamepad ~ Joystick
+Cep telefonu ~ Telefon ~ Akıllı telefon
+Ev telefonu ~ Sabit telefon ~ Telsiz telefon {fam=2}
+Tablet
+Akıllı saat
+Kulaklık
+Kablosuz kulaklık ~ Bluetooth kulaklık ~ AirPods
+Kulak üstü kulaklık {fam=2 spec=3}
+Fotoğraf makinesi ~ Kamera
+Aksiyon kamerası ~ GoPro {fam=2 spec=3}
+Güvenlik kamerası {fam=2}
+Uzaktan kumanda ~ Kumanda ~ TV kumandası
+Klima kumandası {fam=2 spec=3}
+Şarj aleti ~ Şarj cihazı ~ Şarj adaptörü
+Şarj kablosu ~ USB kablosu ~ Telefon şarj kablosu
+Powerbank ~ Taşınabilir şarj ~ Yedek batarya
+Uzatma kablosu ~ Uzatma ~ Çoklu priz ~ Grup priz
+E-kitap okuyucu ~ Kindle {fam=1 spec=3}
+Projeksiyon cihazı ~ Projektör ~ Projeksiyon
+Akıllı tahta {fam=2}
+Fotokopi makinesi
+Faks ~ Faks makinesi {fam=1}
+Kağıt öğütücü ~ Evrak imha makinesi {fam=1 spec=3}
+Laminasyon makinesi {fam=1 spec=3}
+Harici disk ~ Harddisk {fam=2}
+USB bellek ~ Flash bellek ~ Flash disk
+Hafıza kartı ~ SD kart {fam=2}
+Mikrofon
+Web kamerası {fam=2}
+Telsiz {fam=2}
+Navigasyon cihazı ~ GPS ~ Navigasyon
+Telefon tutucu ~ Araç telefon tutucu {fam=2 spec=3}
+HGS ~ OGS ~ Otoyol kartı {fam=2 spec=3}
+Araç kamerası ~ Araç içi kamera {fam=2}
+Bebek telsizi ~ Bebek monitörü {fam=1 spec=3}
+Elektronik sigara ~ E-sigara ~ Vape {fam=2}
+Drone {fam=2}
+Sanal gerçeklik gözlüğü ~ VR gözlüğü {fam=1 spec=3}
+Dijital çerçeve ~ Dijital fotoğraf çerçevesi {fam=1 spec=3}
+Hesap makinesi
+Bilimsel hesap makinesi {fam=2 spec=3}
+Çalar saat ~ Alarm saati
+Duvar saati
+Kol saati ~ Saat
+Kronometre ~ Süreölçer {fam=2}
+Metronom {fam=1 spec=3}
+Elektronik tartı ~ Baskül ~ Tartı
+Kapı zili ~ Zil
+Duman dedektörü ~ Yangın alarmı {fam=2}
+Karbonmonoksit dedektörü ~ Gaz alarmı {fam=1 spec=3}
+Elektronik oyuncak ~ Konuşan oyuncak ~ Sesli oyuncak {fam=2 spec=1}
+Oyuncak robot ~ Robot {fam=2}
+Kumandalı araba ~ Uzaktan kumandalı araba ~ Kumandalı oyuncak araba
+Elektrikli oyuncak araba ~ Akülü araba {fam=2}
+Işıklı ayakkabı {fam=2 spec=3}
+El oyun konsolu ~ Atari ~ Tetris {fam=2}
+
+## aydinlatma | Aydınlatma | ev/aydınlatma | fam=3 spec=2
+Lamba {spec=1}
+Ampul
+LED ampul {fam=2 spec=3}
+Avize
+Abajur ~ Komodin lambası
+Lambader ~ Ayaklı lamba
+Masa lambası ~ Çalışma lambası
+Gece lambası
+Duvar apliği ~ Aplik {fam=2}
+Floresan {fam=2}
+Spot lamba ~ Spot {fam=2}
+Led şerit ~ Şerit led ~ Led ışık {fam=2}
+Işık zinciri ~ Peri ışıkları ~ Yılbaşı ışıkları ~ Süs ışıkları
+El feneri ~ Fener
+Kafa feneri ~ Kafa lambası {fam=2}
+Bisiklet lambası ~ Bisiklet feneri {fam=2 spec=3}
+Kamp feneri ~ Kamp lambası
+Şarjlı lamba ~ Şarjlı fener ~ Acil durum lambası ~ Şarjlı ışık
+Gaz lambası ~ Lüks lambası
+İdare lambası {fam=1 spec=3}
+Kandil {fam=2}
+Tealight mum ~ Küçük mum ~ Tealight {fam=2 spec=3}
+Kokulu mum {fam=2 spec=3}
+Şamdan ~ Mumluk
+Telefon feneri ~ Telefonun feneri ~ Flaş
+Mum ışığı {fam=2 spec=3}
+Sensörlü lamba {fam=1 spec=3}
+Güneş enerjili lamba ~ Solar lamba {fam=1 spec=3}
+Fosforlu çubuk ~ Işıklı çubuk ~ Glow stick {fam=1 spec=3}
+
+## enerji | Enerji ve yedek güç | ev/enerji | fam=2 spec=2
+Pil {fam=3 spec=1}
+Kalem pil {fam=3}
+İnce kalem pil {fam=2 spec=3}
+Şarj edilebilir pil ~ Şarjlı pil {spec=3}
+Düğme pil ~ Saat pili {spec=3}
+Jeneratör
+Kesintisiz güç kaynağı ~ UPS
+Akü ~ Araba aküsü
+İnvertör {fam=1 spec=3}
+Güneş paneli
+Tüp ~ Gaz tüpü ~ Mutfak tüpü ~ Piknik tüpü
+Kamp ocağı ~ Kamp tüpü ~ Portatif ocak
+Soba ~ Odun sobası ~ Kömür sobası
+Şömine
+Odun
+Kömür ~ Mangal kömürü
+Termofor ~ Sıcak su torbası
+Battaniye
+
+## mobilya | Mobilya | ev/mobilya | fam=3 spec=2
+Yatak
+Çift kişilik yatak {fam=2 spec=3}
+Tek kişilik yatak {fam=2 spec=3}
+Ranza
+Bebek karyolası ~ Beşik
+Baza {fam=2}
+Karyola ~ Yatak başlığı {fam=2}
+Komodin ~ Başucu dolabı
+Gardırop ~ Elbise dolabı
+Dolap {spec=1}
+Şifonyer
+Çekmeceli dolap ~ Çekmece
+Makyaj masası ~ Tuvalet masası
+Kitaplık
+Raf
+Duvar rafı {spec=3}
+Masa {spec=1}
+Çalışma masası ~ Ders masası
+Yemek masası {spec=3}
+Sehpa ~ Orta sehpa
+Zigon sehpa {fam=2 spec=3}
+Koltuk
+Kanepe ~ Divan
+Köşe takımı ~ Köşe koltuk
+Berjer ~ Tekli koltuk
+Puf
+Sandalye
+Tabure
+Bar taburesi {fam=2 spec=3}
+Sallanan sandalye {fam=2 spec=3}
+Çalışma sandalyesi ~ Ofis sandalyesi ~ Döner sandalye
+Oyuncu koltuğu ~ Gaming koltuk {fam=2 spec=3}
+Vitrin
+Dresuar ~ Konsol masa
+TV ünitesi ~ Televizyon ünitesi ~ TV sehpası
+Ayakkabılık
+Portmanto ~ Vestiyer ~ Askılık
+Kanepe yatak ~ Çekyat ~ Yataklı kanepe {fam=2}
+Sandık ~ Çeyiz sandığı {fam=2}
+Bebek masası {fam=1 spec=3}
+Mama sandalyesi {fam=2 spec=3}
+Dolap içi organizer ~ Düzenleyici kutu {fam=1 spec=3}
+Banyo dolabı
+Mutfak dolabı
+Çamaşır dolabı ~ Kiler {fam=2}
+Ütü masası
+Kurutmalık ~ Çamaşır kurutmalığı ~ Çamaşırlık ~ Çamaşır askısı
+Bahçe mobilyası ~ Balkon takımı ~ Balkon masası
+Balkon sandalyesi ~ Katlanır sandalye ~ Kamp sandalyesi
+Şezlong
+Hamak
+Salıncak
+Ayna
+Boy aynası
+Paravan {fam=1 spec=3}
+
+## tekstil | Ev tekstili | ev/tekstil | fam=3 spec=2
+Yastık
+Kırlent
+Yorgan
+Pike ~ Pike takımı
+Nevresim ~ Nevresim takımı
+Çarşaf
+Yastık kılıfı
+Kırlent kılıfı {fam=2 spec=3}
+Yatak örtüsü
+Alez ~ Yatak koruyucu {fam=2}
+Uyku tulumu
+Minder
+Sedir minderi {fam=1 spec=3}
+Koltuk örtüsü ~ Kanepe örtüsü {fam=2}
+Şal {fam=2}
+Halı
+Kilim
+Seccade
+Kapı paspası ~ Kapı önü paspası
+Banyo paspası ~ Banyo halısı
+Perde
+Tül ~ Tül perde
+Stor perde ~ Jaluzi ~ Zebra perde
+Korniş ~ Perde rayı {fam=2 spec=3}
+Fon perde {fam=2 spec=3}
+Havlu {spec=1}
+Banyo havlusu
+El havlusu
+Yüz havlusu
+Bornoz
+Saç havlusu ~ Saç bonesi
+Bone ~ Duş bonesi {fam=2}
+Plaj havlusu
+Peştemal
+Dantel ~ Dantel örtü {fam=2}
+Örtü {spec=1}
+Oya ~ Oyalı yazma {fam=1 spec=3}
+Yazma ~ Tülbent ~ Başörtüsü
+Çeyiz {fam=2 spec=1}
+
+## ev-yapi | Evin görünen öğeleri | ev/yapı | fam=3 spec=2
+Pencere ~ Cam
+Kapı
+Priz
+Elektrik düğmesi ~ Lamba düğmesi ~ Anahtar düğmesi
+Kalorifer ~ Petek ~ Radyatör
+Klima ünitesi {fam=2 spec=3}
+Pencere pervazı ~ Pervaz {fam=2}
+Sigorta kutusu ~ Sigorta
+Elektrik sayacı ~ Sayaç {fam=2}
+Uydu çanağı ~ Çanak anten ~ Çanak {fam=2}
+Su sayacı {fam=2}
+Doğalgaz sayacı {fam=2}
+Kapı kolu ~ Kapı tokmağı
+Kilit ~ Kapı kilidi
+Menteşe {fam=2}
+Panjur ~ Kepenk {fam=2}
+Sineklik
+Korkuluk ~ Balkon korkuluğu ~ Parmaklık
+Çamaşır ipi ~ Çamaşır teli
+Banyo ~ Banyo odası {spec=1}
+Balkon {spec=1}
+Çatı
+Baca
+Tavan
+Duvar
+Zemin ~ Döşeme ~ Parke
+Fayans ~ Seramik
+Merdiven ~ Ev merdiveni
+Asansör
+Kapı zinciri {fam=1 spec=3}
+Duvar askısı ~ Askı kancası
+
+## dekor | Dekorasyon | ev/dekor | fam=3 spec=2
+Tablo
+Çerçeve ~ Fotoğraf çerçevesi ~ Resim çerçevesi
+Fotoğraf ~ Aile fotoğrafı
+Fotoğraf albümü ~ Albüm
+Vazo
+Saksı
+Çiçek {spec=1}
+Yapay çiçek ~ Yapma çiçek
+Kuru çiçek {fam=2 spec=3}
+Biblo
+Heykel ~ Heykelcik
+Kum saati
+Kar küresi
+Dünya küresi ~ Küre
+Hatıra eşyası ~ Hediyelik eşya ~ Souvenir
+Duvar süsü
+Duvar halısı ~ Goblen {fam=1 spec=3}
+Nazar boncuğu ~ Nazarlık
+Cam boncuk {fam=2}
+Muska {fam=2}
+Rüya kapanı {fam=2 spec=3}
+Tespih
+Takvim
+Ajanda
+Poster
+Harita
+Kitap ayracı ~ Ayraç
+Günlük ~ Günlük defteri {fam=2 spec=3}
+DVD ~ CD ~ Film DVD'si {fam=2}
+Kül tablası ~ Küllük
+Nargile {fam=2}
+Teleskop {fam=2 spec=3}
+Oda kokusu ~ Koku ~ Hava spreyi ~ Bambu çubuklu koku
+Tütsü ~ Buhur
+Çan ~ Rüzgar çanı {fam=2 spec=3}
+Kuş kafesi ~ Kafes
+Akvaryum
+Fanus {fam=2}
+Masa saati {fam=2 spec=3}
+Gümüş tepsi {fam=1 spec=3}
+Kristal avize {fam=1 spec=3}
+Şark köşesi {fam=1 spec=3}
+Kuran ~ Kur'an-ı Kerim ~ Mushaf
+Hat levhası ~ Levha ~ Duvar yazısı {fam=2 spec=3}
+Bebek fotoğrafı {fam=2 spec=3}
+Diploma ~ Mezuniyet belgesi
+Ödül kupası ~ Ödül
+Madalya {fam=2}
+
+## banyo-tesisat | Banyo tesisatı | ev/banyo | fam=3 spec=2
+Lavabo
+Musluk ~ Batarya
+Duş ~ Duş başlığı
+Küvet
+Klozet ~ Tuvalet ~ Alafranga tuvalet
+Alaturka tuvalet {fam=2 spec=3}
+Bide ~ Taharet musluğu {fam=2}
+Rezervuar ~ Sifon {fam=2}
+Duşakabin
+Duş perdesi
+Gider ~ Süzgeç kapağı ~ Banyo gideri {fam=2}
+Havluluk ~ Havlu askısı
+Bornozluk {fam=2 spec=3}
+Tuvalet kağıtlığı ~ Kağıtlık
+Diş fırçalığı ~ Diş fırçası bardağı
+Sabunluk
+Sıvı sabunluk ~ Sabun pompası {fam=2 spec=3}
+Klozet fırçası ~ Tuvalet fırçası
+Klozet kapağı {fam=2 spec=3}
+Vantuz ~ Pompa ~ Lavabo pompası {fam=2}
+Çöp kovası ~ Çöp kutusu ~ Çöp tenekesi
+Banyo tabureti ~ Banyo sandalyesi {fam=1 spec=3}
+Banyo rafı ~ Köşe rafı
+Banyo dolabı aynası {fam=1 spec=3}
+Havlupan
+Hamam tası ~ Tas
+Kurna {fam=1 spec=3}
+Kese ~ Hamam kesesi
+Lif ~ Duş lifi ~ Banyo lifi
+Kirli sepeti ~ Çamaşır sepeti
+
+## kisisel-bakim | Kişisel bakım | ev/bakım | fam=3 spec=2
+Diş fırçası
+Diş macunu
+Diş ipi
+Ağız gargarası ~ Gargara {fam=2}
+Sabun
+Sıvı sabun
+Şampuan
+Saç kremi ~ Krem şampuan
+Duş jeli
+Banyo köpüğü {fam=2}
+Bebek şampuanı {fam=2 spec=3}
+Kolonya
+Parfüm
+Kolonya şişesi {fam=2}
+Deodorant ~ Deodoran ~ Roll-on
+Tıraş köpüğü ~ Tıraş jeli
+Tıraş bıçağı ~ Jilet
+Tıraş fırçası {fam=2 spec=3}
+Tıraş sonrası losyon ~ After shave {fam=2 spec=3}
+Tarak
+Saç fırçası ~ Fırça
+Toka ~ Saç tokası ~ Mandal toka ~ Tel toka
+Saç lastiği ~ Lastik toka
+Saç bandı ~ Bandana
+Bigudi {fam=2}
+Saç spreyi {fam=2}
+Saç jölesi ~ Wax ~ Saç şekillendirici
+Saç boyası {fam=2}
+Kına {fam=2}
+Nemlendirici krem ~ El kremi ~ Vücut losyonu
+Güneş kremi
+Dudak kremi ~ Lip balm ~ Dudak balmı
+Yüz temizleme jeli ~ Yüz yıkama jeli {fam=2 spec=3}
+Tonik {fam=2 spec=3}
+Yüz maskesi ~ Kil maskesi {fam=2 spec=3}
+Pamuk
+Kulak çubuğu ~ Pamuklu çubuk
+Tırnak makası
+Tırnak törpüsü ~ Törpü
+Cımbız
+Ayak taşı ~ Topuk taşı {fam=2 spec=3}
+Ağda {fam=2}
+Hijyenik ped ~ Ped ~ Kadın pedi
+Tampon {fam=2}
+Kontakt lens ~ Lens
+Lens solüsyonu {fam=2 spec=3}
+Takma diş ~ Protez diş {fam=2 spec=3}
+Bebek bezi ~ Çocuk bezi
+Biberon ~ Mama şişesi
+Emzik
+Pişik kremi {fam=2 spec=3}
+Bebek pudrası
+Islak tuvalet kağıdı {fam=1 spec=3}
+Tuvalet kağıdı
+Banyo tuzu {fam=1 spec=3}
+Masaj yağı ~ Vücut yağı {fam=2 spec=3}
+
+## kozmetik | Makyaj ve kozmetik | ev/bakım | fam=3 spec=2
+Makyaj malzemesi ~ Makyaj ~ Makyaj çantası {spec=1}
+Ruj
+Rimel ~ Maskara
+Göz kalemi ~ Eyeliner
+Kaş kalemi {fam=2 spec=3}
+Fondöten
+Kapatıcı {fam=2}
+Allık
+Far ~ Göz farı
+Pudra ~ Kompakt pudra {fam=2}
+Oje
+Aseton ~ Oje çıkarıcı
+Makyaj fırçası {fam=2}
+Makyaj süngeri ~ Beauty blender {fam=2 spec=3}
+Makyaj temizleme mendili ~ Makyaj temizleme suyu ~ Misel su {fam=2 spec=3}
+Kirpik kıvırıcı {fam=2 spec=3}
+Takma kirpik {fam=2 spec=3}
+Dudak parlatıcısı ~ Gloss {fam=2 spec=3}
+Cep aynası ~ Makyaj aynası
+Cilt serumu {fam=1 spec=3}
+Göz kremi {fam=1 spec=3}
+
+## temizlik-alet | Temizlik aletleri | ev/temizlik | fam=3 spec=2
+Paspas kovası ~ Kova ~ Temizlik kovası
+Paspas ~ Mop ~ Paspas sapı ~ Döner mop ~ Islak mop
+Çalı süpürgesi ~ Saplı süpürge ~ Çubuk süpürge
+Faraş ~ Kürek faraş
+Toz bezi ~ Mikrofiber bez ~ Bez
+Cam bezi {fam=2 spec=3}
+Toz alıcı ~ Tüy toz alıcı ~ Toz fırçası
+Cam silme aparatı ~ Cam sileceği ~ Çekpas
+Ovma fırçası ~ Tel fırça {fam=2}
+Halı fırçası {fam=1 spec=3}
+Tüy toplama rulosu ~ Tiftik rulosu ~ Tüy rulosu {fam=2}
+Yer bezi ~ Paspas bezi
+Seyyar merdiven ~ Portatif merdiven ~ Tabure merdiven ~ Katlanır merdiven {fam=2}
+Temizlik arabası {fam=1 spec=3}
+Halı silkeleyici ~ Halı dövücü ~ Halı sopası {fam=1 spec=3}
+Sprey şişe ~ Fısfıs ~ Püskürtücü
+Çöp kürek {fam=1 spec=3}
++Maske
+
+## temizlik-kimya | Temizlik malzemeleri | ev/temizlik | fam=3 spec=2
+Çamaşır suyu ~ Klor
+Deterjan {spec=1}
+Yüzey temizleyici ~ Genel temizlik ürünü ~ Çok amaçlı temizleyici
+Cam sil ~ Cam temizleyici ~ Camsil
+Arap sabunu
++Sirke
+Karbonat ~ Sodyum bikarbonat
+Limon tuzu {fam=2}
+Tuz ruhu ~ Tuz asidi {fam=2}
+Kireç çözücü ~ Kireç sökücü
+Bulaşık deterjanı ~ Sıvı bulaşık deterjanı
+Bulaşık makinesi tableti ~ Tablet deterjan ~ Kapsül {spec=3}
+Parlatıcı ~ Bulaşık parlatıcısı {fam=2 spec=3}
+Makine tuzu ~ Bulaşık makinesi tuzu {fam=2 spec=3}
+Toz deterjan ~ Çamaşır deterjanı
+Sıvı deterjan ~ Sıvı çamaşır deterjanı
+Yumuşatıcı ~ Çamaşır yumuşatıcısı
+Leke çıkarıcı ~ Leke sökücü {fam=2}
+Renk koruyucu mendil ~ Renk alıcı mendil {fam=1 spec=3}
+Lavabo açıcı ~ Gider açıcı ~ Tıkanıklık açıcı
+Krem temizleyici ~ Cif ~ Ovma tozu {fam=2}
+Yer temizleyici ~ Parke temizleyici {fam=2 spec=3}
+Mobilya cilası ~ Pledge ~ Cila {fam=2}
+Oda spreyi {fam=2 spec=3}
+Dezenfektan ~ El dezenfektanı ~ Antiseptik
+Böcek ilacı ~ Haşere ilacı ~ Sinek ilacı ~ Raid
+Fare kapanı ~ Fare zehiri {fam=2}
+Sinek kovucu ~ Sivrisinek kovucu ~ Vape ilacı ~ Elektrolitik sinek kovucu
+Sinek raketi ~ Elektrikli sinek raketi {fam=2}
+Sinek tutucu ~ Sinek kağıdı ~ Sinek bandı {fam=1 spec=3}
+Güve kovucu ~ Naftalin ~ Lavanta kesesi
+Nem alıcı ~ Nem tutucu {fam=1 spec=3}
+Koku giderici ~ Buzdolabı koku giderici {fam=1 spec=3}
+Halı şampuanı {fam=1 spec=3}
+Ayakkabı boyası ~ Ayakkabı cilası
+Ayakkabı fırçası {fam=2 spec=3}
+Ütü suyu ~ Saf su {fam=2 spec=3}
+
+## camasir-arac | Çamaşır ve ütü | ev/çamaşır | fam=3 spec=2
+Mandal ~ Çamaşır mandalı
+Çamaşır ~ Kirli çamaşır ~ Islak çamaşır ~ Yıkanmış çamaşır {spec=1}
+Elbise askısı ~ Askı ~ Kıyafet askısı
+Çamaşır filesi ~ Yıkama filesi {fam=2 spec=3}
+Kurutma topu {fam=1 spec=3}
+
+## alet | El aletleri | ev/alet | fam=3 spec=2
+Çekiç
+Tornavida
+Yıldız tornavida ~ Düz tornavida {spec=3}
+Pense
+Kargaburun {fam=2 spec=3}
+Yan keski {fam=1 spec=3}
+İngiliz anahtarı ~ Anahtar takımı ~ Açık ağız anahtar
+Alyan anahtarı ~ Alyan
+Boru anahtarı ~ Maymuncuk anahtar {fam=1 spec=3}
+Kerpeten {fam=2}
+Keser {fam=2}
+Balta
+Testere ~ El testeresi
+Demir testeresi {fam=1 spec=3}
+Maket bıçağı ~ Falçata
+Çakı ~ Çakı bıçağı ~ İsviçre çakısı
+Makas
+Şerit metre ~ Metre
+Lastik basınç ölçer ~ Lastik basınç saati ~ Hava basınç ölçer {fam=1 spec=3}
+Büyüteç ~ Mercek {fam=2}
+Su terazisi
+Gönye {fam=1 spec=3}
+Eğe {fam=1 spec=3}
+Keski {fam=1 spec=3}
+Mengene {fam=1 spec=3}
+Kıskaç ~ İşkence {fam=1 spec=3}
+Macun spatulası {fam=1 spec=3}
+Mala {fam=2 spec=3}
+Kürek
+Bel ~ Bel küreği {fam=2 spec=3}
+Tırmık {fam=2}
+Çapa
+Budama makası ~ Bahçe makası
+Tahra ~ Bağ bıçağı {fam=1 spec=3}
+Orak {fam=2}
+Tırpan {fam=2}
+Bahçe hortumu ~ Hortum
+Sulama kabı ~ Sulama kovası ~ Bitki sulama kabı ~ Süzgeçli kova {fam=2}
+El arabası {fam=2}
++Seyyar merdiven
+Matkap ~ Şarjlı matkap ~ Darbeli matkap
+Matkap ucu {fam=2 spec=3}
+Şarjlı tornavida ~ Vidalama makinesi
+Avuç taşlama ~ Spiral ~ Taşlama makinesi {fam=2}
+Dekupaj testere ~ Elektrikli testere {fam=2 spec=3}
+Zımpara makinesi {fam=2 spec=3}
+Zımpara ~ Zımpara kağıdı
+Silikon tabancası
+Sıcak silikon tabancası ~ Mum silikon tabancası
+Havya ~ Lehim
+Kontrol kalemi ~ Elektrik kontrol kalemi
+Multimetre ~ Ölçü aleti {fam=1 spec=3}
+Kompresör {fam=2}
+Bisiklet pompası ~ El pompası ~ Hava pompası
++El feneri
+Alet çantası ~ Takım çantası ~ Alet kutusu
+Tamir seti ~ Tamir kiti {fam=2}
+Kriko
+Buz kazıyıcı ~ Cam kazıyıcı ~ Kazıyıcı {fam=2 spec=3}
+Cam kırıcı ~ Emniyet çekici {fam=1 spec=3}
+Çim biçme makinesi ~ Çim makinesi {fam=2}
+Çeki halatı ~ Halat
+Akü takviye kablosu ~ Takviye kablosu {fam=2}
+Lastik tamir kiti {fam=2 spec=3}
+Kar zinciri {fam=2}
+
+## tamir-sarf | Tamir ve montaj malzemeleri | ev/alet | fam=3 spec=2
+Vida
+Çivi
+Dübel
+Somun ~ Cıvata
+Pul ~ Rondela {fam=2 spec=3}
+Tutkal ~ Yapıştırıcı
+Japon yapıştırıcısı ~ Süper yapıştırıcı ~ Hızlı yapıştırıcı
+Silikon
+Macun ~ Duvar macunu
++Alçı
+Boya
+Boya fırçası ~ Badana fırçası
+Rulo ~ Boya rulosu
+Tiner {fam=2}
+Astar {fam=2 spec=3}
+Koli bandı
+İzole bant ~ Elektrik bandı
+Çift taraflı bant {fam=2 spec=3}
+Kağıt bant ~ Maskeleme bandı {fam=2 spec=3}
+Tamir bandı ~ Duct tape {fam=2 spec=3}
+Bant ~ Seloteyp ~ Selobant
+Kablo bağı ~ Cırt kelepçe ~ Plastik kelepçe ~ Kelepçe
+Conta ~ Musluk contası {fam=2 spec=3}
+Teflon bant {fam=1 spec=3}
+WD-40 ~ Yağlayıcı sprey ~ Pas sökücü {fam=2}
+Makine yağı {fam=1 spec=3}
+İş eldiveni ~ Bahçe eldiveni
+Koruyucu gözlük ~ İş gözlüğü {fam=2 spec=3}
+Kask
+Yedek parça {fam=2 spec=1}
+Kablo ~ Elektrik kablosu {spec=1}
+Elektrik fişi ~ Priz fişi {fam=2}
+Duy ~ Ampul duyu {fam=1 spec=3}
+Mıknatıslı uç {fam=1 spec=3}
+Su borusu ~ Boru {fam=2}
+Fayans derzi ~ Derz dolgu {fam=1 spec=3}
+Mastik {fam=1 spec=3}
+Yapıştırıcı tabancası {fam=1 spec=3}
+Sünger dolgu ~ Poliüretan köpük {fam=1 spec=3}
+Kauçuk tokmak ~ Lastik tokmak {fam=1 spec=3}
+Dikiş seti ~ İğne iplik
+İğne
+İplik
+Dikiş iğnesi {fam=2 spec=3}
+Çengelli iğne ~ Kilitli iğne
+Toplu iğne
+Düğme
+Fermuar
+Yüksük {fam=2}
+Mezura ~ Terzi metresi {fam=2}
+Örgü şişi ~ Şiş örgü ~ Tığ
+Yün ~ Örgü ipi ~ Yumak
+
+## giysi | Giysiler | ev/giyim | fam=3 spec=2
+Kıyafet ~ Giysi ~ Giyecek {spec=1}
+Takım elbise {fam=3 spec=2}
+Kadife {fam=2 spec=3}
+İpek ~ İpek kumaş {fam=2 spec=3}
+Saten {fam=2 spec=3}
+Kaşmir {fam=1 spec=3}
+Tişört ~ T-shirt
+Atlet
+Gömlek
+Bluz
+Kazak
+Hırka
+Sweatshirt ~ Sweat
+Kapüşonlu ~ Kapüşonlu sweatshirt ~ Hoodie
+Pantolon
+Kot pantolon ~ Kot ~ Jean
+Eşofman ~ Eşofman altı
+Tayt
+Şort
+Etek
+Elbise
+Abiye {fam=2}
+Gelinlik
+Damatlık
+Ceket
+Blazer ceket {fam=2 spec=3}
+Yelek
+Pijama ~ Pijama takımı
+Gecelik
+Sabahlık ~ Robdöşambr
+İç çamaşırı ~ Külot ~ Don
+Boxer {fam=2 spec=3}
+Sütyen
+Çorap
+Külotlu çorap {fam=2 spec=3}
+Termal içlik ~ İçlik ~ Termal giysi
+Okul forması ~ Forma ~ Okul üniforması
+Futbol forması ~ Takım forması
+İş kıyafeti ~ Tulum ~ İş tulumu
+Okul önlüğü {fam=2 spec=3}
+Mayo
+Bikini
+Deniz şortu
+Haşema {fam=2 spec=3}
+Tesettür giyim ~ Pardösü ~ Ferace {fam=2}
+Şalvar {fam=2}
+Yemeni ~ Köy yemenisi {fam=1 spec=3}
+Bebek tulumu ~ Zıbın ~ Body ~ Bebek kıyafeti {fam=2 spec=3}
+Kostüm ~ Parti kostümü
+Bayramlık ~ Bayram kıyafeti
+Yazlık kıyafet ~ Yazlık {fam=2 spec=3}
+Kışlık kıyafet ~ Kışlık {fam=2 spec=3}
+Spor kıyafeti ~ Spor giyim ~ Antrenman kıyafeti
+
+## dis-giyim | Dış giyim | ev/giyim | fam=3 spec=2
+Mont
+Kaban
+Palto
+Trençkot {fam=2}
+Yağmurluk
+Rüzgarlık {fam=2}
+Deri ceket {fam=2 spec=3}
+Kürk {fam=2}
+Şişme mont {fam=2 spec=3}
+Polar {fam=2}
+
+## ayakkabi | Ayakkabılar | ev/giyim | fam=3 spec=2
+Ayakkabı {spec=1}
+Spor ayakkabı ~ Sneaker
+Bot
+Çizme
+Terlik
+Ev terliği {spec=3}
+Sandalet
+Parmak arası terlik ~ Tokyo terlik ~ Parmak arası
+Topuklu ayakkabı ~ Topuklu ~ Stiletto
+Babet {fam=2}
+Mokasen ~ Loafer {fam=2 spec=3}
+Kar botu {fam=2 spec=3}
+Krampon
+Lastik ayakkabı ~ Kara lastik {fam=2 spec=3}
+Kaydıraklı terlik ~ Plaj terliği {fam=2 spec=3}
+Deniz ayakkabısı {fam=2 spec=3}
+Ayakkabı çekeceği ~ Kaşık ayakkabı {fam=1 spec=3}
+Galoş ~ Ayakkabı galoşu ~ Ayakkabı koruyucu ~ Bone galoş {fam=2}
+Ayakkabı bağcığı ~ Bağcık
+Tabanlık {fam=2 spec=3}
+
+## aksesuar | Aksesuar | ev/giyim | fam=3 spec=2
+Şapka
+Kasket ~ Beyzbol şapkası ~ Kep
+Bere
+Hasır şapka {fam=2 spec=3}
+Atkı
+Eldiven
+Boyunluk {fam=2}
+Fular ~ Eşarp
+Kravat
+Papyon
+Kemer
+Kılıç {fam=2}
+Hançer {fam=2 spec=3}
+Ok ~ Ok ve yay {fam=2}
+Mızrak {fam=1 spec=3}
+Pantolon askısı {fam=1 spec=3}
+Güneş gözlüğü
+Gözlük ~ Numaralı gözlük ~ Okuma gözlüğü
+Gözlük kılıfı
+Gözlük bezi ~ Gözlük temizleme bezi {fam=2 spec=3}
+Şemsiye
+Yelpaze {fam=2}
+Kol düğmesi {fam=1 spec=3}
+Broş {fam=2}
+Rozet {fam=2}
+Kartvizitlik ~ Kartlık
+
+## taki | Takı | ev/giyim | fam=3 spec=2
+Takı ~ Mücevher {spec=1}
+Yüzük
+Alyans ~ Nikah yüzüğü ~ Evlilik yüzüğü
+Tektaş ~ Tek taş yüzük
+Kolye
+Küpe
+Bileklik ~ Bilezik
+Altın bilezik
+Halhal {fam=2}
+Takı kutusu ~ Mücevher kutusu
+Çeyrek altın ~ Altın ~ Gram altın
+
+## canta | Çantalar | ev/giyim | fam=3 spec=2
+Çanta {spec=1}
+Sırt çantası
+Okul çantası
+El çantası ~ Kadın çantası
+Omuz çantası ~ Postacı çantası
+Bel çantası
+Clutch ~ Portföy çanta {fam=2 spec=3}
+Valiz ~ Bavul
+Kabin valizi ~ Kabin boy valiz
+Spor çantası
+Plaj çantası
+Laptop çantası ~ Bilgisayar çantası
+Kalem kutusu ~ Kalemlik
+Kozmetik çantası ~ Tuvalet çantası {fam=2}
+Evrak çantası {fam=2 spec=3}
+Termal çanta ~ Soğutucu çanta ~ Buzluk çanta ~ Termos çanta
+
+## kisisel | Kişisel eşyalar | ev/kişisel | fam=3 spec=2
+Anahtar ~ Ev anahtarı
+Araba anahtarı
+Anahtarlık
+Yedek anahtar {fam=2 spec=3}
+Cüzdan
+Bozuk para ~ Bozukluk
+Para ~ Nakit
+Kağıt para ~ Banknot ~ Kağıt lira
+Kredi kartı ~ Banka kartı
+Kimlik ~ Kimlik kartı ~ Nüfus cüzdanı
+Ehliyet ~ Sürücü belgesi
+Pasaport
+Toplu taşıma kartı ~ İstanbulkart ~ Akbil ~ Kentkart ~ Ulaşım kartı
+Öğrenci kartı ~ Öğrenci kimliği {fam=2}
+Personel kartı ~ Kurum kartı ~ Yaka kartı
+Sigara
+Sigara paketi {fam=2 spec=3}
+Sakız paketi {fam=2 spec=3}
+Nane şekeri ~ Şeker pastil
+Kulak tıkacı {fam=2}
+Uyku maskesi ~ Göz bandı {fam=2}
+Boyun yastığı {fam=2 spec=3}
++Maske
+Asma kilit ~ Dolap kilidi {fam=2 spec=3}
+Not defteri ~ Bloknot
+Tükenmez kalem ~ Tükenmez
+Kitap
+Dergi
+Gazete
+Telefon kılıfı {fam=2 spec=3}
+Kart cüzdan ~ Kartlık cüzdan {fam=2 spec=3}
+
+## belge | Belgeler ve evrak | ev/belge | fam=3 spec=2
+Ruhsat ~ Araç ruhsatı
+Trafik sigortası poliçesi ~ Sigorta poliçesi ~ Poliçe
+Kasko poliçesi {fam=2 spec=3}
+Muayene belgesi ~ Araç muayene belgesi {fam=2 spec=3}
+Kaza tespit tutanağı ~ Kaza tutanağı
+Trafik cezası ~ Ceza makbuzu ~ Ceza kağıdı
+Otopark fişi ~ Otopark bileti
+Fiş ~ Alışveriş fişi ~ Market fişi
+Fatura
+Garanti belgesi
+Kullanım kılavuzu ~ Kılavuz
+Servis kitapçığı ~ Araç bakım kitapçığı {fam=1 spec=3}
+Tapu {fam=2}
+Kira sözleşmesi ~ Sözleşme {fam=2}
+Evrak ~ Belge {spec=1}
+Zarf
+Mektup
+Kartpostal
+Tebrik kartı ~ Kutlama kartı
+Bilet ~ Uçak bileti ~ Otobüs bileti ~ Biniş kartı
+Yol haritası {fam=2 spec=3}
+Kartvizit
+Reçete
+Rapor ~ Doktor raporu
+Röntgen filmi ~ Tahlil sonucu {fam=2}
+Karne
+Banka dekontu ~ Dekont {fam=2}
+Taksi fişi {fam=1 spec=3}
+
+## kirtasiye | Kırtasiye | ev/kırtasiye | fam=3 spec=2
+Kalem {spec=1}
+Kurşun kalem
+Origami ~ Kağıt katlama {fam=2 spec=3}
+Kağıt gemi ~ Kağıttan gemi {fam=2 spec=3}
+Duvar kağıdı {fam=2}
+Posta pulu {fam=2}
+Kurşun kalem ucu ~ Uç ~ Min {fam=2 spec=3}
+Versatil kalem ~ Uçlu kalem
+Dolma kalem {fam=2}
+Fosforlu kalem ~ İşaretleyici
+Keçeli kalem ~ Keçeli
+Boya kalemi ~ Kuru boya
+Pastel boya
+Sulu boya {fam=2}
+Guaj boya ~ Parmak boya {fam=2 spec=3}
+Silgi
+Kalemtıraş
+Cetvel
+Gönye cetvel ~ Üçgen cetvel {fam=2 spec=3}
+İletki
+Pergel
+Defter
+Spiralli defter ~ Spiral defter {fam=2 spec=3}
+Kareli defter ~ Çizgili defter {fam=2 spec=3}
+Resim defteri
+Not kağıdı ~ Yapışkan not ~ Post-it
++Ajanda
+Dosya ~ Klasör
+Şeffaf dosya ~ Poşet dosya
+Telli dosya {fam=2 spec=3}
+Kağıt {spec=1}
+A4 kağıdı ~ Fotokopi kağıdı
+Renkli kağıt ~ Renkli karton ~ Fon kartonu
+Karton ~ Mukavva
+Elişi kağıdı
+Krapon kağıdı {fam=2 spec=3}
+Grafik kağıdı ~ Milimetrik kağıt {fam=1 spec=3}
+Zımba
+Zımba teli
+Delgeç
+Ataş ~ Ataç
+Raptiye ~ Pinpon raptiye
+Kağıt klipsi ~ Kıskaç klips ~ Büyük ataş {fam=2 spec=3}
+Stick yapıştırıcı ~ Pritt ~ Uhu
+Sıvı yapıştırıcı {fam=2 spec=3}
+Daksil ~ Silici ~ Daksil kalem ~ Tipex
+Okul makası ~ Çocuk makası {fam=2 spec=3}
+Kitap kabı ~ Kaplık
+Etiket
+Mühür ~ Kaşe
+Istampa {fam=1 spec=3}
+Tebeşir
+Tahta kalemi ~ Beyaz tahta kalemi
+Tahta silgisi
+Kalem standı ~ Masa kalemliği {fam=2 spec=3}
+Evrak rafı ~ Evrak tepsisi
+Sticker ~ Çıkartma
+Oyun hamuru ~ Play-Doh
++Boya fırçası
+Tuval {fam=2 spec=3}
+Şövale {fam=1 spec=3}
++Kitap ayracı
+
+## yayin | Kitap ve yayın | ev/yayın | fam=3 spec=2
+Ders kitabı
+Test kitabı ~ Soru bankası ~ Test
+Sözlük
+Atlas
+Ansiklopedi
+Roman
+Hikaye kitabı ~ Masal kitabı
+Çizgi roman
+Boyama kitabı
+Yemek kitabı ~ Tarif defteri
+Fotoğraf kitabı {fam=1 spec=3}
+Broşür ~ Katalog
+
+## saglik | İlaç ve sağlık | ev/sağlık | fam=3 spec=2
+İlaç {spec=1}
+Ağrı kesici ~ Parol ~ Aspirin
+Ateş düşürücü
+Şurup ~ Öksürük şurubu
+Antibiyotik
+Vitamin ~ C vitamini ~ Vitamin hapı
+Pastil ~ Boğaz pastili
+Burun spreyi ~ Burun damlası ~ Deniz suyu spreyi
+Göz damlası
+Kulak damlası {fam=2 spec=3}
+Merhem ~ Pomad
+Yara bandı ~ Hansaplast
+Sargı bezi ~ Gazlı bez ~ Bandaj
+Elastik bandaj ~ Bandaj elastik {fam=2 spec=3}
+Tentürdiyot ~ Batikon ~ Antiseptik solüsyon
+Oksijenli su {fam=2}
+Tıbbi alkol ~ Sıhhi alkol {fam=2 spec=3}
+İnsülin ~ İnsülin kalemi
+Kas gevşetici {fam=2 spec=3}
+Mide ilacı ~ Antiasit ~ Rennie {fam=2}
+Ishal ilacı {fam=2 spec=3}
+Grip ilacı ~ Soğuk algınlığı ilacı
+Alerji ilacı ~ Antihistaminik {fam=2 spec=3}
+Kas spreyi ~ Ağrı spreyi ~ Ağrı jeli
+Kompres ~ Soğuk kompres ~ Islak bez ~ Sirkeli bez
+Buz torbası ~ Buz kompresi
+Serum fizyolojik
+Biber gazı {fam=2 spec=3}
+Maske ~ Tıbbi maske ~ Cerrahi maske ~ Toz maskesi ~ Yüz maskesi koruyucu
+İlk yardım çantası ~ Ecza dolabı ~ İlaç kutusu
+Sağlık sigortası kartı {fam=1 spec=3}
+Haplık ~ İlaç kutusu haftalık {fam=1 spec=3}
+Hap ~ İlaç hapı {fam=3 spec=2}
+Astım spreyi ~ Ventolin ~ İnhaler
+Ekinezya {fam=1 spec=3}
+Okaliptüs ~ Okaliptüs yağı {fam=1 spec=3}
+Probiyotik {fam=1 spec=3}
+Aşı ~ Aşı flakonu {fam=2 spec=3}
+Kortizon krem {fam=1 spec=3}
+Mantar kremi {fam=1 spec=3}
+
+## tibbi-alet | Ölçüm ve tıbbi aletler | ev/sağlık | fam=3 spec=2
+İşitme cihazı {fam=2 spec=3}
+Kalp pili {fam=2 spec=3}
+Termometre ~ Ateş ölçer ~ Derece ~ Dijital termometre
+Tansiyon aleti ~ Tansiyon ölçer
+Şeker ölçüm cihazı ~ Şeker ölçer ~ Glukometre
+Nebülizatör ~ Nefes makinesi
+Pulse oksimetre ~ Oksimetre {fam=1 spec=3}
+Steteskop ~ Stetoskop
+Şırınga ~ Enjektör
+Serum ~ Serum şişesi ~ Damar yolu
+Sedye
+Tekerlekli sandalye
+Koltuk değneği ~ Baston
+Yürüteç ~ Walker {fam=2}
+Hasta yatağı
+Oksijen tüpü ~ Oksijen konsantratörü ~ Oksijen maskesi
+Ultrason ~ Ultrason cihazı
+Röntgen cihazı ~ Röntgen
+MR cihazı ~ MR ~ Tomografi cihazı ~ Tomografi
+EKG cihazı ~ EKG {fam=2}
+Defibrilatör ~ Şok cihazı {fam=2}
+Hasta monitörü ~ Kalp monitörü {fam=2}
+Ventilatör ~ Solunum cihazı {fam=2}
+Ameliyat masası {fam=2 spec=3}
+Ameliyat lambası {fam=1 spec=3}
+Neşter ~ Bisturi
+Cerrahi pens {fam=1 spec=3}
+Cerrahi dikiş {fam=1 spec=3}
+Kol alçısı ~ Atel {fam=2}
+Alçı
+Boyun korsesi ~ Boyunluk korse {fam=1 spec=3}
+Diş hekimi koltuğu ~ Dişçi koltuğu {fam=2 spec=3}
+Kuvöz {fam=2 spec=3}
+Diyaliz makinesi {fam=1 spec=3}
+Kan torbası ~ Kan
+Test tüpü ~ Kan tüpü ~ Deney tüpü
+Mikroskop
+Beher ~ Beherglas {fam=1 spec=3}
+Erlenmeyer ~ Erlen {fam=1 spec=3}
+Petri kabı {fam=1 spec=3}
+Lamel ~ Lam {fam=1 spec=3}
+Prizma {fam=2}
+Lateks eldiven ~ Muayene eldiveni ~ Tıbbi eldiven
+Doktor önlüğü ~ Beyaz önlük
+Cerrahi bone {fam=1 spec=3}
+İlaç arabası ~ Pansuman arabası {fam=1 spec=3}
+Hasta bilekliği {fam=1 spec=3}
+Ateş bandı ~ Ateş düşürücü bant {fam=1 spec=3}
+
+## oyuncak | Oyuncaklar | ev/oyuncak | fam=3 spec=2
+Oyuncak {spec=1}
+Oyuncak bebek ~ Bebek oyuncak ~ Barbie
+Peluş oyuncak ~ Peluş ~ Oyuncak ayı ~ Pelüş
+Oyuncak araba ~ Araba oyuncak
+Lego ~ Lego seti ~ Yapı oyuncağı
+Yapboz ~ Puzzle
+Top ~ Futbol topu
+Plaj topu ~ Şişme top
+Basketbol topu
+Voleybol topu
+Tenis topu
+Pinpon topu ~ Masa tenisi topu
+Bilye ~ Misket
+Uçurtma
+Topaç {fam=2}
+Yo-yo ~ Yoyo {fam=2}
+Baloncuk ~ Köpük baloncuk ~ Baloncuk tabancası
+Su tabancası
+Kova kürek ~ Plaj kovası ~ Kum kovası ~ Kum oyuncakları
+Oyuncak tren ~ Tren seti {fam=2}
+Oyuncak tabanca ~ Oyuncak silah {fam=2}
+Rubik küp ~ Zeka küpü
+Tahta oyuncak {fam=2 spec=3}
+Sallanan at ~ Oyuncak at {fam=2 spec=3}
+Oyuncak mutfak {fam=1 spec=3}
+Kukla ~ Parmak kukla {fam=2}
+Oyuncak kutusu ~ Oyuncak sepeti
+Bebek arabası
+Çocuk bisikleti ~ Üç tekerlekli bisiklet ~ Pedallı araba
+Scooter ~ Trotinet ~ Çocuk scooterı
+Paten ~ Tekerlekli paten
+Kaykay
+Fidget spinner ~ Stres çarkı {fam=2 spec=3}
+Stres topu {fam=2}
+Domino taşları ~ Domino
+Şişme bot
+Deniz yatağı ~ Şişme yatak
+Can simidi ~ Deniz simidi
+Kolluk ~ Deniz kolluğu
+Şişme havuz ~ Çocuk havuzu {fam=2}
+Oyuncak ördek ~ Plastik ördek ~ Lastik ördek {fam=2 spec=3}
+Satranç takımı ~ Satranç tahtası {fam=2 spec=3}
+Tavla takımı ~ Tavla tahtası {fam=2 spec=3}
+Şnorkel ~ Deniz gözlüğü ~ Dalış maskesi
+Palet ~ Yüzme paleti {fam=2}
+Sihirli küp {fam=1 spec=3}
+Kızak
+
+## evcil | Evcil hayvan eşyaları | ev/evcil | fam=2 spec=2
+Kedi kumu ~ Kum kabı ~ Kedi tuvaleti
+Mama kabı ~ Su kabı
+Tasma ~ Köpek tasması
+Kedi tırmalama tahtası ~ Tırmalama tahtası {spec=3}
+Kedi oyuncağı {spec=3}
+Kedi yatağı ~ Köpek yatağı ~ Kedi evi
+Taşıma çantası ~ Kedi taşıma çantası
+Balık yemi ~ Kuş yemi
+Hamster çarkı {fam=1 spec=3}
+
+## bitki | Bitkiler ve bahçe | ev/bitki | fam=3 spec=2
+Bitki ~ Ev bitkisi ~ Saksı bitkisi {spec=1}
+Sardunya
+Begonvil ~ Begonya {fam=2}
+Kaktüs
+Sukulent {fam=2}
+Orkide
+Menekşe
+Biberiye {fam=2}
+Lavanta
+Gül
+Papatya
+Lale
+Karanfil
+Zambak {fam=2}
+Ortanca {fam=2}
+Yasemin {fam=2}
+Ficus ~ Kauçuk {fam=2 spec=3}
+Paşa kılıcı ~ Sansevieria {fam=1 spec=3}
+Barış çiçeği {fam=1 spec=3}
+Atatürk çiçeği ~ Ponsetya {fam=1 spec=3}
+Bonsai {fam=2 spec=3}
+Toprak ~ Saksı toprağı
+Gübre {fam=2}
+Tohum
+Fide {fam=2}
+Domates fidesi ~ Saksıda domates {fam=2 spec=3}
++Sulama kabı
+Çim
+Ağaç
+Çiçek buketi ~ Buket ~ Çiçek demeti
+Saksı çiçeği ~ Saksıda çiçek
+Çiçek tohumu {fam=1 spec=3}
+Asma ~ Üzüm asması
+
+## spor-esya | Spor ve kamp eşyaları | ev/spor | fam=3 spec=2
+Bisiklet
+Dağ bisikleti {fam=2 spec=3}
+Elektrikli bisiklet
+Elektrikli scooter
+Bisiklet kaskı {fam=2 spec=3}
+Kamp çadırı ~ Çadır
+Kamp malzemesi {fam=2 spec=1}
+Olta ~ Balık oltası
+Yoga matı ~ Mat ~ Pilates matı
+Dambıl ~ Dumbbell ~ Halter seti
+Kettlebell {fam=2 spec=3}
+Atlama ipi ~ İp atlama ipi
+Pilates topu ~ Denge topu
+Direnç bandı ~ Lastik direnç bandı ~ Egzersiz lastiği
+Raket ~ Tenis raketi
+Badminton raketi ~ Badminton
+Pinpon raketi ~ Masa tenisi raketi
+Frizbi
+Kayak takımı ~ Kayak
+Snowboard {fam=2 spec=3}
+Buz pateni
+Sörf tahtası ~ Sörf
+Kano ~ SUP ~ Kürek sörfü {fam=2}
+Dürbün
+Pusula
+Mangal
+Portatif mangal {spec=3}
+Izgara teli ~ Izgara
+Mangal maşası {spec=3}
+Mangal yelpazesi ~ Mangal körüğü ~ Kömür yelpazesi
+Tutuşturucu ~ Mangal tutuşturucu ~ Çıra
+Piknik sepeti
+Piknik örtüsü ~ Piknik battaniyesi
+Piknik masası ~ Kamp masası
+Katlanır masa {spec=3}
+Buz aküsü {fam=2 spec=3}
+Buzluk ~ Buz kutusu ~ Soğutucu ~ Piknik buzluğu
+Güneş şemsiyesi ~ Plaj şemsiyesi
+Plaj sandalyesi {spec=3}
+Plaj hasırı ~ Hasır ~ Plaj minderi
+Rüzgar kesici ~ Plaj paravanı {fam=1 spec=3}
+
+## muzik-alet | Çalgılar | ev/müzik | fam=3 spec=2
+Gitar
+Akustik gitar {spec=3}
+Elektro gitar ~ Elektrik gitar {spec=3}
+Bağlama ~ Saz
+Ud {fam=2}
+Keman
+Piyano
+Org ~ Klavye org ~ Elektronik org
+Davul
+Darbuka
+Tef
+Zurna
+Kaval {fam=2}
+Ney {fam=2}
+Flüt ~ Blok flüt
+Mızıka ~ Armonika
+Melodika
+Akordeon ~ Akordiyon {fam=2}
+Ukulele {fam=2}
+Kanun {fam=2 spec=3}
+Klarnet {fam=2}
+Trompet {fam=2}
+Saksafon {fam=2}
+Bateri
+Zilli maşa ~ Ritim zili {fam=1 spec=3}
+Kemençe {fam=2 spec=3}
+Çello {fam=2}
+Kontrbas {fam=1 spec=3}
+Arp {fam=1 spec=3}
+Ksilofon ~ Metalofon
+Marakas {fam=2}
+Kastanyet {fam=1 spec=3}
+Nota sehpası ~ Nota standı {fam=1 spec=3}
+Nota defteri {fam=2 spec=3}
+Mikrofon standı {fam=1 spec=3}
+Mızrap ~ Pena {fam=2 spec=3}

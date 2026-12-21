@@ -8,7 +8,7 @@
  },
  "answers": {
   "before": 3653,
-  "after": 22409
+  "after": 30796
  },
  "candidates": {
   "validatedByPipeline": 19538,
@@ -8893,6 +8893,1563 @@
     ]
    }
   ]
+ },
+ "everyday": {
+  "batch": "everyday-v1",
+  "questions": 50,
+  "answers": 8387,
+  "spellings": 13592,
+  "tiers": {
+   "1": 593,
+   "2": 173,
+   "3": 2787,
+   "4": 2574,
+   "5": 2102,
+   "6": 158
+  },
+  "byCategory": {
+   "ev": {
+    "questions": 15,
+    "answers": 2606,
+    "tiers": {
+     "1": 170,
+     "2": 50,
+     "3": 772,
+     "4": 851,
+     "5": 722,
+     "6": 41
+    }
+   },
+   "mekan": {
+    "questions": 12,
+    "answers": 2436,
+    "tiers": {
+     "1": 159,
+     "2": 37,
+     "3": 845,
+     "4": 734,
+     "5": 599,
+     "6": 62
+    }
+   },
+   "nesne": {
+    "questions": 10,
+    "answers": 1218,
+    "tiers": {
+     "1": 114,
+     "2": 15,
+     "3": 486,
+     "4": 296,
+     "5": 291,
+     "6": 16
+    }
+   },
+   "sosyal": {
+    "questions": 13,
+    "answers": 2127,
+    "tiers": {
+     "1": 150,
+     "2": 71,
+     "3": 684,
+     "4": 693,
+     "5": 490,
+     "6": 39
+    }
+   }
+  },
+  "registry": {
+   "concepts": 3163,
+   "groups": 91,
+   "synonyms": 2037,
+   "used": 3035,
+   "unused": 128,
+   "reusedIn2plus": 1805,
+   "reusedIn5plus": 483,
+   "maxReuse": 27,
+   "lexicalMeasured": 884,
+   "byFam": {
+    "1": 415,
+    "2": 1130,
+    "3": 1618
+   },
+   "bySpec": {
+    "1": 72,
+    "2": 2198,
+    "3": 893
+   }
+  },
+  "profile": {
+   "version": "0.2.1",
+   "basis": "everyday-context"
+  },
+  "lexicalSource": {
+   "name": "hermitdave/FrequencyWords, content/2018/tr/tr_50k.txt",
+   "corpus": "OpenSubtitles 2018 (Turkish subtitles)",
+   "license": "word lists CC BY-SA 4.0; code MIT",
+   "url": "https://github.com/hermitdave/FrequencyWords",
+   "entries": 50000
+  },
+  "reviewQueue": 101,
+  "warnings": 166,
+  "reviewByRisk": {
+   "kavram eksik": 30,
+   "kimlik / eşseslilik": 8,
+   "kapsam sorusu": 3,
+   "diğer": 10,
+   "sözlükte olmayan aday": 50
+  },
+  "decisions": {
+   "include": 8387,
+   "exclude": 527,
+   "review": 101,
+   "review-resolved": 103,
+   "ambiguous": 5
+  },
+  "qc": {
+   "rules": {
+    "tags": {
+     "ses-koku": 4,
+     "sure-an": 3,
+     "jest-etkinlik": 3,
+     "canli": 199,
+     "mulk-demirbas": 13,
+     "sebekeye-sabit": 13,
+     "pilin-kendisi": 1
+    },
+    "questionRules": [
+     {
+      "id": "gorulebilir",
+      "questions": [
+       "mekan-koy",
+       "mekan-hastane",
+       "mekan-park",
+       "mekan-havalimani",
+       "sosyal-dugun",
+       "sosyal-dogum-gunu",
+       "sosyal-bayram",
+       "sosyal-mac"
+      ]
+     },
+     {
+      "id": "nesne-istenir",
+      "questions": [
+       "ev-buzdolabi",
+       "ev-yatak-odasi",
+       "ev-raf",
+       "ev-banyo",
+       "ev-tasinma",
+       "ev-cekmece",
+       "ev-temizlik",
+       "ev-salon",
+       "ev-camasir",
+       "ev-balkon",
+       "ev-gardirop",
+       "ev-tamir",
+       "ev-cikarken",
+       "mekan-torpido",
+       "mekan-otel",
+       "mekan-ogrenci-canta",
+       "mekan-ofis",
+       "mekan-pazar",
+       "mekan-spor-salonu",
+       "nesne-kirmizi",
+       "nesne-yuvarlak",
+       "nesne-tekerlekli",
+       "nesne-pilli",
+       "nesne-fisli",
+       "nesne-cam",
+       "nesne-ahsap",
+       "nesne-kagit",
+       "nesne-keskin",
+       "nesne-yumusak",
+       "sosyal-sahil",
+       "sosyal-odunc",
+       "sosyal-hediye",
+       "sosyal-misafir"
+      ]
+     },
+     {
+      "id": "esya-istenir",
+      "questions": [
+       "ev-yatak-odasi",
+       "ev-salon"
+      ]
+     },
+     {
+      "id": "tasinma-mulk",
+      "questions": [
+       "ev-tasinma"
+      ]
+     },
+     {
+      "id": "fisli-priz",
+      "questions": [
+       "nesne-fisli"
+      ]
+     },
+     {
+      "id": "pilli-pil",
+      "questions": [
+       "nesne-pilli"
+      ]
+     }
+    ]
+   },
+   "excludedByRule": {
+    "esya-istenir": 9,
+    "tasinma-mulk": 12,
+    "nesne-istenir": 7,
+    "gorulebilir": 8,
+    "pilli-pil": 1,
+    "fisli-priz": 13
+   },
+   "excludedByEditorial": 12,
+   "keptByEditorial": 3,
+   "reviewResolvedByRule": {
+    "saka-kurgu": 7,
+    "soyut-mecaz": 21,
+    "kisi": 2,
+    "zaten-dislanmis": 4,
+    "baglam-disi": 4,
+    "istenmeyen": 6,
+    "marka": 1,
+    "soyut-aday": 34,
+    "kavram-artik-var": 18,
+    "istenmeyen-aday": 3,
+    "odunc-esya-degil": 3
+   }
+  },
+  "eval": {
+   "total": 650,
+   "pass": 618,
+   "rate": 0.951,
+   "rulings": 3,
+   "passWithRulings": 621,
+   "byKind": {
+    "obvious": {
+     "n": 150,
+     "pass": 150
+    },
+    "uncommon": {
+     "n": 150,
+     "pass": 150
+    },
+    "creative": {
+     "n": 100,
+     "pass": 100
+    },
+    "invalid": {
+     "n": 150,
+     "pass": 147
+    },
+    "ambiguous": {
+     "n": 100,
+     "pass": 71
+    }
+   }
+  },
+  "perQuestion": {
+   "ev-buzdolabi": {
+    "category": "ev",
+    "answers": 381,
+    "tiers": {
+     "1": 24,
+     "2": 5,
+     "3": 131,
+     "4": 66,
+     "5": 149,
+     "6": 6
+    },
+    "levels": {
+     "core": 24,
+     "typical": 174,
+     "plausible": 167,
+     "creative": 16,
+     "remote": 0
+    },
+    "excluded": 2,
+    "qcExcluded": 0,
+    "review": 1,
+    "reviewResolved": 0,
+    "hints": 31,
+    "explicit": 151,
+    "fromGroups": 230
+   },
+   "ev-yatak-odasi": {
+    "category": "ev",
+    "answers": 165,
+    "tiers": {
+     "1": 11,
+     "2": 3,
+     "3": 29,
+     "4": 76,
+     "5": 41,
+     "6": 5
+    },
+    "levels": {
+     "core": 12,
+     "typical": 37,
+     "plausible": 90,
+     "creative": 23,
+     "remote": 3
+    },
+    "excluded": 2,
+    "qcExcluded": 2,
+    "review": 0,
+    "reviewResolved": 0,
+    "hints": 26,
+    "explicit": 151,
+    "fromGroups": 14
+   },
+   "ev-raf": {
+    "category": "ev",
+    "answers": 288,
+    "tiers": {
+     "1": 8,
+     "2": 8,
+     "3": 58,
+     "4": 98,
+     "5": 113,
+     "6": 3
+    },
+    "levels": {
+     "core": 8,
+     "typical": 69,
+     "plausible": 196,
+     "creative": 13,
+     "remote": 2
+    },
+    "excluded": 3,
+    "qcExcluded": 0,
+    "review": 1,
+    "reviewResolved": 1,
+    "hints": 55,
+    "explicit": 129,
+    "fromGroups": 159
+   },
+   "ev-banyo": {
+    "category": "ev",
+    "answers": 174,
+    "tiers": {
+     "1": 13,
+     "2": 1,
+     "3": 67,
+     "4": 53,
+     "5": 38,
+     "6": 2
+    },
+    "levels": {
+     "core": 13,
+     "typical": 83,
+     "plausible": 62,
+     "creative": 16,
+     "remote": 0
+    },
+    "excluded": 3,
+    "qcExcluded": 0,
+    "review": 1,
+    "reviewResolved": 0,
+    "hints": 54,
+    "explicit": 101,
+    "fromGroups": 73
+   },
+   "ev-elektrik": {
+    "category": "ev",
+    "answers": 95,
+    "tiers": {
+     "1": 7,
+     "2": 2,
+     "3": 26,
+     "4": 34,
+     "5": 24,
+     "6": 2
+    },
+    "levels": {
+     "core": 8,
+     "typical": 31,
+     "plausible": 43,
+     "creative": 11,
+     "remote": 2
+    },
+    "excluded": 5,
+    "qcExcluded": 2,
+    "review": 1,
+    "reviewResolved": 0,
+    "hints": 15,
+    "explicit": 95,
+    "fromGroups": 0
+   },
+   "ev-tasinma": {
+    "category": "ev",
+    "answers": 173,
+    "tiers": {
+     "1": 5,
+     "2": 9,
+     "3": 53,
+     "4": 64,
+     "5": 41,
+     "6": 1
+    },
+    "levels": {
+     "core": 7,
+     "typical": 62,
+     "plausible": 73,
+     "creative": 31,
+     "remote": 0
+    },
+    "excluded": 20,
+    "qcExcluded": 12,
+    "review": 2,
+    "reviewResolved": 1,
+    "hints": 20,
+    "explicit": 173,
+    "fromGroups": 0
+   },
+   "ev-cekmece": {
+    "category": "ev",
+    "answers": 147,
+    "tiers": {
+     "1": 13,
+     "2": 4,
+     "3": 36,
+     "4": 55,
+     "5": 36,
+     "6": 3
+    },
+    "levels": {
+     "core": 14,
+     "typical": 57,
+     "plausible": 58,
+     "creative": 15,
+     "remote": 3
+    },
+    "excluded": 0,
+    "qcExcluded": 0,
+    "review": 1,
+    "reviewResolved": 0,
+    "hints": 36,
+    "explicit": 118,
+    "fromGroups": 29
+   },
+   "ev-temizlik": {
+    "category": "ev",
+    "answers": 99,
+    "tiers": {
+     "1": 12,
+     "2": 0,
+     "3": 19,
+     "4": 34,
+     "5": 34,
+     "6": 0
+    },
+    "levels": {
+     "core": 12,
+     "typical": 31,
+     "plausible": 39,
+     "creative": 17,
+     "remote": 0
+    },
+    "excluded": 3,
+    "qcExcluded": 1,
+    "review": 0,
+    "reviewResolved": 2,
+    "hints": 37,
+    "explicit": 80,
+    "fromGroups": 19
+   },
+   "ev-salon": {
+    "category": "ev",
+    "answers": 172,
+    "tiers": {
+     "1": 11,
+     "2": 3,
+     "3": 59,
+     "4": 50,
+     "5": 44,
+     "6": 5
+    },
+    "levels": {
+     "core": 11,
+     "typical": 65,
+     "plausible": 75,
+     "creative": 19,
+     "remote": 2
+    },
+    "excluded": 7,
+    "qcExcluded": 7,
+    "review": 2,
+    "reviewResolved": 0,
+    "hints": 19,
+    "explicit": 151,
+    "fromGroups": 21
+   },
+   "ev-camasir": {
+    "category": "ev",
+    "answers": 129,
+    "tiers": {
+     "1": 12,
+     "2": 1,
+     "3": 42,
+     "4": 50,
+     "5": 23,
+     "6": 1
+    },
+    "levels": {
+     "core": 12,
+     "typical": 58,
+     "plausible": 48,
+     "creative": 11,
+     "remote": 0
+    },
+    "excluded": 11,
+    "qcExcluded": 0,
+    "review": 0,
+    "reviewResolved": 1,
+    "hints": 31,
+    "explicit": 96,
+    "fromGroups": 33
+   },
+   "ev-balkon": {
+    "category": "ev",
+    "answers": 152,
+    "tiers": {
+     "1": 11,
+     "2": 2,
+     "3": 64,
+     "4": 34,
+     "5": 38,
+     "6": 3
+    },
+    "levels": {
+     "core": 11,
+     "typical": 69,
+     "plausible": 53,
+     "creative": 16,
+     "remote": 3
+    },
+    "excluded": 5,
+    "qcExcluded": 0,
+    "review": 1,
+    "reviewResolved": 0,
+    "hints": 17,
+    "explicit": 152,
+    "fromGroups": 0
+   },
+   "ev-gardirop": {
+    "category": "ev",
+    "answers": 181,
+    "tiers": {
+     "1": 12,
+     "2": 4,
+     "3": 64,
+     "4": 67,
+     "5": 34,
+     "6": 0
+    },
+    "levels": {
+     "core": 12,
+     "typical": 90,
+     "plausible": 66,
+     "creative": 13,
+     "remote": 0
+    },
+    "excluded": 1,
+    "qcExcluded": 0,
+    "review": 0,
+    "reviewResolved": 3,
+    "hints": 22,
+    "explicit": 86,
+    "fromGroups": 95
+   },
+   "ev-hasta": {
+    "category": "ev",
+    "answers": 161,
+    "tiers": {
+     "1": 10,
+     "2": 4,
+     "3": 51,
+     "4": 55,
+     "5": 35,
+     "6": 6
+    },
+    "levels": {
+     "core": 12,
+     "typical": 68,
+     "plausible": 66,
+     "creative": 11,
+     "remote": 4
+    },
+    "excluded": 1,
+    "qcExcluded": 0,
+    "review": 1,
+    "reviewResolved": 1,
+    "hints": 34,
+    "explicit": 135,
+    "fromGroups": 26
+   },
+   "ev-tamir": {
+    "category": "ev",
+    "answers": 143,
+    "tiers": {
+     "1": 12,
+     "2": 2,
+     "3": 24,
+     "4": 53,
+     "5": 51,
+     "6": 1
+    },
+    "levels": {
+     "core": 12,
+     "typical": 51,
+     "plausible": 62,
+     "creative": 18,
+     "remote": 0
+    },
+    "excluded": 1,
+    "qcExcluded": 0,
+    "review": 1,
+    "reviewResolved": 2,
+    "hints": 24,
+    "explicit": 110,
+    "fromGroups": 33
+   },
+   "ev-cikarken": {
+    "category": "ev",
+    "answers": 146,
+    "tiers": {
+     "1": 9,
+     "2": 2,
+     "3": 49,
+     "4": 62,
+     "5": 21,
+     "6": 3
+    },
+    "levels": {
+     "core": 9,
+     "typical": 52,
+     "plausible": 68,
+     "creative": 14,
+     "remote": 3
+    },
+    "excluded": 5,
+    "qcExcluded": 0,
+    "review": 1,
+    "reviewResolved": 2,
+    "hints": 23,
+    "explicit": 146,
+    "fromGroups": 0
+   },
+   "mekan-koy": {
+    "category": "mekan",
+    "answers": 273,
+    "tiers": {
+     "1": 15,
+     "2": 1,
+     "3": 99,
+     "4": 67,
+     "5": 80,
+     "6": 11
+    },
+    "levels": {
+     "core": 15,
+     "typical": 110,
+     "plausible": 107,
+     "creative": 35,
+     "remote": 6
+    },
+    "excluded": 1,
+    "qcExcluded": 1,
+    "review": 1,
+    "reviewResolved": 2,
+    "hints": 18,
+    "explicit": 196,
+    "fromGroups": 77
+   },
+   "mekan-avm": {
+    "category": "mekan",
+    "answers": 169,
+    "tiers": {
+     "1": 12,
+     "2": 0,
+     "3": 58,
+     "4": 46,
+     "5": 49,
+     "6": 4
+    },
+    "levels": {
+     "core": 12,
+     "typical": 64,
+     "plausible": 71,
+     "creative": 20,
+     "remote": 2
+    },
+    "excluded": 8,
+    "qcExcluded": 0,
+    "review": 1,
+    "reviewResolved": 1,
+    "hints": 35,
+    "explicit": 146,
+    "fromGroups": 23
+   },
+   "mekan-torpido": {
+    "category": "mekan",
+    "answers": 133,
+    "tiers": {
+     "1": 10,
+     "2": 4,
+     "3": 45,
+     "4": 47,
+     "5": 22,
+     "6": 5
+    },
+    "levels": {
+     "core": 10,
+     "typical": 56,
+     "plausible": 48,
+     "creative": 17,
+     "remote": 2
+    },
+    "excluded": 7,
+    "qcExcluded": 1,
+    "review": 0,
+    "reviewResolved": 1,
+    "hints": 27,
+    "explicit": 133,
+    "fromGroups": 0
+   },
+   "mekan-otel": {
+    "category": "mekan",
+    "answers": 174,
+    "tiers": {
+     "1": 13,
+     "2": 5,
+     "3": 57,
+     "4": 53,
+     "5": 46,
+     "6": 0
+    },
+    "levels": {
+     "core": 13,
+     "typical": 64,
+     "plausible": 80,
+     "creative": 17,
+     "remote": 0
+    },
+    "excluded": 2,
+    "qcExcluded": 0,
+    "review": 4,
+    "reviewResolved": 1,
+    "hints": 32,
+    "explicit": 173,
+    "fromGroups": 1
+   },
+   "mekan-ogrenci-canta": {
+    "category": "mekan",
+    "answers": 213,
+    "tiers": {
+     "1": 12,
+     "2": 5,
+     "3": 70,
+     "4": 79,
+     "5": 41,
+     "6": 6
+    },
+    "levels": {
+     "core": 12,
+     "typical": 83,
+     "plausible": 85,
+     "creative": 33,
+     "remote": 0
+    },
+    "excluded": 7,
+    "qcExcluded": 0,
+    "review": 2,
+    "reviewResolved": 1,
+    "hints": 28,
+    "explicit": 190,
+    "fromGroups": 23
+   },
+   "mekan-hastane": {
+    "category": "mekan",
+    "answers": 209,
+    "tiers": {
+     "1": 13,
+     "2": 0,
+     "3": 63,
+     "4": 71,
+     "5": 58,
+     "6": 4
+    },
+    "levels": {
+     "core": 13,
+     "typical": 86,
+     "plausible": 89,
+     "creative": 18,
+     "remote": 3
+    },
+    "excluded": 2,
+    "qcExcluded": 1,
+    "review": 0,
+    "reviewResolved": 3,
+    "hints": 39,
+    "explicit": 182,
+    "fromGroups": 27
+   },
+   "mekan-sinif": {
+    "category": "mekan",
+    "answers": 185,
+    "tiers": {
+     "1": 14,
+     "2": 5,
+     "3": 49,
+     "4": 73,
+     "5": 35,
+     "6": 9
+    },
+    "levels": {
+     "core": 15,
+     "typical": 56,
+     "plausible": 97,
+     "creative": 15,
+     "remote": 2
+    },
+    "excluded": 3,
+    "qcExcluded": 0,
+    "review": 0,
+    "reviewResolved": 1,
+    "hints": 27,
+    "explicit": 148,
+    "fromGroups": 37
+   },
+   "mekan-park": {
+    "category": "mekan",
+    "answers": 199,
+    "tiers": {
+     "1": 13,
+     "2": 3,
+     "3": 78,
+     "4": 50,
+     "5": 50,
+     "6": 5
+    },
+    "levels": {
+     "core": 13,
+     "typical": 86,
+     "plausible": 68,
+     "creative": 31,
+     "remote": 1
+    },
+    "excluded": 7,
+    "qcExcluded": 0,
+    "review": 1,
+    "reviewResolved": 1,
+    "hints": 36,
+    "explicit": 187,
+    "fromGroups": 12
+   },
+   "mekan-havalimani": {
+    "category": "mekan",
+    "answers": 178,
+    "tiers": {
+     "1": 13,
+     "2": 0,
+     "3": 58,
+     "4": 40,
+     "5": 58,
+     "6": 9
+    },
+    "levels": {
+     "core": 13,
+     "typical": 64,
+     "plausible": 65,
+     "creative": 28,
+     "remote": 8
+    },
+    "excluded": 7,
+    "qcExcluded": 0,
+    "review": 1,
+    "reviewResolved": 0,
+    "hints": 36,
+    "explicit": 173,
+    "fromGroups": 5
+   },
+   "mekan-ofis": {
+    "category": "mekan",
+    "answers": 233,
+    "tiers": {
+     "1": 13,
+     "2": 7,
+     "3": 96,
+     "4": 54,
+     "5": 61,
+     "6": 2
+    },
+    "levels": {
+     "core": 13,
+     "typical": 121,
+     "plausible": 68,
+     "creative": 31,
+     "remote": 0
+    },
+    "excluded": 4,
+    "qcExcluded": 0,
+    "review": 0,
+    "reviewResolved": 3,
+    "hints": 33,
+    "explicit": 183,
+    "fromGroups": 50
+   },
+   "mekan-pazar": {
+    "category": "mekan",
+    "answers": 338,
+    "tiers": {
+     "1": 19,
+     "2": 6,
+     "3": 127,
+     "4": 108,
+     "5": 73,
+     "6": 5
+    },
+    "levels": {
+     "core": 19,
+     "typical": 164,
+     "plausible": 124,
+     "creative": 28,
+     "remote": 3
+    },
+    "excluded": 1,
+    "qcExcluded": 0,
+    "review": 1,
+    "reviewResolved": 0,
+    "hints": 26,
+    "explicit": 232,
+    "fromGroups": 106
+   },
+   "mekan-spor-salonu": {
+    "category": "mekan",
+    "answers": 132,
+    "tiers": {
+     "1": 12,
+     "2": 1,
+     "3": 45,
+     "4": 46,
+     "5": 26,
+     "6": 2
+    },
+    "levels": {
+     "core": 12,
+     "typical": 65,
+     "plausible": 51,
+     "creative": 3,
+     "remote": 1
+    },
+    "excluded": 7,
+    "qcExcluded": 2,
+    "review": 2,
+    "reviewResolved": 2,
+    "hints": 32,
+    "explicit": 130,
+    "fromGroups": 2
+   },
+   "nesne-kirmizi": {
+    "category": "nesne",
+    "answers": 97,
+    "tiers": {
+     "1": 11,
+     "2": 1,
+     "3": 33,
+     "4": 25,
+     "5": 27,
+     "6": 0
+    },
+    "levels": {
+     "core": 13,
+     "typical": 40,
+     "plausible": 36,
+     "creative": 8,
+     "remote": 0
+    },
+    "excluded": 39,
+    "qcExcluded": 0,
+    "review": 7,
+    "reviewResolved": 4,
+    "hints": 11,
+    "explicit": 97,
+    "fromGroups": 0
+   },
+   "nesne-yuvarlak": {
+    "category": "nesne",
+    "answers": 136,
+    "tiers": {
+     "1": 12,
+     "2": 2,
+     "3": 61,
+     "4": 27,
+     "5": 33,
+     "6": 1
+    },
+    "levels": {
+     "core": 13,
+     "typical": 71,
+     "plausible": 38,
+     "creative": 14,
+     "remote": 0
+    },
+    "excluded": 60,
+    "qcExcluded": 0,
+    "review": 12,
+    "reviewResolved": 8,
+    "hints": 10,
+    "explicit": 136,
+    "fromGroups": 0
+   },
+   "nesne-tekerlekli": {
+    "category": "nesne",
+    "answers": 124,
+    "tiers": {
+     "1": 15,
+     "2": 0,
+     "3": 48,
+     "4": 22,
+     "5": 34,
+     "6": 5
+    },
+    "levels": {
+     "core": 15,
+     "typical": 64,
+     "plausible": 35,
+     "creative": 10,
+     "remote": 0
+    },
+    "excluded": 25,
+    "qcExcluded": 0,
+    "review": 2,
+    "reviewResolved": 4,
+    "hints": 26,
+    "explicit": 109,
+    "fromGroups": 15
+   },
+   "nesne-pilli": {
+    "category": "nesne",
+    "answers": 84,
+    "tiers": {
+     "1": 8,
+     "2": 2,
+     "3": 40,
+     "4": 9,
+     "5": 25,
+     "6": 0
+    },
+    "levels": {
+     "core": 9,
+     "typical": 50,
+     "plausible": 22,
+     "creative": 3,
+     "remote": 0
+    },
+    "excluded": 20,
+    "qcExcluded": 1,
+    "review": 3,
+    "reviewResolved": 4,
+    "hints": 31,
+    "explicit": 84,
+    "fromGroups": 0
+   },
+   "nesne-fisli": {
+    "category": "nesne",
+    "answers": 138,
+    "tiers": {
+     "1": 14,
+     "2": 0,
+     "3": 63,
+     "4": 35,
+     "5": 26,
+     "6": 0
+    },
+    "levels": {
+     "core": 14,
+     "typical": 77,
+     "plausible": 47,
+     "creative": 0,
+     "remote": 0
+    },
+    "excluded": 21,
+    "qcExcluded": 13,
+    "review": 4,
+    "reviewResolved": 2,
+    "hints": 29,
+    "explicit": 113,
+    "fromGroups": 25
+   },
+   "nesne-cam": {
+    "category": "nesne",
+    "answers": 91,
+    "tiers": {
+     "1": 8,
+     "2": 1,
+     "3": 29,
+     "4": 25,
+     "5": 23,
+     "6": 5
+    },
+    "levels": {
+     "core": 9,
+     "typical": 44,
+     "plausible": 30,
+     "creative": 7,
+     "remote": 1
+    },
+    "excluded": 48,
+    "qcExcluded": 1,
+    "review": 3,
+    "reviewResolved": 3,
+    "hints": 12,
+    "explicit": 91,
+    "fromGroups": 0
+   },
+   "nesne-ahsap": {
+    "category": "nesne",
+    "answers": 174,
+    "tiers": {
+     "1": 12,
+     "2": 1,
+     "3": 68,
+     "4": 44,
+     "5": 46,
+     "6": 3
+    },
+    "levels": {
+     "core": 13,
+     "typical": 89,
+     "plausible": 58,
+     "creative": 13,
+     "remote": 1
+    },
+    "excluded": 27,
+    "qcExcluded": 0,
+    "review": 6,
+    "reviewResolved": 5,
+    "hints": 23,
+    "explicit": 138,
+    "fromGroups": 36
+   },
+   "nesne-kagit": {
+    "category": "nesne",
+    "answers": 125,
+    "tiers": {
+     "1": 15,
+     "2": 1,
+     "3": 50,
+     "4": 27,
+     "5": 31,
+     "6": 1
+    },
+    "levels": {
+     "core": 16,
+     "typical": 62,
+     "plausible": 40,
+     "creative": 7,
+     "remote": 0
+    },
+    "excluded": 15,
+    "qcExcluded": 0,
+    "review": 4,
+    "reviewResolved": 7,
+    "hints": 22,
+    "explicit": 111,
+    "fromGroups": 14
+   },
+   "nesne-keskin": {
+    "category": "nesne",
+    "answers": 99,
+    "tiers": {
+     "1": 9,
+     "2": 2,
+     "3": 35,
+     "4": 29,
+     "5": 23,
+     "6": 1
+    },
+    "levels": {
+     "core": 13,
+     "typical": 52,
+     "plausible": 33,
+     "creative": 1,
+     "remote": 0
+    },
+    "excluded": 26,
+    "qcExcluded": 0,
+    "review": 5,
+    "reviewResolved": 12,
+    "hints": 13,
+    "explicit": 99,
+    "fromGroups": 0
+   },
+   "nesne-yumusak": {
+    "category": "nesne",
+    "answers": 150,
+    "tiers": {
+     "1": 10,
+     "2": 5,
+     "3": 59,
+     "4": 53,
+     "5": 23,
+     "6": 0
+    },
+    "levels": {
+     "core": 15,
+     "typical": 65,
+     "plausible": 70,
+     "creative": 0,
+     "remote": 0
+    },
+    "excluded": 21,
+    "qcExcluded": 1,
+    "review": 0,
+    "reviewResolved": 9,
+    "hints": 17,
+    "explicit": 150,
+    "fromGroups": 0
+   },
+   "sosyal-dugun": {
+    "category": "sosyal",
+    "answers": 181,
+    "tiers": {
+     "1": 14,
+     "2": 5,
+     "3": 65,
+     "4": 59,
+     "5": 35,
+     "6": 3
+    },
+    "levels": {
+     "core": 15,
+     "typical": 76,
+     "plausible": 72,
+     "creative": 18,
+     "remote": 0
+    },
+    "excluded": 7,
+    "qcExcluded": 1,
+    "review": 3,
+    "reviewResolved": 0,
+    "hints": 18,
+    "explicit": 163,
+    "fromGroups": 18
+   },
+   "sosyal-sahil": {
+    "category": "sosyal",
+    "answers": 155,
+    "tiers": {
+     "1": 12,
+     "2": 3,
+     "3": 50,
+     "4": 52,
+     "5": 34,
+     "6": 4
+    },
+    "levels": {
+     "core": 12,
+     "typical": 58,
+     "plausible": 60,
+     "creative": 22,
+     "remote": 3
+    },
+    "excluded": 8,
+    "qcExcluded": 0,
+    "review": 1,
+    "reviewResolved": 0,
+    "hints": 25,
+    "explicit": 155,
+    "fromGroups": 0
+   },
+   "sosyal-piknik": {
+    "category": "sosyal",
+    "answers": 233,
+    "tiers": {
+     "1": 11,
+     "2": 7,
+     "3": 81,
+     "4": 78,
+     "5": 55,
+     "6": 1
+    },
+    "levels": {
+     "core": 13,
+     "typical": 96,
+     "plausible": 91,
+     "creative": 32,
+     "remote": 1
+    },
+    "excluded": 4,
+    "qcExcluded": 0,
+    "review": 1,
+    "reviewResolved": 2,
+    "hints": 29,
+    "explicit": 205,
+    "fromGroups": 28
+   },
+   "sosyal-odunc": {
+    "category": "sosyal",
+    "answers": 196,
+    "tiers": {
+     "1": 13,
+     "2": 5,
+     "3": 71,
+     "4": 64,
+     "5": 42,
+     "6": 1
+    },
+    "levels": {
+     "core": 13,
+     "typical": 78,
+     "plausible": 76,
+     "creative": 28,
+     "remote": 1
+    },
+    "excluded": 11,
+    "qcExcluded": 4,
+    "review": 1,
+    "reviewResolved": 4,
+    "hints": 36,
+    "explicit": 196,
+    "fromGroups": 0
+   },
+   "sosyal-dogum-gunu": {
+    "category": "sosyal",
+    "answers": 177,
+    "tiers": {
+     "1": 9,
+     "2": 8,
+     "3": 61,
+     "4": 59,
+     "5": 36,
+     "6": 4
+    },
+    "levels": {
+     "core": 10,
+     "typical": 82,
+     "plausible": 68,
+     "creative": 15,
+     "remote": 2
+    },
+    "excluded": 5,
+    "qcExcluded": 2,
+    "review": 2,
+    "reviewResolved": 0,
+    "hints": 24,
+    "explicit": 151,
+    "fromGroups": 26
+   },
+   "sosyal-hediye": {
+    "category": "sosyal",
+    "answers": 234,
+    "tiers": {
+     "1": 12,
+     "2": 6,
+     "3": 73,
+     "4": 75,
+     "5": 61,
+     "6": 7
+    },
+    "levels": {
+     "core": 12,
+     "typical": 107,
+     "plausible": 83,
+     "creative": 30,
+     "remote": 2
+    },
+    "excluded": 7,
+    "qcExcluded": 2,
+    "review": 1,
+    "reviewResolved": 0,
+    "hints": 38,
+    "explicit": 204,
+    "fromGroups": 30
+   },
+   "sosyal-bayram": {
+    "category": "sosyal",
+    "answers": 145,
+    "tiers": {
+     "1": 12,
+     "2": 5,
+     "3": 54,
+     "4": 45,
+     "5": 26,
+     "6": 3
+    },
+    "levels": {
+     "core": 13,
+     "typical": 67,
+     "plausible": 51,
+     "creative": 14,
+     "remote": 0
+    },
+    "excluded": 6,
+    "qcExcluded": 2,
+    "review": 4,
+    "reviewResolved": 2,
+    "hints": 13,
+    "explicit": 140,
+    "fromGroups": 5
+   },
+   "sosyal-yilbasi": {
+    "category": "sosyal",
+    "answers": 155,
+    "tiers": {
+     "1": 12,
+     "2": 4,
+     "3": 57,
+     "4": 47,
+     "5": 31,
+     "6": 4
+    },
+    "levels": {
+     "core": 13,
+     "typical": 69,
+     "plausible": 57,
+     "creative": 16,
+     "remote": 0
+    },
+    "excluded": 6,
+    "qcExcluded": 0,
+    "review": 9,
+    "reviewResolved": 2,
+    "hints": 14,
+    "explicit": 142,
+    "fromGroups": 13
+   },
+   "sosyal-mac": {
+    "category": "sosyal",
+    "answers": 153,
+    "tiers": {
+     "1": 11,
+     "2": 3,
+     "3": 49,
+     "4": 58,
+     "5": 27,
+     "6": 5
+    },
+    "levels": {
+     "core": 11,
+     "typical": 64,
+     "plausible": 55,
+     "creative": 23,
+     "remote": 0
+    },
+    "excluded": 9,
+    "qcExcluded": 4,
+    "review": 4,
+    "reviewResolved": 1,
+    "hints": 18,
+    "explicit": 129,
+    "fromGroups": 24
+   },
+   "sosyal-iftar": {
+    "category": "sosyal",
+    "answers": 158,
+    "tiers": {
+     "1": 11,
+     "2": 8,
+     "3": 44,
+     "4": 60,
+     "5": 33,
+     "6": 2
+    },
+    "levels": {
+     "core": 12,
+     "typical": 54,
+     "plausible": 79,
+     "creative": 13,
+     "remote": 0
+    },
+    "excluded": 6,
+    "qcExcluded": 1,
+    "review": 0,
+    "reviewResolved": 4,
+    "hints": 10,
+    "explicit": 158,
+    "fromGroups": 0
+   },
+   "sosyal-misafir": {
+    "category": "sosyal",
+    "answers": 129,
+    "tiers": {
+     "1": 10,
+     "2": 9,
+     "3": 20,
+     "4": 52,
+     "5": 36,
+     "6": 2
+    },
+    "levels": {
+     "core": 13,
+     "typical": 37,
+     "plausible": 61,
+     "creative": 16,
+     "remote": 2
+    },
+    "excluded": 7,
+    "qcExcluded": 1,
+    "review": 0,
+    "reviewResolved": 1,
+    "hints": 12,
+    "explicit": 125,
+    "fromGroups": 4
+   },
+   "sosyal-oyun": {
+    "category": "sosyal",
+    "answers": 97,
+    "tiers": {
+     "1": 13,
+     "2": 1,
+     "3": 25,
+     "4": 16,
+     "5": 40,
+     "6": 2
+    },
+    "levels": {
+     "core": 14,
+     "typical": 60,
+     "plausible": 16,
+     "creative": 7,
+     "remote": 0
+    },
+    "excluded": 7,
+    "qcExcluded": 0,
+    "review": 1,
+    "reviewResolved": 0,
+    "hints": 16,
+    "explicit": 39,
+    "fromGroups": 58
+   },
+   "sosyal-mangal": {
+    "category": "sosyal",
+    "answers": 114,
+    "tiers": {
+     "1": 10,
+     "2": 7,
+     "3": 34,
+     "4": 28,
+     "5": 34,
+     "6": 1
+    },
+    "levels": {
+     "core": 13,
+     "typical": 58,
+     "plausible": 32,
+     "creative": 11,
+     "remote": 0
+    },
+    "excluded": 17,
+    "qcExcluded": 0,
+    "review": 2,
+    "reviewResolved": 0,
+    "hints": 6,
+    "explicit": 109,
+    "fromGroups": 5
+   }
+  }
  },
  "qc": {
   "incorrect": 40,

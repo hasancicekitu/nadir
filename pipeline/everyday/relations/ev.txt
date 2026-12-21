@@ -1,0 +1,200 @@
+# Ev & Gündelik Yaşam: soru-kavram ilişkileri (Task 6B). Biçim: ../README.md
+# Düzeyler: core (ilk akla gelen) > typical > plausible > creative > remote (uzak ama geçerli).
+# "Ad+" belirgin, "Ad-" düzeyine göre daha az akla gelir, "Ad?" güveni düşük; "Ad =X" bu soruda X yazımı da bu kavram.
+
+@ ev-buzdolabi
+core: Süt+; Yumurta+; Peynir+; Yoğurt+; Tereyağı; Su; Domates; Beyaz peynir; Kaşar; Zeytin; Ayran; Meyve; Sebze; Et; Tavuk; Salam; Sucuk;
+  Kola; Salatalık; Artık yemek; Meyve suyu; Limon; Biber; Buz
+typical: g:sut-urunleri; g:sebze -Taze baharat -Asma yaprağı -Tatlı patates -Patates -Soğan -Sarımsak; g:meyve -Kestane -Hindistan cevizi -Hurma -Muz -Ananas -Mango -Avokado;
+  g:sos-kahvalti -Kahvaltılık -Kabartma tozu -Zeytinyağı -Ayçiçek yağı -Sirke -Bal -Tahin -Pekmez -Tahin pekmez -Kaymaklı bal -Omlet -Sahanda yumurta -Menemen -Siyah zeytin -Yeşil zeytin;
+  Maden suyu; Portakal suyu; Limonata; Gazoz; Soğuk çay; Şalgam; Bira; Şarap; Yemek; Kıyma; Pastırma; Sosis; Jambon; Köfte; Balık; Hamsi; Somon;
+  Haşlanmış yumurta; Çorba; Pilav; Sarma; Dolma; Cacık; Kısır; Çoban salatası; Salata; Meze; Haydari; Humus; Ezme; Rus salatası; Patates salatası;
+  Sütlaç; Kazandibi; Muhallebi; Puding; Trileçe; Profiterol; Tiramisu; Cheesecake; Supangle; Keşkül; Pasta; Yaş pasta; Dondurma; Çikolata;
+  Hamur; Yufka; Mantı; Lahmacun; Pizza; Hamburger köftesi; Nugget; Tavuk göğsü; Kanat; Pirzola; Biftek; Kuşbaşı; Ciğer; Hindi füme; Bebek maması
+plausible: g:et-urunleri; g:balik; g:yemekler; g:mangal-ek -Közde kestane; g:tatli-seker -Bayram şekeri -Akide şekeri -Pamuk şeker -Elma şekeri -Lolipop -Sakız -Kutu çikolata -Lokum kutusu -Kandil simidi -Kestane şekeri -Pişmaniye -Cezerye -Lokum -Helva -Tahin helvası -Un helvası;
+  Maya; Ekmek; Lavaş; Tost ekmeği; Bazlama; Börek; Su böreği; Gözleme; Sandviç; Tost; Kek; Hurma; Muz; Avokado; Ananas; Mango; Bal; Tahin; Pekmez; Kaymaklı bal; Sirke; Zeytinyağı;
+  Kahve; Türk kahvesi; Hazır kahve; Ihlamur?; Kakao?; Boza; Enerji içeceği; Rakı; Şampanya; Smoothie; Milkshake; Tavuk suyu; Kemik suyu; Şerbet; Tarhana;
+  Kedi maması; Köpek maması; Kuru meyve; Ceviz; Fındık; Badem; Antep fıstığı; Kuru kayısı; Kuru incir; Kurutulmuş domates; Hazır yemek; Konserve; Şarküteri ürünü
+creative: İnsülin; Göz damlası; Oje; Ruj?; Pil? — eski bir alışkanlık: pilleri buzdolabında saklamak; Un — böceklenmesin diye; Pirinç?; Nişasta?; Kalem pil?;
+  Aşı; Probiyotik; Yüz maskesi; Cilt serumu; Göz kremi; Mum? — yavaş yansın diye; Kahve çekirdeği
+review: Film — fotoğraf filmi, kavram yok
+exclude: Kurabiye kalıbı — kapsam dışı (editör gözden geçirmesi); Saksı çiçeği — kapsam dışı (editör gözden geçirmesi)
+
+@ ev-yatak-odasi
+core: Yatak+; Yastık+; Yorgan; Gardırop; Komodin; Battaniye; Çarşaf; Nevresim; Dolap; Ayna; Abajur; Perde
+typical: g:mobilya -Yemek masası -Bar taburesi -Mama sandalyesi -Bebek masası -Banyo dolabı -Mutfak dolabı -Ütü masası -Kurutmalık -Bahçe mobilyası -Balkon sandalyesi -Şezlong -Hamak -Salıncak -Vitrin -Köşe takımı -Kanepe -TV ünitesi -Ayakkabılık -Portmanto -Raf -Masa -Sehpa -Zigon sehpa;
+  g:tekstil -Banyo havlusu -El havlusu -Yüz havlusu -Bornoz -Saç havlusu -Plaj havlusu -Peştemal -Banyo paspası -Kapı paspası -Sedir minderi -Koltuk örtüsü -Kilim -Seccade -Halı -Örtü -Dantel -Oya -Yazma -Çeyiz -Havlu;
+  Halı; Kilim; Çalar saat; Gece lambası; Masa lambası; Telefon; Şarj aleti; Pijama; Gecelik; Terlik; Ev terliği; Kitap; Televizyon; Klima; Kalorifer; Pencere; Priz; Avize; Lamba; Tablo; Fotoğraf; Çerçeve; Kıyafet
+plausible: Raf; Sehpa; Masa; Ranza; Bebek karyolası; Beşik; Sandık; Kanepe yatak; Puf; Berjer; Sallanan sandalye; Çalışma sandalyesi; Çalışma masası; Kitaplık; Boy aynası; Makyaj masası; Şifonyer; Paravan;
+  Parfüm; Makyaj malzemesi; Tarak; Saç fırçası; Takı kutusu; Takı; Kol saati; Gözlük; Kolonya; El kremi =Krem; Tespih; Kuran; Seccade; Ütü; Ütü masası; Kirli sepeti; Elbise askısı; Çanta; Valiz; Ayakkabı;
+  Laptop =Dizüstü bilgisayar; Tablet; Kulaklık; Bilgisayar; Oyun konsolu; Vantilatör; Elektrikli ısıtıcı; Buhar makinesi; Hava temizleyici; Nem alma cihazı; Su şişesi; Bardak; Su bardağı; Uyku maskesi; Kulak tıkacı;
+  Ajanda; Not defteri; Günlük; Kalem; Peluş oyuncak; Oyuncak; Oyuncak kutusu; Bebek telsizi; Bebek bezi; Elektrikli battaniye; Termofor; Mum; Kokulu mum; Oda kokusu; Saksı çiçeği; Bitki; Kedi yatağı; Duvar saati; Poster; Takvim;
+  Sineklik; Sinek kovucu; Stor perde; Tül; Fon perde; Kitap ayracı; İlaç; Su; Kumanda; Kırlent; Minder; Uyku tulumu; Yatak örtüsü; Alez; Pike; Yastık kılıfı; Baza; Karyola
+creative: Kedi; Köpek; Akvaryum; Kuş kafesi; Koşu bandı; Dambıl; Yoga matı; Gitar; Piyano; Dikiş makinesi; Ütü; Kurutmalık; Kasa; Çelik kasa; Projeksiyon cihazı; Dünya küresi; Rüya kapanı; Nazar boncuğu; Kar küresi; Teleskop; Bonsai; Sukulent; Kaktüs; Duvar askısı; Sandalye; Elektrikli süpürge
+remote: Sırt çantası; Bavul?; Kaykay; Bisiklet?
+
+@ ev-raf
+core: Kitap+; Vazo; Saksı; Çerçeve; Biblo; Fotoğraf; Bardak; Tabak
+typical: Kavanoz; Baharatlık; Saklama kabı; Fincan; Kupa; Çay bardağı; Kase; Tepsi; Ders kitabı; Ansiklopedi; Sözlük; Roman; Dergi; Defter; Dosya; Albüm =Fotoğraf albümü; Şamdan; Mum; Kokulu mum; Saat; Masa saati; Kum saati; Kar küresi; Heykel; Oyuncak; Peluş oyuncak; Oyuncak araba; Lego; Kutu;
+  Saksı çiçeği; Bitki; Kaktüs; Sukulent; Orkide; Menekşe; Yapay çiçek; Hatıra eşyası; Ödül kupası; Madalya; Dünya küresi; Tespih; Kuran; Şampuan; Havlu; Diş macunu; Deterjan; Konserve; Makarna; Pirinç; Un; Çay; Mercimek; Nohut; Kuru fasulye;
+  Kurabiye kutusu; Teneke kutu; Kutu; Kalemlik; Kitap ayracı; Takı kutusu; Parfüm; Kolonya; Krem =Nemlendirici krem; Hoparlör; Radyo; Fotoğraf makinesi; Ayakkabı; Ayakkabı kutusu; Çanta; Şapka
+plausible: g:yayin; g:sofra -Masa örtüsü -Sofra bezi -Amerikan servis -Yer sofrası; g:saklama -Pazar arabası -Bez çanta -File -Bakkal poşeti -Damacana -Bidon; g:dekor -Duvar süsü -Duvar halısı -Hat levhası -Poster -Harita -Takvim -Diploma -Tablo; g:kuru-gida -Patlamış mısır -Cips;
+  g:kisisel-bakim -Tırnak makası -Kulak çubuğu -Cımbız -Hijyenik ped -Tampon -Kontakt lens -Takma diş -Bebek bezi -Tuvalet kağıdı -Ağda -Kına; g:temizlik-kimya -Fare kapanı -Sinek raketi -Sinek tutucu -Böcek ilacı;
+  Plak; Pikap; Oyun konsolu; Video oyunu; DVD; Masa oyunu =Kutu oyunu; Yapboz; Satranç; Tavla; Rubik küp; Alet kutusu; Boya; Ampul; Pil; İlaç; İlk yardım çantası; Vitamin; Gözlük; Akvaryum; Fanus; Kuş kafesi; Bonsai;
+  Şarap şişesi; Şişe; Cam şişe; Su şişesi; Termos; Çaydanlık; Demlik; Cezve; Tencere; Tava; Mikrodalga fırın; Kahve makinesi; Çay makinesi; Tost makinesi; Su ısıtıcısı; Blender
+creative: Telefon; Anahtar; Cüzdan; Kumanda; Şarj aleti; Gözlük kılıfı; Kol saati; Yüzük; Kolye; Rozet; Nazar boncuğu; Rüya kapanı; Taş; Deniz kabuğu
+remote: Tencere kapağı; Kask
+exclude: Kitaplık — mobilyanın kendisi; Akvaryum? — büyük akvaryum rafa konmaz ama küçükler konur
+review: Fosil — kavram yok; Mumya — şaka cevap
+exclude: Kedi — canlı hayvan, kapsam dışı
+
+@ ev-banyo
+core: Diş fırçası+; Diş macunu+; Havlu+; Sabun+; Şampuan+; Ayna; Lavabo; Duş; Küvet; Klozet; Tuvalet kağıdı; Musluk; Tarak
+typical: g:banyo-tesisat; g:kisisel-bakim -Bebek bezi -Pişik kremi -Kontakt lens -Takma diş -Islak tuvalet kağıdı; Bornoz; Banyo havlusu; El havlusu; Yüz havlusu; Banyo paspası; Paspas =Paspas; Çamaşır makinesi; Kirli sepeti; Çöp kovası; Banyo dolabı;
+  Kolonya; Parfüm; Deodorant; Tıraş makinesi; Saç kurutma makinesi; Saç düzleştirici; Elektrikli diş fırçası; Çamaşır suyu; Deterjan; Yüzey temizleyici; Kireç çözücü; Klozet fırçası; Kurutmalık; Termosifon; Şofben; Kombi; Havlupan; Banyo rafı; Tabure; Kova
+plausible: g:kozmetik; Bebek bezi; Pişik kremi; Kontakt lens; Lens solüsyonu; Takma diş; Islak tuvalet kağıdı; Islak mendil; Kağıt mendil; Kağıt havlu; Pamuk; Toz deterjan; Sıvı deterjan; Yumuşatıcı; Leke çıkarıcı; Kurutma makinesi; Kese; Lif; Hamam tası; Kurna;
+  Bone; Saç havlusu; Pudra; Bebek pudrası; Vantuz; Lavabo açıcı; Dezenfektan; Oda kokusu; Kokulu mum; Mum; Saksı çiçeği; Bitki; İlk yardım çantası; Yara bandı; İlaç; Termometre; Tartı; Çamaşır ipi; Mandal; Ütü; Kova; Lastik eldiven; Toz bezi; Bulaşık süngeri
+creative: Kedi kumu; Radyo; Bluetooth hoparlör; Telefon; Kitap; Dergi; Gazete; Banyo köpüğü; Oyuncak; Ördek =Oyuncak ördek; Hamamböceği? — istenmeyen ama gerçekçi; Kurutma topu; Sineklik; Örümcek; Hamamböceği?; Pencere; Elektrikli ısıtıcı
+review: Aynalı dolap — Banyo dolabı ile aynı mı?
+exclude: Seccade — kapsam dışı (editör gözden geçirmesi); Su ısıtıcısı — kapsam dışı (editör gözden geçirmesi); Tespih — kapsam dışı (editör gözden geçirmesi)
+
+@ ev-elektrik
+core: Mum+; El feneri+; Şarjlı lamba; Telefon feneri; Powerbank; Çakmak; Kibrit; Jeneratör
+typical: Pil; Kalem pil; Gaz lambası; Kamp feneri; Kafa feneri; Pilli radyo; Radyo; Kesintisiz güç kaynağı; Şamdan; Tealight mum; Kokulu mum; Cep telefonu; Tüp; Kamp ocağı; Soba; Şömine; Battaniye; Termofor; Odun; Kömür; Kandil; İdare lambası;
+  Akü; Güneş paneli; Güneş enerjili lamba; Masa oyunu =Kutu oyunu; Kağıt oyunu =İskambil; Okey; Tavla; Kitap; Gitar
+plausible: Şarj edilebilir pil; Düğme pil; İnvertör; Fosforlu çubuk; Led şerit?; Sensörlü lamba; Kamp lambası =Kamp feneri; Mangal; Termos; Su; Konserve; Bisküvi; Çikolata; Kuruyemiş; Çerez; Tablet; Dizüstü bilgisayar; Laptop =Dizüstü bilgisayar; Kablosuz kulaklık; Telsiz; Akıllı saat;
+  Yorgan; Uyku tulumu; Çorap; Hırka; Kazak; Pencere; Perde; Satranç; Dama; Uno; Tombala; Yapboz; Bulmaca; Sudoku; Defter; Kalem; Kitap okumak; Hikaye kitabı; Gazete; Dergi; Elektrik sayacı?; Sigorta kutusu; Kontrol kalemi
+creative: Ateş; Mangal; Araba; Akü takviye kablosu; Navigasyon cihazı?; Ayna — mumun ışığını yaymak için; Sihirbazlık oyunu; Pantomim; Adam asmaca; Doğruluk mu cesaretlik mi; Vampir köylü
+remote: Ay — ay ışığı; Yıldız; Ateş böceği; Kurşun dökme?
+exclude: Buzdolabı — elektrikle çalışır, yedek gücü yok; Televizyon — elektrikle çalışır; Elektrikli ısıtıcı — elektrikle çalışır
+review: Fener alayı — kavram yok
+plausible: Sohbet
+creative: Gölge oyunu
+
+@ ev-tasinma
+core: Şarj aleti+; Anahtar; Yedek anahtar; Perde; Avize; Klima kumandası; Uzaktan kumanda
+typical: Şarj kablosu; Fatura; Garanti belgesi; Kullanım kılavuzu; Tapu?; Kira sözleşmesi; Evrak; Fotoğraf; Tablo; Çerçeve; Saksı çiçeği; Bitki; Saksı; Çiçek; Ampul; Lamba; Abajur; Gece lambası;
+  Duvar saati; Ayna; Duvar rafı; Raf; Tül; Stor perde; Korniş; Sineklik; Çamaşır ipi; Kapı paspası; Banyo paspası; Paspas; Diş fırçası; Diş fırçalığı; Havlu; Sabunluk; Tuvalet kağıtlığı; Duş perdesi; Havluluk;
+  Buzdolabı magneti; Takvim; Çatal; Kaşık; Çay kaşığı; Bıçak; Tirbuşon; Şişe açacağı; Kevgir; Rende; Çekmece; İlaç; Vitamin; Gözlük; Kol saati; Yüzük; Kolye; Küpe; Takı; Cüzdan; Para; Bozuk para; Kimlik; Pasaport; Ehliyet
+plausible: Çorap; Düğme; Toka; Saç lastiği; Kalem; Silgi; Pil; Kalem pil; Ataş; Raptiye; Vida; Çivi; Dübel; Alyan anahtarı; Tornavida; Çekiç; Metre =Şerit metre; Koli bandı; Makas; Oyuncak; Lego; Bilye; Peluş oyuncak; Top;
+  Kedi maması; Mama kabı; Kedi kumu; Tasma; Artık yemek; Süt; Yoğurt; Buz kalıbı; Baharat; Çay; Kahve; Konserve; Çamaşır; Kirli sepeti; Kurutmalık; Mandal; Elbise askısı;
+  Ayakkabı; Terlik; Şemsiye; Mont; Bere; Atkı; Eldiven; Kitap; Defter; Ajanda; Not defteri; Fiş; Kartvizit; Kartpostal; Mektup; Zarf; Diploma; Karne; Fotoğraf albümü; Hatıra eşyası; Biblo; Nazar boncuğu; Rüya kapanı; Kurdele;
+  Su sayacı?; Elektrik sayacı?; Doğalgaz sayacı?; Modem; Uydu alıcısı; Televizyon?; Musluk?; Duş; Klozet kapağı; Kapı kolu; Kilit; Kapı zili; Duman dedektörü; Güvenlik kamerası; Kombi?; Termosifon; Şofben; Klima
+creative: Akvaryum; Kuş kafesi; Kaktüs; Sukulent; Bonsai; Ağaç; Bahçe hortumu; Çit?; Salıncak; Hamak; Şezlong; Balkon takımı =Bahçe mobilyası; Mangal; Bisiklet; Kaykay; Kask; Lastik?; Kar zinciri;
+  Dolap; Gardırop; Buzdolabı; Çamaşır makinesi; Piyano; Koltuk; Yatak; Halı; Akü; Tüp; Sandık; Çeyiz; Kuran; Seccade; Tespih; Kurdele
+remote: Lastik?
+exclude: Çocuk; Anne; Komşu; Ev sahibi — kişi, kapsam dışı; Kedi; Balık; Hamster; Kaplumbağa — hayvan, kapsam dışı
+review: Kira — kavram yok; Anı — soyut; Priz — duvara sabittir, taşınırken götürülmez, unutulabilir mi?
+
+@ ev-cekmece
+core: Çatal+; Kaşık+; Bıçak+; Çay kaşığı; Kepçe; Spatula; Rende; Soyacak; Tirbuşon; Şişe açacağı; Konserve açacağı; Alüminyum folyo; Streç film; Makas
+typical: g:mutfak-gerec -Satır -Havan -Kesme tahtası -Mutfak tartısı -Pasta kalıbı -Bıçak bileyici; g:mutfak-sarf -Mutfak önlüğü -Fırın eldiveni -Kurulama bezi -Plastik bardak -Karton tabak -Kağıt bardak -Doğum günü mumu -Bulaşık süngeri -Bulaşık teli -Lastik eldiven
+  Pişirme kağıdı; Buzdolabı poşeti; Çöp poşeti; Kibrit; Çakmak; Mum; Doğum günü mumu; Peçete; Kağıt havlu; Fırın eldiveni; Mutfak önlüğü; Kurulama bezi; Sofra bezi; Masa örtüsü; Amerikan servis; Bardak altlığı; Paket servis menüsü; Pil; Fatura; Fiş; Garanti belgesi; Kullanım kılavuzu; Ataş; Lastik; Bant; Kalem; Not kağıdı
+plausible: Satır; Kesme tahtası; Havan; Mutfak tartısı; Pasta kalıbı; Kurabiye kalıbı; Buz kalıbı; Bıçak bileyici; Plastik çatal; Plastik bardak; Karton tabak; Kağıt bardak; Pipet; Kürdan; Şiş; Mutfak ipi; Huni; Süzgeç; Lastik eldiven; Bulaşık süngeri; Bulaşık teli; Tutacak =Fırın eldiveni
+  Poşet; Baharat; Karabiber; Pul biber; Tuz; Şeker; Çay; Vanilin; Kabartma tozu; Maya; Jelatin; Sakız; Şeker pastil =Nane şekeri; Çikolata; Bisküvi; Lokum
+  Tornavida; Metre =Şerit metre; İzole bant; Koli bandı; Yapıştırıcı =Tutkal; Japon yapıştırıcısı; Vida; Çivi; Ampul; Kalem pil; Şarj kablosu; Şarj aleti; Uzaktan kumanda; Anahtar; Yedek anahtar; Bozuk para; Kartvizit; Buzdolabı magneti; Takvim; Tarif defteri; Kalemlik
+creative: İlaç; Ağrı kesici; Yara bandı; Termometre; Kurdele; Hediye paketi; Pasta mumu =Doğum günü mumu; Sihirli mum; Maytap; El feneri; Telefon; Cımbız; Tırnak makası; Toka; Saç lastiği; Kolye?
+remote: Para; Altın; Tespih
+review: Kupon — indirim kuponu, kavram yok
+typical: Çay süzgeci — QC örneklemi: mutfak çekmecesinin olağan eşyası (creative → typical)
+
+@ ev-temizlik
+core: Elektrikli süpürge+; Paspas+; Kova+; Deterjan+; Çamaşır suyu+; Toz bezi; Sünger =Bulaşık süngeri; Yer bezi; Cam sil; Faraş; Çalı süpürgesi; Lastik eldiven
+typical: g:temizlik-alet; g:temizlik-kimya -Fare kapanı -Sinek raketi -Sinek tutucu -Güve kovucu -Nem alıcı -Ayakkabı boyası -Ayakkabı fırçası -Ütü suyu -Sinek kovucu -Böcek ilacı; Robot süpürge; Şarjlı süpürge; Buharlı temizleyici; Halı yıkama makinesi; Bulaşık süngeri; Bulaşık teli; Kağıt havlu; Islak mendil; Çöp poşeti; Sirke; Karbonat; Limon; Tuz
+plausible: Böcek ilacı; Sinek kovucu; Güve kovucu; Fare kapanı; Nem alıcı; Ayakkabı boyası; Ayakkabı fırçası; Bulaşık makinesi; Çamaşır makinesi; Kurutma makinesi; Bulaşık deterjanı; Toz deterjan; Sıvı deterjan; Yumuşatıcı; Leke çıkarıcı; Bulaşık makinesi tableti;
+  Seyyar merdiven; Tabure; Kurulama bezi; Tişört — eski tişörtten bez; Diş fırçası — derz arasını temizlemek için; Maske; Bone; Önlük =Mutfak önlüğü; Kolonya; Oda kokusu; Kokulu mum;
+  Kulak çubuğu; Pamuk; Gazete — cam silmek için; Kağıt mendil; Çöp kovası; Kirli sepeti; Halı; Kilim; Sprey şişe; Vantuz; Lavabo açıcı; Kireç çözücü
+creative: Kola — kireç ve pas için; Diş macunu — gümüş parlatmak için; Limon tuzu; Bebek şampuanı?; Şampuan?; Arap sabunu; Tüy toplama rulosu; Saç kurutma makinesi?; Bant; Koli bandı?; Müzik; Kulaklık; Radyo; Hoparlör; Bluetooth hoparlör; Bahçe hortumu; Kompresör?; Yüzey temizleyici
+review: Anne — kişi, şaka cevap; Temizlikçi — kişi
+exclude: Kedi — kapsam dışı (editör gözden geçirmesi); Ütü — kapsam dışı (editör gözden geçirmesi)
+
+@ ev-salon
+core: Koltuk+; Kanepe+; Televizyon+; Sehpa+; Halı; Perde; Avize; TV ünitesi; Berjer; Kırlent; Uzaktan kumanda
+typical: Köşe takımı; Puf; Kitaplık; Vitrin; Dresuar; Yemek masası; Sandalye; Zigon sehpa; Abajur; Lambader; Lamba; Tablo; Çerçeve; Fotoğraf; Vazo; Saksı; Saksı çiçeği; Bitki; Biblo; Ayna; Duvar saati;
+  Kilim; Tül; Stor perde; Fon perde; Kalorifer; Klima; Pencere; Priz; Kitap; Dergi; Gazete; Kül tablası; Oyun konsolu; Oyun kolu; Uydu alıcısı; Modem; Ses sistemi; Hoparlör; Battaniye; Şal; Koltuk örtüsü; Minder; Çay bardağı; Tepsi; Kuruyemiş; Çerez;
+  Şömine; Soba; Duvar rafı; Raf; Kanepe yatak; Telefon; Ev telefonu; Projeksiyon cihazı; Piyano; Akvaryum; Yapay çiçek; Kokulu mum; Mum; Şamdan; Oda kokusu; Masa örtüsü; Dantel; Bardak altlığı
+plausible: g:dekor -Kuran -Hat levhası -Diploma -Ajanda -Takvim -Kar küresi -Kuş kafesi -Fanus -Kitap ayracı -Fotoğraf albümü; Kuran; Hat levhası; Diploma; Takvim; Kuş kafesi; Fotoğraf albümü; Kar küresi; Sallanan sandalye; Bar taburesi; Tabure; Sedir minderi?; Seccade; Tespih; Dünya küresi;
+  Bilgisayar; Masaüstü bilgisayar; Dizüstü bilgisayar; Tablet; Pikap; Plak; Radyo; Gitar; Bağlama; Org; Satranç; Tavla; Okey takımı =Okey taşı; Masa oyunu =Kutu oyunu; Yapboz; Oyuncak; Oyuncak kutusu; Peluş oyuncak; Lego; Bebek arabası; Mama sandalyesi;
+  Vantilatör; Elektrikli ısıtıcı; Hava temizleyici; Nem alma cihazı; Robot süpürge; Elektrikli süpürge; Güvenlik kamerası; Duman dedektörü; Elektrik düğmesi; Çay takımı; Fincan takımı; Kahve fincanı; Şekerlik; Lokum; Çikolata; Meyve; Meyve tabağı; Su; Sürahi
+creative: Kedi; Köpek; Muhabbet kuşu; Hamster; Koşu bandı; Kondisyon bisikleti; Yoga matı; Ütü masası; Kurutmalık; Dikiş makinesi; Sandık; Çeyiz; Yılbaşı ağacı; Balon; Bayrak; Ödül kupası; Madalya; Semaver; Şark köşesi; Nargile; Çanta; Dürbün; Teleskop
+remote: Hamak; Salıncak; Akvaryum balığı =Japon balığı; Misafir; Kayınvalide
+review: Oyun parkı — ev tipi bebek oyun parkı ayrı kavram mı?; Büfe — mobilya anlamı ile kiosk anlamı eşsesli
+
+@ ev-camasir
+core: Tişört+; Çorap+; Pantolon+; Gömlek; Havlu; Çarşaf; Nevresim; İç çamaşırı; Pijama; Kot pantolon; Kazak; Yastık kılıfı
+typical: g:giysi -Gelinlik -Damatlık -Abiye -Tesettür giyim -Kostüm; g:tekstil -Halı -Kilim -Seccade -Yorgan -Perde -Stor perde -Fon perde -Kapı paspası -Sedir minderi -Koltuk örtüsü -Minder -Çeyiz -Oya -Dantel -Örtü -Kırlent -Uyku tulumu -Yastık;
+  Spor ayakkabı; Bere; Atkı; Eldiven; Şapka; Kasket; Masa örtüsü; Sofra bezi; Kurulama bezi; Toz bezi; Yer bezi; Paspas; Peştemal; Bebek tulumu; Okul forması; Futbol forması; Spor kıyafeti; Mayo; Bikini; Deniz şortu; Haşema; Polar; Yağmurluk; Rüzgarlık; Şişme mont
+plausible: Yastık; Kırlent; Kırlent kılıfı; Uyku tulumu; Yorgan?; Battaniye; Pike; Tül; Perde; Stor perde?; Koltuk örtüsü; Kapı paspası; Banyo paspası; Seccade; Kilim?; Peluş oyuncak; Okul çantası; Sırt çantası; Bez çanta; Plaj çantası; Spor çantası; Kalem kutusu;
+  Maske; Saç bandı; Ter bandı; Yazma; Şal; Fular; Mont; Kapüşonlu; Hırka; Yelek; Ceket?; Bornoz; Saç havlusu; El havlusu; Plaj havlusu; Alez; Bebek bezi? — kumaş bez; Kedi yatağı; Tasma?; Kedi oyuncağı;
+  Yoga matı; Mutfak önlüğü; Fırın eldiveni; Amerikan servis; Kostüm; Tesettür giyim
+creative: Ayakkabı bağcığı; Tabanlık; Terlik; Ev terliği; Lego — file içinde yıkanabilir; Oyuncak; Bulaşık süngeri; Para — cepte unutulunca; Kağıt mendil — cepte unutulunca; Kalem — cepte unutulunca; Fiş — cepte unutulunca
+remote: Telefon — yanlışlıkla
+exclude: Kürk — kuru temizleme; Deri ceket — yıkanmaz; Halı — makinede yıkanmaz; Damatlık — takım elbise kuru temizlemeye gider; Cep telefonu — elektronik
+review: Kravat — ipek kravat makinede yıkanmaz, polyester yıkanır
+exclude: Abiye — kapsam dışı (editör gözden geçirmesi); Can simidi — kapsam dışı (editör gözden geçirmesi); Gelinlik — kapsam dışı (editör gözden geçirmesi); Kedi — kapsam dışı (editör gözden geçirmesi); Kolluk — kapsam dışı (editör gözden geçirmesi); Kravat — kapsam dışı (editör gözden geçirmesi)
+
+@ ev-balkon
+core: Çamaşır+; Kurutmalık+; Saksı+; Çiçek; Saksı çiçeği; Sandalye; Masa; Balkon takımı =Bahçe mobilyası; Mandal; Çamaşır ipi; Sardunya
+typical: Bitki; Begonvil; Fesleğen; Nane; Maydanoz; Domates fidesi; Biber; Biberiye; Lavanta; Gül; Kaktüs; Sukulent; Menekşe; Karanfil; Yasemin; Ortanca; Toprak; Gübre; Sulama kabı; Bahçe hortumu; Kova; Çöp kovası; Kapı paspası;
+  Şezlong; Hamak; Salıncak; Puf; Minder; Tabure; Sehpa; Katlanır sandalye =Balkon sandalyesi; Masa örtüsü; Çay bardağı; Çaydanlık; Semaver; Termos; Ay çekirdeği; Kül tablası; Sigara; Mangal; Portatif mangal; Tüp;
+  Gölgelik; Güneş şemsiyesi; Stor perde; Sineklik; Korkuluk; Işık zinciri; Led şerit; Kuş kafesi; Muhabbet kuşu; Kanarya; Güvercin; Kedi; Kuş yemliği; Balık yemi;
+  Bisiklet; Scooter; Kaykay; Bebek arabası; Ayakkabılık; Ayakkabı; Terlik; Damacana; Bidon; Su şişesi; Klima ünitesi; Uydu çanağı; Bayrak
+plausible: Kurutulmuş biber; Salça kurutma; Tarhana kurutma; Dut kurusu sergisi; Turşu; Turşu kavanozu; Kavanoz; Çuval; Odun; Kömür; Soba?; Halı; Kilim; Paspas; Çalı süpürgesi; Faraş; Deterjan?;
+  Koli; Karton; Sandık; Hasır sepet; Bahçe makası =Budama makası; Tırmık; Kürek; Fide; Tohum; Ağaç; Asma; Zeytin ağacı; Palmiye; Bonsai; Çam ağacı; Yapay çiçek; Rüzgar çanı =Çan; Rüzgar gülü; Nazar boncuğu; Kar; Güneş; Ay; Yıldız; Manzara;
+  Dürbün; Teleskop; Bisiklet pompası; Koşu bandı; Dambıl; Yoga matı; Kum torbası; Akvaryum; Kedi kumu; Mama kabı; Köpek yatağı; Tasma
+creative: Tavuk =Tavuklar; Tavşan; Kaplumbağa; Jakuzi; Şişme havuz; Çadır; Uyku tulumu; Yılbaşı ağacı; Balon; Çamaşır makinesi; Buzdolabı; Derin dondurucu; Kombi; Şofben; Güneş paneli; Uydu alıcısı
+remote: Martı; Karga; Kumru
+exclude: Komşu; Sevgili — kişi, kapsam dışı
+review: Eski eşya — kavram yok (genel)
+exclude: Arı kovanı — kapsam dışı (editör gözden geçirmesi); Gece lambası — kapsam dışı (editör gözden geçirmesi); Hindi — kapsam dışı (editör gözden geçirmesi)
+
+@ ev-gardirop
+core: Elbise+; Gömlek+; Pantolon+; Kazak; Ceket; Mont; Elbise askısı; Tişört; Kot pantolon; Etek; Çorap; İç çamaşırı
+typical: g:giysi -Okul önlüğü; g:dis-giyim; g:aksesuar -Güneş gözlüğü -Gözlük -Gözlük kılıfı -Gözlük bezi -Şemsiye -Yelpaze -Kartvizitlik; g:ayakkabi -Ayakkabı çekeceği -Ayakkabı bağcığı -Tabanlık -Galoş -Krampon; Battaniye; Yorgan; Nevresim; Çarşaf; Yastık; Pike; Havlu; Bornoz; Yatak örtüsü; Çanta; El çantası; Sırt çantası; Valiz
+plausible: g:taki; g:canta -Kalem kutusu; Okul önlüğü; Gelinlik; Damatlık; Abiye; Bayramlık; Kostüm; Şal; Yazma; Kırlent; Uyku tulumu; Alez; Masa örtüsü; Perde?; Çeyiz; Sandık?; Kutu; Ayakkabı kutusu; Hediye; Güve kovucu; Oda kokusu; Nem alıcı;
+  Ütü masası?; Elektrikli süpürge?; Çelik kasa; Takı kutusu; Para; Kol saati; Parfüm; Kolonya; Saç kurutma makinesi; Kabin valizi; Fotoğraf albümü; Mektup; Evrak; Diploma; Tapu; Pasaport;
+  Oyuncak; Peluş oyuncak; Hediye paketi; Yılbaşı süsü; Bebek tulumu; Bel çantası; Spor çantası; Spor ayakkabı; Krampon; Kar botu; Kayak takımı; Uyku tulumu
+creative: Kedi — gardıroba saklanır; Ayna; Boy aynası; Kirli sepeti; Ütü; Dikiş makinesi; Yün; Örgü şişi; İğne; İplik; Düğme; Dikiş seti; Hatıra eşyası
+review: Gizli kapı — kurgusal; Narnia — kurgu; İskelet — deyim, geçerli sayılmaz
+exclude: Sevgili — kapsam dışı (editör gözden geçirmesi)
+
+@ ev-hasta
+core: Termometre+; İlaç+; Ateş düşürücü; Ağrı kesici; Şurup; Ihlamur; Çorba; Battaniye; Yorgan; Kağıt mendil; Nane limon; Tavuk suyu
+typical: g:saglik -İnsülin -Astım spreyi -Kortizon krem -Mantar kremi -Ishal ilacı -Sağlık sigortası kartı -Haplık; g:tibbi-alet -Steteskop -Şırınga -Serum -Sedye -Tekerlekli sandalye -Koltuk değneği -Yürüteç -Hasta yatağı -Oksijen tüpü -Ultrason -Röntgen cihazı -MR cihazı -EKG cihazı -Defibrilatör -Hasta monitörü -Ventilatör -Ameliyat masası -Ameliyat lambası -Neşter -Cerrahi pens -Cerrahi dikiş -Kol alçısı -Boyun korsesi -Diş hekimi koltuğu -Kuvöz -Diyaliz makinesi -Kan torbası -Test tüpü -Mikroskop -Lateks eldiven -Doktor önlüğü -Cerrahi bone -İlaç arabası -Hasta bilekliği
+  Adaçayı; Papatya çayı; Bitki çayı; Yeşil çay; Limon; Bal; Portakal; Portakal suyu; Mandalina; Kivi; Zencefil; Su; Maden suyu; Soda =Maden suyu; Ayran; Yoğurt; Mercimek çorbası; Tarhana çorbası; Yayla çorbası; Kemik suyu; Pekmez; Sarımsak
+  Termofor; Islak mendil; Kompres; Buz torbası; Yastık; Pijama; Terlik; Çorap; Hırka; Uyku; Televizyon; Kumanda; Telefon; Kitap; Su ısıtıcısı; Çaydanlık; Buhar makinesi; Hava nemlendirici =Buhar makinesi; Tansiyon aleti; Şeker ölçüm cihazı; Pulse oksimetre; Nebülizatör
+plausible: İnsülin; Astım spreyi; Kortizon krem; Mantar kremi; Ishal ilacı; Haplık; Probiyotik; Muz; Elma; Kuşburnu; Ekinezya; Kuşburnu çayı; Ballı süt; Süt; Sütlaç; Puding; Muhallebi; Haşlanmış yumurta; Pirinç; Pilav; Patates; Galeta; Kraker; Bisküvi; Dondurma? — boğaz ağrısında
+  Okaliptüs; Kolonya; Sirke; Sirkeli bez =Kompres; Tuz — tuzlu su gargarası; Gargara; Pastil; Nane şekeri; Burun spreyi; Serum fizyolojik; Burun damlası =Burun spreyi; Göz damlası; Kulak damlası; Elastik bandaj; Atel; Koltuk değneği; Yürüteç; Tekerlekli sandalye; Hasta yatağı; Oksijen tüpü?
+  Tablet; Dizüstü bilgisayar; Kulaklık; Oyun konsolu; Dizi izlemek; Film izlemek; Müzik dinlemek; Peluş oyuncak; Kedi; Elektrikli battaniye; Vantilatör; Klima; Elektrikli ısıtıcı; Uyku maskesi; Kulak tıkacı; Lavabo; Kova — mide bulantısında; Poşet =Bakkal poşeti; Çöp kovası; Kağıt havlu; Maske; Dezenfektan; Kolonya
+creative: Anne+ — ilk akla gelen bakım; Doktor =Doktor?; Eczacı?; Kurye?; Çiçek; Geçmiş olsun çiçeği; Geçmiş olsun kartı; Masaj aleti; Masaj; Soğan — çorabın içine; Patates — alna; Zerdeçal; Tarçın
+remote: Kurşun dökme; Nazar boncuğu; Tespih; Kuran
+review: Doktor — kişi, evde değil (ev ziyareti olabilir); Karanfil — baharat mı çiçek mi, eşsesli
+exclude: Kese — kapsam dışı (editör gözden geçirmesi)
+plausible: Kekik — QC örneklemi: kekik çayı yaygın ev ilacı (creative → plausible)
+
+@ ev-tamir
+core: Çekiç+; Tornavida+; Pense; Vida; Çivi; Matkap; İngiliz anahtarı; Bant =Bant; Silikon; Tutkal; Metre =Şerit metre; Şerit metre; Alyan anahtarı
+typical: g:alet -Tırpan -Orak -Tahra -Bahçe hortumu -Sulama kabı -El arabası -Çapa -Tırmık -Bel -Kürek -Budama makası -Kriko -Çeki halatı -Akü takviye kablosu -Lastik tamir kiti -Kar zinciri -Kompresör -Bisiklet pompası; g:tamir-sarf -İğne -İplik -Dikiş iğnesi -Çengelli iğne -Toplu iğne -Düğme -Fermuar -Yüksük -Mezura -Örgü şişi -Yün -Dikiş seti -Kask -Yedek parça;
+  Makas; Maket bıçağı; Su terazisi; Seyyar merdiven; Koli bandı; İzole bant; Japon yapıştırıcısı; Zımpara; El feneri; Kafa feneri; Kontrol kalemi; İş eldiveni; Koruyucu gözlük; Ampul; Elektrik fişi; Kablo; Uzatma kablosu; Pil
+plausible: Kriko; Kompresör; Bisiklet pompası; Lastik tamir kiti; Çeki halatı; Bahçe hortumu; Kürek; Dikiş seti; İğne; İplik; Toplu iğne; Çengelli iğne; Düğme; Fermuar; Mezura; Kask; Yedek parça; Kullanım kılavuzu; Tamir seti; Havya; Multimetre; Akü; Kablo bağı;
+  Vantuz; Lavabo açıcı; Conta; Teflon bant; WD-40; Makine yağı; Pas sökücü =WD-40; Tiner; Boya; Boya fırçası; Rulo; Astar; Macun; Alçı; Duvar macunu =Macun; Macun spatulası; Mala; Fayans derzi; Mastik; Sıcak silikon tabancası; Silikon tabancası; Kerpeten; Keser; Testere; Balta;
+  Çakı; Buzdolabı magneti — vida toplamak için; Kibrit; Çakmak; Mum; Bıçak; Kaşık?; Ataş — ufak tamirler için; Toka? — kilit açmak için; Lastik; Elbise askısı — tel askıyı açıp kullanmak; Kürdan; Pipet?; Sakız; Telefon — video izlemek için; Tablet
+creative: Ataş — kilit açmak, sıfırlama düğmesi; Diş ipi — dikiş ipliği yerine; Usta; Komşu — aletini ödünç almak için; Baba; Dede; Hırdavatçı =Yapı market; Nalbur; Kalem — işaretlemek için; Kurşun kalem; Cetvel; Gönye cetvel; Pergel; Silgi; Not kağıdı; Oje — vida sabitlemek için; Diş fırçası — temizlemek için; Sabun — sıkışan vida için; Mum — çekmece kızağı için; Sirke — kireç için
+review: YouTube videosu — kavram yok; Sabır — soyut; Dua — soyut, geçerli sayılmaz
+exclude: Ruj — kapsam dışı (editör gözden geçirmesi)
+
+@ ev-cikarken
+core: Anahtar+; Telefon =Cep telefonu; Cep telefonu+; Cüzdan+; Çanta; Kimlik; Para; Şemsiye; Maske; Kulaklık
+typical: Kablosuz kulaklık; Toplu taşıma kartı; Kredi kartı; Bozuk para; Ehliyet; Araba anahtarı; Güneş gözlüğü; Gözlük; Kol saati; Powerbank; Şarj aleti; Şarj kablosu; Su şişesi; Matara; Termos bardak; Peçete; Kağıt mendil; Islak mendil; Dezenfektan; Kolonya; Parfüm; Deodorant;
+  Sırt çantası; El çantası; Bel çantası; Laptop çantası; Dizüstü bilgisayar; Kitap; Defter; Not defteri; Tükenmez kalem; Kalem; Mont; Ceket; Şapka; Bere; Atkı; Eldiven; Ayakkabı; Spor ayakkabı; Çöp poşeti; Sigara; Çakmak; Sakız; Nane şekeri; Ruj; Dudak kremi; El kremi; Güneş kremi; Tarak; Saç tokası =Toka; Saç lastiği
+plausible: Pasaport; Öğrenci kartı; Personel kartı; Yaka kartı =Personel kartı; Kartvizit; Fatura; Fiş; Evrak; Dosya; Zarf; Mektup; Bilet; İlaç; Ağrı kesici; Vitamin; İnsülin; Astım spreyi; Yara bandı; Pastil; Kontakt lens; Lens solüsyonu; Gözlük kılıfı;
+  Akıllı saat; Tablet; Fotoğraf makinesi; USB bellek; Beslenme çantası; Saklama kabı; Meyve; Elma; Muz; Bisküvi; Çikolata; Kuruyemiş; Simit; Poğaça; Sandviç; Kahve; Termos; Pazar filesi =File; Bez çanta; Pazar arabası; Alışveriş poşeti =Bakkal poşeti;
+  Tasma; Bebek arabası; Bebek bezi; Biberon; Emzik; Oyuncak; Top; Bisiklet; Scooter; Kaykay; Kask; Yoga matı; Spor çantası; Havlu; Mayo; Yağmurluk; Kazak; Hırka; Kolye; Küpe; Yüzük; Alyans; Bileklik; Kemer
+creative: Köpek; Nazar boncuğu; Tespih; Anahtarlık; Yedek anahtar; Not kağıdı; Kitap ayracı; Bulmaca; Sudoku; Pusula; Harita; Dürbün; Mızıka; Gitar
+remote: Pil?; Çorap — yedek çorap; Sakız paketi
+exclude: Ev — evden çıkarken ev yanına alınmaz
+review: Uğurlu eşya — kavram yok; Çocuk — kişi; Dua — soyut
+ambiguous: Kart — kredi kartı, toplu taşıma kartı, kimlik kartı
+exclude: Kar küresi — kapsam dışı (editör gözden geçirmesi); Kedi — kapsam dışı (editör gözden geçirmesi); Kedi maması — kapsam dışı (editör gözden geçirmesi); Mama kabı — kapsam dışı (editör gözden geçirmesi)
+plausible: Alışveriş listesi; Kulaklık kutusu
+

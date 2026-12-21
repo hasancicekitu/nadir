@@ -1,0 +1,90 @@
+{
+ "format": "nadir-everyday-scoring/1",
+ "version": "0.2.1",
+ "basis": "everyday-context",
+ "provisional": true,
+ "note": "Bağlamsal ilişki puanı: 0-100, yüksek = bu soruda kolay akla gelen. Editör girdileri (ilişki düzeyi, +/- belirginlik, kavramın tanınırlığı ve özgüllüğü, güven) ile tek ölçülen sinyal (sözcük sıklığı) ayrı tutulur. Oyuncu verisi yoktur; kademeler geçicidir.",
+ "levelBase": {
+  "core": 76,
+  "typical": 58,
+  "plausible": 42,
+  "creative": 29,
+  "remote": 16
+ },
+ "familiarity": {
+  "1": -6,
+  "2": 0,
+  "3": 6
+ },
+ "specificity": {
+  "1": 5,
+  "2": 0,
+  "3": -6
+ },
+ "salienceStep": 7,
+ "lexical": {
+  "weight": 2,
+  "pivotLog10": 3,
+  "spanLog10": 1.5,
+  "note": "log10(sayım) 3.0'da 0; ±1.5 log aralığında ±2 puana doğrusal, dışında sabit. Genel sözcük sıklığı bağlamsal hatırlamanın yerine geçmez: yalnızca aynı düzeydeki cevapları hafifçe ayırır (en fazla ±2 puan). Ölçülmeyen kavram (çok sözcüklü ya da listede yok) 0 alır: kanıt yokluğu nadirlik sayılmaz."
+ },
+ "lowConfidencePull": {
+  "target": 50,
+  "share": 0.5,
+  "note": "Güveni düşük (?) ilişki puanı orta değere (50, T4 içi) yarı yarıya çekilir: belirsizlik uç kademe üretmez."
+ },
+ "thresholds": [
+  80,
+  68,
+  56,
+  47,
+  24
+ ],
+ "rubric": {
+  "core": "Bu bağlamın ilk akla gelen, neredeyse her zaman bulunan örneği.",
+  "typical": "Bu bağlamda sık bulunan ya da kullanılan, çoğu oyuncunun düşünebileceği şey.",
+  "plausible": "Makul olarak bulunur ama tipik değildir; biraz düşününce akla gelir.",
+  "creative": "Geçerli ama beklenmedik: gerçekçi bir senaryoda doğru, az kişi söyler.",
+  "remote": "Geçerli ama uzak çağrışım: gerçek ve savunulabilir, çok az kişinin aklına gelir."
+ },
+ "calibration": {
+  "note": "Kademeler oyuncu payını anlatır (T1 ≥%20, T2 %10-20, T3 %5-10, T4 %2-5, T5 %0.5-2, T6 <%0.5). Bir soruda yalnızca birkaç cevap ilk iki kademeye sığabilir; tipik cevaplar T3-T4, makul cevaplar T4-T5, yaratıcı cevaplar T5, uzak çağrışımlar T6. Hedef: hiçbir kademe tüm cevapların %40ını, hiçbir soruda bir kademe %60ını aşmasın; T6 yalnızca editörün uzak/yaratıcı ve az bilinen dediği ilişkilere.",
+  "distribution": "T1 7.1% T2 2.1% T3 33.2% T4 30.7% T5 25.1% T6 1.9% (v0.2.1, 8387 ilişki; v0.2.0'a göre yalnızca 141 ilişki T4'ten T3'e geçti)",
+  "history": [
+   {
+    "version": "0.1.0",
+    "levelBase": {
+     "core": 80,
+     "typical": 64,
+     "plausible": 47,
+     "creative": 30,
+     "remote": 20
+    },
+    "thresholds": [
+     75,
+     60,
+     45,
+     32,
+     18
+    ],
+    "lowConfidenceTarget": 47,
+    "distribution": "T1 8.5% T2 32.7% T3 40.5% T4 15.1% T5 3.0% T6 0.2%",
+    "why": "İlk derleme (değerlendirmenin ilk çalıştırması bu sürümle yapıldı). Kademe tanımı oyuncu payıdır (T2 = %10-20); 383 cevaplı bir soruda 134 cevabın her birini oyuncuların %10-20si söyleyemez: yaygın kademeler şişkindi."
+   },
+   {
+    "version": "0.2.0",
+    "thresholds": [
+     80,
+     68,
+     58,
+     47,
+     24
+    ],
+    "distribution": "T1 7.1% T2 2.1% T3 31.5% T4 32.4% T5 25.1% T6 1.9% (8387 ilişki, son kalite denetiminden sonra)",
+    "why": "Eşik hatası: T3 eşiği (58) 'typical' düzey tabanıyla (58) tam çakışıyordu. Tanınırlığı ve özgüllüğü orta (fam2, spec2) 575 typical ilişkinin editör puanı tam eşikteydi; T3 (35 puan) ile T4 (55 puan) arasındaki seçimi yalnızca ±2'lik sözcük sıklığının işareti yapıyordu. Ölçülen ama biraz seyrek 81 sözcük T4'e düşerken ölçülemeyen çok sözcüklü cevaplar T3'te kalıyordu. v0.2.1 T3 eşiğini tabanın 2 puan altına (56) indirdi; böylece sözcük sıklığı bu tabanda kademe değiştiremez. Etkisi: 141 ilişki T4'ten T3'e (81 typical, 60 düşük güvenli typical). Başka eşik ve taban değişmedi; dağılım hedeflenmedi."
+   }
+  ],
+  "lexicalNote": "Ara denemede ağırlık 4 iken genel sözcükler (Anne, Aile, Çocuk) bayram sorusunda T2ye çıkıyordu: genel sıklık bağlamsal hatırlamanın yerine geçiyordu. Ağırlık 2ye indirildi, T2 eşiği 68e çekildi.",
+  "edgeNote": "Kalan yakın kenarlar (editör tabanı eşiğe 1 puan uzak): typical+fam3+spec1 = 69 (T2 eşiği 68), plausible+fam3 = 48 (T4 eşiği 47), typical+fam1+spec3 = 46 (T4 eşiği 47). Bunlarda sözcük sıklığı en fazla 1-2 puanla kademeyi değiştirebilir; v0.2.0'da gerçekleşen değişiklik 7 ilişkiydi. Oyuncu verisi gelmeden eşikler bu yüzden yeniden ayarlanmadı."
+ }
+}

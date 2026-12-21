@@ -1,0 +1,368 @@
+# Sosyal hayat: kutlamalar, gelenekler, süsler, hediyeler, oyunlar (Task 6B, editör listesi).
+# Biçim: ../README.md
+
+## dugun | Düğün öğeleri | sosyal/düğün | fam=3 spec=2
+Duvak
+Gelin tacı ~ Taç
+Gelin buketi ~ Gelin çiçeği ~ Buket gelin
+Gelin arabası ~ Süslü araba
+Kırmızı kuşak ~ Bekaret kuşağı ~ Gelin kuşağı
+Nikah masası
+Nikah defteri ~ Evlilik cüzdanı
+Nikah şekeri
+Takı merasimi ~ Takı töreni ~ Takı takma
+Para takma ~ Altın takma
+Kurdele ~ Takı kurdelesi
+İlk dans
+Halay
+Göbek havası ~ Oyun havası
+Davul zurna ~ Davul zurna ekibi
+Horon {fam=2}
+Zeybek {fam=2}
+Çiftetelli {fam=2}
+Dans pisti
+Sahne
+Düğün salonu ~ Salon
+Kır düğünü {fam=2 spec=3}
+Masa süsü ~ Masa çiçeği ~ Masa aranjmanı
+Sandalye giydirme ~ Sandalye kılıfı {fam=1 spec=3}
+Konfeti
+Havai fişek ~ Fişek gösterisi
+Soğuk ateş ~ Volkan {fam=2 spec=3}
+Gelin kapısı ~ Kapı tutma ~ Kapıda bahşiş {fam=2}
+Kına gecesi {fam=2}
+Mevlit {fam=1 spec=3}
+Düğün yemeği ~ Keşkek ~ Düğün pilavı
+Gelin ağlatma ~ Gelin ağlaması {fam=1 spec=3}
+Ayakkabıya isim yazma ~ Gelin ayakkabısı {fam=2 spec=3}
+Damat traşı {fam=2 spec=3}
+Sağdıç kemeri {fam=1 spec=3}
+Silah atma ~ Havaya ateş ~ Maganda {fam=1 spec=3}
+Düğün fotoğrafı ~ Düğün albümü
+Hatıra defteri ~ Anı defteri {fam=2 spec=3}
+Düğün videosu ~ Klip {fam=2 spec=3}
+Ağlayan anne ~ Gözyaşı {fam=1 spec=3}
+Nikah ~ Nikah töreni ~ Evet demek
+Pasta kesme ~ Pasta kesimi
+Gelin damat ~ Mutlu çift {fam=2 spec=3}
+Balon süsleme ~ Balon süsü {fam=2 spec=3}
+
+## sus-parti | Parti süsleri | sosyal/parti | fam=3 spec=2
+Helyum balon {spec=3}
+Folyo balon ~ Rakam balon ~ Harf balon {fam=2 spec=3}
+Parti şapkası ~ Külah şapka
+Kaynana zırlağı ~ Parti düdüğü
+Serpantin ~ Kâğıt şerit
+Banner ~ İyi ki doğdun yazısı ~ Afiş {fam=2}
+Süs ~ Süsleme {spec=1}
+Parti süsü
+Simli süs ~ Sim {fam=2 spec=3}
+Kağıt süs ~ Kağıt fener {fam=1 spec=3}
+Parti tabağı ~ Desenli karton tabak {fam=2 spec=3}
+Parti bardağı ~ Desenli bardak {fam=2 spec=3}
+Pinyata {fam=1 spec=3}
+Maytap ~ Yıldız maytap ~ Fiskiye mum
+Sihirli mum ~ Sönmeyen mum {fam=1 spec=3}
+Rakam mum ~ Yaş mumu {fam=2 spec=3}
+Kutlama müziği ~ İyi ki doğdun şarkısı ~ Doğum günü şarkısı
+Parti oyunu ~ Sandalye kapmaca ~ Yağ satarım bal satarım
+Kostümlü parti ~ Maske parti {fam=2 spec=3}
+Sihirbaz gösterisi ~ Gösteri {fam=2 spec=3}
+Palyaço gösterisi {fam=2 spec=3}
+Top havuzu
+Şişme oyun parkı ~ Şişme kale {fam=2 spec=3}
+Fotoğraf köşesi ~ Photobooth {fam=2 spec=3}
+Polaroid ~ Polaroid fotoğraf {fam=2 spec=3}
+Hediye ~ Hediyeler
+Hediye poşeti ~ Hediye çantası {fam=2 spec=3}
+Doğum günü kartı {spec=3}
+Davetiye
+Dilek tutmak ~ Dilek
+Mum üflemek ~ Mum söndürme
+Pasta yüzü ~ Pastaya yüz batırma {fam=1 spec=3}
+Sürpriz ~ Sürpriz parti
+Konuşma ~ Kutlama konuşması {fam=1 spec=3}
+Şarkı söylemek ~ Şarkı
+Dans ~ Dans etmek
+Fotoğraf çekmek ~ Fotoğraf çekimi
+Kahkaha ~ Gülüşme {fam=2 spec=3}
+Parti ~ Eğlence {spec=1}
+
+## yilbasi | Yılbaşı öğeleri | sosyal/yılbaşı | fam=3 spec=2
+Yılbaşı ağacı ~ Çam ağacı süslü ~ Noel ağacı
+Yılbaşı süsü ~ Ağaç süsü ~ Yılbaşı topu
+Noel Baba ~ Noel baba ~ Santa
+Kar tanesi süsü ~ Kar tanesi
+Geri sayım ~ Geri sayma
+Saat 12 ~ Gece yarısı ~ Saat on iki
+Milli Piyango ~ Piyango ~ Piyango bileti
+Kırmızı iç çamaşırı ~ Kırmızı külot
+Nar kırma ~ Kapıda nar kırmak
+Kuruyemiş tabağı {fam=2 spec=3}
+Şampanya patlatmak {fam=2 spec=3}
+Kadeh kaldırmak ~ Şerefe ~ Kadeh tokuşturmak
+Yeni yıl kararı ~ Yeni yıl hedefi ~ Hedef listesi
+Yılbaşı programı ~ Yılbaşı özel programı
+Yılbaşı filmi ~ Evde Tek Başına {fam=2 spec=3}
+Yılbaşı partisi ~ Yılbaşı kutlaması
+Yeni yıl mesajı ~ Yeni yılın kutlu olsun mesajı ~ Kutlama mesajı
+Yılbaşı hediyesi ~ Yeni yıl hediyesi
+Yılbaşı kartı ~ Yeni yıl kartı {fam=2 spec=3}
+Taksim ~ Taksim meydanı {fam=2 spec=3}
+Takvim değişmesi ~ Yeni takvim {fam=1 spec=3}
+Trafik ~ Yılbaşı trafiği {fam=1 spec=3}
+Kırmızı ~ Kırmızı renk {fam=2 spec=1}
+Simli kıyafet ~ Pullu elbise {fam=1 spec=3}
+Geyik ~ Ren geyiği
+Kardan adam
+Çorap süsü ~ Noel çorabı {fam=1 spec=3}
+Kurabiye adam ~ Zencefilli kurabiye {fam=2 spec=3}
+Yılbaşı menüsü ~ Yılbaşı sofrası
+İkramiye ~ Büyük ikramiye
+Dilek listesi ~ Dilek kutusu {fam=1 spec=3}
+Kurşun dökme {fam=1 spec=3}
+
+## bayram | Bayram öğeleri | sosyal/bayram | fam=3 spec=2
+Bayram namazı
+Kurban ~ Kurban kesmek ~ Kurbanlık
+Kurban eti ~ Et dağıtma ~ Et dağıtımı
+Bayramlaşma ~ Bayram ziyareti ~ Ziyaret
+El öpmek ~ El öpme
+Harçlık ~ Bayram harçlığı
+Mendil harçlık ~ Mendile para {fam=1 spec=3}
+Lokum ikramı {fam=2 spec=3}
+Kolonya ikramı ~ Kolonya dökmek
+Bayram sofrası ~ Bayram kahvaltısı
+Mezarlık ziyareti ~ Kabir ziyareti
+Arife ~ Arife günü
+Bayram tatili ~ Dokuz günlük tatil ~ Tatil
+Memleket ~ Memlekete gitmek ~ Köye gitmek
+Otogar kalabalığı ~ Otogar ~ Bayram trafiği
+Bayram tebriği ~ Bayram mesajı ~ Bayramınız mübarek olsun
+Küslerin barışması ~ Barışma {fam=2}
+Fitre ~ Zekat ~ Sadaka {fam=2}
+Bayram sabahı {fam=2 spec=3}
+Bayram yeri ~ Lunapark ~ Bayram eğlencesi {fam=2}
+Tekbir ~ Bayram tekbiri
+Kurban derisi {fam=1 spec=3}
+Kurban kasabı {fam=2 spec=3}
+Kurban pazarı {fam=2 spec=3}
+Kına kurban ~ Kurbanlığa kına {fam=1 spec=3}
+Misafir ağırlama
+Akraba ziyareti {fam=2 spec=3}
+Yeni kıyafet ~ Yeni ayakkabı ~ Bayramlık giymek
+Çocukların kapı çalması ~ Şeker toplamak ~ Kapı kapı dolaşmak
+Bayram namazı sonrası kahvaltı {fam=1 spec=3}
+Toplu taşıma ücretsiz ~ Ücretsiz ulaşım {fam=1 spec=3}
+Bayram programı ~ Bayram filmi {fam=1 spec=3}
+
+## iftar-sahur | İftar ve Ramazan öğeleri | sosyal/ramazan | fam=3 spec=2
+İftar topu ~ Top atışı {fam=2}
+Ezan ~ Akşam ezanı
+Ramazan davulcusu ~ Sahur davulcusu
+Sahur
+Mahya {fam=2}
+İftar çadırı ~ Ramazan çadırı {fam=2 spec=3}
+Teravih ~ Teravih namazı
+Oruç ~ Oruç tutmak
+İmsakiye ~ İftar saati
+Zeytin tabağı {fam=2 spec=3}
+İftariyelik ~ İftarlık
+Ramazan sofrası ~ İftar sofrası
+
+## hediye | Hediyelik eşya ve deneyim | sosyal/hediye | fam=3 spec=2
+Hediye çeki ~ Hediye kartı ~ Alışveriş çeki
+Konser bileti
+Sinema bileti {fam=2 spec=3}
+Tiyatro bileti {fam=2 spec=3}
+Kitap seti {fam=2 spec=3}
+Kişiye özel hediye ~ İsimli hediye ~ Kişiye özel kupa
+Fotoğraf baskılı yastık ~ Baskılı yastık {fam=1 spec=3}
+Kolaj ~ Fotoğraf kolajı {fam=1 spec=3}
+El yapımı hediye ~ Kendi yaptığın hediye
+Örgü atkı ~ El örgüsü atkı {fam=2 spec=3}
+Spa günü ~ Masaj
+Kurs hediyesi ~ Kurs ~ Atölye {fam=1 spec=3}
+Deneyim hediyesi ~ Yamaç paraşütü ~ Balon turu {fam=1 spec=3}
+Yemek daveti ~ Yemeğe götürmek ~ Akşam yemeği ısmarlamak
+Tatil hediyesi ~ Hafta sonu kaçamağı {fam=1 spec=3}
+Abonelik ~ Dijital abonelik ~ Netflix aboneliği {fam=2}
+Video oyunu ~ Bilgisayar oyunu
+Kutu oyunu ~ Masa oyunu
+Sukulent seti ~ Teraryum {fam=1 spec=3}
+Kahve çekirdeği ~ Çekirdek kahve {fam=2 spec=3}
+Çay seti ~ Çay hediye seti {fam=2 spec=3}
+Şarap şişesi ~ Bir şişe şarap
+Parfüm seti {fam=2 spec=3}
+Kişisel bakım seti {fam=2 spec=3}
+Mum seti {fam=1 spec=3}
+Defter seti {fam=1 spec=3}
+Kalem seti ~ Kaliteli kalem {fam=2 spec=3}
+Dev peluş ayı {fam=2 spec=3}
+Kristal hediye ~ Kristal biblo {fam=1 spec=3}
+Sanat eseri ~ Resim tablo ~ Orijinal tablo {fam=1 spec=3}
+Plak ~ Vinil {fam=2}
+Hediye sepeti ~ Gurme sepet {fam=2 spec=3}
+Evcil hayvan hediye ~ Kedi yavrusu ~ Köpek yavrusu {fam=1 spec=3}
+Sarılma ~ Sarılmak {fam=1 spec=3}
+El yazısı mektup {fam=2 spec=3}
+Şiir ~ Şiir yazmak {fam=1 spec=3}
+Şarkı hediye ~ Şarkı yazmak {fam=1 spec=3}
+Geçmiş olsun kartı {fam=1 spec=3}
+Zaman ~ Vakit ~ Birlikte vakit geçirmek {fam=1 spec=3}
+Zarfta para ~ Zarf içinde para
+El yapımı resim ~ Kendi yaptığın resim ~ Kendi çizdiğin resim {fam=1 spec=3}
+
+Sevgililer günü {fam=2}
+
+## misafir | Misafirlik götürmelikleri | sosyal/misafirlik | fam=3 spec=2
+Tatlı kutusu ~ Bir kutu tatlı
+Baklava kutusu ~ Bir kutu baklava
+Pasta götürmek ~ Pasta kutusu {fam=2 spec=3}
+Kuru pasta kutusu ~ Bir kutu kuru pasta {fam=2 spec=3}
+Meyve tabağı götürmek ~ Meyve sepeti
+Ev yapımı tatlı ~ Ev yapımı börek ~ Elinden bir şey
+Çay paketi {fam=2 spec=3}
+Türk kahvesi paketi {fam=2 spec=3}
+Çocuğa oyuncak ~ Çocuklara hediye {fam=2 spec=3}
+Dondurma kutusu {fam=2 spec=3}
+Su böreği tepsisi ~ Börek tepsisi {fam=2 spec=3}
+Güler yüz ~ İyi niyet {fam=1 spec=3}
+Haber ~ Dedikodu ~ Güzel haber {fam=1 spec=3}
+
+## sosyal-oyun | Masa, kart ve parti oyunları | sosyal/oyun | fam=3 spec=2
+Okey
+Tavla
+Satranç
+Dama
+Batak
+Pişti
+Prezident ~ Presidente ~ Kral sopa {fam=2}
+King {fam=2}
+Poker
+Blöf ~ Yalan oyunu ~ Bluff {fam=2}
+Uno
+Kızma birader
+Monopoly ~ Emlak oyunu ~ Monopol
+Tabu
+Tombala
+Scrabble ~ Kelime oyunu ~ Scrabble oyunu
+Pictionary ~ Resim tahmini {fam=1 spec=3}
+Jenga ~ Yıkılan kule {fam=2}
+Risk ~ Risk oyunu {fam=2}
+Catan ~ Settlers of Catan ~ Katan {fam=1 spec=3}
+Dixit {fam=1 spec=3}
+Codenames ~ Kod adları {fam=1 spec=3}
+Vampir köylü
+Mafya ~ Mafya oyunu
+Doğruluk mu cesaretlik mi ~ Doğruluk cesaret
+Pantomim ~ Sessiz sinema ~ Sessiz film oyunu
+İsim şehir ~ Kategori oyunu ~ İsim şehir hayvan bitki
+Adam asmaca
+Sos oyunu
+Amiral battı ~ Amiral battı oyunu
+Yirmi soru ~ 20 soru {fam=2}
+Ben kimim ~ Alnına kağıt yapıştırma {fam=2}
+Kim milyoner olmak ister oyunu {fam=1 spec=3}
+Bil bakalım ~ Tahmin oyunu {fam=2 spec=3}
+Sorular ~ Trivia ~ Bilgi yarışması
+Bingo {fam=2}
+Bezik {fam=1 spec=3}
+Altmış altı ~ 66 {fam=1 spec=3}
+Kağıt oyunu ~ İskambil ~ Kart oyunu
+Blackjack ~ Yirmi bir {fam=2}
+Solitaire ~ Tek başına kart {fam=1 spec=3}
+Papaz kaçtı
+Eşli batak {fam=2 spec=3}
+Kemer kemer ~ Dört taş ~ Bağlamaca {fam=1 spec=3}
+Mangala ~ Mancala ~ Köçürme {fam=1 spec=3}
+Go oyunu ~ Go {fam=1 spec=3}
+Mahjong {fam=1 spec=3}
+Labirent oyunu {fam=1 spec=3}
+Kelime avı ~ Bulmaca
+Sudoku {fam=2}
+Karaoke
+Dart
+Bilardo
+Langırt ~ Masa futbolu
+Masa tenisi ~ Pinpon
+Şişe çevirmece ~ Şişe çevirme
+Mendil kapmaca {fam=2}
+Kart kulesi {fam=1 spec=3}
+Yalan dünya ~ Yalan söyle bil {fam=1 spec=3}
+Sihirbazlık oyunu ~ Kart numarası {fam=1 spec=3}
+Escape room ~ Kaçış oyunu ~ Kutu kaçış oyunu {fam=1 spec=3}
+Cluedo ~ Kim öldürdü {fam=1 spec=3}
+Twister {fam=2}
+Hızlı parmaklar ~ Speed ~ Hız oyunu {fam=1 spec=3}
+Tavla zarı ~ Zar
+Hulahop ~ Hula hoop {fam=2}
+Beyzbol sopası {fam=2 spec=3}
+Istaka ~ Bilardo ıstakası {fam=2 spec=3}
+Yemek çubuğu ~ Çin çubuğu {fam=2 spec=3}
+Yüzbir okey ~ 101 okey {fam=3 spec=2}
+Pis yedili ~ Pis 7li {fam=2 spec=2}
+Konken {fam=1 spec=3}
+Briç ~ Bridge {fam=1 spec=3}
+Rummikub {fam=1 spec=3}
+Carcassonne {fam=1 spec=3}
+Ticket to Ride {fam=1 spec=3}
+Azul {fam=1 spec=3}
+Splendor {fam=1 spec=3}
+Exploding Kittens ~ Patlayan Kediler {fam=1 spec=3}
+Dobble {fam=1 spec=3}
+Ligretto {fam=1 spec=3}
+Halli Galli {fam=1 spec=3}
+Mastermind ~ Renk tahmin oyunu {fam=1 spec=3}
+Othello ~ Reversi {fam=1 spec=3}
+Trivial Pursuit {fam=1 spec=3}
+Activity ~ Activity oyunu {fam=2 spec=3}
+Çin daması ~ Halma {fam=1 spec=3}
+Kim kimdir ~ Bil bakalım kim {fam=1 spec=3}
+Kulaktan kulağa ~ Telefon oyunu ~ Fısıltı oyunu {fam=2 spec=2}
+Bom oyunu ~ Bom {fam=2 spec=3}
+Ben daha önce hiç ~ Hiç yapmadım oyunu {fam=2 spec=3}
+Kelime zinciri ~ Son harf oyunu ~ Kelime türetme {fam=2 spec=3}
+Taş kağıt makas {fam=3 spec=2}
+Yazı tura {fam=2 spec=3}
+Okey taşı ~ Okey takımı
+İskambil destesi ~ Deste ~ Oyun kağıdı
+
+## etkinlik | Evde vakit geçirme | sosyal/etkinlik | fam=3 spec=2
+Dizi izlemek ~ Dizi
+Film izlemek ~ Film
+Müzik dinlemek ~ Müzik
+Sohbet ~ Muhabbet ~ Sohbet etmek
+Yemek yapmak ~ Yemek pişirmek {fam=2}
+Masal anlatmak ~ Hikaye anlatmak {fam=2 spec=3}
+Gölge oyunu ~ El gölgesi oyunu {fam=2 spec=3}
+
+## sahil-piknik | Sahil ve piknik etkinlikleri | sosyal/dışarı | fam=3 spec=2
+Yüzmek ~ Yüzme
+Güneşlenmek ~ Güneşlenme ~ Bronzlaşma
+Kumdan kale
+Plaj voleybolu
+Plaj futbolu {fam=1 spec=3}
+Plaj raketi ~ Tokat raketi
+Dalış ~ Şnorkelle dalış {fam=2}
+Kitap okumak ~ Kitap okuma {fam=2 spec=3}
+Uyku ~ Kestirme {fam=2 spec=3}
+Balık tutmak ~ Balık tutma
+Top oynamak ~ Futbol oynamak
+Saklambaç
+Yakan top
+İp atlama ~ İp atlamak
+Körebe {fam=2}
+Uçurtma uçurmak
+Mangal yakmak ~ Mangal keyfi
+Çay demlemek ~ Semaverde çay ~ Kömürde çay
+Gitar çalmak {fam=2 spec=3}
+Kıvırcık salata {fam=1 spec=3}
+Karpuz kesmek {fam=2 spec=3}
+Çöp toplamak {fam=1 spec=3}
+Eşek arısı ~ Yaban arısı
+Sıcak ~ Güneş çarpması {fam=1 spec=3}
+Gölge yer ~ Ağaç gölgesi
+Piknik yeri ~ Mesire alanı
+Kalabalık aile ~ Akrabalar piknik {fam=1 spec=3}
+Kapalı yerde piknik {fam=1 spec=3}

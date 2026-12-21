@@ -20,7 +20,8 @@ const prod = await loadBank();
 const stage = existsSync(STAGING) ? await loadBank(STAGING) : null;
 const skip = !(stage?.manifest.newQuestions) && 'no staging bank with new questions';
 const P = new Map(prod.questions.map((q) => [q.id, q]));
-const NEW = stage ? stage.questions.filter((q) => !P.has(q.id)) : [];
+// Task 6A questions only: the Task 6B everyday batch has its own suite (tests/everyday.test.mjs)
+const NEW = stage ? stage.questions.filter((q) => !P.has(q.id) && q.meta?.batch !== 'everyday-v1') : [];
 const metaFile = (f) => JSON.parse(readFileSync(new URL(`../staging/meta/${f}`, import.meta.url), 'utf8'));
 
 // ------------------------------------------------------------------ pure rules

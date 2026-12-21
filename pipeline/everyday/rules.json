@@ -1,0 +1,307 @@
+{
+ "format": "nadir-everyday-rules/1",
+ "note": "Görev 6B son kalite denetimi: sorunun sözünü ve kapsam notunu bütün sorulara aynı biçimde uygulayan yeniden kullanılabilir kurallar. Etiketler kavrama (ad ya da sözlük grubu) bağlanır; soru kuralı, sorunun sözünün dışarıda bıraktığı etiketleri dışlar. Dışlanan ilişki karar kaydında düzeyi ve kademesiyle kalır. İnceleme kuralları kuyruktaki açık durumları çözer, kalanlara risk sınıfı verir.",
+ "tags": {
+  "ses-koku": {
+   "note": "Görülmez: ses, sessizlik, koku, müzik.",
+   "concepts": [
+    "Kahkaha",
+    "Ölüm sessizliği",
+    "Hastane kokusu",
+    "Kutlama müziği"
+   ]
+  },
+  "sure-an": {
+   "note": "Bir süre ya da an: ne görülür ne de bir nesnedir.",
+   "concepts": [
+    "Zaman",
+    "Uzatma dakikaları",
+    "Bayram sabahı"
+   ]
+  },
+  "jest-etkinlik": {
+   "note": "Bir davranış ya da etkinlik: nesne değildir.",
+   "concepts": [
+    "Sarılma",
+    "Güler yüz",
+    "Müzik dinlemek"
+   ]
+  },
+  "canli": {
+   "note": "Hayvan ya da kişi: eşya değildir.",
+   "groups": [
+    "hayvan-ciftlik",
+    "kisi"
+   ]
+  },
+  "mulk-demirbas": {
+   "note": "Normalde mülke aittir: taşınırken götürülmez, unutulmuş da sayılmaz.",
+   "concepts": [
+    "Elektrik sayacı",
+    "Su sayacı",
+    "Doğalgaz sayacı",
+    "Musluk",
+    "Duş",
+    "Klozet kapağı",
+    "Kapı kolu",
+    "Kilit",
+    "Kapı zili",
+    "Kombi",
+    "Çit",
+    "Ağaç",
+    "Priz"
+   ]
+  },
+  "sebekeye-sabit": {
+   "note": "Prize takılmaz: elektrik şebekesine sabit bağlı ya da raylı sistemle çalışır.",
+   "concepts": [
+    "Tramvay",
+    "Metro",
+    "Teleferik",
+    "Füniküler",
+    "Dönme dolap",
+    "Çarpışan araba",
+    "Lunapark treni",
+    "Yürüyen merdiven",
+    "Asansör",
+    "Yürüyen bant",
+    "Kayan kapı",
+    "Turnike",
+    "MR cihazı"
+   ]
+  },
+  "pilin-kendisi": {
+   "note": "Pilin ya da akünün kendisi: pille çalışmaz.",
+   "concepts": [
+    "Akü"
+   ]
+  }
+ },
+ "questionRules": [
+  {
+   "id": "gorulebilir",
+   "when": {
+    "promptMatches": "görebileceğin|görülen"
+   },
+   "excludeTags": [
+    "ses-koku",
+    "sure-an"
+   ],
+   "reason": "Soru 'görebileceğin / görülen' diyor: görülmeyen şey (ses, koku, süre) sayılmaz."
+  },
+  {
+   "id": "nesne-istenir",
+   "when": {
+    "ids": [
+     "ev-buzdolabi",
+     "ev-yatak-odasi",
+     "ev-raf",
+     "ev-banyo",
+     "ev-tasinma",
+     "ev-cekmece",
+     "ev-temizlik",
+     "ev-salon",
+     "ev-camasir",
+     "ev-balkon",
+     "ev-gardirop",
+     "ev-tamir",
+     "ev-cikarken",
+     "mekan-torpido",
+     "mekan-otel",
+     "mekan-ogrenci-canta",
+     "mekan-ofis",
+     "mekan-pazar",
+     "mekan-spor-salonu",
+     "nesne-kirmizi",
+     "nesne-yuvarlak",
+     "nesne-tekerlekli",
+     "nesne-pilli",
+     "nesne-fisli",
+     "nesne-cam",
+     "nesne-ahsap",
+     "nesne-kagit",
+     "nesne-keskin",
+     "nesne-yumusak",
+     "sosyal-sahil",
+     "sosyal-odunc",
+     "sosyal-misafir",
+     "sosyal-hediye"
+    ]
+   },
+   "excludeTags": [
+    "ses-koku",
+    "sure-an",
+    "jest-etkinlik"
+   ],
+   "reason": "Soru bir nesne (hediyede eşya, yiyecek ya da deneyim) istiyor: ses, süre ya da jest sayılmaz."
+  },
+  {
+   "id": "esya-istenir",
+   "when": {
+    "promptMatches": "bir eşya söyle"
+   },
+   "excludeTags": [
+    "canli"
+   ],
+   "reason": "Soru bir eşya istiyor: hayvan ya da kişi sayılmaz."
+  },
+  {
+   "id": "tasinma-mulk",
+   "when": {
+    "ids": [
+     "ev-tasinma"
+    ]
+   },
+   "excludeTags": [
+    "mulk-demirbas"
+   ],
+   "reason": "Normalde mülke ait olan şey taşınırken götürülmez; unutulmuş sayılmaz (sahip kararı, Elektrik sayacı örneği)."
+  },
+  {
+   "id": "fisli-priz",
+   "when": {
+    "ids": [
+     "nesne-fisli"
+    ]
+   },
+   "excludeTags": [
+    "sebekeye-sabit"
+   ],
+   "reason": "Soru 'prize takılarak' diyor: şebekeye sabit bağlı ya da raylı sistemler sayılmaz."
+  },
+  {
+   "id": "pilli-pil",
+   "when": {
+    "ids": [
+     "nesne-pilli"
+    ]
+   },
+   "excludeTags": [
+    "pilin-kendisi"
+   ],
+   "reason": "Soru 'pille çalışan' diyor: pilin kendisi sayılmaz."
+  }
+ ],
+ "reviewRules": [
+  {
+   "id": "marka",
+   "match": "marka",
+   "resolution": "reject",
+   "risk": "marka"
+  },
+  {
+   "id": "saka-kurgu",
+   "match": "şaka|kurgu|kelime oyunu",
+   "resolution": "reject",
+   "risk": "şaka / kurgu"
+  },
+  {
+   "id": "istenmeyen",
+   "match": "istenmez|hassas|tehlike",
+   "resolution": "reject",
+   "risk": "istenmeyen / hassas"
+  },
+  {
+   "id": "istenmeyen-aday",
+   "names": [
+    "Saat bombası",
+    "Elektrikli sandalye",
+    "Elektrikli balık"
+   ],
+   "resolution": "reject",
+   "risk": "istenmeyen / hassas"
+  },
+  {
+   "id": "soyut-mecaz",
+   "match": "soyut|görülmez|duyulur|mecaz|deyim|fiziksel değil|rakam|sayılmaz|^çark$",
+   "resolution": "reject",
+   "risk": "soyut / mecaz"
+  },
+  {
+   "id": "soyut-aday",
+   "names": [
+    "Sabır",
+    "Açlık",
+    "Dua",
+    "Hiçlik",
+    "Döngü",
+    "Kader",
+    "Kader çarkı",
+    "Merhamet",
+    "Yalnızlık",
+    "Ses",
+    "Ses tonu",
+    "Rüzgar",
+    "Soğuk",
+    "Gülümseme",
+    "Yumuşama",
+    "Sıfır nokta",
+    "O harfi",
+    "Nokta",
+    "Bürokrasi",
+    "Kağıttan kaplan",
+    "Kartal gözü",
+    "Dönemeç",
+    "Kırmızı alarm",
+    "Dil",
+    "Söz",
+    "Akıl",
+    "Bakış",
+    "Viraj",
+    "Işık",
+    "Utanmak"
+   ],
+   "resolution": "reject",
+   "risk": "soyut / mecaz"
+  },
+  {
+   "id": "odunc-esya-degil",
+   "questions": [
+    "sosyal-odunc"
+   ],
+   "names": [
+    "Omuz",
+    "Ev",
+    "Oda"
+   ],
+   "resolution": "reject",
+   "risk": "kapsam dışı"
+  },
+  {
+   "id": "baglam-disi",
+   "match": "(^|\\s)(değil|olmaz)(\\s|,|$)|\\S+da değil|\\S+de değil",
+   "resolution": "reject",
+   "risk": "kapsam dışı"
+  },
+  {
+   "id": "kisi",
+   "match": "kişi",
+   "resolution": "reject",
+   "risk": "kapsam dışı"
+  },
+  {
+   "id": "kimlik",
+   "match": "eşsesli|aynı mı|ayrı kavram|bağlı mı|kavramına bağlı",
+   "resolution": "keep",
+   "risk": "kimlik / eşseslilik"
+  },
+  {
+   "id": "kapsam-sorusu",
+   "match": "\\?|gerçekçi|uygun mu|kabul edilsin",
+   "resolution": "keep",
+   "risk": "kapsam sorusu"
+  },
+  {
+   "id": "aday",
+   "match": "^aday \\(",
+   "resolution": "keep",
+   "risk": "sözlükte olmayan aday"
+  },
+  {
+   "id": "kavram-eksik",
+   "match": "kavram yok",
+   "resolution": "keep",
+   "risk": "kavram eksik"
+  }
+ ]
+}

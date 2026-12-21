@@ -1,0 +1,170 @@
+{
+ "format": "nadir-everyday-editorial/1",
+ "note": "Açık editör kararları (yalnızca staging). 'keep': ilişki bankada kalır ve kararı kayıtta görünür; 'exclude': ilişki bankadan çıkar, düzeyi ve kademesi karar kaydında kalır. evalRulings: dondurulmuş değerlendirme setindeki bir girdinin beklentisi üzerine sahip kararı; set ve ilk çalıştırma değişmez, karar sonuçların yanında gösterilir.",
+ "decisions": [
+  {
+   "questionId": "ev-balkon",
+   "text": "Buzdolabı",
+   "decision": "keep",
+   "reason": "Türkiye'de ikinci buzdolabı ya da derin dondurucu balkonda yaygın.",
+   "by": "proje sahibi",
+   "date": "2026-12-20",
+   "source": "Görev 6B onayı"
+  },
+  {
+   "questionId": "nesne-yuvarlak",
+   "text": "Masa",
+   "decision": "keep",
+   "reason": "Yuvarlak masa çok yaygın bir masa türü.",
+   "by": "proje sahibi",
+   "date": "2026-12-20",
+   "source": "Görev 6B onayı"
+  },
+  {
+   "questionId": "nesne-ahsap",
+   "text": "Cetvel",
+   "decision": "keep",
+   "reason": "Tahta cetvel yaygın.",
+   "by": "proje sahibi",
+   "date": "2026-12-20",
+   "source": "Görev 6B onayı"
+  },
+  {
+   "questionId": "sosyal-odunc",
+   "text": "İç çamaşırı",
+   "decision": "exclude",
+   "reason": "Arkadaştan makul olarak ödünç istenmez.",
+   "by": "editör (son kalite denetimi)",
+   "date": "2026-12-20",
+   "source": "QC örneklemi (pipeline/everyday/qc/sample-2026-12-20.json)"
+  },
+  {
+   "questionId": "nesne-cam",
+   "text": "Kum",
+   "decision": "exclude",
+   "reason": "Camın hammaddesi; camdan yapılmış değil.",
+   "by": "editör (son kalite denetimi)",
+   "date": "2026-12-20",
+   "source": "QC örneklemi (pipeline/everyday/qc/sample-2026-12-20.json)"
+  },
+  {
+   "questionId": "mekan-torpido",
+   "text": "Kurdele",
+   "decision": "exclude",
+   "reason": "Torpidoda tutulması gerçekçi değil.",
+   "by": "editör (son kalite denetimi)",
+   "date": "2026-12-20",
+   "source": "QC örneklemi (pipeline/everyday/qc/sample-2026-12-20.json)"
+  },
+  {
+   "questionId": "mekan-koy",
+   "text": "Tank",
+   "decision": "exclude",
+   "reason": "Köyde görülmesi gerçekçi değil.",
+   "by": "editör (son kalite denetimi)",
+   "date": "2026-12-20",
+   "source": "Hadal cevaplarının tam okuması"
+  },
+  {
+   "questionId": "sosyal-mac",
+   "text": "Kırmızı halı",
+   "decision": "exclude",
+   "reason": "Futbol maçında görülmez.",
+   "by": "editör (son kalite denetimi)",
+   "date": "2026-12-20",
+   "source": "Hadal cevaplarının tam okuması"
+  },
+  {
+   "questionId": "sosyal-iftar",
+   "text": "Sahur",
+   "decision": "exclude",
+   "reason": "İftar sofrasında bulunmaz; ayrı bir öğün.",
+   "by": "editör (son kalite denetimi)",
+   "date": "2026-12-20",
+   "source": "Hadal cevaplarının tam okuması"
+  },
+  {
+   "questionId": "sosyal-bayram",
+   "text": "Yağmur",
+   "decision": "exclude",
+   "reason": "Bayramla ilgisi yok.",
+   "by": "editör (son kalite denetimi)",
+   "date": "2026-12-20",
+   "source": "Hadal cevaplarının tam okuması"
+  },
+  {
+   "questionId": "sosyal-odunc",
+   "text": "Diş fırçası",
+   "decision": "exclude",
+   "reason": "Arkadaştan makul olarak ödünç istenmez.",
+   "by": "editör (son kalite denetimi)",
+   "date": "2026-12-20",
+   "source": "Hadal cevaplarının tam okuması"
+  },
+  {
+   "questionId": "sosyal-odunc",
+   "text": "Tıraş bıçağı",
+   "decision": "exclude",
+   "reason": "Arkadaştan makul olarak ödünç istenmez.",
+   "by": "editör (son kalite denetimi)",
+   "date": "2026-12-20",
+   "source": "Hadal cevaplarının tam okuması"
+  },
+  {
+   "questionId": "ev-elektrik",
+   "text": "Yıldız",
+   "decision": "exclude",
+   "reason": "Elektrik kesintisinde kullanılan bir şey değil.",
+   "by": "editör (son kalite denetimi)",
+   "date": "2026-12-20",
+   "source": "Hadal cevaplarının tam okuması"
+  },
+  {
+   "questionId": "ev-elektrik",
+   "text": "Ateş böceği",
+   "decision": "exclude",
+   "reason": "Elektrik kesintisinde kullanılan bir şey değil.",
+   "by": "editör (son kalite denetimi)",
+   "date": "2026-12-20",
+   "source": "Hadal cevaplarının tam okuması"
+  },
+  {
+   "questionId": "mekan-spor-salonu",
+   "text": "Selfie",
+   "decision": "exclude",
+   "reason": "Spor salonunda bulunan bir eşya değil (etkinlik).",
+   "by": "editör (son kalite denetimi)",
+   "date": "2026-12-20",
+   "source": "Hadal cevaplarının tam okuması"
+  }
+ ],
+ "evalRulings": [
+  {
+   "questionId": "ev-balkon",
+   "input": "Buzdolabı",
+   "kind": "invalid",
+   "ruling": "valid",
+   "by": "proje sahibi",
+   "date": "2026-12-20",
+   "reason": "Değerlendirme seti geçersiz saymıştı; sahip geçerli kabul etti."
+  },
+  {
+   "questionId": "nesne-yuvarlak",
+   "input": "Masa",
+   "kind": "invalid",
+   "ruling": "valid",
+   "by": "proje sahibi",
+   "date": "2026-12-20",
+   "reason": "Değerlendirme seti geçersiz saymıştı; sahip geçerli kabul etti."
+  },
+  {
+   "questionId": "nesne-ahsap",
+   "input": "Cetvel",
+   "kind": "invalid",
+   "ruling": "valid",
+   "by": "proje sahibi",
+   "date": "2026-12-20",
+   "reason": "Değerlendirme seti geçersiz saymıştı; sahip geçerli kabul etti."
+  }
+ ]
+}

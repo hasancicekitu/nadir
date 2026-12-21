@@ -1,0 +1,104 @@
+# Görev 6B son kalite denetimi: inceleme kuyruğundan onaylanan, sözlükte henüz olmayan adaylar.
+# Her biri bir soruda düşük güvenli aday (`Ad?`) ya da "kavram yok" notuyla bekliyordu; somut ve
+# kapsam notuna açıkça uyanlar eklendi. Eşsesli adlar (Daire, Kalkan, Yay) bilerek eklenmedi.
+
+## kuyruk-renk-bicim | Renk ve biçim örnekleri | nesne/özellik | fam=2 spec=2
+Vişne suyu {fam=3}
+Kızılcık şerbeti
+Fren lambası ~ Stop lambası
+Kalp şekilli balon {spec=3}
+Horoz ibiği ~ İbik
+Yüzük kutusu {spec=3}
+Halka
+Çember
+Dolunay
+Kavanoz kapağı
+Gong {fam=1}
+Hedef tahtası
+Kamera lensi ~ Objektif
+Sabun köpüğü
+Kaplumbağa kabuğu {spec=3}
+İglo
+Boncuk
+Cimnastik topu ~ Jimnastik topu
+
+## kuyruk-arac-cihaz | Araç ve cihaz örnekleri | nesne/özellik | fam=2 spec=2
+Longboard {fam=1}
+Rulet
+Çömlekçi çarkı {spec=3}
+Uzay aracı
+Uydu
+Kumandalı tekne
+Pamuk şeker makinesi {spec=3}
+Elektrikli çit {fam=1}
+
+## kuyruk-malzeme | Cam, ahşap ve kâğıt örnekleri | nesne/özellik | fam=2 spec=2
+Cam kapı
+Saat camı
+Telefon ekranı
+Kış bahçesi {spec=3}
+Cam köprü {spec=3}
+Obsidyen {fam=1 spec=3}
+Cam elyaf {fam=1 spec=3}
+Fiber optik kablo {fam=1 spec=3}
+Cam mozaik {spec=3}
+Lav lambası {spec=3}
+Hamur tahtası
+Laminat ~ Laminat parke
+Nihale {fam=1}
+Hokey sopası
+Okçuluk yayı ~ Ok yayı
+Tahta kılıç
+Pinokyo
+Truva atı
+Kalyon {fam=1}
+Viking gemisi
+Minber {spec=3}
+Rahle {fam=1 spec=3}
+Kağnı tekerleği {spec=3}
+Patlamış mısır kutusu
+Kağıt bebek
+Kağıt kule
+Kağıt maske
+Kağıt çiçek
+Papirüs {fam=1 spec=3}
+Kağıt hamuru
+Tuvalet kağıdı rulosu
+Mısır gevreği kutusu
+Meyve suyu kutusu
+Süt kutusu
+
+## kuyruk-sivri | Sivri ve kesici örnekler | nesne/özellik | fam=2 spec=2
+Kazma
+Bız {fam=1}
+Pençe
+Deniz kestanesi
+Fildişi {spec=3}
+Tırnak
+Paratoner {fam=1}
+Dikit {fam=1 spec=3}
+Çakmak taşı {spec=3}
+Elmas
+
+## kuyruk-yumusak | Yumuşak örnekler | nesne/özellik | fam=2 spec=2
+Bebek yanağı
+Kaz tüyü
+Tüy yastık
+Köpük
+Lop yumurta
+
+## kuyruk-sosyal | Sosyal hayat ve gündelik örnekler | sosyal/genel | fam=2 spec=2
+Pareo
+Kuşkonmaz
+Trampet
+Orman bekçisi
+Takke
+Ders notu
+Masa numarası {spec=3}
+Oturma planı {spec=3}
+Uyuyan çocuk
+Konvoy kornası
+Elf
+Erken kalkmak
+Alışveriş listesi
+Kulaklık kutusu

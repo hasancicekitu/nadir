@@ -1,0 +1,1234 @@
+{
+ "format": "nadir-everyday-qc-sample/1",
+ "seed": "6b-qc-1",
+ "population": 782,
+ "populationSha256": "6f60d09255b5b90b93e35986b5f05a04186747bcab53c9b7eaeab2e42344b618",
+ "strata": [
+  {
+   "id": "hadal-nesne",
+   "note": "Hadal, fiziksel özellik soruları (hepsi)",
+   "take": "all"
+  },
+  {
+   "id": "hadal-diger",
+   "note": "Hadal, diğer kategoriler",
+   "take": 30
+  },
+  {
+   "id": "abis-nesne",
+   "note": "Abis, fiziksel özellik soruları",
+   "take": 25
+  },
+  {
+   "id": "abis-ev",
+   "note": "Abis, ev",
+   "take": 15
+  },
+  {
+   "id": "abis-mekan",
+   "note": "Abis, mekan",
+   "take": 15
+  },
+  {
+   "id": "abis-sosyal",
+   "note": "Abis, sosyal",
+   "take": 15
+  }
+ ],
+ "byStratum": {
+  "hadal-nesne": 15,
+  "hadal-diger": 30,
+  "abis-nesne": 25,
+  "abis-ev": 15,
+  "abis-mekan": 15,
+  "abis-sosyal": 15
+ },
+ "size": 115,
+ "items": [
+  {
+   "stratum": "hadal-nesne",
+   "questionId": "nesne-tekerlekli",
+   "conceptId": "kv:gezer-vinç",
+   "text": "Gezer vinç",
+   "level": "creative",
+   "tier": 6,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "hadal-nesne",
+   "questionId": "nesne-fisli",
+   "conceptId": "kv:patlamış-mısır-makinesi",
+   "text": "Patlamış mısır makinesi",
+   "level": "creative",
+   "tier": 6,
+   "verdict": "relevel",
+   "appliedIn": "plausible",
+   "reason": "yaygın küçük ev aleti"
+  },
+  {
+   "stratum": "hadal-nesne",
+   "questionId": "nesne-fisli",
+   "conceptId": "kv:kıyma-makinesi",
+   "text": "Kıyma makinesi",
+   "level": "creative",
+   "tier": 6,
+   "verdict": "relevel",
+   "appliedIn": "plausible",
+   "reason": "yaygın küçük ev aleti"
+  },
+  {
+   "stratum": "hadal-nesne",
+   "questionId": "nesne-tekerlekli",
+   "conceptId": "kv:hamster-çarkı",
+   "text": "Hamster çarkı",
+   "level": "creative",
+   "tier": 6,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "hadal-nesne",
+   "questionId": "nesne-fisli",
+   "conceptId": "kv:dondurma-makinesi",
+   "text": "Dondurma makinesi",
+   "level": "creative",
+   "tier": 6,
+   "verdict": "relevel",
+   "appliedIn": "plausible",
+   "reason": "yaygın küçük ev aleti"
+  },
+  {
+   "stratum": "hadal-nesne",
+   "questionId": "nesne-keskin",
+   "conceptId": "kv:köpek-balığı-dişi",
+   "text": "Köpek balığı dişi",
+   "level": "creative",
+   "tier": 6,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "hadal-nesne",
+   "questionId": "nesne-fisli",
+   "conceptId": "kv:ekmek-yapma-makinesi",
+   "text": "Ekmek yapma makinesi",
+   "level": "creative",
+   "tier": 6,
+   "verdict": "relevel",
+   "appliedIn": "plausible",
+   "reason": "yaygın küçük ev aleti"
+  },
+  {
+   "stratum": "hadal-nesne",
+   "questionId": "nesne-fisli",
+   "conceptId": "kv:krep-makinesi",
+   "text": "Krep makinesi",
+   "level": "creative",
+   "tier": 6,
+   "verdict": "relevel",
+   "appliedIn": "plausible",
+   "reason": "yaygın küçük ev aleti"
+  },
+  {
+   "stratum": "hadal-nesne",
+   "questionId": "nesne-tekerlekli",
+   "conceptId": "kv:kepçe-araba",
+   "text": "Kepçe araba",
+   "level": "creative",
+   "tier": 6,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "hadal-nesne",
+   "questionId": "nesne-fisli",
+   "conceptId": "kv:pilav-pişirici",
+   "text": "Pilav pişirici",
+   "level": "creative",
+   "tier": 6,
+   "verdict": "relevel",
+   "appliedIn": "plausible",
+   "reason": "yaygın küçük ev aleti"
+  },
+  {
+   "stratum": "hadal-nesne",
+   "questionId": "nesne-fisli",
+   "conceptId": "kv:waffle-makinesi",
+   "text": "Waffle makinesi",
+   "level": "creative",
+   "tier": 6,
+   "verdict": "relevel",
+   "appliedIn": "plausible",
+   "reason": "yaygın küçük ev aleti"
+  },
+  {
+   "stratum": "hadal-nesne",
+   "questionId": "nesne-fisli",
+   "conceptId": "kv:füniküler",
+   "text": "Füniküler",
+   "level": "creative",
+   "tier": 6,
+   "verdict": "exclude",
+   "appliedIn": "rule:fisli-priz",
+   "reason": "prize takılmaz, raylı sistem"
+  },
+  {
+   "stratum": "hadal-nesne",
+   "questionId": "nesne-tekerlekli",
+   "conceptId": "kv:tekerlekli-bavul-taşıyıcı",
+   "text": "Tekerlekli bavul taşıyıcı",
+   "level": "creative",
+   "tier": 6,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "hadal-nesne",
+   "questionId": "nesne-fisli",
+   "conceptId": "kv:yoğurt-makinesi",
+   "text": "Yoğurt makinesi",
+   "level": "creative",
+   "tier": 6,
+   "verdict": "relevel",
+   "appliedIn": "plausible",
+   "reason": "yaygın küçük ev aleti"
+  },
+  {
+   "stratum": "hadal-nesne",
+   "questionId": "nesne-yumusak",
+   "conceptId": "kv:sarılma",
+   "text": "Sarılma",
+   "level": "creative",
+   "tier": 6,
+   "verdict": "exclude",
+   "appliedIn": "rule:nesne-istenir",
+   "reason": "bir jest, yumuşak bir şey değil"
+  },
+  {
+   "stratum": "hadal-diger",
+   "questionId": "sosyal-bayram",
+   "conceptId": "kv:bayram-programı",
+   "text": "Bayram programı",
+   "level": "creative",
+   "tier": 6,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "hadal-diger",
+   "questionId": "ev-raf",
+   "conceptId": "kv:tencere-kapağı",
+   "text": "Tencere kapağı",
+   "level": "remote",
+   "tier": 6,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "hadal-diger",
+   "questionId": "ev-salon",
+   "conceptId": "kv:salıncak",
+   "text": "Salıncak",
+   "level": "remote",
+   "tier": 6,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "hadal-diger",
+   "questionId": "sosyal-mac",
+   "conceptId": "kv:kayıp-çocuk",
+   "text": "Kayıp çocuk",
+   "level": "creative",
+   "tier": 6,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "hadal-diger",
+   "questionId": "sosyal-misafir",
+   "conceptId": "kv:güler-yüz",
+   "text": "Güler yüz",
+   "level": "creative",
+   "tier": 6,
+   "verdict": "exclude",
+   "appliedIn": "rule:nesne-istenir",
+   "reason": "götürülebilecek bir şey değil"
+  },
+  {
+   "stratum": "hadal-diger",
+   "questionId": "mekan-havalimani",
+   "conceptId": "kv:asker-uğurlaması",
+   "text": "Asker uğurlaması",
+   "level": "creative",
+   "tier": 6,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "hadal-diger",
+   "questionId": "sosyal-odunc",
+   "conceptId": "kv:iç-çamaşırı",
+   "text": "İç çamaşırı",
+   "level": "remote",
+   "tier": 6,
+   "verdict": "exclude",
+   "appliedIn": "editorial",
+   "reason": "ödünç istenmez"
+  },
+  {
+   "stratum": "hadal-diger",
+   "questionId": "ev-hasta",
+   "conceptId": "kv:tespih",
+   "text": "Tespih",
+   "level": "remote",
+   "tier": 6,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "hadal-diger",
+   "questionId": "mekan-pazar",
+   "conceptId": "kv:plak",
+   "text": "Plak",
+   "level": "remote",
+   "tier": 6,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "hadal-diger",
+   "questionId": "sosyal-mac",
+   "conceptId": "kv:panço",
+   "text": "Panço",
+   "level": "creative",
+   "tier": 6,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "hadal-diger",
+   "questionId": "sosyal-yilbasi",
+   "conceptId": "kv:kokulu-mum",
+   "text": "Kokulu mum",
+   "level": "creative",
+   "tier": 6,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "hadal-diger",
+   "questionId": "ev-cekmece",
+   "conceptId": "kv:sihirli-mum",
+   "text": "Sihirli mum",
+   "level": "creative",
+   "tier": 6,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "hadal-diger",
+   "questionId": "mekan-avm",
+   "conceptId": "kv:kayıp-eşya",
+   "text": "Kayıp eşya",
+   "level": "remote",
+   "tier": 6,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "hadal-diger",
+   "questionId": "mekan-koy",
+   "conceptId": "kv:uçak",
+   "text": "Uçak",
+   "level": "remote",
+   "tier": 6,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "hadal-diger",
+   "questionId": "sosyal-mac",
+   "conceptId": "kv:uzatma-dakikaları",
+   "text": "Uzatma dakikaları",
+   "level": "creative",
+   "tier": 6,
+   "verdict": "exclude",
+   "appliedIn": "rule:gorulebilir",
+   "reason": "bir süre, görülmez"
+  },
+  {
+   "stratum": "hadal-diger",
+   "questionId": "mekan-sinif",
+   "conceptId": "kv:kayıp-eşya",
+   "text": "Kayıp eşya",
+   "level": "creative",
+   "tier": 6,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "hadal-diger",
+   "questionId": "sosyal-iftar",
+   "conceptId": "kv:kandil-simidi",
+   "text": "Kandil simidi",
+   "level": "creative",
+   "tier": 6,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "hadal-diger",
+   "questionId": "ev-salon",
+   "conceptId": "kv:hamak",
+   "text": "Hamak",
+   "level": "remote",
+   "tier": 6,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "hadal-diger",
+   "questionId": "sosyal-mangal",
+   "conceptId": "kv:marshmallow",
+   "text": "Marshmallow",
+   "level": "creative",
+   "tier": 6,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "hadal-diger",
+   "questionId": "ev-yatak-odasi",
+   "conceptId": "kv:bonsai",
+   "text": "Bonsai",
+   "level": "creative",
+   "tier": 6,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "hadal-diger",
+   "questionId": "ev-camasir",
+   "conceptId": "kv:tabanlık",
+   "text": "Tabanlık",
+   "level": "creative",
+   "tier": 6,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "hadal-diger",
+   "questionId": "ev-cekmece",
+   "conceptId": "kv:tespih",
+   "text": "Tespih",
+   "level": "remote",
+   "tier": 6,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "hadal-diger",
+   "questionId": "sosyal-sahil",
+   "conceptId": "kv:dizüstü-bilgisayar",
+   "text": "Dizüstü bilgisayar",
+   "level": "remote",
+   "tier": 6,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "hadal-diger",
+   "questionId": "mekan-sinif",
+   "conceptId": "kv:kopya-kağıdı",
+   "text": "Kopya kağıdı",
+   "level": "creative",
+   "tier": 6,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "hadal-diger",
+   "questionId": "ev-cekmece",
+   "conceptId": "kv:çay-süzgeci",
+   "text": "Çay süzgeci",
+   "level": "creative",
+   "tier": 6,
+   "verdict": "relevel",
+   "appliedIn": "typical",
+   "reason": "çekmecenin olağan eşyası"
+  },
+  {
+   "stratum": "hadal-diger",
+   "questionId": "sosyal-yilbasi",
+   "conceptId": "kv:kurşun-dökme",
+   "text": "Kurşun dökme",
+   "level": "creative",
+   "tier": 6,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "hadal-diger",
+   "questionId": "mekan-ogrenci-canta",
+   "conceptId": "kv:gönye-cetvel",
+   "text": "Gönye cetvel",
+   "level": "creative",
+   "tier": 6,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "hadal-diger",
+   "questionId": "sosyal-yilbasi",
+   "conceptId": "kv:takvim-değişmesi",
+   "text": "Takvim değişmesi",
+   "level": "creative",
+   "tier": 6,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "hadal-diger",
+   "questionId": "mekan-ogrenci-canta",
+   "conceptId": "kv:kuru-çiçek",
+   "text": "Kuru çiçek",
+   "level": "creative",
+   "tier": 6,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "hadal-diger",
+   "questionId": "mekan-torpido",
+   "conceptId": "kv:tasma",
+   "text": "Tasma",
+   "level": "remote",
+   "tier": 6,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-nesne",
+   "questionId": "nesne-yuvarlak",
+   "conceptId": "kv:uydu-çanağı",
+   "text": "Uydu çanağı",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-nesne",
+   "questionId": "nesne-ahsap",
+   "conceptId": "kv:kağıt",
+   "text": "Kağıt",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-nesne",
+   "questionId": "nesne-cam",
+   "conceptId": "kv:kristal",
+   "text": "Kristal",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-nesne",
+   "questionId": "nesne-fisli",
+   "conceptId": "kv:tramvay",
+   "text": "Tramvay",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "exclude",
+   "appliedIn": "rule:fisli-priz",
+   "reason": "prize takılmaz"
+  },
+  {
+   "stratum": "abis-nesne",
+   "questionId": "nesne-fisli",
+   "conceptId": "kv:çarpışan-araba",
+   "text": "Çarpışan araba",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "exclude",
+   "appliedIn": "rule:fisli-priz",
+   "reason": "prize takılmaz"
+  },
+  {
+   "stratum": "abis-nesne",
+   "questionId": "nesne-tekerlekli",
+   "conceptId": "kv:değirmen",
+   "text": "Değirmen",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-nesne",
+   "questionId": "nesne-kirmizi",
+   "conceptId": "kv:kına",
+   "text": "Kına",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-nesne",
+   "questionId": "nesne-yuvarlak",
+   "conceptId": "kv:tespih",
+   "text": "Tespih",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-nesne",
+   "questionId": "nesne-fisli",
+   "conceptId": "kv:teleferik",
+   "text": "Teleferik",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "exclude",
+   "appliedIn": "rule:fisli-priz",
+   "reason": "prize takılmaz"
+  },
+  {
+   "stratum": "abis-nesne",
+   "questionId": "nesne-yuvarlak",
+   "conceptId": "kv:saman",
+   "text": "Saman",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-nesne",
+   "questionId": "nesne-yuvarlak",
+   "conceptId": "kv:kardan-adam",
+   "text": "Kardan adam",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-nesne",
+   "questionId": "nesne-kirmizi",
+   "conceptId": "kv:ateş",
+   "text": "Ateş",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-nesne",
+   "questionId": "nesne-tekerlekli",
+   "conceptId": "kv:kol-saati",
+   "text": "Kol saati",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-nesne",
+   "questionId": "nesne-fisli",
+   "conceptId": "kv:dönme-dolap",
+   "text": "Dönme dolap",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "exclude",
+   "appliedIn": "rule:fisli-priz",
+   "reason": "prize takılmaz"
+  },
+  {
+   "stratum": "abis-nesne",
+   "questionId": "nesne-pilli",
+   "conceptId": "kv:akü",
+   "text": "Akü",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "exclude",
+   "appliedIn": "rule:pilli-pil",
+   "reason": "pilin kendisi"
+  },
+  {
+   "stratum": "abis-nesne",
+   "questionId": "nesne-yuvarlak",
+   "conceptId": "kv:kirpi",
+   "text": "Kirpi",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-nesne",
+   "questionId": "nesne-ahsap",
+   "conceptId": "kv:kürsü",
+   "text": "Kürsü",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-nesne",
+   "questionId": "nesne-pilli",
+   "conceptId": "kv:kesintisiz-güç-kaynağı",
+   "text": "Kesintisiz güç kaynağı",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-nesne",
+   "questionId": "nesne-ahsap",
+   "conceptId": "kv:kömür",
+   "text": "Kömür",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-nesne",
+   "questionId": "nesne-cam",
+   "conceptId": "kv:kum",
+   "text": "Kum",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "exclude",
+   "appliedIn": "editorial",
+   "reason": "camın hammaddesi"
+  },
+  {
+   "stratum": "abis-nesne",
+   "questionId": "nesne-fisli",
+   "conceptId": "kv:lunapark-treni",
+   "text": "Lunapark treni",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "exclude",
+   "appliedIn": "rule:fisli-priz",
+   "reason": "prize takılmaz"
+  },
+  {
+   "stratum": "abis-nesne",
+   "questionId": "nesne-tekerlekli",
+   "conceptId": "kv:rüzgar-gülü",
+   "text": "Rüzgar gülü",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-nesne",
+   "questionId": "nesne-fisli",
+   "conceptId": "kv:airfryer",
+   "text": "Airfryer",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "relevel",
+   "appliedIn": "typical",
+   "reason": "bugün çok yaygın"
+  },
+  {
+   "stratum": "abis-nesne",
+   "questionId": "nesne-kirmizi",
+   "conceptId": "kv:güneş",
+   "text": "Güneş",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-nesne",
+   "questionId": "nesne-fisli",
+   "conceptId": "kv:metro",
+   "text": "Metro",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "exclude",
+   "appliedIn": "rule:fisli-priz",
+   "reason": "prize takılmaz"
+  },
+  {
+   "stratum": "abis-ev",
+   "questionId": "ev-gardirop",
+   "conceptId": "kv:kedi",
+   "text": "Kedi",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-ev",
+   "questionId": "ev-banyo",
+   "conceptId": "kv:dergi",
+   "text": "Dergi",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-ev",
+   "questionId": "ev-tasinma",
+   "conceptId": "kv:sandık",
+   "text": "Sandık",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-ev",
+   "questionId": "ev-salon",
+   "conceptId": "kv:hamster",
+   "text": "Hamster",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "exclude",
+   "appliedIn": "rule:esya-istenir",
+   "reason": "eşya değil"
+  },
+  {
+   "stratum": "abis-ev",
+   "questionId": "ev-tasinma",
+   "conceptId": "kv:akü",
+   "text": "Akü",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-ev",
+   "questionId": "ev-balkon",
+   "conceptId": "kv:kaplumbağa",
+   "text": "Kaplumbağa",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-ev",
+   "questionId": "ev-salon",
+   "conceptId": "kv:çeyiz",
+   "text": "Çeyiz",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-ev",
+   "questionId": "ev-hasta",
+   "conceptId": "kv:kekik",
+   "text": "Kekik",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "relevel",
+   "appliedIn": "plausible",
+   "reason": "kekik çayı yaygın"
+  },
+  {
+   "stratum": "abis-ev",
+   "questionId": "ev-cekmece",
+   "conceptId": "kv:toka",
+   "text": "Toka",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-ev",
+   "questionId": "ev-tasinma",
+   "conceptId": "kv:tespih",
+   "text": "Tespih",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-ev",
+   "questionId": "ev-raf",
+   "conceptId": "kv:gözlük-kılıfı",
+   "text": "Gözlük kılıfı",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-ev",
+   "questionId": "ev-tasinma",
+   "conceptId": "kv:dolap",
+   "text": "Dolap",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-ev",
+   "questionId": "ev-gardirop",
+   "conceptId": "kv:düğme",
+   "text": "Düğme",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-ev",
+   "questionId": "ev-cekmece",
+   "conceptId": "kv:hediye-paketi",
+   "text": "Hediye paketi",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-ev",
+   "questionId": "ev-cekmece",
+   "conceptId": "kv:ağrı-kesici",
+   "text": "Ağrı kesici",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-mekan",
+   "questionId": "mekan-otel",
+   "conceptId": "kv:kartpostal",
+   "text": "Kartpostal",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-mekan",
+   "questionId": "mekan-ogrenci-canta",
+   "conceptId": "kv:mızıka",
+   "text": "Mızıka",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-mekan",
+   "questionId": "mekan-koy",
+   "conceptId": "kv:bulut",
+   "text": "Bulut",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-mekan",
+   "questionId": "mekan-pazar",
+   "conceptId": "kv:pil",
+   "text": "Pil",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-mekan",
+   "questionId": "mekan-ogrenci-canta",
+   "conceptId": "kv:mektup",
+   "text": "Mektup",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-mekan",
+   "questionId": "mekan-park",
+   "conceptId": "kv:çamur",
+   "text": "Çamur",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-mekan",
+   "questionId": "mekan-ogrenci-canta",
+   "conceptId": "kv:bilye",
+   "text": "Bilye",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-mekan",
+   "questionId": "mekan-park",
+   "conceptId": "kv:baykuş",
+   "text": "Baykuş",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-mekan",
+   "questionId": "mekan-ofis",
+   "conceptId": "kv:rubik-küp",
+   "text": "Rubik küp",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-mekan",
+   "questionId": "mekan-koy",
+   "conceptId": "kv:yağmur",
+   "text": "Yağmur",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-mekan",
+   "questionId": "mekan-torpido",
+   "conceptId": "kv:kurdele",
+   "text": "Kurdele",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "exclude",
+   "appliedIn": "editorial",
+   "reason": "torpidoda tutulmaz"
+  },
+  {
+   "stratum": "abis-mekan",
+   "questionId": "mekan-havalimani",
+   "conceptId": "kv:fotoğrafçı",
+   "text": "Fotoğrafçı",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-mekan",
+   "questionId": "mekan-havalimani",
+   "conceptId": "kv:muhabir",
+   "text": "Muhabir",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-mekan",
+   "questionId": "mekan-park",
+   "conceptId": "kv:kar",
+   "text": "Kar",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-mekan",
+   "questionId": "mekan-ofis",
+   "conceptId": "kv:nazar-boncuğu",
+   "text": "Nazar boncuğu",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-sosyal",
+   "questionId": "sosyal-sahil",
+   "conceptId": "kv:yastık",
+   "text": "Yastık",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-sosyal",
+   "questionId": "sosyal-hediye",
+   "conceptId": "kv:mektup",
+   "text": "Mektup",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-sosyal",
+   "questionId": "sosyal-mac",
+   "conceptId": "kv:taraftar-grubu",
+   "text": "Taraftar grubu",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-sosyal",
+   "questionId": "sosyal-piknik",
+   "conceptId": "kv:halay",
+   "text": "Halay",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-sosyal",
+   "questionId": "sosyal-piknik",
+   "conceptId": "kv:at",
+   "text": "At",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-sosyal",
+   "questionId": "sosyal-dogum-gunu",
+   "conceptId": "kv:bowling",
+   "text": "Bowling",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-sosyal",
+   "questionId": "sosyal-hediye",
+   "conceptId": "kv:akvaryum",
+   "text": "Akvaryum",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-sosyal",
+   "questionId": "sosyal-piknik",
+   "conceptId": "kv:komşu",
+   "text": "Komşu",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-sosyal",
+   "questionId": "sosyal-hediye",
+   "conceptId": "kv:kartpostal",
+   "text": "Kartpostal",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-sosyal",
+   "questionId": "sosyal-misafir",
+   "conceptId": "kv:nazar-boncuğu",
+   "text": "Nazar boncuğu",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-sosyal",
+   "questionId": "sosyal-piknik",
+   "conceptId": "kv:kaplumbağa",
+   "text": "Kaplumbağa",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-sosyal",
+   "questionId": "sosyal-mac",
+   "conceptId": "kv:ofsayt",
+   "text": "Ofsayt",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-sosyal",
+   "questionId": "sosyal-dugun",
+   "conceptId": "kv:ünlü",
+   "text": "Ünlü",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-sosyal",
+   "questionId": "sosyal-sahil",
+   "conceptId": "kv:bisiklet",
+   "text": "Bisiklet",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "keep",
+   "reason": "şaşırtıcı ama gerçekçi; kapsam notuna ve sorunun sözüne uyuyor"
+  },
+  {
+   "stratum": "abis-sosyal",
+   "questionId": "sosyal-odunc",
+   "conceptId": "kv:hijyenik-ped",
+   "text": "Hijyenik ped",
+   "level": "creative",
+   "tier": 5,
+   "verdict": "relevel",
+   "appliedIn": "plausible",
+   "reason": "sık istenir"
+  }
+ ],
+ "reviewedAt": "2026-12-20",
+ "reviewer": "editör (son kalite denetimi)",
+ "note": "Örneklem QC değişikliklerinden önceki derlemeden çekildi (pipeline/tools/everyday-qc-sample.mjs, tohum 6b-qc-1). Hükümler: keep (kalır), exclude (bir QC kuralı ya da editör kararıyla çıkar), relevel (ilişki düzeyi düzeltildi). Kural ve kararlar pipeline/everyday/rules.json ve editorial-decisions.json içinde; hükümler bu dosyada.",
+ "verdicts": {
+  "keep": 88,
+  "relevel": 12,
+  "exclude": 15
+ }
+}
