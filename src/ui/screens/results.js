@@ -59,7 +59,7 @@ export function createResultsScreen({ onAgain, onHome }) {
     show(s, { reduced }) {
       summary = s;
       const n = s.rounds.length;
-      $('res-mode').textContent = s.mode === 'classic' ? 'Klasik dalış' : `Sonsuz dalış · ${n} soru`;
+      $('res-mode').textContent = s.mode === 'classic' ? (s.length && s.length !== 7 ? `Klasik dalış · ${n} soru` : 'Klasik dalış') : `Sonsuz dalış · ${n} soru`;
       $('res-max').textContent = ` / ${s.maxScore}`;
       $('res-rank').textContent = s.rank.title;
       $('res-rank').classList.remove('in');

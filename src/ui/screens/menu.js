@@ -9,6 +9,9 @@ export function createMenu({ onStart, onSettings }) {
   const classic = $('btn-classic');
   const endless = $('btn-endless');
   const status = $('load-status');
+  const lenPick = $('len-pick');
+  const classicNote = classic.querySelector('small');
+  let length = null; // null = legacy selection: the menu stays exactly as before
 
   classic.addEventListener('click', () => onStart('classic'));
   endless.addEventListener('click', () => onStart('endless'));
@@ -27,6 +30,18 @@ export function createMenu({ onStart, onSettings }) {
   }
 
   return {
+    /** Balanced selection only: offer the Classic game lengths (Task 7). */
+    enableLengths(lengths, initial) {
+      length = initial;
+      $('len-opts').innerHTML = lengths.map((n) =>
+        `<label><input type="radio" name="len" value="${n}"${n === initial ? ' checked' : ''}><span>${n}</span></label>`).join('');
+      const note = () => { classicNote.textContent = `${length} soru, karışık konular`; };
+      $('len-opts').addEventListener('change', (e) => { length = Number(e.target.value); note(); });
+      lenPick.hidden = false;
+      note();
+      $('help-modes').innerHTML = `<strong>Klasik:</strong> ${lengths.join(', ').replace(/, (\d+)$/, ' ya da $1')} soru; Türkiye, dünya ve gündelik hayat soruları karışık gelir. <strong>Sonsuz:</strong> 3 canla başlarsın; süre biterse bir can gider.`;
+    },
+    get length() { return length; },
     ready(nQuestions) {
       classic.disabled = false;
       endless.disabled = false;

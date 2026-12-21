@@ -9,6 +9,8 @@
 <meta name="description" content="Nadir: herkesin değil, kimsenin aklına gelmeyen cevabı bul. Türkçe nadir cevap bilgi yarışması.">
 <link rel="preload" href="fonts/fraunces-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/fraunces-latin-ext-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/manrope-latin-ext-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/base.css">
 <link rel="stylesheet" href="css/ocean.css">
 <link rel="stylesheet" href="css/components.css">
@@ -111,6 +113,10 @@
           <span><strong>Sonsuz</strong><small>3 can, süre biterse biri gider</small></span>
           <span data-icon="next"></span>
         </button>
+        <fieldset class="len" id="len-pick" hidden>
+          <legend>Klasik soru sayısı</legend>
+          <div class="len-opts" id="len-opts"></div>
+        </fieldset>
       </div>
 
       <footer class="menu-foot">
@@ -216,7 +222,7 @@
     <p>Puanı cevabın <strong>ne kadar nadir</strong> olduğu belirler, hızın değil. Herkesin aklına gelen cevap yüzeyde kalır; az kişinin bileceği cevap derine batar.</p>
     <div class="zones" id="help-zones"></div>
     <p><strong>Yüzdeler tahminidir.</strong> Her cevabın yanındaki oran, Türk oyunculardan kaçının o cevabı vereceğine dair editör tahminidir; gerçek oyuncu verisi değildir. Gerçek veriler eklendiğinde “oyuncu verisi” etiketiyle gösterilecek.</p>
-    <p><strong>Klasik:</strong> 7 farklı kategoriden 7 soru. <strong>Sonsuz:</strong> 3 canla başlarsın; süre biterse bir can gider.</p>
+    <p id="help-modes"><strong>Klasik:</strong> 7 farklı kategoriden 7 soru. <strong>Sonsuz:</strong> 3 canla başlarsın; süre biterse bir can gider.</p>
     <p>Türkçe karakter kullanmadan da yazabilirsin (Eskisehir → Eskişehir). Küçük yazım hatalarını tanırız, ama başka bir şeye benzeyen cevapları kabul etmeyiz.</p>
   </div>
 </dialog>

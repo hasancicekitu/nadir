@@ -64,3 +64,40 @@ export const RARITY = {
    */
   policy: {},
 };
+
+/**
+ * Question selection (Task 7). 'legacy' = the original deck (src/core/selector.js): production
+ * default, unchanged until Task 8. 'balanced' = the selection engine (src/core/selection.js) with
+ * the 35/35/30 content mix, game lengths, anti-repetition, pacing and question memory.
+ * On a local host the staging bank (?dev&bank=staging) uses 'balanced'; `?dev&selection=legacy`
+ * switches back, `?dev&rotation=all` also draws rotation-ineligible questions (developer testing).
+ * Players never see the switch.
+ */
+export const SELECTION = {
+  mode: 'legacy',
+  stagingMode: 'balanced',
+  devSwitch: true,
+  lengths: [5, 7, 10, 15],
+  defaultLength: 7,
+  /** Long-run share of PLAYED rounds (D8). */
+  shares: { turkey: 0.35, international: 0.35, everyday: 0.30 },
+  /**
+   * Nested split of the everyday share, as shares of ALL rounds (sum = shares.everyday):
+   * association = the Task 6B association questions; other = everyday factual, brands, currencies,
+   * digital platforms. null switches the split off (everyday questions then share one pool).
+   */
+  everydayMix: { association: 0.25, other: 0.05 },
+  /** Every Classic game (and every Endless block of 7) gets at least this many association questions. */
+  minAssociation: 1,
+  /** Session limits for 7 questions; other lengths scale by n/7 (rounded, at least 1). */
+  limits: { topic: { spor: 2, tarih: 1, cografya: 1 }, topicDefault: 2, subcategory: 1, pool: 1 },
+  /** Endless: limits apply to a rolling window of this many rounds; scopes come in shuffled blocks. */
+  window: 7,
+  /** Memory: strongly avoid the last `strong` rounds; the penalty fades out by `fade` rounds. */
+  memory: { strong: 30, fade: 100, floor: 0.1, unseenBoost: 1.5, historyKey: 'nadir.history' },
+  /** Pacing weights (multipliers; never filters). Index = metadata value. */
+  pacing: {
+    opening: { access: [0, 0.03, 0.3, 1], specialist: [1, 0.6, 0.05] },
+    closing: { access: [0, 0.05, 0.4, 1], creative: [0, 0.1, 0.4, 1], specialist: [1, 0.6, 0.1] },
+  },
+};

@@ -61,6 +61,49 @@ Written 2026-12-18 at the end of the session.
 - Open: a review queue of 101 records (by risk class), staging load cost (about 0.48 MB gzip; matcher build about 0.6 s on a 4× slowed CPU), and calibration with real player answers.
 - Next task: Task 7 (not started).
 
+**Task 7 status (2026-12-21):** final verification done; committed to `claude/wizardly-knuth-4sml24` as a staging development checkpoint. Production defaults are unchanged. See `staging/RAPOR-7.md`.
+
+- Balanced question selection behind a flag:
+  - `SELECTION.mode` stays `'legacy'` in production;
+  - `stagingMode: 'balanced'` applies with `?dev&bank=staging`;
+  - dev overrides are `?dev&selection=legacy|balanced` and `?dev&rotation=all`.
+- **Classification:**
+  - `pipeline/selection/questions.txt` is the hand-reviewed source. One row per question: scope (everyday rows `everyday/<kind>`), topic, subcategory, related, pool, access, specialist, creative, rotation.
+  - `tools/build-selection.mjs` validates it against the bank and writes `staging/bank/selection.json`; `tools/stage-bank.mjs` calls it.
+  - Scopes: turkey 111, international 50 (45 in rotation), everyday 70. The 5 rotation exclusions are the ones listed in 6A.1.
+  - Everyday kinds:
+    - `association`: 50, exactly the 6B batch `everyday-v1`; the builder enforces this in both directions;
+    - `factual`: 4;
+    - `brand`: 16 (brands, currencies, digital platforms).
+  - International questions are never relabelled as everyday.
+- **Engine** (`src/core/selection.js`, pure):
+  - Content mix 35/35/30 uses systematic randomized rounding. For 7 questions this gives exactly 3/2/2 45%, 2/3/2 45%, 2/2/3 10%. Scope order is random.
+  - **Nested everyday split:** `SELECTION.everydayMix = { association: 0.25, other: 0.05 }` and `minAssociation: 1`, both configurable. Measured before the split, association was about 22% of rounds and 94% of 7-question games had one. After it, association is 25.0% of rounds, other everyday 5.0%, and 100% of games of every length have an association question.
+  - Soft constraints relax in a fixed order: related-adjacent, narrow-limit, topic-limit, adjacent, recent, kind, scope, unique. Rotation eligibility is hard.
+  - Opening and closing use pacing weights (approved strengthened closing). Endless uses rolling 7-round blocks.
+- **Memory:** `src/data/history.js`, localStorage `nadir.history`. It keeps the last 100 question ids plus counts and is written only when a question is displayed. Broken storage falls back to memory.
+- **UI:** Classic length picker 5 / 7 / 10 / 15 (default 7) under the mode buttons, staging only. Progress, results, max score, replay, share text and help adapt to the length.
+- **Font fix:** the latin-ext font subsets (ş, ğ, İ) are now preloaded in `index.html`. Before, they lazy-loaded at the first Turkish glyph and failed when the page was offline. Production now shows 0 console errors offline.
+- **Simulation:** `node tools/simulate-selection.mjs` (seed 7) writes `staging/meta/selection-sim.json`. It covers 10,000 games per length, Endless, mixed, long Endless and abandoned games.
+  - Scope shares are within 0.15 pp of 35/35/30.
+  - No relaxations, no repeat within 30 rounds, no same-topic neighbours, no never-shown question.
+  - The structural limit, accepted temporarily by the owner: 45 international questions give about 40% repeats within 100 rounds for that scope.
+- **Owner decisions (approved):**
+  - lengths 5/7/10/15 with default 7, and the strengthened closing;
+  - provisional access and creativity metadata;
+  - current sports, history and geography limits, and the 5 exclusions;
+  - the international share stays 35%, and no new questions were added.
+- **Checks:**
+  - `npm test` 176/176, pilot 49/49, pipeline 35/35, rarity 50/50;
+  - both bank checks OK; Classic fingerprint `c43132ef1dd7116e`;
+  - 231 questions and 30,796 answers unchanged, and `data/` unchanged;
+  - a clean worktree at e47ed73 plus these changes passes everything;
+  - browser suite: 0 problems.
+- **Open for Task 8:**
+  - production adoption: when `mode` becomes `balanced`, and with which bank. The production bank alone has no international questions, and `build-selection` needs a subset option for it;
+  - more international questions;
+  - reviewing `everydayMix` and the pacing weights with player data.
+
 6. **The next priority is the reusable automated content pipeline** (Wikidata, Wikipedia, domain-specific sources).
 7. Keep the rarity principles: anchored values, youth recognition, media visibility, question-specific parameters.
 

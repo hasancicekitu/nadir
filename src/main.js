@@ -1,15 +1,18 @@
 // Bootstrap: load the bank, wire repository → matcher → deck → engine → screens.
 // The core stays pure; everything browser-specific lives here and in src/ui/.
 
-import { CONFIG, RARITY } from './config.js';
+import { CONFIG, RARITY, SELECTION } from './config.js';
 import { createGame } from './core/engine.js';
 import { createDeck } from './core/selector.js';
+import { createSelectionEngine } from './core/selection.js';
 import { createMatcher, matcherConfig } from './core/match.js';
 import { mulberry32, randomSeed } from './core/rng.js';
 import { LocalJsonRepository } from './data/questionRepo.js';
 import { EstimateProvider } from './data/popularity.js';
 import { ExperimentalProvider, resolveRarityMode, resolveBank, DEFAULT_POLICY } from './data/experimentalRarity.js';
 import { createEventLog } from './data/eventLog.js';
+import { createHistory } from './data/history.js';
+import { resolveSelection } from './data/selectionMode.js';
 import { icon } from './ui/icons.js';
 import { createOcean } from './ui/ocean.js';
 import { createClock, trackViewport, showScreen, enableRipples, announce } from './ui/platform.js';
@@ -17,7 +20,7 @@ import { createMenu } from './ui/screens/menu.js';
 import { createQuestionScreen } from './ui/screens/question.js';
 import { createFeedbackScreen } from './ui/screens/feedback.js';
 import { createResultsScreen } from './ui/screens/results.js';
-import { devCompareHTML, devTotalsHTML, devBadgeHTML } from './ui/dev.js';
+import { devCompareHTML, devTotalsHTML, devBadgeHTML, devSelectionHTML } from './ui/dev.js';
 
 const $ = (id) => document.getElementById(id);
 const root = document.documentElement;
@@ -48,6 +51,10 @@ applySettings();
 // `provider`, which forwards to whichever scoring is active; the choice is fixed at boot.
 const rarity = resolveRarityMode(RARITY, { search: location.search, hostname: location.hostname });
 const bankSource = resolveBank(RARITY, { search: location.search, hostname: location.hostname });
+// Question selection: 'legacy' (production default) or 'balanced' (Task 7, staging).
+const selection = resolveSelection(SELECTION, RARITY, { search: location.search, hostname: location.hostname, bankName: bankSource.name });
+let selector = null;      // balanced selection engine, built once at boot
+let history = null;       // question memory (localStorage), balanced selection only
 const providers = { classic: new EstimateProvider(), experimental: null };
 let scoring = providers.classic;
 const provider = { get: (q, i) => scoring.get(q, i), source: (q) => scoring.source(q) };
@@ -68,7 +75,7 @@ const results = createResultsScreen({ onAgain: startGame, onHome: goHome });
 function setDive(v) { root.style.setProperty('--dive', Math.max(0, Math.min(1, v)).toFixed(3)); }
 function diveLevel() {
   const n = game.state.rounds.length;
-  return game.state.mode === 'classic' ? n / CONFIG.classicLength : Math.min(n / 12, 1);
+  return game.state.mode === 'classic' ? n / (deck?.length || CONFIG.classicLength) : Math.min(n / 12, 1);
 }
 
 // ── Flow ──────────────────────────────────────────────────────────────────
@@ -76,7 +83,9 @@ function startGame(mode) {
   if (!bank) return;
   results.hide();
   const seed = randomSeed();
-  deck = createDeck({ questions: bank.questions, mode, rand: mulberry32(seed), seen });
+  deck = selector
+    ? selector.deck({ mode, length: menu.length ?? SELECTION.defaultLength, rand: mulberry32(seed), history })
+    : createDeck({ questions: bank.questions, mode, rand: mulberry32(seed), seen });
   game = createGame({ mode, deck, matcher: bank.matcher, provider, seed, log });
   clock.reset();
   clock.start();
@@ -90,6 +99,8 @@ function showQuestion() {
   // build this question's matcher index before the clock starts: on large questions the first
   // lookup is the costly one, and it must not come out of the player's time
   bank.matcher.indexOf(s.current.question);
+  // memory: a question counts as seen when it is displayed (never the unplayed rest of a game)
+  if (history) history.record(s.current.question.id);
   question.show(s, deck.length);
   showScreen('s-question');
   question.focus();
@@ -133,6 +144,7 @@ function showFeedback(round) {
   const last = game.isOver();
   feedback.show(round, game.state, deck.length, { last });
   if (rarity.dev) $('fb-body').insertAdjacentHTML('beforeend', devCompareHTML(round, providers, rarity.mode));
+  if (rarity.dev && deck?.current) $('fb-body').insertAdjacentHTML('beforeend', devSelectionHTML(deck.current()));
   showScreen('s-feedback');
   feedbackAt = performance.now();
   feedback.focus();
@@ -153,7 +165,7 @@ $('btn-next').addEventListener('click', () => {
 function showResults() {
   clock.pause();
   setDive(diveLevel());
-  const s = game.summary();
+  const s = { ...game.summary(), length: selector && game.state.mode === 'classic' ? deck.length : null };
   showScreen('s-results');
   results.show(s, { reduced: settings.reduced });
   if (rarity.dev) {
@@ -217,17 +229,29 @@ function showDevBadge() {
   if (!rarity.dev) return;
   const el = document.createElement('div');
   el.className = 'dev-badge';
-  el.innerHTML = devBadgeHTML(rarity.mode, providers.experimental?.version ?? null, bankSource.name);
+  el.innerHTML = devBadgeHTML(rarity.mode, providers.experimental?.version ?? null, bankSource.name, selection);
   document.body.appendChild(el);
   window.nadirDev = { rarity, providers, bank: bankSource, get scoring() { return scoring === providers.classic ? 'classic' : 'experimental'; },
-    get matcher() { return bank?.matcher ?? null; }, get questions() { return bank?.questions ?? null; } };
+    get matcher() { return bank?.matcher ?? null; }, get questions() { return bank?.questions ?? null; },
+    selection: { ...selection, get engine() { return selector; }, get history() { return history; }, get deck() { return deck; } } };
 }
 
 // ── Load the bank ─────────────────────────────────────────────────────────
 async function boot() {
   try {
     const repo = new LocalJsonRepository({ baseUrl: bankSource.baseUrl });
-    const [categories, questions, gazetteer, manifest] = await Promise.all([repo.getCategories(), repo.getQuestions(), repo.getGazetteer(), repo.manifest(), loadExperimental()]);
+    const [categories, questions, gazetteer, manifest, selMeta] = await Promise.all([repo.getCategories(), repo.getQuestions(), repo.getGazetteer(), repo.manifest(),
+      selection.mode === 'balanced' ? repo.getSelection() : null, loadExperimental()]);
+    if (selection.mode === 'balanced') {
+      if (selMeta?.questions) {
+        selector = createSelectionEngine({ questions, meta: selMeta.questions, includeIneligible: selection.includeIneligible });
+        history = createHistory({ key: SELECTION.memory.historyKey, limit: SELECTION.memory.fade });
+        menu.enableLengths(SELECTION.lengths, SELECTION.defaultLength);
+      } else {
+        console.warn('Seçim metaverisi (selection.json) yok; eski soru seçimi kullanılıyor.');
+        selection.mode = 'legacy';
+      }
+    }
     showDevBadge();
     const matcher = createMatcher({ questions, gazetteer, config: matcherConfig(manifest) });
     bank = { questions, matcher, categories };

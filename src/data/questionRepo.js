@@ -35,6 +35,11 @@ export class LocalJsonRepository {
     return this._questions;
   }
 
+  /** Question-selection metadata (Task 7); null when the bank has none. */
+  async getSelection() {
+    try { return await this._json('selection.json'); } catch { return null; }
+  }
+
   async getGazetteer() {
     return (await this._json('gazetteer.json')).entries;
   }

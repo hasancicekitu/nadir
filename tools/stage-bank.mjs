@@ -65,6 +65,7 @@ import { newQuestionTier, deriveAliases, referenceCheck, namesOf, questionMeta, 
 import { RULES as BANK_RULES } from './check-bank.mjs';
 import { buildEveryday } from './everyday.mjs';
 import { loadEval, runEval } from './everyday-eval.mjs';
+import { buildSelection } from './build-selection.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const arg = (k, d) => process.argv.find((a) => a.startsWith(`--${k}=`))?.slice(k.length + 3) ?? d;
@@ -764,6 +765,11 @@ async function main() {
   }
   await writeFile(path.join(OUT, 'bank/manifest.json'), JSON.stringify(staged.manifest, null, 1) + '\n');
   await writeFile(path.join(OUT, 'bank/gazetteer.json'), await readFile(path.join(ROOT, 'data/gazetteer.json')));
+  // Task 7: question-selection metadata (pipeline/selection/questions.txt), checked against this bank
+  {
+    const sel = await buildSelection(path.join(OUT, 'bank'));
+    if (sel.errors.length) throw new Error(`selection: ${sel.errors.slice(0, 5).join('; ')}`);
+  }
 
   const tierDist = (qs, sel) => { const d = Object.fromEntries(TIERS.map((t) => [t.id, 0])); for (const q of qs) for (const a of sel(q)) d[a.pop != null ? tierFor(a.pop).id : a.estimate.tier]++; return d; };
   /** ≥90% of a question's (≥20) answers in one tier: the estimate cannot tell its answers apart. */

@@ -1,0 +1,297 @@
+# Nadir: soru seçimi metaverisi (Görev 7). Bir satır = bir soru. Elle gözden geçirilir.
+# Derleme: node tools/build-selection.mjs  ->  staging/bank/selection.json (bankaya karşı doğrulanır)
+#
+# Sütunlar:
+#   id          banka soru kimliği
+#   scope       içerik kapsamı (konudan ayrı):
+#                 turkey        cevap kümesi Türkiye'ye / Türk kültürüne bağlı
+#                 international cevap kümesi yabancı ya da küresel bir bilgi alanına bağlı (eser, kişi, yer, takım)
+#                 everyday      ulusal bir bilgi alanına bağlı değil; gündelik yaşam, tüketim, çağrışım
+#               gündelik sorularda tür de yazılır (everyday/<tür>), oyun içi alt pay bunun üzerinden:
+#                 everyday/association  Görev 6B çağrışım soruları (ev, mekân, nesne, sosyal hayat; 50 soru)
+#                 everyday/factual      gündelik bilgi soruları (çiçek, baklagil, kahvaltı, kahve)
+#                 everyday/brand        markalar, para birimleri, dijital platformlar ve benzeri bilgi soruları
+#   topic       geniş konu (oturum sınırları bunun üzerinden: spor, tarih, cografya ...)
+#   subcategory dar konu (aynı oturumda bir kez; art arda gelmez)
+#   related     yakın dar konular, virgülle (art arda gelmez; kapsamlar arası da geçerli)
+#   pool        neredeyse aynı cevap havuzu ailesi (aynı oturumda bir kez); boş = tek
+#   access      erişilebilirlik 1-3 (3: uzman bilgisi olmadan herkes birkaç cevap bulur) — editör yargısı,
+#               cevap sayısından ya da kademe dağılımından türetilmedi
+#   specialist  uzmanlık gereksinimi 0-2 (0 yok · 1 ilgi/hobi bilgisi · 2 uzman/akademik)
+#   creative    yaratıcı cevap potansiyeli 1-3 (şaşırtıcı ama geçerli cevaplar, anlamlı puan farkı)
+#   rotation    boş = dengeli rotasyonda; "hayır: gerekçe" = rotasyon dışı (bankada kalır)
+#
+# id | scope | topic | subcategory | related | pool | access | specialist | creative | rotation
+
+# ── İller & Bölgeler
+il-herhangi | turkey | cografya | iller | | il | 3 | 0 | 2 |
+il-karadeniz | turkey | cografya | iller | | il | 2 | 1 | 1 |
+il-ege | turkey | cografya | iller | | il | 2 | 1 | 1 |
+il-dogu | turkey | cografya | iller | | il | 2 | 1 | 1 |
+il-icanadolu | turkey | cografya | iller | | il | 2 | 1 | 1 |
+il-sinir | turkey | cografya | iller | | il | 1 | 1 | 1 |
+il-plaka | turkey | cografya | iller | | il | 2 | 1 | 1 |
+il-k | turkey | cografya | iller | | il | 3 | 0 | 1 |
+il-b | turkey | cografya | iller | | il | 3 | 0 | 1 |
+il-buyuksehir | turkey | cografya | iller | | il | 2 | 1 | 2 |
+il-kiyi | turkey | cografya | iller | | il | 2 | 1 | 1 |
+
+# ── Şehirler & Yerler
+ilce-istanbul | turkey | cografya | ilceler | istanbul | | 3 | 0 | 2 |
+ilce-ankara | turkey | cografya | ilceler | | | 2 | 1 | 1 |
+ilce-izmir | turkey | cografya | ilceler | | | 2 | 1 | 1 |
+ilce-antalya | turkey | cografya | ilceler | tatil | | 2 | 1 | 1 |
+ilce-mugla | turkey | cografya | ilceler | tatil | | 2 | 1 | 1 |
+ilce-bursa | turkey | cografya | ilceler | | | 1 | 1 | 1 |
+yer-tatil | turkey | gezi | tatil | ilceler | | 3 | 0 | 3 |
+yer-semt | turkey | cografya | istanbul | ilceler | | 2 | 1 | 2 |
+yer-unesco | turkey | miras | miras | antik,tarih | | 2 | 1 | 1 |
+yer-antik | turkey | miras | antik | miras,tarih | | 2 | 1 | 3 |
+yer-cami | turkey | miras | istanbul-cami | istanbul,osmanli | | 2 | 1 | 2 |
+
+# ── Doğa
+doga-nehir | turkey | cografya | su | | | 2 | 1 | 2 |
+doga-gol | turkey | cografya | su | | | 2 | 1 | 2 |
+doga-dag | turkey | cografya | dag | park | | 2 | 1 | 2 |
+doga-ada | turkey | cografya | ada | tatil | | 2 | 1 | 2 |
+doga-park | turkey | cografya | park | dag | | 1 | 1 | 1 |
+doga-hayvan | turkey | doga | hayvan | | | 3 | 0 | 3 |
+doga-meyve | turkey | doga | meyve | alisveris | | 3 | 0 | 2 |
+doga-agac | turkey | doga | agac | | | 2 | 0 | 2 |
+doga-kanyon | turkey | cografya | kanyon | su | | 1 | 1 | 2 |
+doga-cicek | everyday/factual | doga | cicek | | | 3 | 0 | 3 |
+doga-selale | turkey | cografya | su | kanyon | | 1 | 1 | 1 |
+
+# ── Mutfak
+mutfak-kebap | turkey | mutfak | et-yemegi | | | 3 | 0 | 2 |
+mutfak-tatli | turkey | mutfak | tatli | | | 3 | 0 | 3 |
+mutfak-corba | turkey | mutfak | corba | | | 3 | 0 | 2 |
+mutfak-borek | turkey | mutfak | hamur-isi | | | 3 | 0 | 2 |
+mutfak-kahvalti | everyday/factual | mutfak | kahvalti | mutfak-ev | | 3 | 0 | 3 |
+mutfak-meze | turkey | mutfak | meze | | | 2 | 0 | 2 |
+mutfak-sokak | turkey | mutfak | sokak-lezzeti | | | 3 | 0 | 2 |
+mutfak-icecek | turkey | mutfak | icecek | kahve | | 3 | 0 | 2 |
+mutfak-bakliyat | everyday/factual | mutfak | bakliyat | | | 3 | 0 | 1 |
+mutfak-kofte | turkey | mutfak | et-yemegi | | | 2 | 0 | 1 |
+mutfak-peynir | turkey | mutfak | peynir | | | 2 | 1 | 2 |
+mutfak-baharat | turkey | mutfak | baharat | | | 2 | 0 | 2 |
+mutfak-dolma | turkey | mutfak | dolma | | | 2 | 0 | 1 |
+mutfak-italyan | international | mutfak | italyan | | italyan | 2 | 1 | 2 |
+mutfak-makarna | international | mutfak | italyan | | italyan | 3 | 0 | 2 |
+mutfak-japon | international | mutfak | japon | | | 2 | 1 | 2 |
+mutfak-kahve | everyday/factual | mutfak | kahve | icecek | | 3 | 0 | 2 |
+mutfak-dunya-tatli | international | mutfak | tatli | | | 2 | 1 | 3 |
+mutfak-dunya-peynir | international | mutfak | peynir | | | 1 | 1 | 2 |
+
+# ── Tarih
+tarih-padisah | turkey | tarih | osmanli | | | 2 | 1 | 2 |
+tarih-cumhurbaskani | turkey | tarih | cumhuriyet-siyaset | | | 3 | 0 | 1 |
+tarih-basbakan | turkey | tarih | cumhuriyet-siyaset | | | 2 | 1 | 1 |
+tarih-devrim | turkey | tarih | ataturk | | | 2 | 1 | 1 |
+tarih-kurtulus | turkey | tarih | kurtulus-savasi | ataturk | | 2 | 1 | 1 |
+tarih-devlet | turkey | tarih | turk-devletleri | selcuklu | | 1 | 2 | 1 |
+tarih-osmanli-kisi | turkey | tarih | osmanli | | | 1 | 2 | 2 |
+tarih-savas | turkey | tarih | savas | kurtulus-savasi | | 2 | 1 | 3 |
+tarih-antlasma | turkey | tarih | diplomasi | savas | | 1 | 2 | 1 |
+tarih-kadin | turkey | tarih | tarih-kadin | | | 2 | 1 | 2 |
+tarih-selcuklu | turkey | tarih | selcuklu | turk-devletleri | | 1 | 2 | 1 |
+
+# ── Edebiyat
+edb-sair | turkey | edebiyat | siir | divan | tr-sair | 2 | 1 | 3 |
+edb-romanci | turkey | edebiyat | roman | | tr-yazar | 2 | 1 | 2 |
+edb-roman | turkey | edebiyat | roman | yazar-eserleri | tr-roman | 2 | 1 | 2 |
+edb-divan | turkey | edebiyat | divan | siir | tr-sair | 1 | 2 | 1 |
+edb-ozan | turkey | edebiyat | halk-edebiyati | siir,turku | | 2 | 1 | 1 |
+edb-masal | turkey | edebiyat | halk-edebiyati | | | 2 | 0 | 2 |
+edb-sabahattinali | turkey | edebiyat | yazar-eserleri | roman | tr-roman | 1 | 2 | 1 |
+edb-pamuk | turkey | edebiyat | yazar-eserleri | roman | tr-roman | 1 | 2 | 1 |
+edb-yasarkemal | turkey | edebiyat | yazar-eserleri | roman | tr-roman | 1 | 2 | 1 |
+edb-akim | turkey | edebiyat | edebiyat-tarihi | | | 1 | 2 | 1 |
+edb-oyku | turkey | edebiyat | oyku | roman | tr-yazar | 1 | 2 | 1 |
+
+# ── Sinema & TV (Türkiye)
+sin-yesilcam | turkey | sinema | yesilcam | tr-oyuncu | tr-oyuncu | 3 | 0 | 3 |
+sin-sunal | turkey | sinema | yesilcam | komedi | tr-film | 2 | 0 | 2 |
+sin-dizi | turkey | sinema | tr-dizi | tr-oyuncu | tr-dizi | 3 | 0 | 3 |
+sin-yonetmen | turkey | sinema | tr-sinema | | | 1 | 1 | 2 |
+sin-film | turkey | sinema | tr-sinema | yesilcam | tr-film | 3 | 0 | 3 |
+sin-program | turkey | sinema | televizyon | | | 3 | 0 | 2 |
+sin-karakter | turkey | sinema | tr-karakter | tr-dizi,yesilcam | | 3 | 0 | 2 |
+sin-oyuncu | turkey | sinema | tr-oyuncu | tr-dizi,yesilcam | tr-oyuncu | 3 | 0 | 3 |
+sin-komedyen | turkey | sinema | komedi | | | 3 | 0 | 2 |
+sin-cizgi | turkey | sinema | animasyon | | | 2 | 0 | 1 |
+sin-tr-dijital | turkey | sinema | tr-dizi | dijital-platform | tr-dizi | 2 | 0 | 2 |
+
+# ── Sinema & TV (uluslararası)
+sin-pixar | international | sinema | animasyon | | animasyon-film | 3 | 0 | 1 |
+sin-nolan | international | sinema | yabanci-sinema | | | 2 | 1 | 1 |
+sin-oscar-oyuncu | international | sinema | hollywood | yabanci-sinema | | 2 | 1 | 3 |
+sin-marvel | international | sinema | super-kahraman | | | 3 | 0 | 3 |
+sin-dc | international | sinema | super-kahraman | | | 2 | 0 | 2 |
+sin-harry-potter | international | sinema | fantastik | | | 3 | 0 | 3 |
+sin-got | international | sinema | yabanci-dizi | fantastik | | 2 | 1 | 2 |
+sin-friends | international | sinema | yabanci-dizi | | | 2 | 0 | 1 |
+sin-netflix | international | sinema | yabanci-dizi | dijital-platform | | 2 | 0 | 3 |
+sin-disney | international | sinema | animasyon | | animasyon-film | 3 | 0 | 2 |
+sin-anime | international | sinema | anime | | | 1 | 1 | 3 |
+sin-star-wars | international | sinema | bilimkurgu | | | 2 | 1 | 2 |
+
+# ── Müzik (Türkiye)
+muz-pop | turkey | muzik | tr-pop | sarki | | 3 | 0 | 3 |
+muz-rock | turkey | muzik | tr-rock | | | 2 | 0 | 2 |
+muz-arabesk | turkey | muzik | arabesk | | | 2 | 0 | 2 |
+muz-calgi | turkey | muzik | calgi | turku | | 2 | 0 | 1 |
+muz-manco | turkey | muzik | sarki | tr-pop,tr-rock | | 2 | 1 | 1 |
+muz-aksu | turkey | muzik | sarki | tr-pop | | 2 | 1 | 1 |
+muz-tarkan | turkey | muzik | sarki | tr-pop | | 3 | 0 | 1 |
+muz-turku | turkey | muzik | turku | halk-edebiyati | | 2 | 1 | 2 |
+muz-sanat | turkey | muzik | sanat-muzigi | | | 1 | 2 | 1 |
+muz-eurovision | turkey | muzik | eurovision | tr-pop | | 2 | 1 | 1 |
+muz-rap | turkey | muzik | tr-rap | yabanci-rap | | 2 | 0 | 2 |
+
+# ── Müzik (uluslararası)
+muz-grammy | international | muzik | yabanci-muzik | yabanci-pop | yabanci-muzisyen | 2 | 1 | 3 |
+muz-eurovision-kazanan | international | muzik | eurovision | | | 1 | 1 | 1 |
+muz-ingiliz-rock | international | muzik | yabanci-rock | | | 2 | 1 | 2 |
+muz-abd-rapci | international | muzik | yabanci-rap | tr-rap | | 2 | 1 | 3 |
+muz-kpop | international | muzik | kpop | | | 1 | 1 | 2 |
+muz-dj | international | muzik | elektronik | | | 1 | 1 | 2 |
+muz-yabanci-pop | international | muzik | yabanci-pop | yabanci-muzik | yabanci-muzisyen | 3 | 0 | 3 |
+
+# ── Spor (Türkiye)
+spor-kulup | turkey | spor | futbol | mac-atmosferi | tr-kulup | 3 | 0 | 2 |
+spor-futbolcu | turkey | spor | futbol | | tr-futbolcu | 3 | 0 | 3 |
+spor-nba | turkey | spor | basketbol | | nba-oyuncu | 2 | 1 | 1 |
+spor-olimpiyat | turkey | spor | olimpiyat | | | 2 | 1 | 2 |
+spor-dal | turkey | spor | olimpiyat | | | 2 | 1 | 1 |
+spor-voleybol | turkey | spor | voleybol | | | 2 | 1 | 2 |
+spor-hoca | turkey | spor | futbol | | | 2 | 1 | 3 |
+spor-basket-kulup | turkey | spor | basketbol | | | 2 | 1 | 1 |
+spor-oyun | turkey | kultur | sokak-oyunu | oyun-gecesi | | 3 | 0 | 2 |
+spor-tesis | turkey | spor | futbol | mac-atmosferi | | 1 | 1 | 2 |
+
+# ── Spor (uluslararası)
+spor-ucl-kulup | international | spor | futbol | | avrupa-kulup | 3 | 0 | 1 |
+spor-dk-ulke | international | spor | futbol | ulkeler | ulke | 2 | 1 | 1 | hayır: kademe dağılımı düz (RAPOR-6A1: T1 tek kademe); kalibrasyon bekliyor
+spor-premier-turk | turkey | spor | futbol | | tr-futbolcu | 1 | 2 | 1 |
+spor-avrupa-kulup | international | spor | futbol | | avrupa-kulup | 3 | 0 | 3 |
+spor-nba-takim | international | spor | basketbol | | | 2 | 1 | 1 |
+spor-nba-oyuncu | international | spor | basketbol | | nba-oyuncu | 2 | 1 | 3 |
+spor-f1-pilot | international | spor | f1 | | f1 | 2 | 1 | 2 |
+spor-f1-sampiyon | international | spor | f1 | | f1 | 1 | 1 | 1 |
+spor-ballon-dor | international | spor | futbol | | | 2 | 1 | 1 |
+spor-grand-slam | international | spor | tenis | | | 2 | 1 | 2 |
+spor-kis-sporu | international | spor | kis-sporu | | | 3 | 0 | 2 |
+
+# ── Gündelik Hayat & Kültür (Türkiye)
+gun-giyim | turkey | marka | tr-marka | moda | | 2 | 0 | 2 |
+gun-gida | turkey | marka | tr-marka | atistirmalik | | 3 | 0 | 2 |
+gun-banka | turkey | gundelik | banka | | | 2 | 0 | 2 |
+gun-kanal | turkey | medya | televizyon | | | 3 | 0 | 2 |
+gun-gazete | turkey | medya | basin | | | 2 | 1 | 2 |
+gun-bayram | turkey | kultur | bayram | gelenek | | 3 | 0 | 1 |
+gun-otomobil | turkey | gundelik | otomotiv | | | 2 | 1 | 2 |
+gun-elsanati | turkey | kultur | el-sanati | gelenek | | 2 | 0 | 2 |
+gun-market | turkey | marka | market | alisveris | | 3 | 0 | 1 |
+gun-gelenek | turkey | kultur | gelenek | bayram | | 3 | 0 | 3 |
+gun-universite | turkey | gundelik | universite | okul | | 2 | 0 | 2 |
+gun-bilim | turkey | bilim | bilim | | | 1 | 2 | 1 |
+
+# ── Video Oyunları (uluslararası)
+oyun-lol | international | oyun | oyun-karakter | | | 1 | 2 | 1 | hayır: kademe dağılımı düz (RAPOR-6A1: T3 %98); kalibrasyon bekliyor
+oyun-valorant | international | oyun | oyun-karakter | | | 1 | 2 | 1 | hayır: kademe dağılımı düz (RAPOR-6A1: T3 %100); kalibrasyon bekliyor
+oyun-minecraft | international | oyun | oyun-karakter | | | 1 | 1 | 1 | hayır: kademe dağılımı düz (RAPOR-6A1: T3 %99); kalibrasyon bekliyor
+oyun-gta | international | oyun | oyun-karakter | | | 1 | 1 | 1 | hayır: kademe dağılımı düz (RAPOR-6A1: T3 %96); kalibrasyon bekliyor
+oyun-pokemon | international | oyun | pokemon | | | 2 | 1 | 3 |
+oyun-konsol | international | oyun | oyun-donanim | | | 2 | 1 | 1 |
+oyun-mk | international | oyun | oyun-karakter | | | 1 | 1 | 1 |
+oyun-seri | international | oyun | video-oyunu | | | 2 | 0 | 3 |
+
+# ── İnternet & Dijital
+dij-tr-youtuber | turkey | dijital | youtuber | yayinci | | 2 | 0 | 2 |
+dij-yabanci-youtuber | international | dijital | youtuber | yayinci | | 1 | 1 | 2 |
+dij-yayinci | international | dijital | yayinci | youtuber | | 1 | 1 | 2 |
+dij-sosyal-medya | everyday/brand | dijital | uygulama | | uygulama | 3 | 0 | 2 |
+dij-tarayici | everyday/brand | dijital | yazilim | | | 2 | 0 | 1 |
+dij-mesajlasma | everyday/brand | dijital | uygulama | | uygulama | 3 | 0 | 1 |
+dij-platform | everyday/brand | dijital | dijital-platform | uygulama | uygulama | 3 | 0 | 2 |
+dij-mobil-oyun | everyday/brand | oyun | video-oyunu | | | 3 | 0 | 3 |
+
+# ── Markalar (gündelik)
+marka-otomobil | everyday/brand | marka | otomotiv | | | 3 | 0 | 3 |
+marka-spor-giyim | everyday/brand | marka | moda | | | 3 | 0 | 2 |
+marka-telefon | everyday/brand | marka | teknoloji-marka | | | 3 | 0 | 2 |
+marka-bilgisayar | everyday/brand | marka | teknoloji-marka | | | 2 | 0 | 1 |
+marka-enerji-icecegi | everyday/brand | marka | icecek-marka | | | 2 | 0 | 1 |
+marka-fast-food | everyday/brand | marka | fast-food | | | 3 | 0 | 2 |
+marka-cikolata | everyday/brand | marka | atistirmalik | | | 3 | 0 | 2 |
+marka-saat | everyday/brand | marka | aksesuar | | | 2 | 1 | 2 |
+marka-luks | everyday/brand | marka | moda | | | 2 | 1 | 2 |
+marka-gazli-icecek | everyday/brand | marka | icecek-marka | | | 3 | 0 | 2 |
+
+# ── Dünya Kültürü
+dunya-avrupa-baskent | international | cografya | baskent | ulkeler | ulke | 3 | 0 | 2 |
+dunya-asya-ulke | international | cografya | ulkeler | | ulke | 3 | 0 | 2 |
+dunya-afrika-ulke | international | cografya | ulkeler | | ulke | 2 | 1 | 2 |
+dunya-harika | international | miras | dunya-harikalari | miras | | 3 | 0 | 1 |
+dunya-yunan-tanri | international | kultur | mitoloji | | | 2 | 1 | 2 |
+dunya-muze | international | sanat | muze | | | 2 | 1 | 2 |
+dunya-para-birimi | everyday/brand | gundelik | para | ulkeler | | 3 | 0 | 2 |
+
+# ── Ev & Gündelik Yaşam
+ev-buzdolabi | everyday/association | ev | mutfak-ev | kahvalti | | 3 | 0 | 3 |
+ev-yatak-odasi | everyday/association | ev | oda-esya | | mobilya | 3 | 0 | 3 |
+ev-raf | everyday/association | ev | ev-esya | | | 3 | 0 | 3 |
+ev-banyo | everyday/association | ev | banyo | | | 3 | 0 | 3 |
+ev-elektrik | everyday/association | ev | elektrik | | | 3 | 0 | 2 |
+ev-tasinma | everyday/association | ev | tasinma | | | 3 | 0 | 3 |
+ev-cekmece | everyday/association | ev | mutfak-ev | | | 3 | 0 | 3 |
+ev-temizlik | everyday/association | ev | temizlik | camasir | | 3 | 0 | 2 |
+ev-salon | everyday/association | ev | oda-esya | | mobilya | 3 | 0 | 3 |
+ev-camasir | everyday/association | ev | camasir | giyim | | 3 | 0 | 3 |
+ev-balkon | everyday/association | ev | balkon | | | 3 | 0 | 3 |
+ev-gardirop | everyday/association | ev | giyim | camasir | | 3 | 0 | 3 |
+ev-hasta | everyday/association | ev | saglik | | | 3 | 0 | 3 |
+ev-tamir | everyday/association | ev | tamir | | | 2 | 0 | 2 |
+ev-cikarken | everyday/association | ev | gunluk-esya | | | 3 | 0 | 3 |
+
+# ── Yerler & Ortamlar
+mekan-koy | everyday/association | mekan | kirsal | | | 3 | 0 | 3 |
+mekan-avm | everyday/association | mekan | alisveris | | | 3 | 0 | 3 |
+mekan-torpido | everyday/association | mekan | araba | | | 3 | 0 | 3 |
+mekan-otel | everyday/association | mekan | otel | | | 3 | 0 | 3 |
+mekan-ogrenci-canta | everyday/association | mekan | okul | | okul | 3 | 0 | 3 |
+mekan-hastane | everyday/association | mekan | saglik | | | 3 | 0 | 3 |
+mekan-sinif | everyday/association | mekan | okul | | okul | 3 | 0 | 3 |
+mekan-park | everyday/association | mekan | park-sehir | | | 3 | 0 | 3 |
+mekan-havalimani | everyday/association | mekan | yolculuk | | | 3 | 0 | 3 |
+mekan-ofis | everyday/association | mekan | is-yeri | | | 3 | 0 | 3 |
+mekan-pazar | everyday/association | mekan | alisveris | meyve | | 3 | 0 | 3 |
+mekan-spor-salonu | everyday/association | mekan | fitness | | | 3 | 0 | 2 |
+
+# ── Nesneler & Özellikler
+nesne-kirmizi | everyday/association | nesne | renk | | | 3 | 0 | 2 |
+nesne-yuvarlak | everyday/association | nesne | sekil | | | 3 | 0 | 3 |
+nesne-tekerlekli | everyday/association | nesne | arac | | | 3 | 0 | 3 |
+nesne-pilli | everyday/association | nesne | elektronik | | elektronik | 3 | 0 | 2 |
+nesne-fisli | everyday/association | nesne | elektronik | | elektronik | 3 | 0 | 2 |
+nesne-cam | everyday/association | nesne | malzeme | | | 2 | 0 | 2 |
+nesne-ahsap | everyday/association | nesne | malzeme | | | 3 | 0 | 3 |
+nesne-kagit | everyday/association | nesne | malzeme | | | 2 | 0 | 2 |
+nesne-keskin | everyday/association | nesne | ozellik | | | 3 | 0 | 2 |
+nesne-yumusak | everyday/association | nesne | ozellik | | | 3 | 0 | 3 |
+
+# ── Sosyal Hayat
+sosyal-dugun | everyday/association | sosyal | kutlama | | kutlama | 3 | 0 | 3 |
+sosyal-sahil | everyday/association | sosyal | tatil-esya | tatil | | 3 | 0 | 3 |
+sosyal-piknik | everyday/association | sosyal | piknik | | piknik | 3 | 0 | 3 |
+sosyal-odunc | everyday/association | sosyal | arkadaslik | | | 3 | 0 | 3 |
+sosyal-dogum-gunu | everyday/association | sosyal | kutlama | | kutlama | 3 | 0 | 3 |
+sosyal-hediye | everyday/association | sosyal | hediye | arkadaslik | | 3 | 0 | 3 |
+sosyal-bayram | everyday/association | sosyal | bayram | gelenek | | 3 | 0 | 3 |
+sosyal-yilbasi | everyday/association | sosyal | kutlama | | | 3 | 0 | 3 |
+sosyal-mac | everyday/association | sosyal | mac-atmosferi | futbol | | 3 | 0 | 3 |
+sosyal-iftar | everyday/association | sosyal | ramazan | bayram,gelenek | | 3 | 0 | 3 |
+sosyal-misafir | everyday/association | sosyal | hediye | gelenek | | 3 | 0 | 2 |
+sosyal-oyun | everyday/association | sosyal | oyun-gecesi | sokak-oyunu | | 2 | 0 | 2 |
+sosyal-mangal | everyday/association | sosyal | piknik | | piknik | 3 | 0 | 2 |

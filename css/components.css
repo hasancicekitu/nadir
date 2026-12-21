@@ -263,3 +263,6 @@ dialog[open] { animation: rise 320ms var(--ease); }
 .dev-cmp table { border-collapse: collapse; width: 100%; }
 .dev-cmp th, .dev-cmp td { text-align: left; padding: 3px 8px 3px 0; font-weight: 500; }
 .dev-cmp tr.on th, .dev-cmp tr.on td { color: var(--ink); font-weight: 700; }
+.dev-sel dl { display: grid; grid-template-columns: auto 1fr; gap: 2px 12px; margin: 0; }
+.dev-sel dt { color: var(--ink-3); font-weight: 600; }
+.dev-sel dd { margin: 0; }

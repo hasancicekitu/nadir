@@ -23,7 +23,7 @@ export function barHTML(state, deckLength, { popLost = false } = {}) {
     const cls = i < state.rounds.length ? 'done' : i === state.rounds.length && state.phase === 'question' ? 'now' : '';
     marks.push(`<i class="${cls}"></i>`);
   }
-  return `<span class="progress" aria-hidden="true">${marks.join('')}</span><span>${n} / ${deckLength}</span>`;
+  return `<span class="progress${deckLength > 10 ? ' long' : ''}" aria-hidden="true">${marks.join('')}</span><span>${n} / ${deckLength}</span>`;
 }
 
 export function createQuestionScreen({ onSubmit, onQuit }) {

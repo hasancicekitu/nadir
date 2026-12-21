@@ -66,10 +66,35 @@ export function devTotalsHTML(summary, providers, mode) {
   </aside>`;
 }
 
-export function devBadgeHTML(mode, datasetVersion, bank = 'production') {
+export function devBadgeHTML(mode, datasetVersion, bank = 'production', selection = null) {
   const other = mode === 'classic' ? 'experimental' : 'classic';
   const keep = bank === 'staging' ? '&amp;bank=staging' : '';
-  return `<span>Puanlama: <b>${mode === 'classic' ? 'Klasik' : 'Deneysel'}</b>${datasetVersion ? ` · ${esc(datasetVersion)}` : ''}${bank === 'staging' ? ' · <b>Banka: staging</b>' : ''}</span>
+  const sel = selection ? ` · Seçim: <b>${selection.mode === 'balanced' ? 'dengeli' : 'eski'}</b>${selection.includeIneligible ? ' (rotasyon dışı dahil)' : ''}` : '';
+  return `<span>Puanlama: <b>${mode === 'classic' ? 'Klasik' : 'Deneysel'}</b>${datasetVersion ? ` · ${esc(datasetVersion)}` : ''}${bank === 'staging' ? ' · <b>Banka: staging</b>' : ''}${sel}</span>
     <a href="?dev&amp;rarity=${other}${keep}">${other === 'classic' ? 'Klasiğe geç' : 'Deneysele geç'}</a>
     <a href="?dev&amp;rarity=${mode}${bank === 'staging' ? '' : '&amp;bank=staging'}">${bank === 'staging' ? 'Üretim bankası' : 'Staging bankası'}</a>`;
+}
+
+const SCOPE_TR = { turkey: 'Türkiye', international: 'Uluslararası', everyday: 'Gündelik' };
+const ROLE_TR = { opening: 'açılış', middle: 'orta', closing: 'kapanış' };
+const RELAX_TR = { 'related-adjacent': 'yakın konu art arda', 'narrow-limit': 'dar konu / havuz sınırı', 'topic-limit': 'konu sınırı',
+  adjacent: 'aynı kategori/konu art arda', recent: 'son 30 turda görüldü', scope: 'planlanan kapsam', unique: 'oturumda tekrar' };
+
+/** Why this question was selected (developer view only). */
+export function devSelectionHTML(d) {
+  if (!d) return '';
+  const age = d.recentAge == null ? 'son 100 turda yok' : `${d.recentAge} tur önce`;
+  const relaxed = d.relaxed.length ? d.relaxed.map((r) => RELAX_TR[r] ?? r).join(', ') : 'yok';
+  return `<aside class="panel dev-cmp dev-sel" aria-label="Seçim tanısı (geliştirici)">
+    <h3>Seçim · ${d.slot}. soru (${esc(ROLE_TR[d.role] ?? d.role)})</h3>
+    <dl>
+      <dt>Kapsam</dt><dd>${esc(SCOPE_TR[d.scope] ?? d.scope)}${d.plannedScope && d.plannedScope !== d.scope ? ` (planlanan: ${esc(SCOPE_TR[d.plannedScope])})` : ''}</dd>
+      <dt>Kategori · konu</dt><dd>${esc(d.category)} · ${esc(d.topic)} / ${esc(d.subcategory)}${d.related?.length ? ` · ilişkili: ${esc(d.related.join(', '))}` : ''}</dd>
+      <dt>Erişim · uzmanlık · yaratıcılık</dt><dd>${d.access} · ${d.specialist} · ${d.creative}</dd>
+      <dt>Geçmiş</dt><dd>${esc(age)} · toplam ${d.timesSeen} kez</dd>
+      <dt>Seçim</dt><dd>${d.candidates} aday · ağırlık ${d.weight} · olasılık %${(d.share * 100).toFixed(1)}</dd>
+      <dt>Gevşetilen kısıt</dt><dd>${esc(relaxed)}</dd>
+      ${d.rotationOverride ? '<dt>Rotasyon</dt><dd>rotasyon dışı soru (geliştirici testi)</dd>' : ''}
+    </dl>
+  </aside>`;
 }

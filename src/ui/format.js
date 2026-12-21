@@ -171,7 +171,7 @@ export function diveLogPoints(rounds, w, h, pad = { l: 8, r: 16, t: 12, b: 12 })
 /** Plain-text summary for the share button. */
 export function shareText(summary, tiers = TIERS) {
   const row = summary.rounds.map((r) => (r.tier ? r.tier.emoji : '⬛')).join('');
-  const mode = summary.mode === 'classic' ? 'Klasik' : `Sonsuz · ${summary.rounds.length} soru`;
+  const mode = summary.mode === 'classic' ? (summary.length && summary.length !== 7 ? `Klasik · ${summary.length} soru` : 'Klasik') : `Sonsuz · ${summary.rounds.length} soru`;
   const deep = summary.deepest ? `\nEn derin cevabım: ${summary.deepest.answer.text} (${summary.deepest.tier.name})` : '';
   return `Nadir — ${mode}\n${row}\n${summary.score} puan · ${summary.rank.title}${deep}`;
 }

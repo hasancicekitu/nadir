@@ -1,0 +1,4077 @@
+{
+ "seed": 7,
+ "players": 100,
+ "bank": "staging/bank",
+ "eligible": 226,
+ "eligibleByScope": {
+  "turkey": 111,
+  "international": 45,
+  "everyday": 70
+ },
+ "config": {
+  "shares": {
+   "turkey": 0.35,
+   "international": 0.35,
+   "everyday": 0.3
+  },
+  "limits": {
+   "topic": {
+    "spor": 2,
+    "tarih": 1,
+    "cografya": 1
+   },
+   "topicDefault": 2,
+   "subcategory": 1,
+   "pool": 1
+  },
+  "memory": {
+   "strong": 30,
+   "fade": 100,
+   "floor": 0.1,
+   "unseenBoost": 1.5,
+   "historyKey": "nadir.history"
+  }
+ },
+ "sims": {
+  "classic-5": {
+   "sessions": 10000,
+   "completed": 10000,
+   "abandoned": 0,
+   "rounds": 50000,
+   "shareAllRounds": {
+    "turkey": 34.96,
+    "international": 35.12,
+    "everyday": 29.92
+   },
+   "shareCompletedSessions": {
+    "turkey": 34.96,
+    "international": 35.12,
+    "everyday": 29.92
+   },
+   "everydayKindPct": {
+    "association": 26.56,
+    "factual": 0.69,
+    "brand": 2.68
+   },
+   "gamesWithAssociationPct": 100,
+   "deviationPp": {
+    "turkey": -0.04,
+    "international": 0.12,
+    "everyday": -0.08
+   },
+   "compositions": {
+    "1/2/2": 2520,
+    "2/2/1": 5038,
+    "2/1/2": 2442
+   },
+   "allThreeScopes": 100,
+   "categories": {
+    "sinema": 13.12,
+    "spor": 10.38,
+    "muzik": 8.64,
+    "mutfak": 8.39,
+    "ev": 7.93,
+    "sosyal": 6.95,
+    "mekan": 6.57,
+    "dunya": 5.31,
+    "nesne": 5.11,
+    "gundelik": 4.54,
+    "yerler": 3.38,
+    "doga": 3.22,
+    "oyun": 3.22,
+    "tarih": 3.12,
+    "edebiyat": 3.02,
+    "iller": 2.96,
+    "dijital": 2.55,
+    "marka": 1.6
+   },
+   "topics": {
+    "sinema": 13.12,
+    "spor": 9.89,
+    "cografya": 8.97,
+    "muzik": 8.64,
+    "mutfak": 8.39,
+    "ev": 7.93,
+    "sosyal": 6.95,
+    "mekan": 6.57,
+    "nesne": 5.11,
+    "oyun": 3.44,
+    "tarih": 3.12,
+    "edebiyat": 3.02,
+    "marka": 2.82,
+    "kultur": 2.58,
+    "dijital": 2.32,
+    "miras": 1.87,
+    "doga": 1.66,
+    "gundelik": 1.14,
+    "medya": 0.82,
+    "sanat": 0.79,
+    "gezi": 0.64,
+    "bilim": 0.21
+   },
+   "exposure": {
+    "perScope": {
+     "turkey": {
+      "questions": 111,
+      "mean": 157.5,
+      "min": 86,
+      "max": 320,
+      "maxOverMean": 2.03,
+      "minOverMean": 0.55,
+      "cv": 0.326
+     },
+     "international": {
+      "questions": 45,
+      "mean": 390.2,
+      "min": 268,
+      "max": 583,
+      "maxOverMean": 1.49,
+      "minOverMean": 0.69,
+      "cv": 0.219
+     },
+     "everyday": {
+      "questions": 70,
+      "mean": 213.7,
+      "min": 68,
+      "max": 293,
+      "maxOverMean": 1.37,
+      "minOverMean": 0.32,
+      "cv": 0.393
+     }
+    },
+    "perEverydayKind": {
+     "association": {
+      "questions": 50,
+      "perThousandMean": 5.31,
+      "minOverMean": 0.78,
+      "maxOverMean": 1.1,
+      "cv": 0.074
+     },
+     "other": {
+      "questions": 20,
+      "perThousandMean": 1.68,
+      "minOverMean": 0.81,
+      "maxOverMean": 1.38,
+      "cv": 0.171
+     }
+    },
+    "neverShown": [],
+    "ineligibleShown": 0,
+    "most": [
+     {
+      "id": "muz-yabanci-pop",
+      "n": 583,
+      "scope": "international",
+      "prompt": "Yabancı bir pop şarkıcısı söyle.",
+      "perThousand": 11.66
+     },
+     {
+      "id": "spor-avrupa-kulup",
+      "n": 571,
+      "scope": "international",
+      "prompt": "Premier Lig, La Liga, Serie A, Bundesliga ya da Ligue 1’de mücadele etmiş bir futbol kulübü söyle.",
+      "perThousand": 11.42
+     },
+     {
+      "id": "sin-marvel",
+      "n": 542,
+      "scope": "international",
+      "prompt": "Bir Marvel karakteri söyle (çizgi roman ya da film).",
+      "perThousand": 10.84
+     },
+     {
+      "id": "sin-harry-potter",
+      "n": 533,
+      "scope": "international",
+      "prompt": "Harry Potter dünyasından bir karakter söyle.",
+      "perThousand": 10.66
+     },
+     {
+      "id": "spor-kis-sporu",
+      "n": 521,
+      "scope": "international",
+      "prompt": "Bir kış sporu söyle (karda ya da buzda yapılan).",
+      "perThousand": 10.42
+     },
+     {
+      "id": "mutfak-makarna",
+      "n": 509,
+      "scope": "international",
+      "prompt": "Bir makarna çeşidi söyle.",
+      "perThousand": 10.18
+     },
+     {
+      "id": "dunya-avrupa-baskent",
+      "n": 501,
+      "scope": "international",
+      "prompt": "Bir Avrupa ülkesinin başkentini söyle.",
+      "perThousand": 10.02
+     },
+     {
+      "id": "dunya-asya-ulke",
+      "n": 493,
+      "scope": "international",
+      "prompt": "Bir Asya ülkesi söyle.",
+      "perThousand": 9.86
+     },
+     {
+      "id": "oyun-seri",
+      "n": 493,
+      "scope": "international",
+      "prompt": "Bir video oyunu serisi söyle.",
+      "perThousand": 9.86
+     },
+     {
+      "id": "sin-disney",
+      "n": 486,
+      "scope": "international",
+      "prompt": "Bir Walt Disney Animasyon Stüdyoları filmi söyle.",
+      "perThousand": 9.72
+     }
+    ],
+    "least": [
+     {
+      "id": "mutfak-kahve",
+      "n": 68,
+      "scope": "everyday",
+      "prompt": "Bir kahve çeşidi ya da kahve içeceği söyle.",
+      "perThousand": 1.36
+     },
+     {
+      "id": "marka-bilgisayar",
+      "n": 69,
+      "scope": "everyday",
+      "prompt": "Bir bilgisayar markası söyle.",
+      "perThousand": 1.38
+     },
+     {
+      "id": "marka-luks",
+      "n": 70,
+      "scope": "everyday",
+      "prompt": "Bir lüks moda markası söyle.",
+      "perThousand": 1.4
+     },
+     {
+      "id": "dij-tarayici",
+      "n": 70,
+      "scope": "everyday",
+      "prompt": "Bir internet tarayıcısı söyle.",
+      "perThousand": 1.4
+     },
+     {
+      "id": "marka-saat",
+      "n": 72,
+      "scope": "everyday",
+      "prompt": "Bir saat markası söyle.",
+      "perThousand": 1.44
+     },
+     {
+      "id": "mutfak-bakliyat",
+      "n": 73,
+      "scope": "everyday",
+      "prompt": "Bir baklagil söyle.",
+      "perThousand": 1.46
+     },
+     {
+      "id": "marka-fast-food",
+      "n": 74,
+      "scope": "everyday",
+      "prompt": "Bir fast food zinciri söyle.",
+      "perThousand": 1.48
+     },
+     {
+      "id": "marka-enerji-icecegi",
+      "n": 74,
+      "scope": "everyday",
+      "prompt": "Bir enerji içeceği markası söyle.",
+      "perThousand": 1.48
+     },
+     {
+      "id": "marka-telefon",
+      "n": 77,
+      "scope": "everyday",
+      "prompt": "Bir cep telefonu markası söyle.",
+      "perThousand": 1.54
+     },
+     {
+      "id": "dij-mesajlasma",
+      "n": 80,
+      "scope": "everyday",
+      "prompt": "Bir mesajlaşma uygulaması söyle.",
+      "perThousand": 1.6
+     }
+    ]
+   },
+   "adjacencyPct": {
+    "pairs": 40000,
+    "sameCategory": 0,
+    "sameTopic": 0,
+    "sameSubcategory": 0,
+    "relatedTopic": 0,
+    "maxSameScopeRun": 2
+   },
+   "duplicates": {
+    "sessions": 0,
+    "rounds": 0
+   },
+   "repeats": {
+    "roundsWithMemory": 47000,
+    "within30Pct": 0,
+    "within100Pct": 24.15,
+    "within100ByScopePct": {
+     "turkey": 11.98,
+     "international": 40.51,
+     "everyday": 19.18
+    }
+   },
+   "relaxation": {
+    "picks": 50000,
+    "relaxedPct": 0,
+    "scopeCycleRestarts": 0,
+    "byConstraintPct": {
+     "related-adjacent": 0,
+     "narrow-limit": 0,
+     "topic-limit": 0,
+     "adjacent": 0,
+     "recent": 0,
+     "kind": 0,
+     "scope": 0,
+     "unique": 0
+    }
+   },
+   "limitBreaksPct": {
+    "sportsOver": 0,
+    "historyOver": 0,
+    "geographyOver": 0,
+    "narrowOver": 0
+   },
+   "opening": {
+    "meanAccess": 2.74,
+    "access3Pct": 74.74,
+    "specialist2Pct": 0.01,
+    "scopePct": {
+     "turkey": 34.98,
+     "international": 34.36,
+     "everyday": 30.66
+    }
+   },
+   "closing": {
+    "meanAccess": 2.69,
+    "access3Pct": 69.79,
+    "meanCreative": 2.56,
+    "creative3Pct": 60.23,
+    "specialist2Pct": 0.01
+   },
+   "selectionMs": {
+    "perPlan": 0.369,
+    "ops": 10000
+   }
+  },
+  "classic-7": {
+   "sessions": 10000,
+   "completed": 10000,
+   "abandoned": 0,
+   "rounds": 70000,
+   "shareAllRounds": {
+    "turkey": 35.14,
+    "international": 34.87,
+    "everyday": 29.99
+   },
+   "shareCompletedSessions": {
+    "turkey": 35.14,
+    "international": 34.87,
+    "everyday": 29.99
+   },
+   "everydayKindPct": {
+    "association": 25.03,
+    "factual": 1.05,
+    "brand": 3.92
+   },
+   "gamesWithAssociationPct": 100,
+   "deviationPp": {
+    "turkey": 0.14,
+    "international": -0.13,
+    "everyday": -0.01
+   },
+   "compositions": {
+    "2/3/2": 4409,
+    "3/2/2": 4595,
+    "2/2/3": 996
+   },
+   "allThreeScopes": 100,
+   "categories": {
+    "sinema": 13.78,
+    "spor": 10.51,
+    "muzik": 8.85,
+    "mutfak": 8.64,
+    "ev": 7.46,
+    "sosyal": 6.48,
+    "mekan": 6.21,
+    "dunya": 4.92,
+    "nesne": 4.88,
+    "gundelik": 4.36,
+    "edebiyat": 3.19,
+    "yerler": 3.18,
+    "tarih": 3.17,
+    "doga": 3.13,
+    "oyun": 3.1,
+    "dijital": 2.91,
+    "iller": 2.82,
+    "marka": 2.39
+   },
+   "topics": {
+    "sinema": 13.78,
+    "spor": 10.09,
+    "muzik": 8.85,
+    "mutfak": 8.64,
+    "cografya": 8.38,
+    "ev": 7.46,
+    "sosyal": 6.48,
+    "mekan": 6.21,
+    "nesne": 4.88,
+    "marka": 3.52,
+    "oyun": 3.37,
+    "edebiyat": 3.19,
+    "tarih": 3.17,
+    "dijital": 2.64,
+    "kultur": 2.4,
+    "miras": 1.81,
+    "doga": 1.61,
+    "gundelik": 1.24,
+    "medya": 0.76,
+    "sanat": 0.71,
+    "gezi": 0.52,
+    "bilim": 0.27
+   },
+   "exposure": {
+    "perScope": {
+     "turkey": {
+      "questions": 111,
+      "mean": 221.6,
+      "min": 133,
+      "max": 368,
+      "maxOverMean": 1.66,
+      "minOverMean": 0.6,
+      "cv": 0.251
+     },
+     "international": {
+      "questions": 45,
+      "mean": 542.4,
+      "min": 440,
+      "max": 741,
+      "maxOverMean": 1.37,
+      "minOverMean": 0.81,
+      "cv": 0.152
+     },
+     "everyday": {
+      "questions": 70,
+      "mean": 299.9,
+      "min": 125,
+      "max": 382,
+      "maxOverMean": 1.27,
+      "minOverMean": 0.42,
+      "cv": 0.276
+     }
+    },
+    "perEverydayKind": {
+     "association": {
+      "questions": 50,
+      "perThousandMean": 5.01,
+      "minOverMean": 0.75,
+      "maxOverMean": 1.09,
+      "cv": 0.063
+     },
+     "other": {
+      "questions": 20,
+      "perThousandMean": 2.48,
+      "minOverMean": 0.72,
+      "maxOverMean": 1.21,
+      "cv": 0.127
+     }
+    },
+    "neverShown": [],
+    "ineligibleShown": 0,
+    "most": [
+     {
+      "id": "sin-harry-potter",
+      "n": 741,
+      "scope": "international",
+      "prompt": "Harry Potter dünyasından bir karakter söyle.",
+      "perThousand": 10.59
+     },
+     {
+      "id": "muz-yabanci-pop",
+      "n": 738,
+      "scope": "international",
+      "prompt": "Yabancı bir pop şarkıcısı söyle.",
+      "perThousand": 10.54
+     },
+     {
+      "id": "sin-marvel",
+      "n": 720,
+      "scope": "international",
+      "prompt": "Bir Marvel karakteri söyle (çizgi roman ya da film).",
+      "perThousand": 10.29
+     },
+     {
+      "id": "spor-avrupa-kulup",
+      "n": 710,
+      "scope": "international",
+      "prompt": "Premier Lig, La Liga, Serie A, Bundesliga ya da Ligue 1’de mücadele etmiş bir futbol kulübü söyle.",
+      "perThousand": 10.14
+     },
+     {
+      "id": "spor-kis-sporu",
+      "n": 675,
+      "scope": "international",
+      "prompt": "Bir kış sporu söyle (karda ya da buzda yapılan).",
+      "perThousand": 9.64
+     },
+     {
+      "id": "mutfak-makarna",
+      "n": 658,
+      "scope": "international",
+      "prompt": "Bir makarna çeşidi söyle.",
+      "perThousand": 9.4
+     },
+     {
+      "id": "sin-disney",
+      "n": 636,
+      "scope": "international",
+      "prompt": "Bir Walt Disney Animasyon Stüdyoları filmi söyle.",
+      "perThousand": 9.09
+     },
+     {
+      "id": "dunya-harika",
+      "n": 624,
+      "scope": "international",
+      "prompt": "Dünyanın Yedi Harikası’ndan birini söyle (antik ya da yeni yedi harika).",
+      "perThousand": 8.91
+     },
+     {
+      "id": "oyun-seri",
+      "n": 606,
+      "scope": "international",
+      "prompt": "Bir video oyunu serisi söyle.",
+      "perThousand": 8.66
+     },
+     {
+      "id": "sin-pixar",
+      "n": 602,
+      "scope": "international",
+      "prompt": "Bir Pixar uzun metrajlı animasyon filmi söyle.",
+      "perThousand": 8.6
+     }
+    ],
+    "least": [
+     {
+      "id": "marka-saat",
+      "n": 125,
+      "scope": "everyday",
+      "prompt": "Bir saat markası söyle.",
+      "perThousand": 1.79
+     },
+     {
+      "id": "ilce-bursa",
+      "n": 133,
+      "scope": "turkey",
+      "prompt": "Bursa’nın 17 ilçesinden birini söyle.",
+      "perThousand": 1.9
+     },
+     {
+      "id": "doga-kanyon",
+      "n": 133,
+      "scope": "turkey",
+      "prompt": "Türkiye’de ünlü bir kanyon ya da mağara söyle.",
+      "perThousand": 1.9
+     },
+     {
+      "id": "doga-park",
+      "n": 137,
+      "scope": "turkey",
+      "prompt": "Türkiye’de bir milli park söyle.",
+      "perThousand": 1.96
+     },
+     {
+      "id": "marka-bilgisayar",
+      "n": 148,
+      "scope": "everyday",
+      "prompt": "Bir bilgisayar markası söyle.",
+      "perThousand": 2.11
+     },
+     {
+      "id": "il-sinir",
+      "n": 149,
+      "scope": "turkey",
+      "prompt": "Başka bir ülkeyle kara sınırı olan bir il söyle.",
+      "perThousand": 2.13
+     },
+     {
+      "id": "doga-selale",
+      "n": 150,
+      "scope": "turkey",
+      "prompt": "Türkiye’de ünlü bir şelale söyle.",
+      "perThousand": 2.14
+     },
+     {
+      "id": "il-icanadolu",
+      "n": 151,
+      "scope": "turkey",
+      "prompt": "İç Anadolu Bölgesi’nde yer alan bir il söyle.",
+      "perThousand": 2.16
+     },
+     {
+      "id": "marka-luks",
+      "n": 153,
+      "scope": "everyday",
+      "prompt": "Bir lüks moda markası söyle.",
+      "perThousand": 2.19
+     },
+     {
+      "id": "tarih-selcuklu",
+      "n": 154,
+      "scope": "turkey",
+      "prompt": "Bir Selçuklu hükümdarı söyle (Büyük ya da Anadolu Selçuklu).",
+      "perThousand": 2.2
+     }
+    ]
+   },
+   "adjacencyPct": {
+    "pairs": 60000,
+    "sameCategory": 0,
+    "sameTopic": 0,
+    "sameSubcategory": 0,
+    "relatedTopic": 0,
+    "maxSameScopeRun": 3
+   },
+   "duplicates": {
+    "sessions": 0,
+    "rounds": 0
+   },
+   "repeats": {
+    "roundsWithMemory": 67000,
+    "within30Pct": 0,
+    "within100Pct": 23.59,
+    "within100ByScopePct": {
+     "turkey": 12.29,
+     "international": 39.67,
+     "everyday": 18.15
+    }
+   },
+   "relaxation": {
+    "picks": 70000,
+    "relaxedPct": 0,
+    "scopeCycleRestarts": 0,
+    "byConstraintPct": {
+     "related-adjacent": 0,
+     "narrow-limit": 0,
+     "topic-limit": 0,
+     "adjacent": 0,
+     "recent": 0,
+     "kind": 0,
+     "scope": 0,
+     "unique": 0
+    }
+   },
+   "limitBreaksPct": {
+    "sportsOver": 0,
+    "historyOver": 0,
+    "geographyOver": 0,
+    "narrowOver": 0
+   },
+   "opening": {
+    "meanAccess": 2.75,
+    "access3Pct": 75.06,
+    "specialist2Pct": 0.03,
+    "scopePct": {
+     "turkey": 35.4,
+     "international": 34.46,
+     "everyday": 30.14
+    }
+   },
+   "closing": {
+    "meanAccess": 2.72,
+    "access3Pct": 73.04,
+    "meanCreative": 2.59,
+    "creative3Pct": 63.28,
+    "specialist2Pct": 0.01
+   },
+   "selectionMs": {
+    "perPlan": 0.565,
+    "ops": 10000
+   }
+  },
+  "classic-10": {
+   "sessions": 10000,
+   "completed": 10000,
+   "abandoned": 0,
+   "rounds": 100000,
+   "shareAllRounds": {
+    "turkey": 34.9,
+    "international": 35.1,
+    "everyday": 30
+   },
+   "shareCompletedSessions": {
+    "turkey": 34.9,
+    "international": 35.1,
+    "everyday": 30
+   },
+   "everydayKindPct": {
+    "association": 25,
+    "factual": 1.06,
+    "brand": 3.94
+   },
+   "gamesWithAssociationPct": 100,
+   "deviationPp": {
+    "turkey": -0.1,
+    "international": 0.1,
+    "everyday": 0
+   },
+   "compositions": {
+    "3/4/3": 5100,
+    "4/3/3": 4900
+   },
+   "allThreeScopes": 100,
+   "categories": {
+    "sinema": 13.63,
+    "spor": 10.42,
+    "muzik": 9.04,
+    "mutfak": 8.8,
+    "ev": 7.46,
+    "sosyal": 6.53,
+    "mekan": 6.19,
+    "nesne": 4.83,
+    "dunya": 4.65,
+    "gundelik": 4.43,
+    "edebiyat": 3.41,
+    "tarih": 3.28,
+    "oyun": 3.21,
+    "dijital": 3.05,
+    "doga": 3.02,
+    "yerler": 3.02,
+    "iller": 2.55,
+    "marka": 2.48
+   },
+   "topics": {
+    "sinema": 13.63,
+    "spor": 10.03,
+    "muzik": 9.04,
+    "mutfak": 8.8,
+    "ev": 7.46,
+    "cografya": 7.46,
+    "sosyal": 6.53,
+    "mekan": 6.19,
+    "nesne": 4.83,
+    "marka": 3.6,
+    "oyun": 3.46,
+    "edebiyat": 3.41,
+    "tarih": 3.28,
+    "dijital": 2.79,
+    "kultur": 2.42,
+    "miras": 1.93,
+    "doga": 1.56,
+    "gundelik": 1.24,
+    "sanat": 0.79,
+    "medya": 0.76,
+    "gezi": 0.49,
+    "bilim": 0.3
+   },
+   "exposure": {
+    "perScope": {
+     "turkey": {
+      "questions": 111,
+      "mean": 314.4,
+      "min": 182,
+      "max": 519,
+      "maxOverMean": 1.65,
+      "minOverMean": 0.58,
+      "cv": 0.237
+     },
+     "international": {
+      "questions": 45,
+      "mean": 780,
+      "min": 539,
+      "max": 1014,
+      "maxOverMean": 1.3,
+      "minOverMean": 0.69,
+      "cv": 0.117
+     },
+     "everyday": {
+      "questions": 70,
+      "mean": 428.6,
+      "min": 208,
+      "max": 562,
+      "maxOverMean": 1.31,
+      "minOverMean": 0.49,
+      "cv": 0.27
+     }
+    },
+    "perEverydayKind": {
+     "association": {
+      "questions": 50,
+      "perThousandMean": 5,
+      "minOverMean": 0.89,
+      "maxOverMean": 1.12,
+      "cv": 0.05
+     },
+     "other": {
+      "questions": 20,
+      "perThousandMean": 2.5,
+      "minOverMean": 0.83,
+      "maxOverMean": 1.24,
+      "cv": 0.107
+     }
+    },
+    "neverShown": [],
+    "ineligibleShown": 0,
+    "most": [
+     {
+      "id": "muz-yabanci-pop",
+      "n": 1014,
+      "scope": "international",
+      "prompt": "Yabancı bir pop şarkıcısı söyle.",
+      "perThousand": 10.14
+     },
+     {
+      "id": "sin-harry-potter",
+      "n": 986,
+      "scope": "international",
+      "prompt": "Harry Potter dünyasından bir karakter söyle.",
+      "perThousand": 9.86
+     },
+     {
+      "id": "sin-marvel",
+      "n": 967,
+      "scope": "international",
+      "prompt": "Bir Marvel karakteri söyle (çizgi roman ya da film).",
+      "perThousand": 9.67
+     },
+     {
+      "id": "spor-avrupa-kulup",
+      "n": 929,
+      "scope": "international",
+      "prompt": "Premier Lig, La Liga, Serie A, Bundesliga ya da Ligue 1’de mücadele etmiş bir futbol kulübü söyle.",
+      "perThousand": 9.29
+     },
+     {
+      "id": "mutfak-makarna",
+      "n": 912,
+      "scope": "international",
+      "prompt": "Bir makarna çeşidi söyle.",
+      "perThousand": 9.12
+     },
+     {
+      "id": "spor-kis-sporu",
+      "n": 911,
+      "scope": "international",
+      "prompt": "Bir kış sporu söyle (karda ya da buzda yapılan).",
+      "perThousand": 9.11
+     },
+     {
+      "id": "dunya-harika",
+      "n": 875,
+      "scope": "international",
+      "prompt": "Dünyanın Yedi Harikası’ndan birini söyle (antik ya da yeni yedi harika).",
+      "perThousand": 8.75
+     },
+     {
+      "id": "oyun-seri",
+      "n": 874,
+      "scope": "international",
+      "prompt": "Bir video oyunu serisi söyle.",
+      "perThousand": 8.74
+     },
+     {
+      "id": "sin-disney",
+      "n": 857,
+      "scope": "international",
+      "prompt": "Bir Walt Disney Animasyon Stüdyoları filmi söyle.",
+      "perThousand": 8.57
+     },
+     {
+      "id": "mutfak-dunya-tatli",
+      "n": 837,
+      "scope": "international",
+      "prompt": "Dünya mutfağından bir tatlı söyle (Türk tatlıları hariç).",
+      "perThousand": 8.37
+     }
+    ],
+    "least": [
+     {
+      "id": "ilce-antalya",
+      "n": 182,
+      "scope": "turkey",
+      "prompt": "Antalya’nın 19 ilçesinden birini söyle.",
+      "perThousand": 1.82
+     },
+     {
+      "id": "doga-kanyon",
+      "n": 191,
+      "scope": "turkey",
+      "prompt": "Türkiye’de ünlü bir kanyon ya da mağara söyle.",
+      "perThousand": 1.91
+     },
+     {
+      "id": "ilce-bursa",
+      "n": 194,
+      "scope": "turkey",
+      "prompt": "Bursa’nın 17 ilçesinden birini söyle.",
+      "perThousand": 1.94
+     },
+     {
+      "id": "yer-semt",
+      "n": 195,
+      "scope": "turkey",
+      "prompt": "İstanbul’da ilçe olmayan ünlü bir semt söyle.",
+      "perThousand": 1.95
+     },
+     {
+      "id": "doga-selale",
+      "n": 196,
+      "scope": "turkey",
+      "prompt": "Türkiye’de ünlü bir şelale söyle.",
+      "perThousand": 1.96
+     },
+     {
+      "id": "ilce-ankara",
+      "n": 200,
+      "scope": "turkey",
+      "prompt": "Ankara’nın 25 ilçesinden birini söyle.",
+      "perThousand": 2
+     },
+     {
+      "id": "il-sinir",
+      "n": 201,
+      "scope": "turkey",
+      "prompt": "Başka bir ülkeyle kara sınırı olan bir il söyle.",
+      "perThousand": 2.01
+     },
+     {
+      "id": "il-karadeniz",
+      "n": 202,
+      "scope": "turkey",
+      "prompt": "Karadeniz Bölgesi’nde yer alan bir il söyle.",
+      "perThousand": 2.02
+     },
+     {
+      "id": "il-kiyi",
+      "n": 204,
+      "scope": "turkey",
+      "prompt": "Ege Denizi’ne ya da Akdeniz’e kıyısı olan bir il söyle.",
+      "perThousand": 2.04
+     },
+     {
+      "id": "doga-park",
+      "n": 204,
+      "scope": "turkey",
+      "prompt": "Türkiye’de bir milli park söyle.",
+      "perThousand": 2.04
+     }
+    ]
+   },
+   "adjacencyPct": {
+    "pairs": 90000,
+    "sameCategory": 0,
+    "sameTopic": 0,
+    "sameSubcategory": 0,
+    "relatedTopic": 0,
+    "maxSameScopeRun": 4
+   },
+   "duplicates": {
+    "sessions": 0,
+    "rounds": 0
+   },
+   "repeats": {
+    "roundsWithMemory": 97000,
+    "within30Pct": 0,
+    "within100Pct": 23.77,
+    "within100ByScopePct": {
+     "turkey": 11.99,
+     "international": 39.67,
+     "everyday": 18.88
+    }
+   },
+   "relaxation": {
+    "picks": 100000,
+    "relaxedPct": 0,
+    "scopeCycleRestarts": 0,
+    "byConstraintPct": {
+     "related-adjacent": 0,
+     "narrow-limit": 0,
+     "topic-limit": 0,
+     "adjacent": 0,
+     "recent": 0,
+     "kind": 0,
+     "scope": 0,
+     "unique": 0
+    }
+   },
+   "limitBreaksPct": {
+    "sportsOver": 0,
+    "historyOver": 0,
+    "geographyOver": 0,
+    "narrowOver": 0
+   },
+   "opening": {
+    "meanAccess": 2.75,
+    "access3Pct": 75.94,
+    "specialist2Pct": 0.02,
+    "scopePct": {
+     "turkey": 35.33,
+     "international": 35.21,
+     "everyday": 29.46
+    }
+   },
+   "closing": {
+    "meanAccess": 2.73,
+    "access3Pct": 73.62,
+    "meanCreative": 2.6,
+    "creative3Pct": 64.23,
+    "specialist2Pct": 0.05
+   },
+   "selectionMs": {
+    "perPlan": 0.979,
+    "ops": 10000
+   }
+  },
+  "classic-15": {
+   "sessions": 10000,
+   "completed": 10000,
+   "abandoned": 0,
+   "rounds": 150000,
+   "shareAllRounds": {
+    "turkey": 35,
+    "international": 34.95,
+    "everyday": 30.05
+   },
+   "shareCompletedSessions": {
+    "turkey": 35,
+    "international": 34.95,
+    "everyday": 30.05
+   },
+   "everydayKindPct": {
+    "association": 25.09,
+    "factual": 1.01,
+    "brand": 3.94
+   },
+   "gamesWithAssociationPct": 100,
+   "deviationPp": {
+    "turkey": 0,
+    "international": -0.05,
+    "everyday": 0.05
+   },
+   "compositions": {
+    "5/5/5": 5072,
+    "6/5/4": 2500,
+    "5/6/4": 2428
+   },
+   "allThreeScopes": 100,
+   "categories": {
+    "sinema": 13.15,
+    "spor": 10.41,
+    "muzik": 8.92,
+    "mutfak": 8.42,
+    "ev": 7.44,
+    "sosyal": 6.52,
+    "mekan": 6.12,
+    "nesne": 5.01,
+    "dunya": 4.85,
+    "gundelik": 4.11,
+    "edebiyat": 3.49,
+    "tarih": 3.43,
+    "yerler": 3.23,
+    "oyun": 3.22,
+    "doga": 3.17,
+    "dijital": 3.08,
+    "iller": 2.97,
+    "marka": 2.46
+   },
+   "topics": {
+    "sinema": 13.15,
+    "spor": 10.08,
+    "muzik": 8.92,
+    "cografya": 8.88,
+    "mutfak": 8.42,
+    "ev": 7.44,
+    "sosyal": 6.52,
+    "mekan": 6.12,
+    "nesne": 5.01,
+    "marka": 3.49,
+    "edebiyat": 3.49,
+    "oyun": 3.48,
+    "tarih": 3.43,
+    "dijital": 2.82,
+    "kultur": 2.19,
+    "miras": 1.76,
+    "doga": 1.4,
+    "gundelik": 1.19,
+    "sanat": 0.77,
+    "medya": 0.71,
+    "gezi": 0.42,
+    "bilim": 0.29
+   },
+   "exposure": {
+    "perScope": {
+     "turkey": {
+      "questions": 111,
+      "mean": 473,
+      "min": 356,
+      "max": 657,
+      "maxOverMean": 1.39,
+      "minOverMean": 0.75,
+      "cv": 0.139
+     },
+     "international": {
+      "questions": 45,
+      "mean": 1165.1,
+      "min": 997,
+      "max": 1386,
+      "maxOverMean": 1.19,
+      "minOverMean": 0.86,
+      "cv": 0.071
+     },
+     "everyday": {
+      "questions": 70,
+      "mean": 643.9,
+      "min": 331,
+      "max": 802,
+      "maxOverMean": 1.25,
+      "minOverMean": 0.51,
+      "cv": 0.27
+     }
+    },
+    "perEverydayKind": {
+     "association": {
+      "questions": 50,
+      "perThousandMean": 5.02,
+      "minOverMean": 0.9,
+      "maxOverMean": 1.07,
+      "cv": 0.033
+     },
+     "other": {
+      "questions": 20,
+      "perThousandMean": 2.48,
+      "minOverMean": 0.89,
+      "maxOverMean": 1.11,
+      "cv": 0.065
+     }
+    },
+    "neverShown": [],
+    "ineligibleShown": 0,
+    "most": [
+     {
+      "id": "muz-yabanci-pop",
+      "n": 1386,
+      "scope": "international",
+      "prompt": "Yabancı bir pop şarkıcısı söyle.",
+      "perThousand": 9.24
+     },
+     {
+      "id": "spor-avrupa-kulup",
+      "n": 1357,
+      "scope": "international",
+      "prompt": "Premier Lig, La Liga, Serie A, Bundesliga ya da Ligue 1’de mücadele etmiş bir futbol kulübü söyle.",
+      "perThousand": 9.05
+     },
+     {
+      "id": "sin-marvel",
+      "n": 1353,
+      "scope": "international",
+      "prompt": "Bir Marvel karakteri söyle (çizgi roman ya da film).",
+      "perThousand": 9.02
+     },
+     {
+      "id": "sin-harry-potter",
+      "n": 1324,
+      "scope": "international",
+      "prompt": "Harry Potter dünyasından bir karakter söyle.",
+      "perThousand": 8.83
+     },
+     {
+      "id": "mutfak-makarna",
+      "n": 1298,
+      "scope": "international",
+      "prompt": "Bir makarna çeşidi söyle.",
+      "perThousand": 8.65
+     },
+     {
+      "id": "oyun-seri",
+      "n": 1279,
+      "scope": "international",
+      "prompt": "Bir video oyunu serisi söyle.",
+      "perThousand": 8.53
+     },
+     {
+      "id": "spor-kis-sporu",
+      "n": 1260,
+      "scope": "international",
+      "prompt": "Bir kış sporu söyle (karda ya da buzda yapılan).",
+      "perThousand": 8.4
+     },
+     {
+      "id": "dunya-harika",
+      "n": 1257,
+      "scope": "international",
+      "prompt": "Dünyanın Yedi Harikası’ndan birini söyle (antik ya da yeni yedi harika).",
+      "perThousand": 8.38
+     },
+     {
+      "id": "dunya-avrupa-baskent",
+      "n": 1214,
+      "scope": "international",
+      "prompt": "Bir Avrupa ülkesinin başkentini söyle.",
+      "perThousand": 8.09
+     },
+     {
+      "id": "sin-disney",
+      "n": 1210,
+      "scope": "international",
+      "prompt": "Bir Walt Disney Animasyon Stüdyoları filmi söyle.",
+      "perThousand": 8.07
+     }
+    ],
+    "least": [
+     {
+      "id": "dij-tarayici",
+      "n": 331,
+      "scope": "everyday",
+      "prompt": "Bir internet tarayıcısı söyle.",
+      "perThousand": 2.21
+     },
+     {
+      "id": "marka-enerji-icecegi",
+      "n": 334,
+      "scope": "everyday",
+      "prompt": "Bir enerji içeceği markası söyle.",
+      "perThousand": 2.23
+     },
+     {
+      "id": "marka-bilgisayar",
+      "n": 336,
+      "scope": "everyday",
+      "prompt": "Bir bilgisayar markası söyle.",
+      "perThousand": 2.24
+     },
+     {
+      "id": "marka-saat",
+      "n": 344,
+      "scope": "everyday",
+      "prompt": "Bir saat markası söyle.",
+      "perThousand": 2.29
+     },
+     {
+      "id": "mutfak-kahve",
+      "n": 356,
+      "scope": "everyday",
+      "prompt": "Bir kahve çeşidi ya da kahve içeceği söyle.",
+      "perThousand": 2.37
+     },
+     {
+      "id": "doga-kanyon",
+      "n": 356,
+      "scope": "turkey",
+      "prompt": "Türkiye’de ünlü bir kanyon ya da mağara söyle.",
+      "perThousand": 2.37
+     },
+     {
+      "id": "marka-luks",
+      "n": 358,
+      "scope": "everyday",
+      "prompt": "Bir lüks moda markası söyle.",
+      "perThousand": 2.39
+     },
+     {
+      "id": "dunya-para-birimi",
+      "n": 359,
+      "scope": "everyday",
+      "prompt": "Bir para birimi söyle.",
+      "perThousand": 2.39
+     },
+     {
+      "id": "marka-spor-giyim",
+      "n": 360,
+      "scope": "everyday",
+      "prompt": "Bir spor giyim ya da spor ayakkabı markası söyle.",
+      "perThousand": 2.4
+     },
+     {
+      "id": "il-icanadolu",
+      "n": 366,
+      "scope": "turkey",
+      "prompt": "İç Anadolu Bölgesi’nde yer alan bir il söyle.",
+      "perThousand": 2.44
+     }
+    ]
+   },
+   "adjacencyPct": {
+    "pairs": 140000,
+    "sameCategory": 0,
+    "sameTopic": 0,
+    "sameSubcategory": 0,
+    "relatedTopic": 0,
+    "maxSameScopeRun": 6
+   },
+   "duplicates": {
+    "sessions": 0,
+    "rounds": 0
+   },
+   "repeats": {
+    "roundsWithMemory": 147000,
+    "within30Pct": 0,
+    "within100Pct": 23.13,
+    "within100ByScopePct": {
+     "turkey": 11.38,
+     "international": 38.73,
+     "everyday": 18.69
+    }
+   },
+   "relaxation": {
+    "picks": 150000,
+    "relaxedPct": 0,
+    "scopeCycleRestarts": 0,
+    "byConstraintPct": {
+     "related-adjacent": 0,
+     "narrow-limit": 0,
+     "topic-limit": 0,
+     "adjacent": 0,
+     "recent": 0,
+     "kind": 0,
+     "scope": 0,
+     "unique": 0
+    }
+   },
+   "limitBreaksPct": {
+    "sportsOver": 0,
+    "historyOver": 0,
+    "geographyOver": 0,
+    "narrowOver": 0
+   },
+   "opening": {
+    "meanAccess": 2.77,
+    "access3Pct": 77.69,
+    "specialist2Pct": 0.01,
+    "scopePct": {
+     "turkey": 34.66,
+     "international": 34.91,
+     "everyday": 30.43
+    }
+   },
+   "closing": {
+    "meanAccess": 2.74,
+    "access3Pct": 75.03,
+    "meanCreative": 2.59,
+    "creative3Pct": 63.51,
+    "specialist2Pct": 0
+   },
+   "selectionMs": {
+    "perPlan": 1.9919,
+    "ops": 10000
+   }
+  },
+  "endless": {
+   "sessions": 6731,
+   "completed": 6731,
+   "abandoned": 0,
+   "rounds": 100804,
+   "shareAllRounds": {
+    "turkey": 34.97,
+    "international": 35.03,
+    "everyday": 30
+   },
+   "shareCompletedSessions": {
+    "turkey": 34.97,
+    "international": 35.03,
+    "everyday": 30
+   },
+   "everydayKindPct": {
+    "association": 25,
+    "factual": 1.02,
+    "brand": 3.99
+   },
+   "gamesWithAssociationPct": null,
+   "deviationPp": {
+    "turkey": -0.03,
+    "international": 0.03,
+    "everyday": 0
+   },
+   "compositions": {},
+   "allThreeScopes": null,
+   "categories": {
+    "sinema": 12.82,
+    "spor": 10.36,
+    "muzik": 9.17,
+    "mutfak": 8.5,
+    "ev": 7.49,
+    "sosyal": 6.46,
+    "mekan": 5.98,
+    "nesne": 5.07,
+    "dunya": 4.75,
+    "gundelik": 4.28,
+    "edebiyat": 3.72,
+    "tarih": 3.58,
+    "oyun": 3.31,
+    "dijital": 3.22,
+    "yerler": 3.11,
+    "doga": 2.99,
+    "iller": 2.72,
+    "marka": 2.48
+   },
+   "topics": {
+    "sinema": 12.82,
+    "spor": 10,
+    "muzik": 9.17,
+    "mutfak": 8.5,
+    "cografya": 7.96,
+    "ev": 7.49,
+    "sosyal": 6.46,
+    "mekan": 5.98,
+    "nesne": 5.07,
+    "edebiyat": 3.72,
+    "tarih": 3.58,
+    "marka": 3.57,
+    "oyun": 3.54,
+    "dijital": 2.99,
+    "kultur": 2.23,
+    "miras": 1.96,
+    "doga": 1.37,
+    "gundelik": 1.33,
+    "sanat": 0.84,
+    "medya": 0.69,
+    "gezi": 0.38,
+    "bilim": 0.35
+   },
+   "exposure": {
+    "perScope": {
+     "turkey": {
+      "questions": 111,
+      "mean": 317.6,
+      "min": 208,
+      "max": 391,
+      "maxOverMean": 1.23,
+      "minOverMean": 0.65,
+      "cv": 0.149
+     },
+     "international": {
+      "questions": 45,
+      "mean": 784.7,
+      "min": 614,
+      "max": 903,
+      "maxOverMean": 1.15,
+      "minOverMean": 0.78,
+      "cv": 0.066
+     },
+     "everyday": {
+      "questions": 70,
+      "mean": 432,
+      "min": 224,
+      "max": 554,
+      "maxOverMean": 1.28,
+      "minOverMean": 0.52,
+      "cv": 0.266
+     }
+    },
+    "perEverydayKind": {
+     "association": {
+      "questions": 50,
+      "perThousandMean": 5,
+      "minOverMean": 0.93,
+      "maxOverMean": 1.1,
+      "cv": 0.038
+     },
+     "other": {
+      "questions": 20,
+      "perThousandMean": 2.5,
+      "minOverMean": 0.89,
+      "maxOverMean": 1.12,
+      "cv": 0.056
+     }
+    },
+    "neverShown": [],
+    "ineligibleShown": 0,
+    "most": [
+     {
+      "id": "dunya-harika",
+      "n": 903,
+      "scope": "international",
+      "prompt": "Dünyanın Yedi Harikası’ndan birini söyle (antik ya da yeni yedi harika).",
+      "perThousand": 8.96
+     },
+     {
+      "id": "spor-kis-sporu",
+      "n": 860,
+      "scope": "international",
+      "prompt": "Bir kış sporu söyle (karda ya da buzda yapılan).",
+      "perThousand": 8.53
+     },
+     {
+      "id": "dunya-muze",
+      "n": 851,
+      "scope": "international",
+      "prompt": "Dünyaca ünlü bir müze söyle.",
+      "perThousand": 8.44
+     },
+     {
+      "id": "mutfak-makarna",
+      "n": 851,
+      "scope": "international",
+      "prompt": "Bir makarna çeşidi söyle.",
+      "perThousand": 8.44
+     },
+     {
+      "id": "oyun-pokemon",
+      "n": 851,
+      "scope": "international",
+      "prompt": "Bir Pokémon söyle.",
+      "perThousand": 8.44
+     },
+     {
+      "id": "dunya-yunan-tanri",
+      "n": 837,
+      "scope": "international",
+      "prompt": "Bir Yunan mitolojisi tanrısı ya da tanrıçası söyle.",
+      "perThousand": 8.3
+     },
+     {
+      "id": "oyun-seri",
+      "n": 837,
+      "scope": "international",
+      "prompt": "Bir video oyunu serisi söyle.",
+      "perThousand": 8.3
+     },
+     {
+      "id": "muz-yabanci-pop",
+      "n": 835,
+      "scope": "international",
+      "prompt": "Yabancı bir pop şarkıcısı söyle.",
+      "perThousand": 8.28
+     },
+     {
+      "id": "oyun-mk",
+      "n": 833,
+      "scope": "international",
+      "prompt": "Mortal Kombat serisinden bir karakter söyle.",
+      "perThousand": 8.26
+     },
+     {
+      "id": "sin-harry-potter",
+      "n": 832,
+      "scope": "international",
+      "prompt": "Harry Potter dünyasından bir karakter söyle.",
+      "perThousand": 8.25
+     }
+    ],
+    "least": [
+     {
+      "id": "doga-kanyon",
+      "n": 208,
+      "scope": "turkey",
+      "prompt": "Türkiye’de ünlü bir kanyon ya da mağara söyle.",
+      "perThousand": 2.06
+     },
+     {
+      "id": "il-sinir",
+      "n": 213,
+      "scope": "turkey",
+      "prompt": "Başka bir ülkeyle kara sınırı olan bir il söyle.",
+      "perThousand": 2.11
+     },
+     {
+      "id": "doga-park",
+      "n": 220,
+      "scope": "turkey",
+      "prompt": "Türkiye’de bir milli park söyle.",
+      "perThousand": 2.18
+     },
+     {
+      "id": "il-buyuksehir",
+      "n": 222,
+      "scope": "turkey",
+      "prompt": "Büyükşehir belediyesi olan 30 ilden birini söyle.",
+      "perThousand": 2.2
+     },
+     {
+      "id": "dunya-para-birimi",
+      "n": 224,
+      "scope": "everyday",
+      "prompt": "Bir para birimi söyle.",
+      "perThousand": 2.22
+     },
+     {
+      "id": "ilce-bursa",
+      "n": 225,
+      "scope": "turkey",
+      "prompt": "Bursa’nın 17 ilçesinden birini söyle.",
+      "perThousand": 2.23
+     },
+     {
+      "id": "doga-selale",
+      "n": 228,
+      "scope": "turkey",
+      "prompt": "Türkiye’de ünlü bir şelale söyle.",
+      "perThousand": 2.26
+     },
+     {
+      "id": "doga-dag",
+      "n": 229,
+      "scope": "turkey",
+      "prompt": "Türkiye’de bir dağ söyle.",
+      "perThousand": 2.27
+     },
+     {
+      "id": "ilce-antalya",
+      "n": 230,
+      "scope": "turkey",
+      "prompt": "Antalya’nın 19 ilçesinden birini söyle.",
+      "perThousand": 2.28
+     },
+     {
+      "id": "ilce-ankara",
+      "n": 230,
+      "scope": "turkey",
+      "prompt": "Ankara’nın 25 ilçesinden birini söyle.",
+      "perThousand": 2.28
+     }
+    ]
+   },
+   "adjacencyPct": {
+    "pairs": 94073,
+    "sameCategory": 0,
+    "sameTopic": 0,
+    "sameSubcategory": 0,
+    "relatedTopic": 0,
+    "maxSameScopeRun": 6
+   },
+   "duplicates": {
+    "sessions": 0,
+    "rounds": 0
+   },
+   "repeats": {
+    "roundsWithMemory": 97804,
+    "within30Pct": 0,
+    "within100Pct": 24.65,
+    "within100ByScopePct": {
+     "turkey": 12.62,
+     "international": 40.49,
+     "everyday": 20.16
+    }
+   },
+   "relaxation": {
+    "picks": 100804,
+    "relaxedPct": 0,
+    "scopeCycleRestarts": 0,
+    "byConstraintPct": {
+     "related-adjacent": 0,
+     "narrow-limit": 0,
+     "topic-limit": 0,
+     "adjacent": 0,
+     "recent": 0,
+     "kind": 0,
+     "scope": 0,
+     "unique": 0
+    }
+   },
+   "limitBreaksPct": {
+    "sportsOver": null,
+    "historyOver": null,
+    "geographyOver": null,
+    "narrowOver": null
+   },
+   "opening": {
+    "meanAccess": 2.77,
+    "access3Pct": 77.18,
+    "specialist2Pct": 0.01,
+    "scopePct": {
+     "turkey": 34.9,
+     "international": 35.3,
+     "everyday": 29.8
+    }
+   },
+   "closing": null,
+   "selectionMs": {
+    "perPlan": 0.1947,
+    "ops": 100804
+   }
+  },
+  "endless-long": {
+   "sessions": 100,
+   "completed": 100,
+   "abandoned": 0,
+   "rounds": 100000,
+   "shareAllRounds": {
+    "turkey": 35.12,
+    "international": 34.85,
+    "everyday": 30.03
+   },
+   "shareCompletedSessions": {
+    "turkey": 35.12,
+    "international": 34.85,
+    "everyday": 30.03
+   },
+   "everydayKindPct": {
+    "association": 25.02,
+    "factual": 0.99,
+    "brand": 4.02
+   },
+   "gamesWithAssociationPct": null,
+   "deviationPp": {
+    "turkey": 0.12,
+    "international": -0.15,
+    "everyday": 0.03
+   },
+   "compositions": {},
+   "allThreeScopes": null,
+   "categories": {
+    "sinema": 12.89,
+    "spor": 10.58,
+    "muzik": 9.16,
+    "mutfak": 8.35,
+    "ev": 7.5,
+    "sosyal": 6.49,
+    "mekan": 6.01,
+    "nesne": 5.01,
+    "dunya": 4.7,
+    "gundelik": 4.05,
+    "edebiyat": 3.7,
+    "tarih": 3.63,
+    "dijital": 3.18,
+    "oyun": 3.16,
+    "yerler": 3.16,
+    "doga": 3.06,
+    "iller": 2.85,
+    "marka": 2.5
+   },
+   "topics": {
+    "sinema": 12.89,
+    "spor": 10.24,
+    "muzik": 9.16,
+    "cografya": 8.54,
+    "mutfak": 8.35,
+    "ev": 7.5,
+    "sosyal": 6.49,
+    "mekan": 6.01,
+    "nesne": 5.01,
+    "edebiyat": 3.7,
+    "tarih": 3.63,
+    "marka": 3.52,
+    "oyun": 3.41,
+    "dijital": 2.93,
+    "kultur": 2.13,
+    "miras": 1.8,
+    "gundelik": 1.27,
+    "doga": 1.26,
+    "sanat": 0.79,
+    "medya": 0.67,
+    "gezi": 0.34,
+    "bilim": 0.33
+   },
+   "exposure": {
+    "perScope": {
+     "turkey": {
+      "questions": 111,
+      "mean": 316.4,
+      "min": 245,
+      "max": 347,
+      "maxOverMean": 1.1,
+      "minOverMean": 0.77,
+      "cv": 0.101
+     },
+     "international": {
+      "questions": 45,
+      "mean": 774.4,
+      "min": 695,
+      "max": 793,
+      "maxOverMean": 1.02,
+      "minOverMean": 0.9,
+      "cv": 0.029
+     },
+     "everyday": {
+      "questions": 70,
+      "mean": 429,
+      "min": 244,
+      "max": 509,
+      "maxOverMean": 1.19,
+      "minOverMean": 0.57,
+      "cv": 0.263
+     }
+    },
+    "perEverydayKind": {
+     "association": {
+      "questions": 50,
+      "perThousandMean": 5,
+      "minOverMean": 0.99,
+      "maxOverMean": 1.02,
+      "cv": 0.006
+     },
+     "other": {
+      "questions": 20,
+      "perThousandMean": 2.51,
+      "minOverMean": 0.97,
+      "maxOverMean": 1.04,
+      "cv": 0.018
+     }
+    },
+    "neverShown": [],
+    "ineligibleShown": 0,
+    "most": [
+     {
+      "id": "muz-kpop",
+      "n": 793,
+      "scope": "international",
+      "prompt": "Bir K-pop grubu söyle.",
+      "perThousand": 7.93
+     },
+     {
+      "id": "dunya-muze",
+      "n": 792,
+      "scope": "international",
+      "prompt": "Dünyaca ünlü bir müze söyle.",
+      "perThousand": 7.92
+     },
+     {
+      "id": "dij-yabanci-youtuber",
+      "n": 791,
+      "scope": "international",
+      "prompt": "Yabancı bir YouTuber söyle.",
+      "perThousand": 7.91
+     },
+     {
+      "id": "oyun-seri",
+      "n": 791,
+      "scope": "international",
+      "prompt": "Bir video oyunu serisi söyle.",
+      "perThousand": 7.91
+     },
+     {
+      "id": "oyun-mk",
+      "n": 790,
+      "scope": "international",
+      "prompt": "Mortal Kombat serisinden bir karakter söyle.",
+      "perThousand": 7.9
+     },
+     {
+      "id": "oyun-pokemon",
+      "n": 790,
+      "scope": "international",
+      "prompt": "Bir Pokémon söyle.",
+      "perThousand": 7.9
+     },
+     {
+      "id": "mutfak-makarna",
+      "n": 789,
+      "scope": "international",
+      "prompt": "Bir makarna çeşidi söyle.",
+      "perThousand": 7.89
+     },
+     {
+      "id": "muz-ingiliz-rock",
+      "n": 789,
+      "scope": "international",
+      "prompt": "Bir İngiliz rock grubu söyle.",
+      "perThousand": 7.89
+     },
+     {
+      "id": "oyun-konsol",
+      "n": 789,
+      "scope": "international",
+      "prompt": "Bir oyun konsolu söyle.",
+      "perThousand": 7.89
+     },
+     {
+      "id": "spor-grand-slam",
+      "n": 788,
+      "scope": "international",
+      "prompt": "Grand Slam turnuvasında tekler şampiyonu olmuş bir tenisçi söyle.",
+      "perThousand": 7.88
+     }
+    ],
+    "least": [
+     {
+      "id": "mutfak-kahvalti",
+      "n": 244,
+      "scope": "everyday",
+      "prompt": "Kahvaltı sofrasında bulunan bir şey söyle.",
+      "perThousand": 2.44
+     },
+     {
+      "id": "marka-luks",
+      "n": 244,
+      "scope": "everyday",
+      "prompt": "Bir lüks moda markası söyle.",
+      "perThousand": 2.44
+     },
+     {
+      "id": "mutfak-kahve",
+      "n": 245,
+      "scope": "everyday",
+      "prompt": "Bir kahve çeşidi ya da kahve içeceği söyle.",
+      "perThousand": 2.45
+     },
+     {
+      "id": "ilce-bursa",
+      "n": 245,
+      "scope": "turkey",
+      "prompt": "Bursa’nın 17 ilçesinden birini söyle.",
+      "perThousand": 2.45
+     },
+     {
+      "id": "mutfak-bakliyat",
+      "n": 246,
+      "scope": "everyday",
+      "prompt": "Bir baklagil söyle.",
+      "perThousand": 2.46
+     },
+     {
+      "id": "marka-telefon",
+      "n": 247,
+      "scope": "everyday",
+      "prompt": "Bir cep telefonu markası söyle.",
+      "perThousand": 2.47
+     },
+     {
+      "id": "marka-saat",
+      "n": 247,
+      "scope": "everyday",
+      "prompt": "Bir saat markası söyle.",
+      "perThousand": 2.47
+     },
+     {
+      "id": "marka-bilgisayar",
+      "n": 247,
+      "scope": "everyday",
+      "prompt": "Bir bilgisayar markası söyle.",
+      "perThousand": 2.47
+     },
+     {
+      "id": "il-buyuksehir",
+      "n": 247,
+      "scope": "turkey",
+      "prompt": "Büyükşehir belediyesi olan 30 ilden birini söyle.",
+      "perThousand": 2.47
+     },
+     {
+      "id": "yer-semt",
+      "n": 248,
+      "scope": "turkey",
+      "prompt": "İstanbul’da ilçe olmayan ünlü bir semt söyle.",
+      "perThousand": 2.48
+     }
+    ]
+   },
+   "adjacencyPct": {
+    "pairs": 99900,
+    "sameCategory": 0,
+    "sameTopic": 0,
+    "sameSubcategory": 0,
+    "relatedTopic": 0,
+    "maxSameScopeRun": 6
+   },
+   "duplicates": {
+    "sessions": 100,
+    "rounds": 77401
+   },
+   "repeats": {
+    "roundsWithMemory": 97000,
+    "within30Pct": 0,
+    "within100Pct": 12.29,
+    "within100ByScopePct": {
+     "turkey": 3.18,
+     "international": 25.79,
+     "everyday": 7.29
+    }
+   },
+   "relaxation": {
+    "picks": 100000,
+    "relaxedPct": 0,
+    "scopeCycleRestarts": 1665,
+    "byConstraintPct": {
+     "related-adjacent": 0,
+     "narrow-limit": 0,
+     "topic-limit": 0,
+     "adjacent": 0,
+     "recent": 0,
+     "kind": 0,
+     "scope": 0,
+     "unique": 0
+    }
+   },
+   "limitBreaksPct": {
+    "sportsOver": null,
+    "historyOver": null,
+    "geographyOver": null,
+    "narrowOver": null
+   },
+   "opening": {
+    "meanAccess": 2.76,
+    "access3Pct": 77,
+    "specialist2Pct": 0,
+    "scopePct": {
+     "turkey": 34,
+     "international": 39,
+     "everyday": 27
+    }
+   },
+   "closing": null,
+   "selectionMs": {
+    "perPlan": 0.2177,
+    "ops": 100000
+   }
+  },
+  "mixed": {
+   "sessions": 8730,
+   "completed": 8730,
+   "abandoned": 0,
+   "rounds": 100634,
+   "shareAllRounds": {
+    "turkey": 35.08,
+    "international": 34.9,
+    "everyday": 30.02
+   },
+   "shareCompletedSessions": {
+    "turkey": 35.08,
+    "international": 34.9,
+    "everyday": 30.02
+   },
+   "everydayKindPct": {
+    "association": 25.17,
+    "factual": 0.97,
+    "brand": 3.88
+   },
+   "gamesWithAssociationPct": 100,
+   "deviationPp": {
+    "turkey": 0.08,
+    "international": -0.1,
+    "everyday": 0.02
+   },
+   "compositions": {
+    "4/3/3": 668,
+    "3/2/2": 568,
+    "2/3/2": 583,
+    "5/5/5": 679,
+    "2/2/1": 664,
+    "6/5/4": 335,
+    "5/6/4": 335,
+    "3/4/3": 644,
+    "2/1/2": 352,
+    "1/2/2": 321,
+    "2/2/3": 117
+   },
+   "allThreeScopes": 100,
+   "categories": {
+    "sinema": 12.98,
+    "spor": 10.46,
+    "muzik": 9.01,
+    "mutfak": 8.57,
+    "ev": 7.55,
+    "sosyal": 6.51,
+    "mekan": 6.11,
+    "nesne": 5,
+    "dunya": 4.82,
+    "gundelik": 4.3,
+    "edebiyat": 3.58,
+    "tarih": 3.42,
+    "yerler": 3.24,
+    "oyun": 3.21,
+    "doga": 3.03,
+    "dijital": 3.01,
+    "iller": 2.76,
+    "marka": 2.43
+   },
+   "topics": {
+    "sinema": 12.98,
+    "spor": 10.09,
+    "muzik": 9.01,
+    "mutfak": 8.57,
+    "cografya": 8.23,
+    "ev": 7.55,
+    "sosyal": 6.51,
+    "mekan": 6.11,
+    "nesne": 5,
+    "edebiyat": 3.58,
+    "marka": 3.49,
+    "oyun": 3.45,
+    "tarih": 3.42,
+    "dijital": 2.78,
+    "kultur": 2.36,
+    "miras": 1.86,
+    "doga": 1.44,
+    "gundelik": 1.28,
+    "sanat": 0.79,
+    "medya": 0.71,
+    "gezi": 0.46,
+    "bilim": 0.34
+   },
+   "exposure": {
+    "perScope": {
+     "turkey": {
+      "questions": 111,
+      "mean": 318,
+      "min": 208,
+      "max": 459,
+      "maxOverMean": 1.44,
+      "minOverMean": 0.65,
+      "cv": 0.169
+     },
+     "international": {
+      "questions": 45,
+      "mean": 780.5,
+      "min": 612,
+      "max": 923,
+      "maxOverMean": 1.18,
+      "minOverMean": 0.78,
+      "cv": 0.081
+     },
+     "everyday": {
+      "questions": 70,
+      "mean": 431.6,
+      "min": 210,
+      "max": 537,
+      "maxOverMean": 1.24,
+      "minOverMean": 0.49,
+      "cv": 0.277
+     }
+    },
+    "perEverydayKind": {
+     "association": {
+      "questions": 50,
+      "perThousandMean": 5.03,
+      "minOverMean": 0.93,
+      "maxOverMean": 1.06,
+      "cv": 0.032
+     },
+     "other": {
+      "questions": 20,
+      "perThousandMean": 2.43,
+      "minOverMean": 0.86,
+      "maxOverMean": 1.11,
+      "cv": 0.074
+     }
+    },
+    "neverShown": [],
+    "ineligibleShown": 0,
+    "most": [
+     {
+      "id": "muz-yabanci-pop",
+      "n": 923,
+      "scope": "international",
+      "prompt": "Yabancı bir pop şarkıcısı söyle.",
+      "perThousand": 9.17
+     },
+     {
+      "id": "mutfak-makarna",
+      "n": 904,
+      "scope": "international",
+      "prompt": "Bir makarna çeşidi söyle.",
+      "perThousand": 8.98
+     },
+     {
+      "id": "spor-avrupa-kulup",
+      "n": 899,
+      "scope": "international",
+      "prompt": "Premier Lig, La Liga, Serie A, Bundesliga ya da Ligue 1’de mücadele etmiş bir futbol kulübü söyle.",
+      "perThousand": 8.93
+     },
+     {
+      "id": "sin-harry-potter",
+      "n": 888,
+      "scope": "international",
+      "prompt": "Harry Potter dünyasından bir karakter söyle.",
+      "perThousand": 8.82
+     },
+     {
+      "id": "sin-marvel",
+      "n": 878,
+      "scope": "international",
+      "prompt": "Bir Marvel karakteri söyle (çizgi roman ya da film).",
+      "perThousand": 8.72
+     },
+     {
+      "id": "spor-kis-sporu",
+      "n": 876,
+      "scope": "international",
+      "prompt": "Bir kış sporu söyle (karda ya da buzda yapılan).",
+      "perThousand": 8.7
+     },
+     {
+      "id": "dunya-harika",
+      "n": 860,
+      "scope": "international",
+      "prompt": "Dünyanın Yedi Harikası’ndan birini söyle (antik ya da yeni yedi harika).",
+      "perThousand": 8.55
+     },
+     {
+      "id": "spor-ucl-kulup",
+      "n": 844,
+      "scope": "international",
+      "prompt": "UEFA Şampiyonlar Ligi’ni (eski adıyla Avrupa Şampiyon Kulüpler Kupası) kazanmış bir kulüp söyle.",
+      "perThousand": 8.39
+     },
+     {
+      "id": "oyun-seri",
+      "n": 843,
+      "scope": "international",
+      "prompt": "Bir video oyunu serisi söyle.",
+      "perThousand": 8.38
+     },
+     {
+      "id": "oyun-pokemon",
+      "n": 841,
+      "scope": "international",
+      "prompt": "Bir Pokémon söyle.",
+      "perThousand": 8.36
+     }
+    ],
+    "least": [
+     {
+      "id": "doga-kanyon",
+      "n": 208,
+      "scope": "turkey",
+      "prompt": "Türkiye’de ünlü bir kanyon ya da mağara söyle.",
+      "perThousand": 2.07
+     },
+     {
+      "id": "marka-bilgisayar",
+      "n": 210,
+      "scope": "everyday",
+      "prompt": "Bir bilgisayar markası söyle.",
+      "perThousand": 2.09
+     },
+     {
+      "id": "mutfak-bakliyat",
+      "n": 211,
+      "scope": "everyday",
+      "prompt": "Bir baklagil söyle.",
+      "perThousand": 2.1
+     },
+     {
+      "id": "marka-luks",
+      "n": 214,
+      "scope": "everyday",
+      "prompt": "Bir lüks moda markası söyle.",
+      "perThousand": 2.13
+     },
+     {
+      "id": "il-dogu",
+      "n": 221,
+      "scope": "turkey",
+      "prompt": "Doğu Anadolu Bölgesi’nde yer alan bir il söyle.",
+      "perThousand": 2.2
+     },
+     {
+      "id": "doga-park",
+      "n": 223,
+      "scope": "turkey",
+      "prompt": "Türkiye’de bir milli park söyle.",
+      "perThousand": 2.22
+     },
+     {
+      "id": "dij-tarayici",
+      "n": 226,
+      "scope": "everyday",
+      "prompt": "Bir internet tarayıcısı söyle.",
+      "perThousand": 2.25
+     },
+     {
+      "id": "ilce-bursa",
+      "n": 228,
+      "scope": "turkey",
+      "prompt": "Bursa’nın 17 ilçesinden birini söyle.",
+      "perThousand": 2.27
+     },
+     {
+      "id": "doga-dag",
+      "n": 228,
+      "scope": "turkey",
+      "prompt": "Türkiye’de bir dağ söyle.",
+      "perThousand": 2.27
+     },
+     {
+      "id": "marka-saat",
+      "n": 231,
+      "scope": "everyday",
+      "prompt": "Bir saat markası söyle.",
+      "perThousand": 2.3
+     }
+    ]
+   },
+   "adjacencyPct": {
+    "pairs": 91904,
+    "sameCategory": 0,
+    "sameTopic": 0,
+    "sameSubcategory": 0,
+    "relatedTopic": 0,
+    "maxSameScopeRun": 6
+   },
+   "duplicates": {
+    "sessions": 0,
+    "rounds": 0
+   },
+   "repeats": {
+    "roundsWithMemory": 97634,
+    "within30Pct": 0,
+    "within100Pct": 23.88,
+    "within100ByScopePct": {
+     "turkey": 12.06,
+     "international": 39.72,
+     "everyday": 19.3
+    }
+   },
+   "relaxation": {
+    "picks": 100634,
+    "relaxedPct": 0,
+    "scopeCycleRestarts": 0,
+    "byConstraintPct": {
+     "related-adjacent": 0,
+     "narrow-limit": 0,
+     "topic-limit": 0,
+     "adjacent": 0,
+     "recent": 0,
+     "kind": 0,
+     "scope": 0,
+     "unique": 0
+    }
+   },
+   "limitBreaksPct": {
+    "sportsOver": 0,
+    "historyOver": 0,
+    "geographyOver": 0,
+    "narrowOver": 0
+   },
+   "opening": {
+    "meanAccess": 2.76,
+    "access3Pct": 76.82,
+    "specialist2Pct": 0.02,
+    "scopePct": {
+     "turkey": 35.38,
+     "international": 35.54,
+     "everyday": 29.07
+    }
+   },
+   "closing": {
+    "meanAccess": 2.75,
+    "access3Pct": 75.26,
+    "meanCreative": 2.61,
+    "creative3Pct": 64.47,
+    "specialist2Pct": 0
+   },
+   "selectionMs": {
+    "perPlan": 0.1458,
+    "ops": 100634
+   }
+  },
+  "abandoned": {
+   "sessions": 10000,
+   "completed": 7036,
+   "abandoned": 2964,
+   "rounds": 78738,
+   "shareAllRounds": {
+    "turkey": 35.11,
+    "international": 34.85,
+    "everyday": 30.04
+   },
+   "shareCompletedSessions": {
+    "turkey": 35.08,
+    "international": 34.87,
+    "everyday": 30.05
+   },
+   "everydayKindPct": {
+    "association": 25.19,
+    "factual": 0.99,
+    "brand": 3.86
+   },
+   "gamesWithAssociationPct": 100,
+   "deviationPp": {
+    "turkey": 0.08,
+    "international": -0.13,
+    "everyday": 0.05
+   },
+   "compositions": {
+    "5/5/5": 917,
+    "3/2/2": 849,
+    "1/2/2": 418,
+    "5/6/4": 397,
+    "2/2/1": 851,
+    "6/5/4": 432,
+    "2/3/2": 791,
+    "4/3/3": 886,
+    "3/4/3": 879,
+    "2/1/2": 457,
+    "2/2/3": 159
+   },
+   "allThreeScopes": 100,
+   "categories": {
+    "sinema": 13.31,
+    "spor": 10.42,
+    "muzik": 8.88,
+    "mutfak": 8.6,
+    "ev": 7.5,
+    "sosyal": 6.6,
+    "mekan": 6.11,
+    "nesne": 4.98,
+    "dunya": 4.93,
+    "gundelik": 4.23,
+    "edebiyat": 3.34,
+    "tarih": 3.34,
+    "yerler": 3.17,
+    "oyun": 3.12,
+    "doga": 3.12,
+    "dijital": 3.02,
+    "iller": 2.93,
+    "marka": 2.4
+   },
+   "topics": {
+    "sinema": 13.31,
+    "spor": 10.05,
+    "muzik": 8.88,
+    "mutfak": 8.6,
+    "cografya": 8.57,
+    "ev": 7.5,
+    "sosyal": 6.6,
+    "mekan": 6.11,
+    "nesne": 4.98,
+    "marka": 3.47,
+    "oyun": 3.37,
+    "edebiyat": 3.34,
+    "tarih": 3.34,
+    "dijital": 2.76,
+    "kultur": 2.29,
+    "miras": 1.86,
+    "doga": 1.47,
+    "gundelik": 1.24,
+    "sanat": 0.77,
+    "medya": 0.73,
+    "gezi": 0.48,
+    "bilim": 0.27
+   },
+   "exposure": {
+    "perScope": {
+     "turkey": {
+      "questions": 111,
+      "mean": 249.1,
+      "min": 165,
+      "max": 391,
+      "maxOverMean": 1.57,
+      "minOverMean": 0.66,
+      "cv": 0.204
+     },
+     "international": {
+      "questions": 45,
+      "mean": 609.7,
+      "min": 495,
+      "max": 759,
+      "maxOverMean": 1.24,
+      "minOverMean": 0.81,
+      "cv": 0.109
+     },
+     "everyday": {
+      "questions": 70,
+      "mean": 337.9,
+      "min": 159,
+      "max": 425,
+      "maxOverMean": 1.26,
+      "minOverMean": 0.47,
+      "cv": 0.28
+     }
+    },
+    "perEverydayKind": {
+     "association": {
+      "questions": 50,
+      "perThousandMean": 5.04,
+      "minOverMean": 0.88,
+      "maxOverMean": 1.07,
+      "cv": 0.045
+     },
+     "other": {
+      "questions": 20,
+      "perThousandMean": 2.42,
+      "minOverMean": 0.83,
+      "maxOverMean": 1.14,
+      "cv": 0.092
+     }
+    },
+    "neverShown": [],
+    "ineligibleShown": 0,
+    "most": [
+     {
+      "id": "muz-yabanci-pop",
+      "n": 759,
+      "scope": "international",
+      "prompt": "Yabancı bir pop şarkıcısı söyle.",
+      "perThousand": 9.64
+     },
+     {
+      "id": "spor-avrupa-kulup",
+      "n": 753,
+      "scope": "international",
+      "prompt": "Premier Lig, La Liga, Serie A, Bundesliga ya da Ligue 1’de mücadele etmiş bir futbol kulübü söyle.",
+      "perThousand": 9.56
+     },
+     {
+      "id": "sin-marvel",
+      "n": 742,
+      "scope": "international",
+      "prompt": "Bir Marvel karakteri söyle (çizgi roman ya da film).",
+      "perThousand": 9.42
+     },
+     {
+      "id": "sin-harry-potter",
+      "n": 732,
+      "scope": "international",
+      "prompt": "Harry Potter dünyasından bir karakter söyle.",
+      "perThousand": 9.3
+     },
+     {
+      "id": "spor-kis-sporu",
+      "n": 724,
+      "scope": "international",
+      "prompt": "Bir kış sporu söyle (karda ya da buzda yapılan).",
+      "perThousand": 9.2
+     },
+     {
+      "id": "mutfak-makarna",
+      "n": 709,
+      "scope": "international",
+      "prompt": "Bir makarna çeşidi söyle.",
+      "perThousand": 9
+     },
+     {
+      "id": "dunya-harika",
+      "n": 704,
+      "scope": "international",
+      "prompt": "Dünyanın Yedi Harikası’ndan birini söyle (antik ya da yeni yedi harika).",
+      "perThousand": 8.94
+     },
+     {
+      "id": "sin-disney",
+      "n": 686,
+      "scope": "international",
+      "prompt": "Bir Walt Disney Animasyon Stüdyoları filmi söyle.",
+      "perThousand": 8.71
+     },
+     {
+      "id": "oyun-seri",
+      "n": 672,
+      "scope": "international",
+      "prompt": "Bir video oyunu serisi söyle.",
+      "perThousand": 8.53
+     },
+     {
+      "id": "dunya-avrupa-baskent",
+      "n": 658,
+      "scope": "international",
+      "prompt": "Bir Avrupa ülkesinin başkentini söyle.",
+      "perThousand": 8.36
+     }
+    ],
+    "least": [
+     {
+      "id": "dij-tarayici",
+      "n": 159,
+      "scope": "everyday",
+      "prompt": "Bir internet tarayıcısı söyle.",
+      "perThousand": 2.02
+     },
+     {
+      "id": "marka-enerji-icecegi",
+      "n": 164,
+      "scope": "everyday",
+      "prompt": "Bir enerji içeceği markası söyle.",
+      "perThousand": 2.08
+     },
+     {
+      "id": "ilce-bursa",
+      "n": 165,
+      "scope": "turkey",
+      "prompt": "Bursa’nın 17 ilçesinden birini söyle.",
+      "perThousand": 2.1
+     },
+     {
+      "id": "marka-bilgisayar",
+      "n": 169,
+      "scope": "everyday",
+      "prompt": "Bir bilgisayar markası söyle.",
+      "perThousand": 2.15
+     },
+     {
+      "id": "doga-selale",
+      "n": 170,
+      "scope": "turkey",
+      "prompt": "Türkiye’de ünlü bir şelale söyle.",
+      "perThousand": 2.16
+     },
+     {
+      "id": "doga-park",
+      "n": 171,
+      "scope": "turkey",
+      "prompt": "Türkiye’de bir milli park söyle.",
+      "perThousand": 2.17
+     },
+     {
+      "id": "mutfak-bakliyat",
+      "n": 173,
+      "scope": "everyday",
+      "prompt": "Bir baklagil söyle.",
+      "perThousand": 2.2
+     },
+     {
+      "id": "marka-fast-food",
+      "n": 175,
+      "scope": "everyday",
+      "prompt": "Bir fast food zinciri söyle.",
+      "perThousand": 2.22
+     },
+     {
+      "id": "il-buyuksehir",
+      "n": 175,
+      "scope": "turkey",
+      "prompt": "Büyükşehir belediyesi olan 30 ilden birini söyle.",
+      "perThousand": 2.22
+     },
+     {
+      "id": "marka-saat",
+      "n": 176,
+      "scope": "everyday",
+      "prompt": "Bir saat markası söyle.",
+      "perThousand": 2.24
+     }
+    ]
+   },
+   "adjacencyPct": {
+    "pairs": 68738,
+    "sameCategory": 0,
+    "sameTopic": 0,
+    "sameSubcategory": 0,
+    "relatedTopic": 0,
+    "maxSameScopeRun": 5
+   },
+   "duplicates": {
+    "sessions": 0,
+    "rounds": 0
+   },
+   "repeats": {
+    "roundsWithMemory": 75738,
+    "within30Pct": 0,
+    "within100Pct": 22.87,
+    "within100ByScopePct": {
+     "turkey": 11.78,
+     "international": 38.06,
+     "everyday": 18.22
+    }
+   },
+   "relaxation": {
+    "picks": 78738,
+    "relaxedPct": 0,
+    "scopeCycleRestarts": 0,
+    "byConstraintPct": {
+     "related-adjacent": 0,
+     "narrow-limit": 0,
+     "topic-limit": 0,
+     "adjacent": 0,
+     "recent": 0,
+     "kind": 0,
+     "scope": 0,
+     "unique": 0
+    }
+   },
+   "limitBreaksPct": {
+    "sportsOver": 0,
+    "historyOver": 0,
+    "geographyOver": 0,
+    "narrowOver": 0
+   },
+   "opening": {
+    "meanAccess": 2.76,
+    "access3Pct": 76.39,
+    "specialist2Pct": 0.03,
+    "scopePct": {
+     "turkey": 34.91,
+     "international": 34.14,
+     "everyday": 30.96
+    }
+   },
+   "closing": {
+    "meanAccess": 2.73,
+    "access3Pct": 73.86,
+    "meanCreative": 2.59,
+    "creative3Pct": 62.76,
+    "specialist2Pct": 0.01
+   },
+   "selectionMs": {
+    "perPlan": 0.9375,
+    "ops": 10000
+   }
+  }
+ },
+ "legacy": {
+  "shareAllRounds": {
+   "turkey": 45.85,
+   "international": 21,
+   "everyday": 33.15
+  },
+  "adjacencyPct": {
+   "pairs": 60000,
+   "sameCategory": 0,
+   "sameTopic": 2.17,
+   "sameSubcategory": 0.03,
+   "relatedTopic": 0.12,
+   "maxSameScopeRun": 7
+  },
+  "ineligibleShownPerThousand": 0,
+  "opening": {
+   "meanAccess": 2.29,
+   "access3Pct": 44.45,
+   "specialist2Pct": 7.41,
+   "scopePct": {
+    "turkey": 45.98,
+    "international": 20.54,
+    "everyday": 33.48
+   }
+  }
+ },
+ "examples": [
+  {
+   "game": 1,
+   "composition": {
+    "turkey": 2,
+    "international": 2,
+    "everyday": 3
+   },
+   "everyday": {
+    "association": 3,
+    "other": 0
+   },
+   "rounds": [
+    {
+     "id": "tarih-basbakan",
+     "prompt": "1923–2018 arasında görev yapmış bir başbakan söyle.",
+     "scope": "turkey",
+     "kind": null,
+     "category": "tarih",
+     "topic": "tarih",
+     "subcategory": "cumhuriyet-siyaset",
+     "access": 2,
+     "specialist": 1,
+     "creative": 1,
+     "role": "opening",
+     "relaxed": []
+    },
+    {
+     "id": "nesne-keskin",
+     "prompt": "Kesici ya da sivri uçlu bir şey söyle.",
+     "scope": "everyday",
+     "kind": "association",
+     "category": "nesne",
+     "topic": "nesne",
+     "subcategory": "ozellik",
+     "access": 3,
+     "specialist": 0,
+     "creative": 2,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "mekan-avm",
+     "prompt": "Bir AVM’de bulunabilecek bir şey söyle.",
+     "scope": "everyday",
+     "kind": "association",
+     "category": "mekan",
+     "topic": "mekan",
+     "subcategory": "alisveris",
+     "access": 3,
+     "specialist": 0,
+     "creative": 3,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "mutfak-dunya-peynir",
+     "prompt": "Yabancı bir peynir çeşidi söyle.",
+     "scope": "international",
+     "kind": null,
+     "category": "mutfak",
+     "topic": "mutfak",
+     "subcategory": "peynir",
+     "access": 1,
+     "specialist": 1,
+     "creative": 2,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "spor-kulup",
+     "prompt": "Süper Lig’de (1959’dan bu yana) en az bir sezon oynamış bir futbol kulübü söyle.",
+     "scope": "turkey",
+     "kind": null,
+     "category": "spor",
+     "topic": "spor",
+     "subcategory": "futbol",
+     "access": 3,
+     "specialist": 0,
+     "creative": 2,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "sosyal-oyun",
+     "prompt": "Arkadaşlarla oynanabilecek bir masa, kart ya da parti oyunu söyle.",
+     "scope": "everyday",
+     "kind": "association",
+     "category": "sosyal",
+     "topic": "sosyal",
+     "subcategory": "oyun-gecesi",
+     "access": 2,
+     "specialist": 0,
+     "creative": 2,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "sin-marvel",
+     "prompt": "Bir Marvel karakteri söyle (çizgi roman ya da film).",
+     "scope": "international",
+     "kind": null,
+     "category": "sinema",
+     "topic": "sinema",
+     "subcategory": "super-kahraman",
+     "access": 3,
+     "specialist": 0,
+     "creative": 3,
+     "role": "closing",
+     "relaxed": []
+    }
+   ]
+  },
+  {
+   "game": 2,
+   "composition": {
+    "turkey": 3,
+    "international": 2,
+    "everyday": 2
+   },
+   "everyday": {
+    "association": 2,
+    "other": 0
+   },
+   "rounds": [
+    {
+     "id": "gun-bayram",
+     "prompt": "Türkiye’de bir resmi tatil ya da bayram söyle.",
+     "scope": "turkey",
+     "kind": null,
+     "category": "gundelik",
+     "topic": "kultur",
+     "subcategory": "bayram",
+     "access": 3,
+     "specialist": 0,
+     "creative": 1,
+     "role": "opening",
+     "relaxed": []
+    },
+    {
+     "id": "spor-nba-oyuncu",
+     "prompt": "NBA’de oynamış bir basketbolcu söyle.",
+     "scope": "international",
+     "kind": null,
+     "category": "spor",
+     "topic": "spor",
+     "subcategory": "basketbol",
+     "access": 2,
+     "specialist": 1,
+     "creative": 3,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "oyun-pokemon",
+     "prompt": "Bir Pokémon söyle.",
+     "scope": "international",
+     "kind": null,
+     "category": "oyun",
+     "topic": "oyun",
+     "subcategory": "pokemon",
+     "access": 2,
+     "specialist": 1,
+     "creative": 3,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "ev-buzdolabi",
+     "prompt": "Buzdolabında saklanan bir şey söyle.",
+     "scope": "everyday",
+     "kind": "association",
+     "category": "ev",
+     "topic": "ev",
+     "subcategory": "mutfak-ev",
+     "access": 3,
+     "specialist": 0,
+     "creative": 3,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "mekan-torpido",
+     "prompt": "Arabanın torpidosunda bulunabilecek bir şey söyle.",
+     "scope": "everyday",
+     "kind": "association",
+     "category": "mekan",
+     "topic": "mekan",
+     "subcategory": "araba",
+     "access": 3,
+     "specialist": 0,
+     "creative": 3,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "spor-hoca",
+     "prompt": "Bir Türk futbol teknik direktörü söyle.",
+     "scope": "turkey",
+     "kind": null,
+     "category": "spor",
+     "topic": "spor",
+     "subcategory": "futbol",
+     "access": 2,
+     "specialist": 1,
+     "creative": 3,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "sin-komedyen",
+     "prompt": "Bir Türk komedyen ya da stand-up sanatçısı söyle.",
+     "scope": "turkey",
+     "kind": null,
+     "category": "sinema",
+     "topic": "sinema",
+     "subcategory": "komedi",
+     "access": 3,
+     "specialist": 0,
+     "creative": 2,
+     "role": "closing",
+     "relaxed": []
+    }
+   ]
+  },
+  {
+   "game": 3,
+   "composition": {
+    "turkey": 2,
+    "international": 3,
+    "everyday": 2
+   },
+   "everyday": {
+    "association": 1,
+    "other": 1
+   },
+   "rounds": [
+    {
+     "id": "ev-camasir",
+     "prompt": "Çamaşır makinesinde yıkanabilecek bir şey söyle.",
+     "scope": "everyday",
+     "kind": "association",
+     "category": "ev",
+     "topic": "ev",
+     "subcategory": "camasir",
+     "access": 3,
+     "specialist": 0,
+     "creative": 3,
+     "role": "opening",
+     "relaxed": []
+    },
+    {
+     "id": "dij-yayinci",
+     "prompt": "Bir Twitch ya da Kick yayıncısı söyle.",
+     "scope": "international",
+     "kind": null,
+     "category": "dijital",
+     "topic": "dijital",
+     "subcategory": "yayinci",
+     "access": 1,
+     "specialist": 1,
+     "creative": 2,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "marka-spor-giyim",
+     "prompt": "Bir spor giyim ya da spor ayakkabı markası söyle.",
+     "scope": "everyday",
+     "kind": "brand",
+     "category": "marka",
+     "topic": "marka",
+     "subcategory": "moda",
+     "access": 3,
+     "specialist": 0,
+     "creative": 2,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "oyun-seri",
+     "prompt": "Bir video oyunu serisi söyle.",
+     "scope": "international",
+     "kind": null,
+     "category": "oyun",
+     "topic": "oyun",
+     "subcategory": "video-oyunu",
+     "access": 2,
+     "specialist": 0,
+     "creative": 3,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "edb-romanci",
+     "prompt": "Bir Türk romancı söyle.",
+     "scope": "turkey",
+     "kind": null,
+     "category": "edebiyat",
+     "topic": "edebiyat",
+     "subcategory": "roman",
+     "access": 2,
+     "specialist": 1,
+     "creative": 2,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "yer-tatil",
+     "prompt": "Türkiye’de ünlü bir tatil beldesi veya sahil kasabası söyle.",
+     "scope": "turkey",
+     "kind": null,
+     "category": "yerler",
+     "topic": "gezi",
+     "subcategory": "tatil",
+     "access": 3,
+     "specialist": 0,
+     "creative": 3,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "sin-netflix",
+     "prompt": "Bir Netflix orijinal dizisi söyle.",
+     "scope": "international",
+     "kind": null,
+     "category": "sinema",
+     "topic": "sinema",
+     "subcategory": "yabanci-dizi",
+     "access": 2,
+     "specialist": 0,
+     "creative": 3,
+     "role": "closing",
+     "relaxed": []
+    }
+   ]
+  },
+  {
+   "game": 4,
+   "composition": {
+    "turkey": 3,
+    "international": 2,
+    "everyday": 2
+   },
+   "everyday": {
+    "association": 1,
+    "other": 1
+   },
+   "rounds": [
+    {
+     "id": "sin-dizi",
+     "prompt": "Bir Türk dizisi söyle.",
+     "scope": "turkey",
+     "kind": null,
+     "category": "sinema",
+     "topic": "sinema",
+     "subcategory": "tr-dizi",
+     "access": 3,
+     "specialist": 0,
+     "creative": 3,
+     "role": "opening",
+     "relaxed": []
+    },
+    {
+     "id": "ev-balkon",
+     "prompt": "Balkonda bulunabilecek bir şey söyle.",
+     "scope": "everyday",
+     "kind": "association",
+     "category": "ev",
+     "topic": "ev",
+     "subcategory": "balkon",
+     "access": 3,
+     "specialist": 0,
+     "creative": 3,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "sin-friends",
+     "prompt": "Friends dizisinden bir karakter söyle.",
+     "scope": "international",
+     "kind": null,
+     "category": "sinema",
+     "topic": "sinema",
+     "subcategory": "yabanci-dizi",
+     "access": 2,
+     "specialist": 0,
+     "creative": 1,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "marka-fast-food",
+     "prompt": "Bir fast food zinciri söyle.",
+     "scope": "everyday",
+     "kind": "brand",
+     "category": "marka",
+     "topic": "marka",
+     "subcategory": "fast-food",
+     "access": 3,
+     "specialist": 0,
+     "creative": 2,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "doga-park",
+     "prompt": "Türkiye’de bir milli park söyle.",
+     "scope": "turkey",
+     "kind": null,
+     "category": "doga",
+     "topic": "cografya",
+     "subcategory": "park",
+     "access": 1,
+     "specialist": 1,
+     "creative": 1,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "dunya-yunan-tanri",
+     "prompt": "Bir Yunan mitolojisi tanrısı ya da tanrıçası söyle.",
+     "scope": "international",
+     "kind": null,
+     "category": "dunya",
+     "topic": "kultur",
+     "subcategory": "mitoloji",
+     "access": 2,
+     "specialist": 1,
+     "creative": 2,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "mutfak-corba",
+     "prompt": "Bir çorba çeşidi söyle.",
+     "scope": "turkey",
+     "kind": null,
+     "category": "mutfak",
+     "topic": "mutfak",
+     "subcategory": "corba",
+     "access": 3,
+     "specialist": 0,
+     "creative": 2,
+     "role": "closing",
+     "relaxed": []
+    }
+   ]
+  },
+  {
+   "game": 5,
+   "composition": {
+    "turkey": 2,
+    "international": 3,
+    "everyday": 2
+   },
+   "everyday": {
+    "association": 1,
+    "other": 1
+   },
+   "rounds": [
+    {
+     "id": "muz-rock",
+     "prompt": "Bir Türk rock grubu ya da rock müzisyeni söyle.",
+     "scope": "turkey",
+     "kind": null,
+     "category": "muzik",
+     "topic": "muzik",
+     "subcategory": "tr-rock",
+     "access": 2,
+     "specialist": 0,
+     "creative": 2,
+     "role": "opening",
+     "relaxed": []
+    },
+    {
+     "id": "sin-star-wars",
+     "prompt": "Star Wars evreninden bir karakter söyle.",
+     "scope": "international",
+     "kind": null,
+     "category": "sinema",
+     "topic": "sinema",
+     "subcategory": "bilimkurgu",
+     "access": 2,
+     "specialist": 1,
+     "creative": 2,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "dij-sosyal-medya",
+     "prompt": "Bir sosyal medya platformu söyle.",
+     "scope": "everyday",
+     "kind": "brand",
+     "category": "dijital",
+     "topic": "dijital",
+     "subcategory": "uygulama",
+     "access": 3,
+     "specialist": 0,
+     "creative": 2,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "spor-f1-sampiyon",
+     "prompt": "Bir Formula 1 dünya şampiyonu pilot söyle.",
+     "scope": "international",
+     "kind": null,
+     "category": "spor",
+     "topic": "spor",
+     "subcategory": "f1",
+     "access": 1,
+     "specialist": 1,
+     "creative": 1,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "il-plaka",
+     "prompt": "Plaka kodu 01 ile 20 arasında olan bir il söyle.",
+     "scope": "turkey",
+     "kind": null,
+     "category": "iller",
+     "topic": "cografya",
+     "subcategory": "iller",
+     "access": 2,
+     "specialist": 1,
+     "creative": 1,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "muz-yabanci-pop",
+     "prompt": "Yabancı bir pop şarkıcısı söyle.",
+     "scope": "international",
+     "kind": null,
+     "category": "muzik",
+     "topic": "muzik",
+     "subcategory": "yabanci-pop",
+     "access": 3,
+     "specialist": 0,
+     "creative": 3,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "nesne-yuvarlak",
+     "prompt": "Yuvarlak bir şey söyle.",
+     "scope": "everyday",
+     "kind": "association",
+     "category": "nesne",
+     "topic": "nesne",
+     "subcategory": "sekil",
+     "access": 3,
+     "specialist": 0,
+     "creative": 3,
+     "role": "closing",
+     "relaxed": []
+    }
+   ]
+  },
+  {
+   "game": 6,
+   "composition": {
+    "turkey": 2,
+    "international": 3,
+    "everyday": 2
+   },
+   "everyday": {
+    "association": 1,
+    "other": 1
+   },
+   "rounds": [
+    {
+     "id": "dij-mesajlasma",
+     "prompt": "Bir mesajlaşma uygulaması söyle.",
+     "scope": "everyday",
+     "kind": "brand",
+     "category": "dijital",
+     "topic": "dijital",
+     "subcategory": "uygulama",
+     "access": 3,
+     "specialist": 0,
+     "creative": 1,
+     "role": "opening",
+     "relaxed": []
+    },
+    {
+     "id": "edb-roman",
+     "prompt": "Türk edebiyatından bir roman adı söyle.",
+     "scope": "turkey",
+     "kind": null,
+     "category": "edebiyat",
+     "topic": "edebiyat",
+     "subcategory": "roman",
+     "access": 2,
+     "specialist": 1,
+     "creative": 2,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "dunya-harika",
+     "prompt": "Dünyanın Yedi Harikası’ndan birini söyle (antik ya da yeni yedi harika).",
+     "scope": "international",
+     "kind": null,
+     "category": "dunya",
+     "topic": "miras",
+     "subcategory": "dunya-harikalari",
+     "access": 3,
+     "specialist": 0,
+     "creative": 1,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "gun-otomobil",
+     "prompt": "Türkiye’de üretilmiş bir otomobil modeli söyle (bugün ya da geçmişte).",
+     "scope": "turkey",
+     "kind": null,
+     "category": "gundelik",
+     "topic": "gundelik",
+     "subcategory": "otomotiv",
+     "access": 2,
+     "specialist": 1,
+     "creative": 2,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "sin-nolan",
+     "prompt": "Christopher Nolan’ın yönettiği bir uzun metrajlı film söyle.",
+     "scope": "international",
+     "kind": null,
+     "category": "sinema",
+     "topic": "sinema",
+     "subcategory": "yabanci-sinema",
+     "access": 2,
+     "specialist": 1,
+     "creative": 1,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "mekan-ofis",
+     "prompt": "Bir ofiste bulunabilecek bir şey söyle.",
+     "scope": "everyday",
+     "kind": "association",
+     "category": "mekan",
+     "topic": "mekan",
+     "subcategory": "is-yeri",
+     "access": 3,
+     "specialist": 0,
+     "creative": 3,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "sin-oscar-oyuncu",
+     "prompt": "Oyunculuk dalında Oscar kazanmış bir oyuncu söyle.",
+     "scope": "international",
+     "kind": null,
+     "category": "sinema",
+     "topic": "sinema",
+     "subcategory": "hollywood",
+     "access": 2,
+     "specialist": 1,
+     "creative": 3,
+     "role": "closing",
+     "relaxed": []
+    }
+   ]
+  },
+  {
+   "game": 7,
+   "composition": {
+    "turkey": 2,
+    "international": 3,
+    "everyday": 2
+   },
+   "everyday": {
+    "association": 2,
+    "other": 0
+   },
+   "rounds": [
+    {
+     "id": "sin-harry-potter",
+     "prompt": "Harry Potter dünyasından bir karakter söyle.",
+     "scope": "international",
+     "kind": null,
+     "category": "sinema",
+     "topic": "sinema",
+     "subcategory": "fantastik",
+     "access": 3,
+     "specialist": 0,
+     "creative": 3,
+     "role": "opening",
+     "relaxed": []
+    },
+    {
+     "id": "spor-grand-slam",
+     "prompt": "Grand Slam turnuvasında tekler şampiyonu olmuş bir tenisçi söyle.",
+     "scope": "international",
+     "kind": null,
+     "category": "spor",
+     "topic": "spor",
+     "subcategory": "tenis",
+     "access": 2,
+     "specialist": 1,
+     "creative": 2,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "edb-akim",
+     "prompt": "Türk edebiyatında bir akım, topluluk ya da dönem söyle.",
+     "scope": "turkey",
+     "kind": null,
+     "category": "edebiyat",
+     "topic": "edebiyat",
+     "subcategory": "edebiyat-tarihi",
+     "access": 1,
+     "specialist": 2,
+     "creative": 1,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "muz-dj",
+     "prompt": "Bir DJ söyle.",
+     "scope": "international",
+     "kind": null,
+     "category": "muzik",
+     "topic": "muzik",
+     "subcategory": "elektronik",
+     "access": 1,
+     "specialist": 1,
+     "creative": 2,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "ev-cikarken",
+     "prompt": "Evden çıkarken yanına aldığın bir şey söyle.",
+     "scope": "everyday",
+     "kind": "association",
+     "category": "ev",
+     "topic": "ev",
+     "subcategory": "gunluk-esya",
+     "access": 3,
+     "specialist": 0,
+     "creative": 3,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "sin-film",
+     "prompt": "Bir Türk filmi söyle.",
+     "scope": "turkey",
+     "kind": null,
+     "category": "sinema",
+     "topic": "sinema",
+     "subcategory": "tr-sinema",
+     "access": 3,
+     "specialist": 0,
+     "creative": 3,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "mekan-hastane",
+     "prompt": "Bir hastanede görebileceğin bir şey söyle.",
+     "scope": "everyday",
+     "kind": "association",
+     "category": "mekan",
+     "topic": "mekan",
+     "subcategory": "saglik",
+     "access": 3,
+     "specialist": 0,
+     "creative": 3,
+     "role": "closing",
+     "relaxed": []
+    }
+   ]
+  },
+  {
+   "game": 8,
+   "composition": {
+    "turkey": 3,
+    "international": 2,
+    "everyday": 2
+   },
+   "everyday": {
+    "association": 2,
+    "other": 0
+   },
+   "rounds": [
+    {
+     "id": "spor-nba-takim",
+     "prompt": "Bir NBA takımı söyle.",
+     "scope": "international",
+     "kind": null,
+     "category": "spor",
+     "topic": "spor",
+     "subcategory": "basketbol",
+     "access": 2,
+     "specialist": 1,
+     "creative": 1,
+     "role": "opening",
+     "relaxed": []
+    },
+    {
+     "id": "mekan-sinif",
+     "prompt": "Bir sınıfta bulunabilecek bir şey söyle.",
+     "scope": "everyday",
+     "kind": "association",
+     "category": "mekan",
+     "topic": "mekan",
+     "subcategory": "okul",
+     "access": 3,
+     "specialist": 0,
+     "creative": 3,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "ev-gardirop",
+     "prompt": "Gardıropta (elbise dolabında) bulunabilecek bir şey söyle.",
+     "scope": "everyday",
+     "kind": "association",
+     "category": "ev",
+     "topic": "ev",
+     "subcategory": "giyim",
+     "access": 3,
+     "specialist": 0,
+     "creative": 3,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "edb-yasarkemal",
+     "prompt": "Yaşar Kemal’in bir eserini söyle.",
+     "scope": "turkey",
+     "kind": null,
+     "category": "edebiyat",
+     "topic": "edebiyat",
+     "subcategory": "yazar-eserleri",
+     "access": 1,
+     "specialist": 2,
+     "creative": 1,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "muz-eurovision",
+     "prompt": "Eurovision’da Türkiye’yi temsil etmiş bir sanatçı ya da grup söyle.",
+     "scope": "turkey",
+     "kind": null,
+     "category": "muzik",
+     "topic": "muzik",
+     "subcategory": "eurovision",
+     "access": 2,
+     "specialist": 1,
+     "creative": 1,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "edb-divan",
+     "prompt": "Bir divan şairi söyle.",
+     "scope": "turkey",
+     "kind": null,
+     "category": "edebiyat",
+     "topic": "edebiyat",
+     "subcategory": "divan",
+     "access": 1,
+     "specialist": 2,
+     "creative": 1,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "spor-avrupa-kulup",
+     "prompt": "Premier Lig, La Liga, Serie A, Bundesliga ya da Ligue 1’de mücadele etmiş bir futbol kulübü söyle.",
+     "scope": "international",
+     "kind": null,
+     "category": "spor",
+     "topic": "spor",
+     "subcategory": "futbol",
+     "access": 3,
+     "specialist": 0,
+     "creative": 3,
+     "role": "closing",
+     "relaxed": []
+    }
+   ]
+  },
+  {
+   "game": 9,
+   "composition": {
+    "turkey": 3,
+    "international": 2,
+    "everyday": 2
+   },
+   "everyday": {
+    "association": 2,
+    "other": 0
+   },
+   "rounds": [
+    {
+     "id": "spor-kis-sporu",
+     "prompt": "Bir kış sporu söyle (karda ya da buzda yapılan).",
+     "scope": "international",
+     "kind": null,
+     "category": "spor",
+     "topic": "spor",
+     "subcategory": "kis-sporu",
+     "access": 3,
+     "specialist": 0,
+     "creative": 2,
+     "role": "opening",
+     "relaxed": []
+    },
+    {
+     "id": "mutfak-makarna",
+     "prompt": "Bir makarna çeşidi söyle.",
+     "scope": "international",
+     "kind": null,
+     "category": "mutfak",
+     "topic": "mutfak",
+     "subcategory": "italyan",
+     "access": 3,
+     "specialist": 0,
+     "creative": 2,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "il-buyuksehir",
+     "prompt": "Büyükşehir belediyesi olan 30 ilden birini söyle.",
+     "scope": "turkey",
+     "kind": null,
+     "category": "iller",
+     "topic": "cografya",
+     "subcategory": "iller",
+     "access": 2,
+     "specialist": 1,
+     "creative": 2,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "ev-yatak-odasi",
+     "prompt": "Yatak odasında bulunabilecek bir eşya söyle.",
+     "scope": "everyday",
+     "kind": "association",
+     "category": "ev",
+     "topic": "ev",
+     "subcategory": "oda-esya",
+     "access": 3,
+     "specialist": 0,
+     "creative": 3,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "tarih-kadin",
+     "prompt": "Türk tarihinde iz bırakmış bir kadın söyle.",
+     "scope": "turkey",
+     "kind": null,
+     "category": "tarih",
+     "topic": "tarih",
+     "subcategory": "tarih-kadin",
+     "access": 2,
+     "specialist": 1,
+     "creative": 2,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "mekan-havalimani",
+     "prompt": "Bir havalimanında görebileceğin bir şey söyle.",
+     "scope": "everyday",
+     "kind": "association",
+     "category": "mekan",
+     "topic": "mekan",
+     "subcategory": "yolculuk",
+     "access": 3,
+     "specialist": 0,
+     "creative": 3,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "doga-hayvan",
+     "prompt": "Türkiye’de doğada yaşayan yabani bir hayvan söyle.",
+     "scope": "turkey",
+     "kind": null,
+     "category": "doga",
+     "topic": "doga",
+     "subcategory": "hayvan",
+     "access": 3,
+     "specialist": 0,
+     "creative": 3,
+     "role": "closing",
+     "relaxed": []
+    }
+   ]
+  },
+  {
+   "game": 10,
+   "composition": {
+    "turkey": 3,
+    "international": 2,
+    "everyday": 2
+   },
+   "everyday": {
+    "association": 2,
+    "other": 0
+   },
+   "rounds": [
+    {
+     "id": "dunya-afrika-ulke",
+     "prompt": "Bir Afrika ülkesi söyle.",
+     "scope": "international",
+     "kind": null,
+     "category": "dunya",
+     "topic": "cografya",
+     "subcategory": "ulkeler",
+     "access": 2,
+     "specialist": 1,
+     "creative": 2,
+     "role": "opening",
+     "relaxed": []
+    },
+    {
+     "id": "sosyal-piknik",
+     "prompt": "Bir piknikte bulunabilecek bir şey söyle.",
+     "scope": "everyday",
+     "kind": "association",
+     "category": "sosyal",
+     "topic": "sosyal",
+     "subcategory": "piknik",
+     "access": 3,
+     "specialist": 0,
+     "creative": 3,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "mutfak-borek",
+     "prompt": "Bir börek çeşidi söyle.",
+     "scope": "turkey",
+     "kind": null,
+     "category": "mutfak",
+     "topic": "mutfak",
+     "subcategory": "hamur-isi",
+     "access": 3,
+     "specialist": 0,
+     "creative": 2,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "spor-f1-pilot",
+     "prompt": "Formula 1’de yarışmış bir pilot söyle.",
+     "scope": "international",
+     "kind": null,
+     "category": "spor",
+     "topic": "spor",
+     "subcategory": "f1",
+     "access": 2,
+     "specialist": 1,
+     "creative": 2,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "edb-pamuk",
+     "prompt": "Orhan Pamuk’un bir romanını söyle.",
+     "scope": "turkey",
+     "kind": null,
+     "category": "edebiyat",
+     "topic": "edebiyat",
+     "subcategory": "yazar-eserleri",
+     "access": 1,
+     "specialist": 2,
+     "creative": 1,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "sosyal-dugun",
+     "prompt": "Bir düğünde görebileceğin bir şey söyle.",
+     "scope": "everyday",
+     "kind": "association",
+     "category": "sosyal",
+     "topic": "sosyal",
+     "subcategory": "kutlama",
+     "access": 3,
+     "specialist": 0,
+     "creative": 3,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "mutfak-tatli",
+     "prompt": "Bir Türk tatlısı söyle.",
+     "scope": "turkey",
+     "kind": null,
+     "category": "mutfak",
+     "topic": "mutfak",
+     "subcategory": "tatli",
+     "access": 3,
+     "specialist": 0,
+     "creative": 3,
+     "role": "closing",
+     "relaxed": []
+    }
+   ]
+  },
+  {
+   "game": 11,
+   "composition": {
+    "turkey": 2,
+    "international": 3,
+    "everyday": 2
+   },
+   "everyday": {
+    "association": 2,
+    "other": 0
+   },
+   "rounds": [
+    {
+     "id": "dunya-avrupa-baskent",
+     "prompt": "Bir Avrupa ülkesinin başkentini söyle.",
+     "scope": "international",
+     "kind": null,
+     "category": "dunya",
+     "topic": "cografya",
+     "subcategory": "baskent",
+     "access": 3,
+     "specialist": 0,
+     "creative": 2,
+     "role": "opening",
+     "relaxed": []
+    },
+    {
+     "id": "mekan-otel",
+     "prompt": "Bir otel odasında bulunabilecek bir şey söyle.",
+     "scope": "everyday",
+     "kind": "association",
+     "category": "mekan",
+     "topic": "mekan",
+     "subcategory": "otel",
+     "access": 3,
+     "specialist": 0,
+     "creative": 3,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "muz-kpop",
+     "prompt": "Bir K-pop grubu söyle.",
+     "scope": "international",
+     "kind": null,
+     "category": "muzik",
+     "topic": "muzik",
+     "subcategory": "kpop",
+     "access": 1,
+     "specialist": 1,
+     "creative": 2,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "doga-agac",
+     "prompt": "Türkiye’de yetişen bir ağaç türü söyle.",
+     "scope": "turkey",
+     "kind": null,
+     "category": "doga",
+     "topic": "doga",
+     "subcategory": "agac",
+     "access": 2,
+     "specialist": 0,
+     "creative": 2,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "dij-yabanci-youtuber",
+     "prompt": "Yabancı bir YouTuber söyle.",
+     "scope": "international",
+     "kind": null,
+     "category": "dijital",
+     "topic": "dijital",
+     "subcategory": "youtuber",
+     "access": 1,
+     "specialist": 1,
+     "creative": 2,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "muz-pop",
+     "prompt": "Bir Türk pop şarkıcısı söyle.",
+     "scope": "turkey",
+     "kind": null,
+     "category": "muzik",
+     "topic": "muzik",
+     "subcategory": "tr-pop",
+     "access": 3,
+     "specialist": 0,
+     "creative": 3,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "ev-tasinma",
+     "prompt": "Taşınırken unutulabilecek bir şey söyle.",
+     "scope": "everyday",
+     "kind": "association",
+     "category": "ev",
+     "topic": "ev",
+     "subcategory": "tasinma",
+     "access": 3,
+     "specialist": 0,
+     "creative": 3,
+     "role": "closing",
+     "relaxed": []
+    }
+   ]
+  },
+  {
+   "game": 12,
+   "composition": {
+    "turkey": 2,
+    "international": 3,
+    "everyday": 2
+   },
+   "everyday": {
+    "association": 2,
+    "other": 0
+   },
+   "rounds": [
+    {
+     "id": "ev-raf",
+     "prompt": "Rafa koyabileceğin bir şey söyle.",
+     "scope": "everyday",
+     "kind": "association",
+     "category": "ev",
+     "topic": "ev",
+     "subcategory": "ev-esya",
+     "access": 3,
+     "specialist": 0,
+     "creative": 3,
+     "role": "opening",
+     "relaxed": []
+    },
+    {
+     "id": "spor-futbolcu",
+     "prompt": "Türk milli takımında oynamış bir futbolcu söyle.",
+     "scope": "turkey",
+     "kind": null,
+     "category": "spor",
+     "topic": "spor",
+     "subcategory": "futbol",
+     "access": 3,
+     "specialist": 0,
+     "creative": 3,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "mutfak-italyan",
+     "prompt": "Bir İtalyan yemeği söyle (makarna çeşitleri hariç).",
+     "scope": "international",
+     "kind": null,
+     "category": "mutfak",
+     "topic": "mutfak",
+     "subcategory": "italyan",
+     "access": 2,
+     "specialist": 1,
+     "creative": 2,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "oyun-mk",
+     "prompt": "Mortal Kombat serisinden bir karakter söyle.",
+     "scope": "international",
+     "kind": null,
+     "category": "oyun",
+     "topic": "oyun",
+     "subcategory": "oyun-karakter",
+     "access": 1,
+     "specialist": 1,
+     "creative": 1,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "sin-got",
+     "prompt": "Game of Thrones’tan bir karakter söyle.",
+     "scope": "international",
+     "kind": null,
+     "category": "sinema",
+     "topic": "sinema",
+     "subcategory": "yabanci-dizi",
+     "access": 2,
+     "specialist": 1,
+     "creative": 2,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "ilce-istanbul",
+     "prompt": "İstanbul’un 39 ilçesinden birini söyle.",
+     "scope": "turkey",
+     "kind": null,
+     "category": "yerler",
+     "topic": "cografya",
+     "subcategory": "ilceler",
+     "access": 3,
+     "specialist": 0,
+     "creative": 2,
+     "role": "middle",
+     "relaxed": []
+    },
+    {
+     "id": "mekan-torpido",
+     "prompt": "Arabanın torpidosunda bulunabilecek bir şey söyle.",
+     "scope": "everyday",
+     "kind": "association",
+     "category": "mekan",
+     "topic": "mekan",
+     "subcategory": "araba",
+     "access": 3,
+     "specialist": 0,
+     "creative": 3,
+     "role": "closing",
+     "relaxed": []
+    }
+   ]
+  }
+ ],
+ "totalMs": 108590
+}
