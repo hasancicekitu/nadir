@@ -1,0 +1,60 @@
+/* Beta-only additions (Task 8). Loaded only by the beta build; same tokens, no redesign. */
+
+.beta-tag {
+  justify-self: start;
+  padding: 3px 10px;
+  border: 1px solid var(--line-2);
+  border-radius: 999px;
+  color: var(--ink-3);
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+}
+
+/* Consent card: first thing above the mode buttons until the player chooses. */
+.consent { grid-column: 1 / -1; padding: 16px 16px 10px; display: grid; gap: 10px; }
+.consent h2 { font-family: var(--serif); font-size: 19px; font-weight: 600; }
+.consent p { color: var(--ink-2); font-size: 14px; line-height: 1.45; }
+.consent-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.consent-actions .btn { min-height: 48px; padding-inline: 10px; }
+.consent .link-btn { justify-self: start; font-size: 14px; }
+
+.beta-links { display: flex; flex-wrap: wrap; gap: 4px 16px; align-items: center; }
+.beta-links .link-btn { display: inline-flex; align-items: center; gap: 6px; }
+.beta-links svg { width: 16px; height: 16px; }
+.beta-share-msg { flex-basis: 100%; min-height: 1.2em; color: var(--ink-2); overflow-wrap: anywhere; }
+#btn-retry { min-height: 44px; }
+
+/* Privacy dialog */
+#dlg-privacy .dlg { max-height: min(86vh, var(--vvh)); overflow: auto; }
+#pv-body { display: grid; gap: 10px; color: var(--ink-2); font-size: 15px; line-height: 1.5; }
+#pv-body h3 { color: var(--ink); font-size: 16px; margin-top: 4px; }
+#pv-body ul { padding-left: 1.2em; display: grid; gap: 4px; }
+#pv-body code { font-size: 13px; overflow-wrap: anywhere; color: var(--ink); }
+.pv-state { padding: 10px 12px; border: 1px solid var(--line); border-radius: 12px; }
+.beta-set { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.beta-set small { display: block; color: var(--ink-3); font-size: 14px; }
+
+/* Round feedback: quiet, below the reveal lists. */
+.beta-fb { margin-top: 14px; padding: 12px 16px; display: grid; gap: 10px; font-size: 14px; color: var(--ink-2); }
+.beta-fb h3 { font-size: 14px; color: var(--ink-3); font-weight: 700; }
+.beta-fb ul { list-style: none; display: grid; gap: 8px; }
+.beta-fb li { display: grid; gap: 4px; }
+.beta-fb .bf-text { color: var(--ink); font-weight: 650; overflow-wrap: anywhere; }
+.beta-fb .link-btn { justify-self: start; min-height: 40px; padding-block: 6px; font-size: 14px; }
+.bf-choices, .bf-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.bf-choices .btn, .bf-actions .btn { min-height: 44px; padding: 8px 14px; font-size: 14px; }
+.bf-confirm { display: grid; gap: 8px; padding: 10px 12px; border: 1px dashed var(--line-2); border-radius: 12px; }
+.bf-confirm dl { display: grid; gap: 4px; }
+.bf-confirm dl div { display: grid; grid-template-columns: 5.5em 1fr; gap: 8px; }
+.bf-confirm dt { color: var(--ink-3); }
+.bf-confirm dd { color: var(--ink); overflow-wrap: anywhere; }
+.bf-note { color: var(--ink-3); }
+.bf-choices .bf-note { flex-basis: 100%; margin: 0; }
+.bf-done { color: var(--ink-3); font-style: italic; }
+.bf-msg:empty { display: none; }
+.bf-msg { color: var(--lure); }
+
+.beta-share-opt { display: flex; gap: 10px; align-items: center; justify-content: center; min-height: 44px; color: var(--ink-2); font-size: 15px; }
+.beta-share-opt input { width: 20px; height: 20px; accent-color: var(--lure); }

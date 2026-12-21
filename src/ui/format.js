@@ -168,12 +168,18 @@ export function diveLogPoints(rounds, w, h, pad = { l: 8, r: 16, t: 12, b: 12 })
   }));
 }
 
-/** Plain-text summary for the share button. */
-export function shareText(summary, tiers = TIERS) {
+/**
+ * Plain-text summary for the share button. Options (beta): includeAnswer false keeps every answer
+ * out of the text (the deepest tier is still named); title replaces "Nadir"; url is appended.
+ * Without options the text is unchanged (production).
+ */
+export function shareText(summary, tiers = TIERS, { includeAnswer = true, title = 'Nadir', url = null } = {}) {
   const row = summary.rounds.map((r) => (r.tier ? r.tier.emoji : '⬛')).join('');
   const mode = summary.mode === 'classic' ? (summary.length && summary.length !== 7 ? `Klasik · ${summary.length} soru` : 'Klasik') : `Sonsuz · ${summary.rounds.length} soru`;
-  const deep = summary.deepest ? `\nEn derin cevabım: ${summary.deepest.answer.text} (${summary.deepest.tier.name})` : '';
-  return `Nadir — ${mode}\n${row}\n${summary.score} puan · ${summary.rank.title}${deep}`;
+  const deep = !summary.deepest ? ''
+    : includeAnswer ? `\nEn derin cevabım: ${summary.deepest.answer.text} (${summary.deepest.tier.name})`
+      : `\nEn derin cevabım: ${summary.deepest.tier.name}`;
+  return `${title} — ${mode}\n${row}\n${summary.score} puan · ${summary.rank.title}${deep}${url ? `\n${url}` : ''}`;
 }
 
 export function fmtSeconds(ms) {

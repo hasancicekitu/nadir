@@ -32,7 +32,7 @@ function drawDiveLog(svg, rounds) {
   svg.innerHTML = out;
 }
 
-export function createResultsScreen({ onAgain, onHome }) {
+export function createResultsScreen({ onAgain, onHome, onShare = null }) {
   const $ = (id) => document.getElementById(id);
   let summary = null;
   let ro = null;
@@ -40,6 +40,7 @@ export function createResultsScreen({ onAgain, onHome }) {
   $('btn-again').addEventListener('click', () => onAgain(summary.mode));
   $('btn-home').addEventListener('click', onHome);
   $('btn-share').addEventListener('click', async () => {
+    if (onShare) return onShare(summary); // beta: no answers unless the player asks, plus the game link
     const text = shareText(summary);
     let ok = false;
     try { await navigator.clipboard.writeText(text); ok = true; } catch { /* fall through */ }

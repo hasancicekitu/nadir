@@ -104,6 +104,37 @@ Written 2026-12-18 at the end of the session.
   - more international questions;
   - reviewing `everydayMix` and the pacing weights with player data.
 
+**Task 8 status (2026-12-21):** the V0.2 shareable beta is implemented and tested locally. It is **not committed, not pushed and not deployed**; it waits for owner review. See `staging/RAPOR-8.md` (Turkish) and `beta/README.md`.
+
+- **Separate, reversible build.** `node tools/build-beta.mjs` writes `beta/dist/` (gitignored): 67 files, the only ones shipped.
+  - Contents: the staging bank (231 questions, 226 in rotation, question `meta` stripped, content-hashed folder), the Task 7 balanced selection, and the experimental scoring policy with editorial fallback.
+  - A stamped `src/build-info.js` turns the beta profile on (`src/data/profile.js`). The repository copy stays `BUILD = null`, so the repo root is still production: 111 questions, legacy selection, classic scoring, no network.
+  - The beta reads no URL parameters. Dev views are only dynamically imported, and the build refuses to ship them.
+- **UX:** "NADİR V0.2 BETA" eyebrow, consent card, privacy dialog, game-link share, opt-in "include my answer" in the shared result, loading and retry states, and per-round feedback. Classic lengths 5/7/10/15 with default 7, and Endless. No redesign.
+- **Analytics:**
+  - Opt-in only; a random participant code per device (`nadir.consent`).
+  - Events are batched from a persisted outbox (`nadir.outbox`); the event list and fields are in RAPOR-8 §3.
+  - The canonical answer id is `answerKey` (FNV-1a, 8 hex). No typed text is sent automatically, and no IP or device data is stored.
+- **Backend:** Cloudflare Pages Functions + D1 (`beta/functions`, `beta/server`, `beta/schema.sql`).
+  - Strict per-event field whitelist; idempotent inserts plus a semantic unique index.
+  - Daily caps per session, per question and global; an in-memory IP burst limit; JSON 503 on storage failure.
+  - Owner endpoints `/api/admin/*` need the secret `ADMIN_TOKEN` (otherwise 404).
+  - Calibration views `v_rounds`, `v_question_stats` and `v_answer_stats` use displayed rounds as the denominator and separate first and final answers.
+- **Feedback:** "Bu cevap kabul edilmeliydi." on rejected attempts and "Bu cevabın puanı adil değil." with a direction on accepted ones. Players see what will be sent before sending; reports are deduplicated and rate-limited, and nothing is auto-applied.
+- **Checks:**
+  - `npm test` 204/204, pilot 49/49, pipeline 35/35, rarity 50/50; both bank checks OK;
+  - fingerprints unchanged: Classic `c43132ef1dd7116e`, staging experimental `aa2f9960f1806d54`;
+  - browser suite on the real build: 8 scenarios, 0 problems;
+  - the Functions run under wrangler/workerd with a local D1;
+  - a clean worktree passes.
+  - Performance: 609 KB first load; first playable question 0.4 s on desktop, 3.4 s on mid mobile, 9.9 s on weak mobile; warm reload 26 KB.
+- **Owner actions before sharing:**
+  - Cloudflare account and Pages project (root `beta`, build `node ../tools/build-beta.mjs`, output `dist`);
+  - D1 `nadir-beta` bound as `DB`, with `schema.sql` applied; the `ADMIN_TOKEN` secret;
+  - fill in `BETA.contact` in `src/config.js`;
+  - a KVKK and cross-border transfer review. Preview deployments are public, and link-only access is not authentication.
+- **Task 9 (not started):** use the views and export after enough data (suggested: 2–3 weeks, about 30+ displayed rounds per question). Account for consent and friend-group selection bias, incomplete sessions and uneven exposure from the selection engine. No automatic rarity, score or tier changes.
+
 6. **The next priority is the reusable automated content pipeline** (Wikidata, Wikipedia, domain-specific sources).
 7. Keep the rarity principles: anchored values, youth recognition, media visibility, question-specific parameters.
 

@@ -15,3 +15,7 @@ pipeline/review/
 rarity/out/
 rarity/cache/
 rarity/enriched/
+# beta build output (regenerate with `node tools/build-beta.mjs`) and local playtest databases
+beta/dist/
+beta/.wrangler/
+beta/local*.sqlite

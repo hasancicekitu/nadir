@@ -101,3 +101,29 @@ export const SELECTION = {
     closing: { access: [0, 0.05, 0.4, 1], creative: [0, 0.1, 0.4, 1], specialist: [1, 0.6, 0.1] },
   },
 };
+
+/**
+ * Shareable beta (Task 8, Nadir V0.2). Applies ONLY to a build made by `node tools/build-beta.mjs`,
+ * which writes src/build-info.js with `profile: 'beta'`. The repository's own index.html keeps the
+ * production configuration above (legacy deck, Classic scoring, production bank): that is the
+ * fallback, and deleting the build is the whole rollback. No URL parameter switches the beta on or
+ * off, and the beta has no developer switches.
+ */
+export const BETA = {
+  label: 'NADİR V0.2 BETA',
+  bank: 'staging',                 // latest staging bank (231 questions, 226 in rotation)
+  rarity: 'experimental',          // approved policy: high ±2, medium ±1, low/insufficient → editorial
+  selection: 'balanced',           // Task 7 engine: 35/35/30, 25% association + 5% other everyday
+  analytics: {
+    collect: './api/collect',
+    feedback: './api/feedback',
+    batchSize: 25,
+    maxQueue: 300,
+    flushDelayMs: 4000,
+  },
+  // Privacy notice. `contact`: how players reach the person responsible for the data (for
+  // example an e-mail address). The owner fills this in before sharing the link; while it is
+  // null the notice says "the person who shared the game with you".
+  contact: null,
+  retentionDays: 180,            // must match RETENTION_DAYS on the server (default 180)
+};
